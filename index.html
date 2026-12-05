@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Practica la lectura de el vocabulario de Minna no Nihongo I y repasar el nivel N5 con pistas visuales que desaparecen a medida que los recuerdas.">
+<meta name="theme-color" content="#242052">
+<title>Estación Nihongo</title>
+<style>
+:root{color-scheme:light;--ink:#211d47;--sub:#585477;--purple:#5333a0;--line:#ded7ef;--paper:#f6f2fa;--white:#fff;--mint:#daf3e7;--orange:#ffe3ab}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.55 "Trebuchet MS",system-ui,sans-serif}button,input{font:inherit}button{cursor:pointer}button:disabled{cursor:default}button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #8059c4;outline-offset:3px}[hidden]{display:none!important}header{background:#242052;color:white;padding:1.05rem max(1.15rem,calc((100vw - 1020px)/2));display:flex;justify-content:space-between;align-items:center;gap:.7rem}header strong{font-size:1.1rem}header span{font-size:.875rem;color:#e3dbff}main{max-width:1060px;margin:auto;padding:2.25rem 1.2rem 3rem}h1,h2,p,figure{margin:0}h1{font-size:clamp(1.85rem,5vw,3rem);line-height:1.12;letter-spacing:-.04em}.intro p{margin:.55rem 0 1.5rem;color:var(--sub)}.layout{display:grid;grid-template-columns:minmax(0,2fr) minmax(245px,1fr);gap:1.3rem;align-items:start}.card,.side{background:var(--white);border:1px solid var(--line);border-radius:1.45rem;padding:clamp(1.1rem,3vw,1.8rem);box-shadow:0 12px 25px #3923500a}.top,.progress,.actions,.rail-row{display:flex;align-items:center;justify-content:space-between;gap:.85rem}.top{font-size:.875rem;color:var(--sub)}.stage{background:#eee6fc;padding:.22rem .68rem;border-radius:30px;color:#492883;font-weight:bold}.word{font-size:clamp(3.1rem,9vw,5.4rem);text-align:center;letter-spacing:.03em;line-height:1.3;margin:1rem 0}.scene{background:#eee9fc;border-radius:.95rem;overflow:hidden;margin-bottom:1.2rem}.visual{height:135px;display:grid;place-items:center;position:relative;overflow:hidden;background:linear-gradient(#dcd1f6 0 74%,#c3b6df 74% 80%,#524769 80% 87%,#9f90b5 87% 91%,#524769 91% 96%,#c3b6df 96%)}.car{height:69px;width:min(58%,285px);background:#fff;border-radius:35px 35px 8px 8px;border:3px solid #30254b;position:relative;z-index:1;display:flex;align-items:center;justify-content:center;box-shadow:inset 0 -12px 0 var(--train-color,#b7e7d6),0 6px 0 #30254b}.windows{width:71%;height:25px;display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.windows i{background:#3e335d;border-radius:5px}.car.special:after{content:"★";position:absolute;top:-24px;right:-14px;color:#38213e;background:var(--orange);border:2px solid #38213e;border-radius:50%;width:38px;height:38px;display:grid;place-items:center;font-size:1.35rem}.speed{position:absolute;width:60%;height:28px;border-block:3px solid #9180be;left:6%;top:47px}.stops{display:flex;align-items:center;justify-content:space-between;position:absolute;bottom:7px;width:min(65%,290px);z-index:2}.stops i{height:12px;width:12px;border:2px solid #292047;background:#fff;border-radius:50%}.stops .passed{opacity:.36}.platform{z-index:1;display:grid;place-items:center;color:white;background:#30254b;border:3px solid white;box-shadow:0 0 0 2px #30254b;border-radius:10px;width:77px;height:59px;font-size:2rem;font-weight:bold;margin-bottom:19px}.platform:after{content:"";position:absolute;z-index:-1;top:79px;height:29px;width:7px;background:#30254b}.scene figcaption{padding:.65rem .85rem;color:#453b63;font-size:.92rem}.note{font-size:.9rem;color:var(--sub);margin:.24rem 0 .6rem}label{display:block;font-weight:bold}input{width:100%;border:1px solid #a89bc3;border-radius:.65rem;padding:.78rem .9rem;color:var(--ink);background:white;font-size:1.1rem}input:disabled{background:#f7f3fc}.actions{justify-content:flex-start;flex-wrap:wrap;margin-top:.9rem}button{border:0;border-radius:.65rem;padding:.66rem 1rem;font-weight:bold;background:var(--purple);color:white}button.light{background:#f0eafa;color:#492883}button.quiet{background:none;color:#492883;padding-inline:.35rem;text-decoration:underline;text-underline-offset:.2em}.feedback{border-radius:.8rem;background:#f5edf9;padding:.8rem 1rem;margin-top:1rem}.feedback.good{background:var(--mint)}.feedback strong{display:block}.feedback p+p{margin-top:.25rem}.side h2{font-size:1.13rem}.progress{font-size:.88rem;margin:.45rem 0}.progress span:first-child{color:var(--sub)}progress{width:100%;height:.55rem;border:0;background:#ebe5f5;border-radius:1rem;display:block;overflow:hidden;appearance:none}progress::-webkit-progress-bar{background:#ebe5f5}progress::-webkit-progress-value{background:#7750bd}progress::-moz-progress-bar{background:#7750bd}.side ul{list-style:none;padding:0;margin:.85rem 0 0}.rail-row{border-top:1px solid var(--line);padding:.61rem 0}.rail-row span:first-child{font-size:1.12rem;font-weight:bold}.rail-row span:last-child{font-size:.85rem;color:var(--sub);text-align:right}.save-note{font-size:.875rem;color:var(--sub);margin-top:.75rem}.done h2{font-size:1.8rem;margin-bottom:.45rem}.done button{margin-top:.25rem}
+.controls{display:flex;flex-wrap:wrap;gap:.75rem 1rem;margin:0 0 1.15rem}.controls label{display:grid;gap:.3rem;flex:1 1 240px}.controls select{font:inherit;color:var(--ink);background:#fff;border:1px solid #b8a9d0;border-radius:.7rem;padding:.65rem .85rem;max-width:100%;width:100%}
+.word.translation{font-size:clamp(1.45rem,4vw,2.55rem);letter-spacing:0;overflow-wrap:anywhere}.word.compound{font-size:clamp(1.7rem,5vw,3.15rem);letter-spacing:0;overflow-wrap:anywhere}.prompt{text-align:center;font-size:.875rem;color:var(--sub);margin:.95rem 0 -.75rem}
+.visual.symbols{height:auto;min-height:117px;padding:1rem 1rem .7rem;background:linear-gradient(135deg,#e3d7f9,#f3edfb);gap:.65rem;align-content:center}
+.symbol-art{font:2.6rem/1.2 system-ui,sans-serif;letter-spacing:.1em}.beats{display:flex;max-width:440px;justify-content:center;flex-wrap:wrap;gap:.3rem}.beats span{display:inline-grid;place-items:center;min-width:1.42rem;height:1.42rem;background:#fff;color:#493383;border-radius:.3rem;font-size:.84rem;font-weight:bold}.beats span.small{background:#5939a1;color:white}.credits{font-size:.875rem;color:var(--sub);margin-top:1.3rem}.credits a{color:#492883}.credits summary{cursor:pointer}.block-note{color:var(--sub);font-size:.875rem;margin-top:.75rem}@media(max-width:670px){.layout{grid-template-columns:1fr}main{padding-top:1.55rem}}
+</style>
+</head>
+<body>
+<header><strong>Estación Nihongo</strong><span>Minna no Nihongo · JLPT N5</span></header>
+<main>
+  <div class="intro"><h1>Vocabulario japonés N5</h1><p>Escribe la lectura y comprueba el significado. Cada palabra pierde su dibujo a su propio ritmo.</p></div>
+  <div class="controls">
+    <label for="lesson">Lección<select id="lesson"></select></label>
+    <label for="block">Bloque de palabras<select id="block"></select></label>
+  </div>
+  <div class="layout">
+    <section class="card" aria-label="Ejercicio de lectura">
+      <div id="exercise">
+        <div class="top"><span id="stage" class="stage"></span><span id="round"></span></div>
+        <p id="prompt" class="prompt"></p>
+        <h2 id="word" class="word" lang="ja" tabindex="-1"></h2>
+        <figure id="scene" class="scene" hidden><div id="visual" class="visual" aria-hidden="true"></div><figcaption id="caption"></figcaption></figure>
+        <form id="form" novalidate>
+          <label for="answer">Lectura en kana</label>
+          <p id="help" class="note">Escribe en hiragana o katakana. También se acepta rōmaji.</p>
+          <input id="answer" type="text" autocomplete="off" autocapitalize="none" spellcheck="false" aria-describedby="help">
+          <div class="actions">
+            <button id="check" type="submit">Comprobar</button>
+            <button id="hint" class="light" type="button" hidden>Ver dibujo</button>
+            <button id="reveal" class="quiet" type="button">Ver respuesta</button>
+          </div>
+        </form>
+        <div id="feedback" class="feedback" role="status" hidden>
+          <strong id="result"></strong><p><b id="reading" lang="ja"></b> · <span id="meaning"></span></p><p id="detail"></p>
+        </div>
+        <div id="continue" class="actions" hidden><button id="next" type="button">Siguiente palabra</button></div>
+      </div>
+      <div id="done" class="done" hidden><h2 tabindex="-1">¡Completaste el bloque!</h2><p id="done-description"></p><div class="actions"><button id="advance" type="button">Siguiente bloque</button><button id="review" class="light" type="button">Repasar este bloque</button></div></div>
+    </section>
+    <aside class="side" aria-label="Progreso">
+      <h2>Tu progreso</h2>
+      <div class="progress"><span>Palabras dominadas</span><strong id="count"></strong></div>
+      <progress id="bar" max="4" value="0" aria-label="Palabras dominadas"></progress>
+      <p class="block-note">Palabras de este bloque</p>
+      <ul id="list"></ul>
+      <p id="save-note" class="save-note"></p>
+    </aside>
+  </div>
+  <details class="credits">
+    <summary>Fuentes del vocabulario</summary>
+    <p>Lecciones 1 a 25 de Minna no Nihongo I, segunda edición. Se incluyeron palabras y expresiones de estudio, con algunos nombres que aparecen en los diálogos. El repaso complementario sigue una lista comunitaria, ya que el JLPT no publica un listado cerrado de vocabulario por nivel.</p>
+    <p><a href="https://github.com/vitto4/MinnaNoDS">MinnaNoDS</a>, <a href="https://nihongosenseiapp.com/minna-no-nihongo/">Nihongo Sensei</a> y glosas adaptadas. Para el complemento, <a href="https://github.com/evanclan/OpenJLPT">OpenJLPT</a> y <a href="https://www.edrdg.org/jmdict/j_jmdict.html">JMdict (EDRDG)</a>, con glosas adaptadas y correcciones. Datos de OpenJLPT y JMdict bajo <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</p>
+  </details>
+</main>
+<script src="mazos.js"></script>
+<script>
+const stationCards = [
+  {id:"expreso",term:"急行",kana:"きゅうこう",latin:["kyuukou","kyūkō"],meaning:"Tren expreso",
+    clue:"Ves un tren que pasa de largo por algunas estaciones.",
+    mnemonic:"急行 se lee きゅうこう. Fíjate en cómo las dos sílabas largas terminan con う.",
+    color:"#a98af0",stops:[1,0,1,0,1]},
+  {id:"especial",term:"特急",kana:"とっきゅう",latin:["tokkyuu","tokkyū"],meaning:"Tren súper expreso",
+    clue:"La estrella marca el tren especial. Relaciónala con 特.",
+    mnemonic:"特 significa «especial». En とっきゅう, la っ pequeña se escribe justo antes de きゅう.",
+    color:"#ffbd76",stops:[1,0,0,0,1]},
+  {id:"via",term:"３番線",kana:"さんばんせん",latin:["sanbansen","sambansen"],meaning:"Vía o andén n.º 3",
+    clue:"Imagina el letrero con el número 3 sobre la vía. 番 se asocia con el número y 線 con la línea.",
+    mnemonic:"Separa la lectura en tres partes: さん・ばん・せん.",
+    platform:true},
+  {id:"local",term:"普通",kana:"ふつう",latin:["futsuu","futsū","hutuu","hutū"],meaning:"Tren local",
+    clue:"El tren de todos los días se detiene en cada punto del recorrido.",
+    mnemonic:"En la estación, 普通 indica un tren local. Su lectura acaba en う: ふつう.",
+    color:"#a8e2cd",stops:[1,1,1,1,1]}
+];
+const byId = id => document.getElementById(id);
+const fields = Object.fromEntries("exercise stage round prompt word scene visual caption form answer check hint reveal feedback result reading meaning detail continue next done done-description review advance count bar list save-note lesson block help".split(" ").map(id => [id, byId(id)]));
+const storageKey = "estacion-nihongo-l5-v1";
+const selectionKey = "estacion-nihongo-selection";
+const labels = ["Con dibujo","Pista opcional","Sin dibujo","Dominada"];
+const maxBlockSize = 12;
+const alphabet = {A:"エー",B:"ビー",C:"シー",D:"ディー",E:"イー",F:"エフ",G:"ジー",H:"エイチ",I:"アイ",J:"ジェー",K:"ケー",L:"エル",M:"エム",N:"エヌ",O:"オー",P:"ピー",Q:"キュー",R:"アール",S:"エス",T:"ティー",U:"ユー",V:"ブイ",W:"ダブリュー",X:"エックス",Y:"ワイ",Z:"ゼット"};
+
+function readDigits(text) {
+  return text.normalize("NFKC").replace(/([0-9])(?=[^0-9]|$)/g, digit => ["ゼロ","いち","に","さん","よん","ご","ろく","なな","はち","きゅう"][Number(digit)]);
+}
+
+function spoken(text) {
+  return readDigits(text).replace(/[A-Z]{2,}/g, letters => [...letters].map(letter => alphabet[letter]).join(""));
+}
+
+function normalize(text) {
+  return text.normalize("NFKC").toLowerCase()
+    .replace(/[ァ-ヶ]/g, letter => String.fromCharCode(letter.charCodeAt(0) - 0x60))
+    .replace(/[\s~〜、。・,.;:！!?？…「」"'［\]()（）\/\-－]/g, "");
+}
+
+function variants(text, phonetic = false) {
+  const output = [];
+  for (const value of text.normalize("NFKC").split("/")) {
+    let prefixes = [""];
+    let last = 0;
+    for (const match of value.matchAll(/\[([^\]]*)\]|\(([^)]*)\)/g)) {
+      const before = value.slice(last, match.index);
+      const optional = match[1] ?? match[2];
+      const isExample = /[~〜]/.test(optional);
+      const isAlternate = match[2] !== undefined;
+      prefixes = prefixes.flatMap(prefix => isAlternate
+        ? [prefix + before, prefix + optional, optional]
+        : [prefix + before, ...(!isExample ? [prefix + before + optional] : [])]);
+      last = match.index + match[0].length;
+    }
+    const end = value.slice(last);
+    output.push(...prefixes.map(prefix => phonetic ? spoken(prefix + end) : prefix + end));
+  }
+  return [...new Set(output.map(normalize).filter(Boolean))];
+}
+
+function unaccent(text) {
+  return text.normalize("NFD").replace(/\p{M}/gu,"").toLowerCase();
+}
+
+const symbols = [
+  [/expreso|tren bala|ferrocarril|tren\b|via numerada/, "🚆 · 🚉", "Ves pasar el tren frente al tablero."],
+  [/avion|aero|vuelo/, "✈️ · 🧳", "Imagina que miras por la ventana del avión."],
+  [/bicicleta/, "🚲 · 🛣️", "Imagina un paseo en bicicleta por tu barrio."],
+  [/autobus|\bbus\b|parada/, "🚏 · 🚌", "Estás esperando en una parada."],
+  [/barco|maritimo|ferry/, "⚓ · 🚢", "Imagina el momento de salir del puerto."],
+  [/taxi|coche|carro|automovil|conducir/, "🚗 · 🛣️", "Visualiza un viaje por carretera."],
+  [/^ir[.,; ]|venir|^volver|^regresar|^llegar/, "🚶 · 🏠", "Imagina un trayecto entre el lugar donde estás y otra casa."],
+  [/correr|caminar|pasear|\ba pie\b/, "👟 · 👣", "Visualiza a alguien poniéndose los zapatos para salir."],
+  [/caliente al tacto|agua caliente|quemar|fuego/, "🔥 · ♨️", "Sientes calor al acercar la mano."],
+  [/nieve|nev/, "❄️ · ⛄", "Imagina cómo se ve el lugar tras una nevada."],
+  [/lluvia|llover|paraguas/, "☔ · 💧", "Mira las gotas que caen alrededor del paraguas."],
+  [/caluroso|clima|soleado|despejado|cielo|nublado|nublarse/, "🌤️ · 🌡️", "Miras el cielo antes de salir."],
+  [/manzana|fruta|naranja|mandarina|fresa/, "🍎 · 🧺", "Visualiza la fruta en una canasta."],
+  [/leche|lacteo|queso|mantequilla/, "🥛 · 🐄", "Imagina una mesa de desayuno."],
+  [/cafe|cafeteria/, "☕ · 🥄", "Imagina el aroma que sale de una taza."],
+  [/te verde|\bte\b|bebida|beber|tomar|sake|alcohol|cerveza/, "🥤 · 🍶", "Imagina que alguien te sirve una bebida."],
+  [/dulce|caramelo|postre|azucar|pastel/, "🍬 · 🍰", "Visualiza un pequeño antojo dulce."],
+  [/pescado|sushi/, "🐟 · 🍣", "Imagina un plato recién servido."],
+  [/pollo|carne|bistec/, "🍗 · 🍳", "Imagina la comida preparándose en la cocina."],
+  [/huevo/, "🥚 · 🍳", "Imagina lo que puedes preparar con un huevo."],
+  [/arroz|almuerzo|cena|comida|comer|curry|sopa|cocina|desayuno|plato|tazon/, "🍚 · 🍱", "Sitúa la palabra en una mesa a la hora de comer."],
+  [/pan\b/, "🍞 · 🥐", "Imagina el olor de una panadería."],
+  [/verdura|verduleria|vegetal/, "🥕 · 🥬", "Imagina un puesto de mercado lleno de verduras."],
+  [/gato|felino|maullar/, "🐈 · 🐾", "Piensa en un gato moviéndose por la casa."],
+  [/perro|mascota|canguro|animal/, "🐾 · 🐕", "Imagina que ves huellas en el suelo."],
+  [/pajaro|volar|\bave\b/, "🐦 · 🪽", "Visualiza un pájaro levantando el vuelo."],
+  [/flor|cerezo|jardin/, "🌸 · 🌱", "Imagina ver la primera flor de la temporada."],
+  [/montana|monte|escalar/, "🏔️ · 🥾", "Imagina un sendero al pie de una montaña."],
+  [/escuela|universidad|estudiante|alumno|profesor|aprender|estudi|clase|leccion|examen|maestro/, "🎒 · 📝", "Visualiza una escena en el salón de clases."],
+  [/leer|libro|biblioteca|revista|diccionario|cuento|pagina/, "📚 · 📖", "Imagina que abres un libro y buscas una página."],
+  [/escribir|lapiz|boligrafo|pluma|texto|frase|carta/, "✏️ · 📄", "Visualiza el trazo sobre el papel."],
+  [/abuela|abuelo|madre|padre|familia|herman|hijo|esposa|marido|abuel/, "🏠 · 👪", "Piensa en una visita familiar."],
+  [/nino|adulto|gente|persona|hombre|mujer|amig[oa]/, "👤 · 👥", "Imagina a quién señalarías al usar esta palabra."],
+  [/clinica|hospital|medic|enferm|duele|dolor|salud/, "🏥 · 🩹", "Imagina que necesitas explicarte en una consulta."],
+  [/cajero|plata|dinero|yen|banco|moneda|billete|pagar|cartera|precio/, "💴 · 🧾", "Imagina que sacas dinero para pagar."],
+  [/falda|pantalon|chaqueta|corbata|camisa|zapato|ropa|vestir|puesto|calcetin|bolsillo/, "👕 · 👞", "Imagina que eliges o guardas la ropa."],
+  [/banera|ducha|inodoro|\bbano\b|sanitario|jabon/, "🛁 · 🫧", "Imagina los objetos que ves en el baño."],
+  [/fotograf|camara|pelicul|cine|television/, "🎞️ · 📷", "Imagina el momento en que capturas una imagen."],
+  [/musica|cancion|guitarr|baile|radio|cassett/, "🎵 · 🎧", "Imagina el sonido que sale de tus audífonos."],
+  [/tienda|supermercado|comprar|compras|mercado|almacen/, "🛒 · 🏪", "Imagina que buscas algo en una tienda."],
+  [/polic|puesto policial/, "👮 · 🚓", "Imagina que buscas a un agente para pedir indicaciones."],
+  [/minuto|hora|ayer|manana|anoche|anteayer|semana|\bmes\b|\bano\b|horario|dia\b|tarde|noche|temprano|pronto/, "📅 · 🕒", "Imagina que lo marcas en tu agenda."],
+  [/norte|sur\b|oriente|occidente|izquierda|derecha|direccion|cruzar|entrada|salida|puerta|lado|dentro|fuera/, "🧭 · 📍", "Imagina que señalas el punto en un mapa."],
+  [/edificio|casa|apartamento|habitacion|puerta|piso|pasillo|hogar|sala|dormitorio/, "🏠 · 🔑", "Visualiza en qué parte de la casa aparece."],
+  [/empleo|ocupacion|trabaj|empresa|oficina|negocio|traslado/, "💼 · 🖥️", "Imagina una escena en el trabajo."],
+  [/viaje|turis|pais|ciudad|zona|region|restaurante|hotel/, "🗺️ · 📍", "Imagina que buscas ese lugar en un mapa."],
+  [/fiesta|festival|felicita|cumpleanos|regalo/, "🎁 · 🎉", "Pon la palabra en una escena de celebración."],
+  [/telefono|llamada|llamar|alo/, "📞 · 💬", "Imagina que escuchas sonar el teléfono."],
+  [/gracias|perdon|disculp|buenos|buenas|saludo|permiso|por favor|bienvenido|gusto/, "👋 · 💬", "Imagina el momento en que le dices esto a otra persona."],
+  [/seguro|tarjeta|documento|carn[eé]|papel/, "🪪 · 📄", "Imagina que buscas el documento en tu bolso."],
+  [/rojo/, "🔴", "Asocia este color con un objeto cercano."],
+  [/azul/, "🔵", "Asocia este color con un objeto cercano."],
+  [/verde/, "🟢", "Asocia este color con un objeto cercano."],
+  [/amarillo/, "🟡", "Asocia este color con un objeto cercano."],
+  [/negro/, "⚫", "Asocia este color con un objeto cercano."],
+  [/blanco/, "⚪", "Asocia este color con un objeto cercano."],
+  [/marron|castano/, "🟤", "Asocia este color con un objeto cercano."],
+  [/limpiar|limpieza|lavar/, "🧽 · 🫧", "Visualiza el antes y el después de limpiar algo."],
+  [/abrir|abierto/, "🚪 · 🔓", "Mira cómo se abre el espacio delante de ti."],
+  [/cerrar|cerrado/, "🚪 · 🔒", "Imagina el sonido de una puerta al cerrarse."],
+  [/dar|entregar|regalar|prestar|devolver|recibir/, "🤲 · 📦", "Imagina la acción pasando de unas manos a otras."],
+  [/dormir|dormirse|acostar|cansado/, "🛏️ · 🌙", "Visualiza el momento de apagar la luz."],
+  [/grande|pequeno|gordo|grueso|fino|delgado|ancho|estrecho|medida|longitud/, "📏 · ◻️", "Imagina dos objetos y compara su tamaño."],
+  [/rapido|velocidad|lentamente|despacio/, "🐢 · ⏱️", "Imagina lo que cambia si aceleras o bajas el ritmo."],
+  [/uno|un dia entero|dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez|cero|contador|millones/, "🔢 · 🧮", "Asocia el sonido con la cifra o con los objetos que estás contando."],
+];
+const themes = [
+  ["tiempo","N5 extra · Tiempo y cantidades",/hora|\bdia\b|\bano\b|semana|\bmes\b|contador|cero|^uno|^dos|^tres|^cuatro|^cinco|^seis|^siete|^ocho|^nueve|^diez|temprano|tarde|noche|manana|kilometro|gramo/],
+  ["personas","N5 extra · Personas y trato",/persona|gente|hombre|mujer|familia|abuelo|abuela|tio|tia;|adulto|nino|salud|saludo|gracias|perdon|gust[oa]|hola|por favor|buenos dias|buenas noches|espos|policia/],
+  ["lugares","N5 extra · Lugares y direcciones",/ciudad|norte|oriente|occidente|sur\b|pais|edificio|puerta|distrito|embajada|aldea|casa\b|entrada|salida|alrededor|corredor|horizontal|vertical|mapa|junto a/],
+  ["diario","N5 extra · Comida, casa y objetos",/comida|cocina|almuerzo|cena|vaso|tazon|taza|caramelo|mantequilla|pollo|jabon|bano|aseo|ropa|calcetin|falda|pantalon|chaleco|camisa|traje|bolsillo|furo|dulces|salsa|sake|cinta|grabadora|cartera|estante|limpieza|pantuflas|fósforo|pañuelo|fósforo|verduleria|florero|cajetilla|cenicero/],
+  ["descripciones","N5 extra · Descripciones y naturaleza",/color|azul|rojo|negro|amarillo|blanco|marron|cielo|solead|nubl|sopl|espesor|tacto|calido|volar|florecer|tibio|delgado|fino|redondo|enorme|grande|pequeno|aburrido|hermoso|resistente|magnifico|sucio|ruidoso|pasion/],
+  ["accion","N5 extra · Acciones y expresiones",/./],
+];
+
+function makeCard(row) {
+  const [id,term,kana,romaji,meaning] = row;
+  const visibleTerm = term.replace(/\s+/g,"");
+  const hasReadingPrompt = /[\p{Script=Han}々]/u.test(visibleTerm);
+  const reading = spoken(kana).replace(/\s+/g,"");
+  let icon = symbols.find(([pattern]) => pattern.test(unaccent(meaning)));
+  if (!icon) icon = /[。！？?]/.test(term)
+    ? [null,"💬 · 👂","Imagina a quién se lo dirías y escucha mentalmente la primera parte."]
+    : [null,"💭 · 🔗","Asocia el sonido con esta idea: " + meaning.charAt(0).toLowerCase() + meaning.slice(1).replace(/[.]?$/, ".")];
+  const groups = (reading.normalize("NFKC").replace(/\[[^\]]*\]|\([^)]*\)|\/.*$/g,"").match(/[ぁ-ゖァ-ヺー]/g) || []).reduce((parts,letter) => {
+    if (/[ゃゅょャュョぁぃぅぇぉァィゥェォゎヮ]/.test(letter) && parts.length) parts[parts.length-1] += letter;
+    else parts.push(letter);
+    return parts;
+  },[]);
+  const latin = variants(romaji);
+  const expanded = latin.flatMap(value => {
+    const standard = value.replace(/ā/g,"aa").replace(/ī/g,"ii").replace(/ū/g,"uu").replace(/ē/g,"ee");
+    const asOu = standard.replace(/ō/g,"ou");
+    const asOo = standard.replace(/ō/g,"oo");
+    return [asOu, asOo, unaccent(value)];
+  });
+  return {id, term:visibleTerm, kana:reading, prompt:hasReadingPrompt ? visibleTerm : meaning, japanesePrompt:hasReadingPrompt, meaning,
+    allowed:[...variants(kana,true),...latin,...expanded],
+    icon:icon[1], clue:icon[2], groups, mnemonic:""};
+}
+
+const guided = {"5-57":stationCards[3],"5-58":stationCards[0],"5-59":stationCards[1]};
+const decks = Object.fromEntries(Array.from({length:25},(_,index) => {
+  const number = String(index+1);
+  return [number,vocabulary[number].map(row => {
+    const card = makeCard(row);
+    if (!guided[card.id]) return card;
+    const guide = guided[card.id];
+    return {...card,...guide,allowed:[...card.allowed,...guide.latin.map(normalize)],japanesePrompt:true,prompt:guide.term};
+  })];
+}));
+decks["5"].splice(decks["5"].findIndex(card => card.id === "5-55")+1,0,{
+  ...stationCards[2],prompt:stationCards[2].term,japanesePrompt:true,
+  allowed:[normalize(stationCards[2].kana),...stationCards[2].latin.map(normalize)]
+});
+for (const [key] of themes) decks[key] = [];
+for (const row of vocabulary.n5) {
+  const card = makeCard(row);
+  const [key] = themes.find(([, ,pattern]) => pattern.test(unaccent(card.meaning)));
+  decks[key].push(card);
+}
+
+let storageWorks = true;
+let progress = {};
+let preferences = {};
+try {
+  const saved = JSON.parse(localStorage.getItem(storageKey) || "{}");
+  preferences = JSON.parse(localStorage.getItem(selectionKey) || "{}") || {};
+  progress = Object.fromEntries(Object.entries(saved || {}).filter(([,level]) => [0,1,2,3].includes(level)));
+  localStorage.setItem(storageKey, JSON.stringify(progress));
+} catch { storageWorks = false; }
+
+let lesson = Object.hasOwn(decks,preferences.lesson) ? preferences.lesson : "5";
+let block = 0;
+let blockDeck = [];
+let queue = [];
+let current;
+let usedHint;
+let awaitingNext;
+let reviewing = false;
+let question = 0;
+const stageOf = card => progress[card.id] ?? 0;
+
+function persist() {
+  if (!storageWorks) return;
+  try {
+    localStorage.setItem(storageKey, JSON.stringify(progress));
+    localStorage.setItem(selectionKey, JSON.stringify({lesson, block}));
+  } catch { storageWorks = false; }
+}
+
+function setupOptions() {
+  const main = document.createElement("optgroup");
+  main.label = "Minna no Nihongo I";
+  for (let number = 1; number <= 25; number += 1) {
+    main.append(new Option("Lección "+number+" · "+decks[number].length+" palabras", String(number)));
+  }
+  const extra = document.createElement("optgroup");
+  extra.label = "Vocabulario complementario";
+  for (const [key,title] of themes) extra.append(new Option(title+" · "+decks[key].length+" palabras", key));
+  fields.lesson.append(main,extra);
+  fields.lesson.value = lesson;
+}
+
+function selectBlock(index, moveFocus = false) {
+  block = index;
+  fields.block.value = String(block);
+  blockDeck = decks[lesson].slice(block*maxBlockSize,(block+1)*maxBlockSize);
+  queue = blockDeck.filter(card => stageOf(card) < 3);
+  reviewing = false;
+  question = 0;
+  persist();
+  renderCard(moveFocus);
+}
+
+function selectLesson(index = 0) {
+  fields.block.replaceChildren();
+  for (let start=0; start<decks[lesson].length; start+=maxBlockSize) {
+    const end = Math.min(start+maxBlockSize,decks[lesson].length);
+    fields.block.append(new Option("Palabras "+(start+1)+" a "+end,String(start/maxBlockSize)));
+  }
+  selectBlock(Number.isInteger(index) && index >= 0 && index < fields.block.options.length ? index : 0);
+}
+
+function renderProgress() {
+  const active = decks[lesson];
+  const mastered = active.filter(card => stageOf(card) === 3).length;
+  fields.count.textContent = mastered + " / " + active.length;
+  fields.bar.max = active.length;
+  fields.bar.value = mastered;
+  fields.list.replaceChildren(...blockDeck.map(card => {
+    const row = document.createElement("li");
+    row.className = "rail-row";
+    const term = document.createElement("span");
+    if (card.japanesePrompt) term.lang = "ja";
+    term.textContent = card.japanesePrompt ? card.term : card.meaning.split(/[;,.]/)[0];
+    const state = document.createElement("span");
+    state.textContent = labels[stageOf(card)];
+    row.append(term,state);
+    return row;
+  }));
+  fields["save-note"].textContent = storageWorks ? "Tu avance se guarda en este navegador." : "Tu avance se guarda durante esta sesión.";
+}
+
+function showPicture() {
+  fields.scene.hidden = false;
+  fields.hint.hidden = true;
+  fields.caption.textContent = current.clue;
+  const card = current;
+  fields.visual.classList.toggle("symbols", Boolean(card.icon));
+  if (card.icon) {
+    const art = document.createElement("span");
+    art.className = "symbol-art";
+    art.textContent = card.icon;
+    const beats = document.createElement("div");
+    beats.className = "beats";
+    beats.lang = "ja";
+    for (const [index,sound] of card.groups.slice(0,18).entries()) {
+      const beat = document.createElement("span");
+      const pause = /[っッ]/.test(sound);
+      beat.classList.toggle("small",pause);
+      beat.textContent = index === 0 && card.groups.length > 1 ? sound : "·";
+      beats.append(beat);
+    }
+    fields.visual.replaceChildren(art,beats);
+    if (card.groups.length > 1) fields.caption.textContent += " Las casillas marcan el ritmo y muestran el primer sonido.";
+    return;
+  }
+  if (card.platform) {
+    fields.visual.innerHTML = '<span class="platform">3</span>';
+    return;
+  }
+  const speed = card.id === "local" ? "" : '<div class="speed"></div>';
+  const special = card.id === "especial" ? " special" : "";
+  const stops = card.stops.map(stop => stop ? "<i></i>" : '<i class="passed"></i>').join("");
+  fields.visual.innerHTML = speed+'<div class="car'+special+'" style="--train-color:'+card.color+'"><div class="windows"><i></i><i></i><i></i></div></div><div class="stops">'+stops+'</div>';
+}
+
+function renderCard(moveFocus = false) {
+  renderProgress();
+  if (!queue.length) {
+    fields.exercise.hidden = true;
+    fields.done.hidden = false;
+    fields.advance.hidden = block+1 >= fields.block.options.length;
+    fields["done-description"].textContent = reviewing ? "Terminaste el repaso de estas palabras." : "Ya escribiste de memoria las lecturas de este bloque.";
+    if (moveFocus) fields.done.querySelector("h2").focus();
+    return;
+  }
+  current = queue.shift();
+  question += 1;
+  usedHint = stageOf(current) === 0;
+  awaitingNext = false;
+  fields.exercise.hidden = false;
+  fields.done.hidden = true;
+  fields.stage.textContent = reviewing && stageOf(current) === 3 ? "Repaso sin dibujo" : labels[stageOf(current)];
+  fields.round.textContent = "Turno " + question;
+  fields.prompt.textContent = current.japanesePrompt ? "Escribe la lectura en kana" : "Escribe la palabra en japonés";
+  fields.word.textContent = current.prompt;
+  fields.word.lang = current.japanesePrompt ? "ja" : "es";
+  fields.word.classList.toggle("translation",!current.japanesePrompt);
+  fields.word.classList.toggle("compound",current.japanesePrompt && current.prompt.length > 7);
+  fields.form.reset();
+  fields.answer.disabled = false;
+  fields.answer.removeAttribute("aria-invalid");
+  fields.check.hidden = false;
+  fields.reveal.hidden = false;
+  fields.scene.hidden = true;
+  fields.hint.hidden = stageOf(current) !== 1;
+  fields.feedback.hidden = true;
+  fields.continue.hidden = true;
+  fields.help.textContent = "Escribe en hiragana o katakana. También se acepta rōmaji.";
+  if (usedHint) showPicture();
+  if (moveFocus) fields.word.focus();
+}
+
+function finish(revealed) {
+  if (awaitingNext) return;
+  const answer = normalize(fields.answer.value);
+  if (!revealed && !answer) {
+    fields.answer.setAttribute("aria-invalid","true");
+    fields.help.textContent = "Escribe la lectura o usa «Ver respuesta».";
+    fields.answer.focus();
+    return;
+  }
+  const correct = !revealed && current.allowed.includes(answer);
+  const previous = stageOf(current);
+  if (correct) {
+    if (!previous || !usedHint) progress[current.id] = Math.min(previous+1,3);
+  } else {
+    progress[current.id] = Math.max(previous-1,0);
+    showPicture();
+  }
+  if (stageOf(current) < 3) queue.push(current);
+  awaitingNext = true;
+  fields.result.textContent = correct ? "¡Respuesta correcta!" : revealed ? "Lectura y significado" : "Revisa la lectura";
+  fields.reading.textContent = current.kana;
+  fields.meaning.textContent = current.meaning;
+  fields.detail.textContent = stageOf(current) === 3 && previous !== 3
+    ? "Ya recordaste esta palabra dos veces sin dibujo."
+    : current.mnemonic;
+  fields.feedback.classList.toggle("good",correct);
+  fields.feedback.hidden = false;
+  fields.continue.hidden = false;
+  fields.answer.removeAttribute("aria-invalid");
+  fields.next.focus();
+  fields.answer.disabled = true;
+  fields.check.hidden = true;
+  fields.hint.hidden = true;
+  fields.reveal.hidden = true;
+  persist();
+  renderProgress();
+}
+
+fields.form.addEventListener("submit",event => { event.preventDefault(); finish(false); });
+fields.hint.addEventListener("click",() => { usedHint = true; showPicture(); fields.answer.focus(); });
+fields.reveal.addEventListener("click",() => finish(true));
+fields.next.addEventListener("click",() => renderCard(true));
+fields.lesson.addEventListener("change",() => { lesson = fields.lesson.value; selectLesson(); });
+fields.block.addEventListener("change",() => selectBlock(Number(fields.block.value)));
+fields.advance.addEventListener("click",() => selectBlock(block+1,true));
+fields.review.addEventListener("click",() => {
+  reviewing = true;
+  queue = [...blockDeck];
+  question = 0;
+  renderCard(true);
+});
+
+setupOptions();
+selectLesson(preferences.block);
+</script>
+</body>
+</html>
