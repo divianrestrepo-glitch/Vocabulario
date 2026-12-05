@@ -4,11 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Practica la lectura del vocabulario de Minna no Nihongo I y repasa el nivel N5 con pistas visuales que desaparecen a medida que los recuerdas.">
-<meta name="theme-color" content="#faede4">
-<title>Estación Nihongo</title>
+<meta name="theme-color" content="#f8dce5">
+<title>Cuaderno de vocabulario · Discamus Academy</title>
+<link rel="icon" type="image/webp" href="meguru.webp">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&amp;family=DM+Sans:wght@400;500;700&amp;display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&amp;family=Caveat:wght@700&amp;family=DM+Sans:wght@400;500;700&amp;display=swap">
 <style>
 :root {
   color-scheme: light;
@@ -19,7 +20,7 @@
   --line: #ddc4be;
   --cream: #fff9ed;
   --rose: #f1d2d9;
-  --paper: #faede4;
+  --paper: #fffdfc;
   --track: #885563;
   --display: "Caveat", "Segoe Print", "Bradley Hand", cursive;
   --sans: "DM Sans", system-ui, sans-serif;
@@ -31,9 +32,8 @@ body {
   min-width: 0;
   background-color: var(--paper);
   background-image:
-    radial-gradient(ellipse at top right, #efc0cb80, transparent 48rem),
-    repeating-linear-gradient(0deg, transparent 0 31px, #c38e8712 31px 32px),
-    repeating-linear-gradient(90deg, transparent 0 31px, #c38e8712 31px 32px);
+    repeating-linear-gradient(0deg, #f185ab46 0 27px, #f185ab00 33px 57px, #f185ab46 63px),
+    repeating-linear-gradient(90deg, #f185ab46 0 27px, #f185ab00 33px 57px, #f185ab46 63px);
   color: var(--ink);
   font: 1rem / 1.55 var(--sans);
 }
@@ -60,7 +60,7 @@ button.quiet { color: var(--wine); background: transparent; text-decoration: und
 button.quiet:hover { background: #f6e5df; }
 button:disabled { cursor: default; }
 
-.masthead { border-bottom: 1px solid #d9bdb5; background: #fbf0e9c0; }
+.masthead { border-bottom: 1px solid #d9bdb5; background: #fff8f3dc; }
 .mast-inner {
   width: min(100% - 2.5rem, 1060px);
   min-height: 73px;
@@ -70,35 +70,21 @@ button:disabled { cursor: default; }
   justify-content: space-between;
   gap: .7rem 1.2rem;
 }
-.brand { display: flex; gap: .72rem; align-items: center; font-size: 1.07rem; line-height: 1.13; }
-.brand strong { display: block; letter-spacing: .014em; }
-.brand small { display: block; color: var(--muted); font-size: .84rem; margin-top: .18rem; }
-.brand-mark {
-  width: 39px;
-  height: 28px;
-  flex: none;
-  border-radius: 5px;
-  position: relative;
-  background: var(--wine);
-  transform: rotate(-8deg);
+.brand { color: var(--wine); line-height: 1; }
+.brand strong {
+  display: block;
+  font: 400 clamp(1.08rem, 4.1vw, 1.63rem) / 1 "Archivo Black", var(--sans);
+  letter-spacing: .045em;
+  text-transform: uppercase;
 }
-.brand-mark::before {
-  content: "";
-  position: absolute;
-  inset: 5px;
-  border: 1px dashed #f1c0c9;
-  border-radius: 2px;
-}
-.brand-mark::after {
-  content: "";
-  position: absolute;
-  top: 8px;
-  left: 15px;
-  width: 9px;
-  height: 11px;
-  border-radius: 4px;
-  background: var(--cream);
-  box-shadow: inset 0 -3px #b97181;
+.brand small {
+  display: block;
+  margin-top: .2rem;
+  color: #965269;
+  font-size: .73rem;
+  font-weight: 700;
+  letter-spacing: .4em;
+  text-transform: uppercase;
 }
 .level {
   flex: none;
@@ -119,16 +105,8 @@ main { width: min(100% - 2.5rem, 1060px); margin: auto; padding: 2rem 0 3rem; }
   padding: clamp(1.3rem, 4.5vw, 2.9rem);
   border: 1px solid #dbb9b7;
   border-radius: 1.5rem;
-  background: linear-gradient(115deg, #fff8e9 12%, #f6dee0 100%);
+  background: linear-gradient(112deg, #fffaf1ed 10%, #fff1f3ba 100%);
   box-shadow: 0 5px 0 #b883881b;
-}
-.intro::before {
-  content: "";
-  position: absolute;
-  z-index: -1;
-  inset: 0 0 0 46%;
-  background: repeating-linear-gradient(135deg, transparent 0 17px, #b4788211 17px 18px);
-  mask-image: linear-gradient(90deg, transparent, #000);
 }
 .intro h1 {
   width: fit-content;
@@ -152,62 +130,14 @@ main { width: min(100% - 2.5rem, 1060px); margin: auto; padding: 2rem 0 3rem; }
   transform: rotate(-2deg);
 }
 .intro p { max-width: 33rem; color: var(--muted); }
-.hero-copy { position: relative; max-width: calc(100% - 145px); }
-.station-stamp {
+.hero-copy { position: relative; max-width: calc(100% - 151px); }
+.meguru {
   position: absolute;
-  right: clamp(1.4rem, 5vw, 3.7rem);
+  right: clamp(1.2rem, 4.8vw, 3.4rem);
   top: 50%;
-  width: clamp(94px, 16vw, 152px);
-  aspect-ratio: 1;
-  display: grid;
-  place-items: center;
-  border: 2px solid #ab677b;
-  outline: 1px dashed #ab677b;
-  outline-offset: -8px;
-  border-radius: 50%;
-  color: var(--wine);
-  background: #fff7e9;
-  transform: translateY(-50%) rotate(9deg);
-  box-shadow: 0 5px 0 #a45b6e26;
-}
-.stamp-train {
-  display: block;
-  position: relative;
-  width: 43%;
-  height: 39%;
-  background: #e7a4b5;
-  border: 3px solid currentColor;
-  border-radius: 36% 36% 22% 22%;
-  box-shadow: inset 0 -8px #d17f96;
-}
-.stamp-train::before {
-  content: "";
-  position: absolute;
-  inset: 15% 17% 45%;
-  border: 2px solid currentColor;
-  border-radius: 38% 38% 13% 13%;
-  background: linear-gradient(90deg, #fffbef 46%, currentColor 46% 54%, #fffbef 54%);
-}
-.stamp-train::after {
-  content: "";
-  position: absolute;
-  top: 65%;
-  left: 22%;
-  width: 13%;
-  aspect-ratio: 1;
-  border-radius: 50%;
-  background: currentColor;
-  box-shadow: 1.8em 0 currentColor;
-  font-size: clamp(.52rem, 1.22vw, .85rem);
-}
-.stamp-rail {
-  position: absolute;
-  top: 68%;
-  width: 42%;
-  height: 9%;
-  border-bottom: 2px solid currentColor;
-  border-inline: 2px solid currentColor;
-  transform: perspective(15px) rotateX(23deg);
+  width: clamp(100px, 15vw, 164px);
+  height: auto;
+  transform: translateY(-50%);
 }
 .controls {
   display: grid;
@@ -390,7 +320,7 @@ progress::-moz-progress-bar { background: #a64b67; }
   main { padding-top: 1.15rem; }
   .layout { grid-template-columns: 1fr; gap: .9rem; }
   .hero-copy { max-width: calc(100% - 76px); }
-  .station-stamp { right: .9rem; top: 43%; width: 86px; }
+  .meguru { right: .85rem; top: 45%; width: 92px; }
 }
 @media (max-width: 415px) {
   .mast-inner, main { width: calc(100% - 1.5rem); }
@@ -398,7 +328,7 @@ progress::-moz-progress-bar { background: #a64b67; }
   .intro h1 { font-size: clamp(2.57rem, 11.8vw, 3.32rem); }
   .intro p { font-size: .93rem; }
   .hero-copy { max-width: calc(100% - 56px); }
-  .station-stamp { width: 67px; right: .62rem; top: 40%; }
+  .meguru { width: 73px; right: .5rem; top: 42%; }
   .controls { grid-template-columns: 1fr; gap: .48rem; margin-bottom: .9rem; }
 }
 </style>
@@ -406,10 +336,7 @@ progress::-moz-progress-bar { background: #a64b67; }
 <body>
 <header class="masthead">
   <div class="mast-inner">
-    <div class="brand">
-      <span class="brand-mark" aria-hidden="true"></span>
-      <div><strong>Estación Nihongo</strong><small>Minna no Nihongo I</small></div>
-    </div>
+    <div class="brand"><strong>Discamus</strong><small>Academy</small></div>
     <span class="level">JLPT N5</span>
   </div>
 </header>
@@ -419,7 +346,7 @@ progress::-moz-progress-bar { background: #a64b67; }
       <h1>Cuaderno de vocabulario</h1>
       <p>Escribe la lectura en japonés y comprueba su significado. Las pistas visuales se retiran a medida que recuerdas cada palabra.</p>
     </div>
-    <span class="station-stamp" aria-hidden="true"><i class="stamp-train"></i><i class="stamp-rail"></i></span>
+    <img class="meguru" src="meguru.webp" alt="Meguru, el onigiri de Discamus Academy" width="288" height="264">
   </div>
   <div class="controls">
     <label for="lesson">Lección<select id="lesson"></select></label>
