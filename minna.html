@@ -53,7 +53,7 @@
               <strong id="mnemonic-term" lang="ja"></strong>
               <p id="mnemonic-note"></p>
             </div>
-            <figcaption class="mnemonic-controls">
+            <figcaption id="mnemonic-controls" class="mnemonic-controls">
               <button id="flip" class="light" type="button" aria-controls="visual mnemonic-back">Girar para ver la escritura</button>
             </figcaption>
           </figure>
@@ -115,7 +115,7 @@ const stationCards = [
     color:"#a8e2cd",stops:[1,1,1,1,1]}
 ];
 const byId = id => document.getElementById(id);
-const fields = Object.fromEntries("exercise stage round prompt word scene visual mnemonic-back mnemonic-term mnemonic-note flip recall form answer check hint reveal feedback result reading meaning detail continue next done done-description review advance count bar save-note lesson block help".split(" ").map(id => [id, byId(id)]));
+const fields = Object.fromEntries("exercise stage round prompt word scene visual mnemonic-back mnemonic-term mnemonic-note mnemonic-controls flip recall form answer check hint reveal feedback result reading meaning detail continue next done done-description review advance count bar save-note lesson block help".split(" ").map(id => [id, byId(id)]));
 const storageKey = "estacion-nihongo-l5-v1";
 const selectionKey = "estacion-nihongo-selection";
 const labels = ["Con dibujo","Pista opcional","Sin dibujo","Dominada"];
@@ -332,6 +332,7 @@ function showPicture() {
   fields.prompt.textContent = "Mira la escena y escribe la palabra en japonés";
   fields["mnemonic-term"].textContent = card.term;
   fields["mnemonic-note"].textContent = card.mnemonic;
+  fields["mnemonic-controls"].hidden = !card.japanesePrompt;
   fields.visual.classList.toggle("illustrated", Boolean(card.scene));
   fields.visual.setAttribute("aria-label",card.scene?.alt || (card.platform ? "Letrero de la vía número 3" : "Tren y paradas del recorrido"));
   showMnemonicFace(false);
@@ -398,7 +399,10 @@ function renderCard(moveFocus = false) {
   fields.continue.hidden = true;
   fields.help.textContent = "Escribe en hiragana o katakana. También se acepta rōmaji.";
   if (usedHint) showPicture();
-  if (moveFocus) (usedHint ? fields.flip : needsRecall ? fields.recall : fields.word).focus();
+  if (moveFocus) {
+    if (usedHint) (current.japanesePrompt ? fields.flip : fields.answer).focus();
+    else (needsRecall ? fields.recall : fields.word).focus();
+  }
 }
 
 function finish(revealed) {
@@ -440,7 +444,11 @@ function finish(revealed) {
 }
 
 fields.form.addEventListener("submit",event => { event.preventDefault(); finish(false); });
-fields.hint.addEventListener("click",() => { usedHint = true; showPicture(); fields.flip.focus(); });
+fields.hint.addEventListener("click",() => {
+  usedHint = true;
+  showPicture();
+  (current.japanesePrompt ? fields.flip : fields.answer).focus();
+});
 fields.flip.addEventListener("click",() => showMnemonicFace(fields["mnemonic-back"].hidden));
 fields.recall.addEventListener("click",() => {
   fields.word.hidden = true;
