@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Practica la lectura del vocabulario de Minna no Nihongo I y repasa el nivel N5 con pistas visuales que desaparecen a medida que los recuerdas.">
 <meta name="theme-color" content="#f8dce5">
-<title>Cuaderno de vocabulario · Discamus Academy</title>
+<title>Vocabulario Minna · Discamus Academy</title>
 <link rel="icon" type="image/webp" href="meguru.webp">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -23,48 +23,58 @@
 <main>
   <div class="intro">
     <div class="hero-copy">
-      <h1>Cuaderno de vocabulario</h1>
-      <p>Escribe la lectura en japonés y comprueba su significado. Las pistas visuales se retiran a medida que recuerdas cada palabra.</p>
+      <h1 id="minna-title">Vocabulario Minna</h1>
+      <p id="minna-description">Minna no Nihongo I · Elige una de las 25 lecciones.</p>
     </div>
     <img class="meguru" src="meguru.webp" alt="Meguru, el onigiri de Discamus Academy" width="288" height="264">
   </div>
-  <div class="controls">
-    <label for="lesson">Lección<select id="lesson"></select></label>
-    <label for="block">Bloque de palabras<select id="block"></select></label>
-  </div>
-  <div class="layout">
-    <section class="card" aria-label="Ejercicio de lectura">
-      <div id="exercise">
-        <div class="top"><span id="stage" class="stage"></span><span id="round"></span></div>
-        <p id="prompt" class="prompt"></p>
-        <h2 id="word" class="word" lang="ja" tabindex="-1"></h2>
-        <figure id="scene" class="scene" hidden><div id="visual" class="visual" aria-hidden="true"></div><figcaption id="caption"></figcaption></figure>
-        <form id="form" novalidate>
-          <label for="answer">Lectura en kana</label>
-          <p id="help" class="note">Escribe en hiragana o katakana. También se acepta rōmaji.</p>
-          <input id="answer" type="text" autocomplete="off" autocapitalize="none" spellcheck="false" aria-describedby="help">
-          <div class="actions">
-            <button id="check" type="submit">Comprobar</button>
-            <button id="hint" class="light" type="button" hidden>Ver dibujo</button>
-            <button id="reveal" class="quiet" type="button">Ver respuesta</button>
+  <section id="lesson-directory" aria-label="Lecciones de Minna no Nihongo I">
+    <ol id="lesson-grid" class="lesson-grid" role="list"></ol>
+    <details class="credits">
+      <summary>Vocabulario complementario N5</summary>
+      <ul id="extra-grid" class="lesson-grid" role="list"></ul>
+    </details>
+  </section>
+  <section id="lesson-practice" aria-label="Práctica de la lección" hidden>
+    <a class="back-lessons" href="minna.html">Todas las lecciones</a>
+    <div class="controls">
+      <label for="lesson">Lección<select id="lesson"></select></label>
+      <label for="block">Bloque de palabras<select id="block"></select></label>
+    </div>
+    <div class="layout">
+      <section class="card" aria-label="Ejercicio de lectura">
+        <div id="exercise">
+          <div class="top"><span id="stage" class="stage"></span><span id="round"></span></div>
+          <p id="prompt" class="prompt"></p>
+          <h2 id="word" class="word" lang="ja" tabindex="-1"></h2>
+          <figure id="scene" class="scene" hidden><div id="visual" class="visual" aria-hidden="true"></div><figcaption id="caption"></figcaption></figure>
+          <form id="form" novalidate>
+            <label for="answer">Lectura en kana</label>
+            <p id="help" class="note">Escribe en hiragana o katakana. También se acepta rōmaji.</p>
+            <input id="answer" type="text" autocomplete="off" autocapitalize="none" spellcheck="false" aria-describedby="help">
+            <div class="actions">
+              <button id="check" type="submit">Comprobar</button>
+              <button id="hint" class="light" type="button" hidden>Ver dibujo</button>
+              <button id="reveal" class="quiet" type="button">Ver respuesta</button>
+            </div>
+          </form>
+          <div id="feedback" class="feedback" role="status" hidden>
+            <strong id="result"></strong><p><b id="reading" lang="ja"></b> · <span id="meaning"></span></p><p id="detail"></p>
           </div>
-        </form>
-        <div id="feedback" class="feedback" role="status" hidden>
-          <strong id="result"></strong><p><b id="reading" lang="ja"></b> · <span id="meaning"></span></p><p id="detail"></p>
+          <div id="continue" class="actions" hidden><button id="next" type="button">Siguiente palabra</button></div>
         </div>
-        <div id="continue" class="actions" hidden><button id="next" type="button">Siguiente palabra</button></div>
-      </div>
-      <div id="done" class="done" hidden><h2 tabindex="-1">¡Completaste el bloque!</h2><p id="done-description"></p><div class="actions"><button id="advance" type="button">Siguiente bloque</button><button id="review" class="light" type="button">Repasar este bloque</button></div></div>
-    </section>
-    <aside class="side" aria-label="Progreso">
-      <h2>Tu progreso</h2>
-      <div class="progress"><span>Palabras dominadas</span><strong id="count"></strong></div>
-      <progress id="bar" max="4" value="0" aria-label="Palabras dominadas"></progress>
-      <p class="block-note">Palabras de este bloque</p>
-      <ul id="list"></ul>
-      <p id="save-note" class="save-note"></p>
-    </aside>
-  </div>
+        <div id="done" class="done" hidden><h2 tabindex="-1">¡Completaste el bloque!</h2><p id="done-description"></p><div class="actions"><button id="advance" type="button">Siguiente bloque</button><button id="review" class="light" type="button">Repasar este bloque</button></div></div>
+      </section>
+      <aside class="side" aria-label="Progreso">
+        <h2>Tu progreso</h2>
+        <div class="progress"><span>Palabras dominadas</span><strong id="count"></strong></div>
+        <progress id="bar" max="4" value="0" aria-label="Palabras dominadas"></progress>
+        <p class="block-note">Palabras de este bloque</p>
+        <ul id="list"></ul>
+        <p id="save-note" class="save-note"></p>
+      </aside>
+    </div>
+  </section>
   <details class="credits">
     <summary>Fuentes del vocabulario</summary>
     <p>Lecciones 1 a 25 de Minna no Nihongo I, segunda edición. Se incluyeron palabras y expresiones de estudio, con algunos nombres que aparecen en los diálogos. El repaso complementario sigue una lista comunitaria, ya que el JLPT no publica un listado cerrado de vocabulario por nivel.</p>
@@ -272,7 +282,8 @@ try {
   localStorage.setItem(storageKey, JSON.stringify(progress));
 } catch { storageWorks = false; }
 
-let lesson = Object.hasOwn(decks,preferences.lesson) ? preferences.lesson : "5";
+const requestedLesson = new URLSearchParams(location.search).get("leccion");
+let lesson = Object.hasOwn(decks,requestedLesson) ? requestedLesson : null;
 let block = 0;
 let blockDeck = [];
 let queue = [];
@@ -289,6 +300,38 @@ function persist() {
     localStorage.setItem(storageKey, JSON.stringify(progress));
     localStorage.setItem(selectionKey, JSON.stringify({lesson, block}));
   } catch { storageWorks = false; }
+}
+
+function lessonCard(key,title) {
+  const cards = decks[key];
+  const mastered = cards.filter(card => stageOf(card) === 3).length;
+  const row = document.createElement("li");
+  const link = document.createElement("a");
+  link.className = "lesson-card";
+  link.href = "minna.html?leccion=" + encodeURIComponent(key);
+  const heading = document.createElement("span");
+  heading.className = "lesson-card-title";
+  heading.textContent = title;
+  const count = document.createElement("span");
+  count.className = "lesson-card-count";
+  count.textContent = mastered ? mastered + " de " + cards.length + " dominadas" : cards.length + " palabras";
+  link.append(heading,count);
+  row.append(link);
+  return row;
+}
+
+function renderDirectory() {
+  byId("lesson-grid").replaceChildren(...Array.from({length:25},(_,index) => {
+    const number = index+1;
+    return lessonCard(String(number),"Lección " + number);
+  }));
+  byId("extra-grid").replaceChildren(...themes.map(([key,title]) => lessonCard(key,title.replace("N5 extra · ",""))));
+}
+
+function renderLessonHeading() {
+  const extra = themes.find(([key]) => key === lesson);
+  byId("minna-title").textContent = extra ? extra[1].replace(" · ", " – ") : "Lección " + lesson;
+  byId("minna-description").textContent = "Escribe la lectura en japonés y comprueba su significado.";
 }
 
 function setupOptions() {
@@ -457,7 +500,16 @@ fields.form.addEventListener("submit",event => { event.preventDefault(); finish(
 fields.hint.addEventListener("click",() => { usedHint = true; showPicture(); fields.answer.focus(); });
 fields.reveal.addEventListener("click",() => finish(true));
 fields.next.addEventListener("click",() => renderCard(true));
-fields.lesson.addEventListener("change",() => { lesson = fields.lesson.value; selectLesson(); });
+fields.lesson.addEventListener("change",() => {
+  lesson = fields.lesson.value;
+  if (location.protocol !== "file:") {
+    const url = new URL(location.href);
+    url.searchParams.set("leccion",lesson);
+    history.replaceState(null,"",url);
+  }
+  renderLessonHeading();
+  selectLesson();
+});
 fields.block.addEventListener("change",() => selectBlock(Number(fields.block.value)));
 fields.advance.addEventListener("click",() => selectBlock(block+1,true));
 fields.review.addEventListener("click",() => {
@@ -467,8 +519,15 @@ fields.review.addEventListener("click",() => {
   renderCard(true);
 });
 
-setupOptions();
-selectLesson(preferences.block);
+if (lesson) {
+  byId("lesson-directory").hidden = true;
+  byId("lesson-practice").hidden = false;
+  renderLessonHeading();
+  setupOptions();
+  selectLesson(lesson === preferences.lesson ? preferences.block : 0);
+} else {
+  renderDirectory();
+}
 </script>
 </body>
 </html>

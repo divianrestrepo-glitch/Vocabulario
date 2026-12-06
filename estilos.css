@@ -397,3 +397,42 @@ main { padding-bottom: 4rem; }
   .home .intro h1 { font-size: clamp(2.4rem, 10vw, 3.2rem); }
 }
 
+
+.lesson-grid {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(5,minmax(0,1fr));
+  gap: .78rem;
+  margin: 0;
+  padding: 0;
+}
+.credits .lesson-grid { margin-top: .7rem; }
+.lesson-card {
+  display: grid;
+  align-content: center;
+  min-height: 91px;
+  padding: .72rem .92rem;
+  border: 1px solid var(--line);
+  border-radius: .87rem;
+  color: var(--wine);
+  background: var(--cream);
+  text-decoration: none;
+  box-shadow: 0 3px 0 #b6818119;
+}
+.lesson-card:hover { border-color: #bb8994; background: #fbede7; }
+.lesson-card-title { font: 700 1.72rem / 1.06 var(--display); }
+.lesson-card-count { margin-top: .26rem; font-size: .88rem; color: var(--muted); }
+.back-lessons {
+  display: inline-block;
+  color: var(--wine);
+  font-weight: 700;
+  margin: 0 0 .76rem;
+  text-underline-offset: .22em;
+}
+@media (max-width: 720px) {
+  .lesson-grid { grid-template-columns: repeat(3,minmax(0,1fr)); }
+}
+@media (max-width: 415px) {
+  .lesson-grid { grid-template-columns: repeat(2,minmax(0,1fr)); gap: .55rem; }
+  .lesson-card { min-height: 82px; padding: .62rem .72rem; }
+}
