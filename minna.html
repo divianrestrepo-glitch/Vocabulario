@@ -39,6 +39,11 @@
     <a class="back-lessons" href="minna.html">Todas las lecciones</a>
     <a id="lesson-mode-link" class="back-lessons" hidden>Cambiar modo</a>
   </nav>
+  <section id="lesson-locked" class="card lesson-locked" aria-labelledby="locked-title" hidden>
+    <h2 id="locked-title">Lección bloqueada</h2>
+    <p>Para abrir esta lección, domina las palabras de la anterior en «Aprender» sin usar la imagen.</p>
+    <div class="actions"><a id="open-unlocked-lesson" class="module-link"></a></div>
+  </section>
   <section id="lesson-modes" class="modules lesson-modes" aria-label="Elige cómo practicar" hidden>
     <article class="module active">
       <h2>Repasar con flashcards</h2>
@@ -118,7 +123,7 @@
           </div>
           <div id="continue" class="actions" hidden><button id="next" type="button">Siguiente palabra</button></div>
         </div>
-        <div id="done" class="done" hidden><h2 tabindex="-1">¡Completaste el bloque!</h2><p id="done-description"></p><div class="actions"><button id="advance" type="button">Siguiente bloque</button><button id="review" class="light" type="button">Repasar este bloque</button></div></div>
+        <div id="done" class="done" hidden><h2 tabindex="-1">¡Completaste el bloque!</h2><p id="done-description"></p><div class="actions"><button id="advance" type="button">Siguiente bloque</button><a id="advance-lesson" class="module-link" hidden>Siguiente lección</a><button id="review" class="light" type="button">Repasar este bloque</button></div></div>
       </section>
       <aside class="side" aria-label="Progreso">
         <h2>Tu progreso</h2>
@@ -159,9 +164,11 @@ const stationCards = [
     color:"#a8e2cd",stops:[1,1,1,1,1]}
 ];
 const byId = id => document.getElementById(id);
-const fields = Object.fromEntries("exercise stage round prompt word scene visual mnemonic-back mnemonic-term mnemonic-note mnemonic-controls flip recall form answer-label answer check hint reveal feedback result reading meaning detail continue next done done-description review advance retry-note count bar save-note lesson block help".split(" ").map(id => [id, byId(id)]));
+const fields = Object.fromEntries("exercise stage round prompt word scene visual mnemonic-back mnemonic-term mnemonic-note mnemonic-controls flip recall form answer-label answer check hint reveal feedback result reading meaning detail continue next done done-description review advance advance-lesson retry-note count bar save-note lesson block help".split(" ").map(id => [id, byId(id)]));
 const storageKey = "estacion-nihongo-l5-v1";
 const selectionKey = "estacion-nihongo-selection";
+const unlockedLessonKey = "estacion-nihongo-unlocked-lesson";
+const lastMinnaLesson = 25;
 const labels = ["Con dibujo","Pista opcional","Sin dibujo","Dominada"];
 const maxBlockSize = 12;
 const alphabet = {A:"エー",B:"ビー",C:"シー",D:"ディー",E:"イー",F:"エフ",G:"ジー",H:"エイチ",I:"アイ",J:"ジェー",K:"ケー",L:"エル",M:"エム",N:"エヌ",O:"オー",P:"ピー",Q:"キュー",R:"アール",S:"エス",T:"ティー",U:"ユー",V:"ブイ",W:"ダブリュー",X:"エックス",Y:"ワイ",Z:"ゼット"};
@@ -268,7 +275,7 @@ function makeCard(row) {
 }
 
 const guided = {"5-57":stationCards[3],"5-58":stationCards[0],"5-59":stationCards[1]};
-const decks = Object.fromEntries(Array.from({length:25},(_,index) => {
+const decks = Object.fromEntries(Array.from({length:lastMinnaLesson},(_,index) => {
   const number = String(index+1);
   return [number,vocabulary[number].map(row => {
     const card = makeCard(row);
@@ -291,6 +298,7 @@ for (const row of vocabulary.n5) {
 let storageWorks = true;
 let progress = {};
 let preferences = {};
+let unlockedLesson = 1;
 try {
   const saved = JSON.parse(localStorage.getItem(storageKey) || "{}");
   preferences = JSON.parse(localStorage.getItem(selectionKey) || "{}") || {};
@@ -314,7 +322,28 @@ let reviewing = false;
 let question = 0;
 const stageOf = card => progress[card.id] ?? 0;
 
+function canOpenLesson(key) {
+  return !/^\d+$/.test(key) || Number(key) <= unlockedLesson;
+}
+
+function updateUnlockedLessons() {
+  if (storageWorks) {
+    try {
+      const saved = Number(localStorage.getItem(unlockedLessonKey));
+      if (Number.isInteger(saved) && saved > unlockedLesson && saved <= lastMinnaLesson) unlockedLesson = saved;
+    } catch { storageWorks = false; }
+  }
+  while (unlockedLesson < lastMinnaLesson && decks[unlockedLesson].every(card => stageOf(card) === 3)) {
+    unlockedLesson += 1;
+  }
+  if (storageWorks) {
+    try { localStorage.setItem(unlockedLessonKey,String(unlockedLesson)); }
+    catch { storageWorks = false; }
+  }
+}
+
 function persist() {
+  updateUnlockedLessons();
   if (!storageWorks) return;
   try {
     localStorage.setItem(storageKey, JSON.stringify(progress));
@@ -332,22 +361,23 @@ function lessonCard(key,title) {
   const cards = decks[key];
   const mastered = cards.filter(card => stageOf(card) === 3).length;
   const row = document.createElement("li");
-  const link = document.createElement("a");
-  link.className = "lesson-card";
-  link.href = lessonUrl(key);
+  const open = canOpenLesson(key);
+  const item = document.createElement(open ? "a" : "div");
+  item.className = open ? "lesson-card" : "lesson-card locked";
+  if (open) item.href = lessonUrl(key);
   const heading = document.createElement("span");
   heading.className = "lesson-card-title";
   heading.textContent = title;
   const count = document.createElement("span");
   count.className = "lesson-card-count";
-  count.textContent = mastered ? mastered + " de " + cards.length + " dominadas" : cards.length + " palabras";
-  link.append(heading,count);
-  row.append(link);
+  count.textContent = open ? (mastered ? mastered + " de " + cards.length + " dominadas" : cards.length + " palabras") : "Bloqueada";
+  item.append(heading,count);
+  row.append(item);
   return row;
 }
 
 function renderDirectory() {
-  byId("lesson-grid").replaceChildren(...Array.from({length:25},(_,index) => {
+  byId("lesson-grid").replaceChildren(...Array.from({length:lastMinnaLesson},(_,index) => {
     const number = index+1;
     return lessonCard(String(number),"Lección " + number);
   }));
@@ -363,14 +393,26 @@ function renderLessonHeading() {
 function setupOptions() {
   const main = document.createElement("optgroup");
   main.label = "Minna no Nihongo I";
-  for (let number = 1; number <= 25; number += 1) {
-    main.append(new Option("Lección "+number+" · "+decks[number].length+" palabras", String(number)));
+  for (let number = 1; number <= lastMinnaLesson; number += 1) {
+    const option = new Option("Lección " + number + " · " + decks[number].length + " palabras",String(number));
+    main.append(option);
   }
   const extra = document.createElement("optgroup");
   extra.label = "Vocabulario complementario";
   for (const [key,title] of themes) extra.append(new Option(title+" · "+decks[key].length+" palabras", key));
   fields.lesson.append(main,extra);
   fields.lesson.value = lesson;
+  updateLessonOptions();
+}
+
+function updateLessonOptions() {
+  for (const option of fields.lesson.options) {
+    option.disabled = !canOpenLesson(option.value);
+    if (/^\d+$/.test(option.value)) {
+      option.textContent = "Lección " + option.value + " · " + decks[option.value].length + " palabras"
+        + (option.disabled ? " · Bloqueada" : "");
+    }
+  }
 }
 
 function shuffled(cards) {
@@ -498,6 +540,12 @@ function renderCard(moveFocus = false) {
     fields.exercise.hidden = true;
     fields.done.hidden = false;
     fields.advance.hidden = block+1 > lastUnlockedBlock();
+    const following = Number(lesson) + 1;
+    const nextLesson = fields["advance-lesson"];
+    nextLesson.hidden = block+1 < fields.block.options.length || !Number.isInteger(following)
+      || following > lastMinnaLesson || !canOpenLesson(String(following))
+      || decks[lesson].some(card => stageOf(card) < 3);
+    if (!nextLesson.hidden) nextLesson.href = lessonUrl(following);
     fields["done-description"].textContent = reviewing ? "Terminaste el repaso de estas palabras." : "Ya completaste la práctica de este bloque.";
     if (moveFocus) fields.done.querySelector("h2").focus();
     return;
@@ -578,6 +626,7 @@ function finish(revealed) {
   fields.hint.hidden = true;
   fields.reveal.hidden = true;
   persist();
+  updateLessonOptions();
   updateBlockOptions();
   renderProgress();
 }
@@ -599,7 +648,9 @@ fields.recall.addEventListener("click",() => {
 fields.reveal.addEventListener("click",() => finish(true));
 fields.next.addEventListener("click",() => renderCard(true));
 fields.lesson.addEventListener("change",() => {
-  location.href = lessonUrl(fields.lesson.value);
+  const selected = fields.lesson.value;
+  if (canOpenLesson(selected)) location.href = lessonUrl(selected);
+  else fields.lesson.value = lesson;
 });
 fields.block.addEventListener("change",() => selectBlock(Number(fields.block.value)));
 fields.advance.addEventListener("click",() => selectBlock(block+1,true));
@@ -609,13 +660,20 @@ fields.review.addEventListener("click",() => {
   renderCard(true);
 });
 
+updateUnlockedLessons();
 if (lesson) {
   byId("lesson-directory").hidden = true;
   byId("lesson-nav").hidden = false;
   renderLessonHeading();
   const modeLink = byId("lesson-mode-link");
   modeLink.href = lessonUrl(lesson);
-  if (requestedMode === "aprender") {
+  if (!canOpenLesson(lesson)) {
+    byId("minna-description").textContent = "Continúa con la lección que tienes disponible.";
+    const openLesson = byId("open-unlocked-lesson");
+    openLesson.href = lessonUrl(unlockedLesson,"aprender");
+    openLesson.textContent = "Aprender lección " + unlockedLesson;
+    byId("lesson-locked").hidden = false;
+  } else if (requestedMode === "aprender") {
     modeLink.hidden = false;
     byId("lesson-practice").hidden = false;
     setupOptions();
@@ -633,6 +691,9 @@ if (lesson) {
   }
 } else {
   renderDirectory();
+  window.addEventListener("pageshow",event => {
+    if (event.persisted) location.reload();
+  });
 }
 </script>
 </body>

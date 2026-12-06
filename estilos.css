@@ -468,3 +468,16 @@ main { padding-bottom: 4rem; }
 @media (max-width: 600px) {
   .lesson-modes { grid-template-columns: 1fr; }
 }
+
+.lesson-card.locked {
+  background: #f8efe9;
+  color: var(--muted);
+  box-shadow: none;
+}
+.lesson-card.locked:hover { border-color: var(--line); }
+.lesson-locked { max-width: 620px; }
+.lesson-locked h2 {
+  color: var(--wine);
+  font: 700 2.15rem / 1.05 var(--display);
+  margin-bottom: .5rem;
+}
