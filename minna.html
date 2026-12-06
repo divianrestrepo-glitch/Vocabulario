@@ -35,8 +35,51 @@
       <ul id="extra-grid" class="lesson-grid" role="list"></ul>
     </details>
   </section>
-  <section id="lesson-practice" aria-label="Práctica de la lección" hidden>
+  <nav id="lesson-nav" class="lesson-nav" aria-label="Navegación de la lección" hidden>
     <a class="back-lessons" href="minna.html">Todas las lecciones</a>
+    <a id="lesson-mode-link" class="back-lessons" hidden>Cambiar modo</a>
+  </nav>
+  <section id="lesson-modes" class="modules lesson-modes" aria-label="Elige cómo practicar" hidden>
+    <article class="module active">
+      <h2>Repasar con flashcards</h2>
+      <p>Intenta recordar la respuesta, voltea la tarjeta e indica si la recordaste.</p>
+      <a id="open-flashcards" class="module-link">Repasar con flashcards</a>
+    </article>
+    <article class="module">
+      <h2>Aprender</h2>
+      <p>Escribe la lectura o el significado y practica por bloques con pistas visuales.</p>
+      <a id="open-learn" class="module-link">Aprender</a>
+    </article>
+  </section>
+  <section id="lesson-flashcards" class="flashcards" aria-label="Repasar con flashcards" hidden>
+    <div id="flash-session" class="card">
+      <p id="flash-count" class="flash-count"></p>
+      <progress id="flash-meter" max="1" value="0" aria-label="Tarjetas recordadas en esta ronda"></progress>
+      <p id="flash-prompt" class="prompt"></p>
+      <h2 id="flash-word" class="word" lang="ja" tabindex="-1"></h2>
+      <button id="flash-reveal" type="button">Mostrar respuesta</button>
+      <div id="flash-back" class="flash-back mnemonic-face" tabindex="-1" hidden>
+        <p id="flash-reading" lang="ja"></p>
+        <p id="flash-meaning"></p>
+      </div>
+      <div id="flash-rating" class="flash-rating" hidden>
+        <button id="flash-again" class="light" type="button">No la recordé</button>
+        <button id="flash-remembered" type="button">La recordé</button>
+      </div>
+    </div>
+    <div id="flash-done" class="card done" hidden>
+      <h2 id="flash-title" tabindex="-1"></h2>
+      <p id="flash-message"></p>
+      <div class="actions"><button id="flash-more" type="button" hidden>Empezar otra ronda</button></div>
+    </div>
+    <p id="flash-storage" class="save-note" role="status" hidden>El repaso se guarda durante esta sesión.</p>
+    <details class="credits">
+      <summary>Cómo funciona el repaso</summary>
+      <p>Intenta recordar antes de voltear. Marca «La recordé» si acertaste y «No la recordé» si te faltó algo. Las que fallas vuelven al final de la ronda. Cada acierto de memoria programa el siguiente repaso en 1, 3, 7, 14 o 30 días, según la tarjeta. Las rondas son de hasta 12 tarjetas y priorizan los repasos pendientes.</p>
+      <p>El método combina la <a href="https://pubmed.ncbi.nlm.nih.gov/18276894/">recuperación activa</a> con el <a href="https://pubmed.ncbi.nlm.nih.gov/19439395/">repaso espaciado</a>.</p>
+    </details>
+  </section>
+  <section id="lesson-practice" aria-label="Práctica de la lección" hidden>
     <div class="controls">
       <label for="lesson">Lección<select id="lesson"></select></label>
       <label for="block">Bloque de palabras<select id="block"></select></label>
@@ -95,6 +138,7 @@
 <footer class="site-version" aria-label="Versión del sitio"><span data-version></span></footer>
 <script src="mazos.js"></script>
 <script src="mnemotecnias.js"></script>
+<script src="repaso.js"></script>
 <script>
 const stationCards = [
   {id:"expreso",term:"急行",kana:"きゅうこう",latin:["kyuukou","kyūkō"],meaning:"Tren expreso",
@@ -254,7 +298,9 @@ try {
   localStorage.setItem(storageKey, JSON.stringify(progress));
 } catch { storageWorks = false; }
 
-const requestedLesson = new URLSearchParams(location.search).get("leccion");
+const lessonParams = new URLSearchParams(location.search);
+const requestedLesson = lessonParams.get("leccion");
+const requestedMode = lessonParams.get("modo");
 let lesson = Object.hasOwn(decks,requestedLesson) ? requestedLesson : null;
 let block = 0;
 let blockDeck = [];
@@ -276,13 +322,19 @@ function persist() {
   } catch { storageWorks = false; }
 }
 
+function lessonUrl(key,mode) {
+  const params = new URLSearchParams({leccion:key});
+  if (mode) params.set("modo",mode);
+  return "minna.html?" + params;
+}
+
 function lessonCard(key,title) {
   const cards = decks[key];
   const mastered = cards.filter(card => stageOf(card) === 3).length;
   const row = document.createElement("li");
   const link = document.createElement("a");
   link.className = "lesson-card";
-  link.href = "minna.html?leccion=" + encodeURIComponent(key);
+  link.href = lessonUrl(key);
   const heading = document.createElement("span");
   heading.className = "lesson-card-title";
   heading.textContent = title;
@@ -547,14 +599,7 @@ fields.recall.addEventListener("click",() => {
 fields.reveal.addEventListener("click",() => finish(true));
 fields.next.addEventListener("click",() => renderCard(true));
 fields.lesson.addEventListener("change",() => {
-  lesson = fields.lesson.value;
-  if (location.protocol !== "file:") {
-    const url = new URL(location.href);
-    url.searchParams.set("leccion",lesson);
-    history.replaceState(null,"",url);
-  }
-  renderLessonHeading();
-  selectLesson();
+  location.href = lessonUrl(fields.lesson.value);
 });
 fields.block.addEventListener("change",() => selectBlock(Number(fields.block.value)));
 fields.advance.addEventListener("click",() => selectBlock(block+1,true));
@@ -566,10 +611,26 @@ fields.review.addEventListener("click",() => {
 
 if (lesson) {
   byId("lesson-directory").hidden = true;
-  byId("lesson-practice").hidden = false;
+  byId("lesson-nav").hidden = false;
   renderLessonHeading();
-  setupOptions();
-  selectLesson(lesson === preferences.lesson ? preferences.block : undefined);
+  const modeLink = byId("lesson-mode-link");
+  modeLink.href = lessonUrl(lesson);
+  if (requestedMode === "aprender") {
+    modeLink.hidden = false;
+    byId("lesson-practice").hidden = false;
+    setupOptions();
+    selectLesson(lesson === preferences.lesson ? preferences.block : undefined);
+  } else if (requestedMode === "flashcards") {
+    modeLink.hidden = false;
+    byId("minna-description").textContent = "Repasa de memoria y vuelve a las tarjetas cuando te toque.";
+    byId("lesson-flashcards").hidden = false;
+    startFlashcardReview(decks[lesson]);
+  } else {
+    byId("minna-description").textContent = "Elige cómo quieres practicar esta lección.";
+    byId("open-flashcards").href = lessonUrl(lesson,"flashcards");
+    byId("open-learn").href = lessonUrl(lesson,"aprender");
+    byId("lesson-modes").hidden = false;
+  }
 } else {
   renderDirectory();
 }
