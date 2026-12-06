@@ -42,7 +42,7 @@
       <label for="block">Bloque de palabras<select id="block"></select></label>
     </div>
     <div class="layout">
-      <section class="card" aria-label="Ejercicio de lectura">
+      <section class="card" aria-label="Ejercicio de vocabulario">
         <div id="exercise">
           <div class="top"><span id="stage" class="stage"></span><span id="round"></span></div>
           <p id="prompt" class="prompt"></p>
@@ -62,7 +62,7 @@
             <button id="hint" class="light" type="button" hidden>Ver tarjeta</button>
           </div>
           <form id="form" novalidate>
-            <label for="answer">Lectura en kana</label>
+            <label id="answer-label" for="answer">Lectura en kana</label>
             <p id="help" class="note">Escribe en hiragana o katakana. También se acepta rōmaji.</p>
             <input id="answer" type="text" autocomplete="off" autocapitalize="none" spellcheck="false" aria-describedby="help">
             <div class="actions">
@@ -115,7 +115,7 @@ const stationCards = [
     color:"#a8e2cd",stops:[1,1,1,1,1]}
 ];
 const byId = id => document.getElementById(id);
-const fields = Object.fromEntries("exercise stage round prompt word scene visual mnemonic-back mnemonic-term mnemonic-note mnemonic-controls flip recall form answer check hint reveal feedback result reading meaning detail continue next done done-description review advance count bar save-note lesson block help".split(" ").map(id => [id, byId(id)]));
+const fields = Object.fromEntries("exercise stage round prompt word scene visual mnemonic-back mnemonic-term mnemonic-note mnemonic-controls flip recall form answer-label answer check hint reveal feedback result reading meaning detail continue next done done-description review advance count bar save-note lesson block help".split(" ").map(id => [id, byId(id)]));
 const storageKey = "estacion-nihongo-l5-v1";
 const selectionKey = "estacion-nihongo-selection";
 const labels = ["Con dibujo","Pista opcional","Sin dibujo","Dominada"];
@@ -170,11 +170,41 @@ const themes = [
   ["accion","N5 extra · Acciones y expresiones",/./],
 ];
 
+const meaningAliases = {
+  "1-2":["tú","vos","usted"],
+  "1-4":["señor","señora","señorita","sufijo de respeto","sufijo de cortesía"],
+  "1-5":["sufijo cariñoso","sufijo afectuoso","diminutivo cariñoso"],
+  "1-17":["quién","quién es","quién es usted"],
+  "1-27":["le presento a","les presento a","este es el señor","esta es la señora"],
+  "1-28":["EE. UU.","EEUU","EUA","Estados Unidos de América"],
+  "1-29":["Reino Unido de Gran Bretaña e Irlanda del Norte"],
+  "2-4":["este","esta"],"2-5":["ese","esa"],"2-6":["aquel","aquella"],
+  "2-26":["computadora","computador","PC"],
+  "3-37":["perdón","lo siento","disculpa","con permiso"],
+  "3-39":["bienvenida","bienvenidos","bienvenidas"],
+  "5-5":["súper","supermercado"],
+};
+
+function normalizeMeaning(text) {
+  return text.toLowerCase().normalize("NFD").replace(/n\u0303/g,"ñ").replace(/\p{M}/gu,"")
+    .replace(/[^\p{L}\p{N}]+/gu," ").trim()
+    .replace(/^(?:el|la|los|las|un|una|unos|unas) /,"");
+}
+
+function meaningAnswers(id,meaning) {
+  const plain = meaning.replace(/\([^)]*\)|\[[^\]]*\]/g,"").trim();
+  const clauses = plain.split(/[,;/·]|[.!?…]\s+(?=[A-Za-zÁÉÍÓÚÜÑáéíóúüñ])/)
+    .map(clause => clause.replace(/\s*\+\s*sustantivo$/i,"").trim())
+    .filter(clause => !/^(?:incluye|cuando|al |en forma|se usa|para |dicho |saludo |expresi[oó]n )/i.test(clause));
+  return new Set([meaning,plain,...clauses,...(meaningAliases[id] || [])].map(normalizeMeaning).filter(Boolean));
+}
+
 function makeCard(row) {
   const [id,term,kana,romaji,meaning] = row;
   const scene = id.startsWith("1-") ? minnaLessonOneMnemonics[Number(id.slice(2))-1] : null;
   const termText = (scene?.word || term).replace(/\s+/g,"");
   const japanesePrompt = /[\p{Script=Han}々]/u.test(termText);
+  const asksMeaning = !japanesePrompt && /[\p{Script=Hiragana}\p{Script=Katakana}]/u.test(termText);
   const reading = spoken(kana).replace(/\s+/g,"");
   const latin = variants(romaji);
   const expanded = latin.flatMap(value => {
@@ -183,7 +213,8 @@ function makeCard(row) {
     const asOo = standard.replace(/ō/g,"oo");
     return [asOu, asOo, unaccent(value)];
   });
-  return {id, term:termText, kana:reading, japanesePrompt, meaning, scene,
+  return {id, term:termText, kana:reading, japanesePrompt, asksMeaning, meaning, scene,
+    meanings:asksMeaning ? meaningAnswers(id,meaning) : null,
     allowed:[...variants(kana,true),...latin,...expanded], mnemonic:scene?.note || ""};
 }
 
@@ -267,7 +298,7 @@ function renderDirectory() {
 function renderLessonHeading() {
   const extra = themes.find(([key]) => key === lesson);
   byId("minna-title").textContent = extra ? extra[1].replace(" · ", " – ") : "Lección " + lesson;
-  byId("minna-description").textContent = "Escribe la lectura en japonés y comprueba su significado.";
+  byId("minna-description").textContent = "Practica la lectura y el significado de las palabras.";
 }
 
 function setupOptions() {
@@ -325,11 +356,11 @@ function showMnemonicFace(showWriting) {
 function showPicture() {
   const card = current;
   fields.scene.hidden = false;
-  fields.word.hidden = true;
+  fields.word.hidden = !card.asksMeaning;
   fields.recall.hidden = true;
   fields.form.hidden = false;
   fields.hint.hidden = true;
-  fields.prompt.textContent = "Mira la escena y escribe la palabra en japonés";
+  fields.prompt.textContent = card.asksMeaning ? "Escribe el significado en español" : "Mira la escena y escribe la palabra en japonés";
   fields["mnemonic-term"].textContent = card.term;
   fields["mnemonic-note"].textContent = card.mnemonic;
   fields["mnemonic-controls"].hidden = !card.japanesePrompt;
@@ -367,7 +398,7 @@ function renderCard(moveFocus = false) {
     fields.exercise.hidden = true;
     fields.done.hidden = false;
     fields.advance.hidden = block+1 >= fields.block.options.length;
-    fields["done-description"].textContent = reviewing ? "Terminaste el repaso de estas palabras." : "Ya escribiste de memoria las lecturas de este bloque.";
+    fields["done-description"].textContent = reviewing ? "Terminaste el repaso de estas palabras." : "Ya completaste la práctica de este bloque.";
     if (moveFocus) fields.done.querySelector("h2").focus();
     return;
   }
@@ -376,13 +407,14 @@ function renderCard(moveFocus = false) {
   const stage = stageOf(current);
   const pictured = hasPicture(current);
   usedHint = pictured && stage === 0;
-  const needsRecall = !usedHint && !current.japanesePrompt;
+  const needsRecall = !usedHint && !current.japanesePrompt && !current.asksMeaning;
   awaitingNext = false;
   fields.exercise.hidden = false;
   fields.done.hidden = true;
   fields.stage.textContent = reviewing && stage === 3 ? "Repaso sin dibujo" : pictured ? labels[stage] : "Sin dibujo";
   fields.round.textContent = "Turno " + question;
-  fields.prompt.textContent = needsRecall ? "Mira la escritura y luego practica de memoria" : "Escribe la lectura en kana";
+  fields.prompt.textContent = current.asksMeaning ? "Escribe el significado en español"
+    : needsRecall ? "Mira la escritura y luego practica de memoria" : "Escribe la lectura en kana";
   fields.word.textContent = current.term;
   fields.word.hidden = false;
   fields.word.classList.toggle("compound",current.term.length > 7);
@@ -397,7 +429,9 @@ function renderCard(moveFocus = false) {
   fields.hint.hidden = !pictured || stage !== 1;
   fields.feedback.hidden = true;
   fields.continue.hidden = true;
-  fields.help.textContent = "Escribe en hiragana o katakana. También se acepta rōmaji.";
+  fields["answer-label"].textContent = current.asksMeaning ? "Significado" : "Lectura en kana";
+  fields.help.textContent = current.asksMeaning ? "Puedes usar una traducción equivalente."
+    : "Escribe en hiragana o katakana. También se acepta rōmaji.";
   if (usedHint) showPicture();
   if (moveFocus) {
     if (usedHint) (current.japanesePrompt ? fields.flip : fields.answer).focus();
@@ -407,14 +441,14 @@ function renderCard(moveFocus = false) {
 
 function finish(revealed) {
   if (awaitingNext) return;
-  const answer = normalize(fields.answer.value);
+  const answer = current.asksMeaning ? normalizeMeaning(fields.answer.value) : normalize(fields.answer.value);
   if (!revealed && !answer) {
     fields.answer.setAttribute("aria-invalid","true");
-    fields.help.textContent = "Escribe la lectura o usa «Ver respuesta».";
+    fields.help.textContent = current.asksMeaning ? "Escribe el significado o usa «Ver respuesta»." : "Escribe la lectura o usa «Ver respuesta».";
     fields.answer.focus();
     return;
   }
-  const correct = !revealed && current.allowed.includes(answer);
+  const correct = !revealed && (current.asksMeaning ? current.meanings.has(answer) : current.allowed.includes(answer));
   const previous = stageOf(current);
   if (correct) {
     if (!previous || !usedHint) progress[current.id] = Math.min(previous+1,3);
@@ -424,7 +458,8 @@ function finish(revealed) {
   }
   if (stageOf(current) < 3) queue.push(current);
   awaitingNext = true;
-  fields.result.textContent = correct ? "¡Respuesta correcta!" : revealed ? "Lectura y significado" : "Revisa la lectura";
+  fields.result.textContent = correct ? "¡Respuesta correcta!" : revealed ? "Lectura y significado"
+    : current.asksMeaning ? "Revisa el significado" : "Revisa la lectura";
   fields.reading.textContent = current.kana;
   fields.meaning.textContent = current.meaning;
   fields.detail.textContent = stageOf(current) === 3 && previous !== 3
