@@ -209,6 +209,7 @@
 <script src="repaso.js"></script>
 <script src="acumulativo.js"></script>
 <script src="rondas.js"></script>
+<script src="respuestas.js"></script>
 <script>
 const byId = id => document.getElementById(id);
 const fields = Object.fromEntries("exercise stage round focus-label prompt word scene visual mnemonic-back mnemonic-term mnemonic-note mnemonic-parts mnemonic-controls flip form answer-label answer check reveal feedback result reading meaning detail continue next done done-title done-description difficult-words advance advance-lesson retry-note count bar round-progress round-count round-bar save-note lesson help confetti round-fanfare".split(" ").map(id => [id,byId(id)]));
@@ -266,53 +267,6 @@ const themes = [
 ];
 
 const extraReadingAnswers = {"5-57":["hutuu","hutū"]};
-
-const meaningAliases = {
-  "1-2":["tú","vos","usted"],
-  "1-4":["señor","señora","señorita","sufijo de respeto","sufijo de cortesía"],
-  "1-5":[
-    "sufijo cariñoso","sufijo afectuoso","diminutivo cariñoso",
-    "sufijo para niños","sufijo para niñas","sufijo para niños y niñas",
-    "sufijo cariñoso para niños","sufijo afectuoso para niños",
-    "sufijo de cariño","sufijo de cariño para niños","sufijo de cariño para personas cercanas",
-  ],
-  "1-17":["quién","quién es","quién es usted"],
-  "1-27":["le presento a","les presento a","este es el señor","esta es la señora"],
-  "1-28":["EE. UU.","EEUU","EUA","Estados Unidos de América"],
-  "1-29":["Reino Unido de Gran Bretaña e Irlanda del Norte"],
-  "2-4":["este","esta"],"2-5":["ese","esa"],"2-6":["aquel","aquella"],
-  "2-26":["computadora","computador","PC"],
-  "3-37":["perdón","lo siento","disculpa","con permiso"],
-  "3-39":["bienvenida","bienvenidos","bienvenidas"],
-  "5-5":["súper","supermercado"],
-  "5-12":["bus","autobús","colectivo","camión"],
-  "5-13":["taxi"],
-  "6-26":["jugo","zumo"],
-  "7-16":["ordenador","computador","computadora","PC"],
-  "9-23":["hiragana","silabario hiragana"],
-  "10-3":["variado","variada","varios","varias","diverso","diversa"],
-  "11-1":["tener hijos","tener un hijo","tener una hija"],
-  "11-2":["estar en Japón","quedarse en Japón","vivir en Japón"],
-  "18-11":["metro","metros","contador de metros","unidad de longitud"],
-  "22-4":["ponerse las gafas","ponerse los lentes","ponerse los anteojos"],
-  "22-5":["ponerse una corbata","ponerse la corbata"],
-};
-
-function normalizeMeaning(text) {
-  return text.toLowerCase().normalize("NFD").replace(/n\u0303/g,"ñ").replace(/\p{M}/gu,"")
-    .replace(/[^\p{L}\p{N}]+/gu," ").trim()
-    .replace(/^(?:el|la|los|las|un|una|unos|unas) /,"");
-}
-
-function meaningAnswers(id,meaning) {
-  const plain = meaning.replace(/\([^)]*\)|\[[^\]]*\]/g,"").trim();
-  const clauses = plain.split(/[,;/·]|[.!?…]\s+(?=[A-Za-zÁÉÍÓÚÜÑáéíóúüñ])/)
-    .map(clause => clause.replace(/\s*\+\s*sustantivo$/i,"").trim())
-    .filter(clause => !/^(?:incluye|cuando|al |en forma|se usa|para |dicho |saludo |expresi[oó]n )/i.test(clause));
-  const digits = id.startsWith("11-") ? Number(id.slice(3))-4 : 0;
-  const numeric = digits > 0 && digits < 10 ? [String(digits), digits === 1 ? "una" : ""] : [];
-  return new Set([meaning,plain,...clauses,...numeric,...(meaningAliases[id] || [])].map(normalizeMeaning).filter(Boolean));
-}
 
 function makeCard(row) {
   const [id,term,kana,romaji,meaning] = row;
