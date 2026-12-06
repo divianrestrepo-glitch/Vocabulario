@@ -10,6 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&amp;family=DM+Sans:wght@400;500;700&amp;display=swap">
+<script src="tema.js"></script>
 <link rel="stylesheet" href="estilos.css">
 <script src="version.js" defer></script>
 </head>
@@ -17,7 +18,13 @@
 <header class="masthead">
   <div class="mast-inner">
     <a class="brand" href="./"><img src="discamus.webp" alt="Discamus Academy" width="384" height="82"></a>
-    <div class="header-tools"><a class="home-link" href="./">Inicio</a><span class="level">JLPT N5</span></div>
+    <div class="header-tools">
+      <a class="home-link" href="./">Inicio</a>
+      <button class="theme-toggle" type="button" data-theme-toggle hidden>
+        <span data-theme-icon aria-hidden="true"></span><span data-theme-label></span>
+      </button>
+      <span class="level">JLPT N5</span>
+    </div>
   </div>
 </header>
 <main>

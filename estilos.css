@@ -680,3 +680,113 @@ main { padding-bottom: 4rem; }
 @media (prefers-reduced-motion: reduce) {
   .confetti { display: none; }
 }
+
+.theme-toggle {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .35rem;
+  padding-inline: .72rem;
+  border-color: var(--line);
+  background: var(--cream);
+  color: var(--wine);
+  font-size: .875rem;
+  white-space: nowrap;
+}
+.theme-toggle:not(:disabled):hover { background: var(--rose); }
+[data-theme-icon] { font-size: 1.15rem; line-height: 1; }
+@media (max-width: 440px) {
+  .header-tools .level { display: none; }
+  .mast-inner { gap: .6rem; }
+  .brand { min-width: 0; }
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --ink: #fff1e8;
+  --muted: #d1bcc6;
+  --wine: #fff2e6;
+  --berry: #f1aecb;
+  --line: #604553;
+  --cream: #30212b;
+  --rose: #543446;
+  --paper: #20171e;
+  --dark-layer: #3d2835;
+  --dark-button: #603c50;
+  --dark-button-hover: #73485d;
+  --dark-control: #251922;
+  --dark-shadow: #140b1290;
+}
+[data-theme="dark"] body {
+  background-image:
+    linear-gradient(128deg, transparent 12%, #150f1485 85%),
+    repeating-linear-gradient(0deg, #af7a9422 0 37px, transparent 37px 74px),
+    repeating-linear-gradient(90deg, #af7a9422 0 37px, transparent 37px 74px);
+}
+[data-theme="dark"] .masthead {
+  border-color: var(--line);
+  background: #241920d9;
+}
+[data-theme="dark"] .brand img { filter: brightness(0) invert(95%) sepia(11%) saturate(496%) hue-rotate(309deg); }
+[data-theme="dark"] .intro {
+  border-color: var(--line);
+  background: linear-gradient(112deg, #2a1c25c4, #30202bac);
+  box-shadow: 0 5px 0 #160f1580;
+}
+[data-theme="dark"] .intro h1::after { background: #cd8da9b8; }
+[data-theme="dark"] :is(button,.module-link) { background: var(--dark-button); color: var(--ink); }
+[data-theme="dark"] :is(.level,.theme-toggle,button.light) {
+  background: var(--dark-layer);
+  border-color: var(--line);
+  color: var(--ink);
+}
+[data-theme="dark"] .theme-toggle { border-color: #926c7e; }
+[data-theme="dark"] :is(button:not(:disabled),.module-link):hover { background: var(--dark-button-hover); }
+[data-theme="dark"] button.quiet { background: transparent; color: var(--berry); }
+[data-theme="dark"] :is(.module.active,.cumulative-link,.top,.mnemonic-controls) { border-color: var(--line); }
+[data-theme="dark"] :is(.card,.side,.module,.lesson-card,.cumulative-link,.site-version) {
+  box-shadow: 0 4px 0 var(--dark-shadow);
+}
+[data-theme="dark"] :is(.lesson-card,.cumulative-link):hover {
+  background: var(--dark-layer);
+  border-color: #977587;
+}
+[data-theme="dark"] .lesson-card.locked {
+  background: #291c25;
+  color: var(--muted);
+  box-shadow: none;
+}
+[data-theme="dark"] .lesson-card.locked:hover { border-color: var(--line); }
+[data-theme="dark"] :is(input,.controls select) {
+  background-color: var(--dark-control);
+  border-color: #977587;
+}
+[data-theme="dark"] input:disabled { background: #382531; }
+[data-theme="dark"] input[aria-invalid="true"] { border-color: var(--berry); }
+[data-theme="dark"] :is(.scene,.flash-back,.mnemonic-back,.visual.illustrated) {
+  background: var(--dark-layer);
+  border-color: var(--line);
+}
+[data-theme="dark"] .feedback { background: #492735; border-color: #8c5368; }
+[data-theme="dark"] .feedback.good { background: #293a31; border-color: #577969; }
+[data-theme="dark"] .feedback.good > strong { color: #c6e6d4; }
+[data-theme="dark"] progress { background: #4a3341; }
+[data-theme="dark"] progress::-webkit-progress-bar { background: #4a3341; }
+[data-theme="dark"] progress::-webkit-progress-value { background: #d287aa; }
+[data-theme="dark"] progress::-moz-progress-bar { background: #d287aa; }
+[data-theme="dark"] .visual.study-illustration {
+  background: radial-gradient(ellipse at 50% 22%, #624557, #382631 88%);
+}
+[data-theme="dark"] .study-tableau {
+  border-color: #966d81;
+  background: radial-gradient(ellipse at 50% 90%, #896076 0 33%, transparent 74%);
+}
+[data-theme="dark"] :is(.study-token,.study-number,.study-building > span,.difficult-words li,.kanji-parts li) {
+  border-color: #93677c;
+  background: var(--dark-control);
+}
+[data-theme="dark"] .study-calendar { background: linear-gradient(#a86484 .62rem,#291d27 .62rem); }
+[data-theme="dark"] .study-building { background: #7b5068; }
+[data-theme="dark"] :is(.study-current,.study-building > .study-current) { background: #73485d; }
+[data-theme="dark"] .study-pass { background: #34232d; }
