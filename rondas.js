@@ -58,7 +58,11 @@ function advanceLearningQuestion(session) {
     (difficult ? work.unresolved : work.missed).push(id);
   }
   work.feedback = null;
+  settleLearningRound(session);
+}
 
+function settleLearningRound(session) {
+  const {work} = session;
   if (work.pending.length) return;
   if (work.missed.length) {
     work.pending = work.missed;
@@ -115,6 +119,34 @@ function continueLearningSession(session,ids) {
       return;
   }
   session.status = "question";
+}
+
+function restoreLearningSession(saved,ids,retiredIds = []) {
+  if (isLearningSession(saved,ids)) return saved;
+  if (!retiredIds.length || !isLearningSession(saved,[...ids,...retiredIds])) return null;
+
+  const {work,focus} = saved;
+  const retired = new Set(retiredIds);
+  const keep = id => !retired.has(id);
+  if (!keep(work.pending[0])) work.feedback = null;
+  for (const key of ["order","pending","missed","unresolved"]) {
+    work[key] = work[key].filter(keep);
+  }
+
+  if (focus) {
+    focus.ids = focus.ids.filter(keep);
+    if (!focus.ids.length) {
+      saved.status = "focus-done";
+      continueLearningSession(saved,ids);
+      return saved;
+    }
+  }
+
+  if (saved.status === "question" && !work.pending.length
+      || ["focus-pending","needs-focus"].includes(saved.status) && !work.unresolved.length) {
+    settleLearningRound(saved);
+  }
+  return saved;
 }
 
 function learningRoundProgress(session) {

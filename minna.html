@@ -195,7 +195,7 @@
   </section>
   <details class="credits">
     <summary>Fuentes del vocabulario</summary>
-    <p>Lecciones 1 a 25 de Minna no Nihongo I, segunda edición. Se incluyeron palabras y expresiones de estudio, con algunos nombres que aparecen en los diálogos. El repaso complementario sigue una lista comunitaria, ya que el JLPT no publica un listado cerrado de vocabulario por nivel.</p>
+    <p>Lecciones 1 a 25 de Minna no Nihongo I, segunda edición. La selección incluye palabras, expresiones y referencias reales del libro. El repaso complementario sigue una lista comunitaria, ya que el JLPT no publica un listado cerrado de vocabulario por nivel.</p>
     <p><a href="https://github.com/vitto4/MinnaNoDS">MinnaNoDS</a>, <a href="https://nihongosenseiapp.com/minna-no-nihongo/">Nihongo Sensei</a> y glosas adaptadas. Para el complemento, <a href="https://github.com/evanclan/OpenJLPT">OpenJLPT</a> y <a href="https://www.edrdg.org/jmdict/j_jmdict.html">JMdict (EDRDG)</a>, con glosas adaptadas y correcciones. Datos de OpenJLPT y JMdict bajo <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</p>
     <p>Radicales y glosas adaptados de <a href="https://www.edrdg.org/kanjidic/kanjd2index_legacy.html">KANJIDIC2 (EDRDG)</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Pictogramas adaptados de <a href="https://github.com/googlefonts/noto-emoji">Noto Emoji</a>, <a href="https://openfontlicense.org/open-font-license-official-text/">SIL Open Font License 1.1</a>. Ejemplos de contadores cotejados con <a href="https://marugoto.jpf.go.jp/assets/docs/download/starter_a/MarugotoStarterWordbook_KH.pdf#page=81">Marugoto, Fundación Japón</a>.</p>
     <p>Componentes de <a href="https://www.kanjipedia.jp/kanji/0002744900/">私 en Kanjipedia</a>. Banderas de <a href="https://flagcdn.com/">Flagcdn</a>.</p>
@@ -419,7 +419,7 @@ function openLearningSession() {
   const ids = [...cardById.keys()];
   try {
     const saved = JSON.parse(localStorage.getItem(learningSessionKey + lesson) || "null");
-    if (isLearningSession(saved,ids)) session = saved;
+    session = restoreLearningSession(saved,ids,retiredMinnaCards[lesson]);
   } catch { storageWorks = false; }
   const mastered = decks[lesson].every(card => stageOf(card) === 3);
   session ??= newLearningSession(ids,mastered);
