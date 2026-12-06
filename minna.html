@@ -84,7 +84,7 @@
   </nav>
   <section id="lesson-locked" class="card lesson-locked" aria-labelledby="locked-title" hidden>
     <h2 id="locked-title">Lección bloqueada</h2>
-    <p>Para abrir esta lección, domina las palabras de la anterior en «Aprender» sin usar la imagen.</p>
+    <p>Para abrir esta lección, completa las cuatro rondas de la anterior en «Aprender». Las últimas dos son sin ayuda.</p>
     <div class="actions"><a id="open-unlocked-lesson" class="module-link"></a></div>
   </section>
   <section id="lesson-modes" class="modules lesson-modes" aria-label="Elige cómo practicar" hidden>
@@ -95,7 +95,7 @@
     </article>
     <article class="module">
       <h2>Aprender</h2>
-      <p>Escribe la lectura o el significado y practica por bloques con pistas visuales.</p>
+      <p>Practica toda la lección en cuatro rondas: dos con apoyo visual y dos de memoria.</p>
       <a id="open-learn" class="module-link">Aprender</a>
     </article>
   </section>
@@ -133,12 +133,15 @@
   <section id="lesson-practice" aria-label="Práctica de la lección" hidden>
     <div class="controls">
       <label for="lesson">Lección<select id="lesson"></select></label>
-      <label for="block">Bloque de palabras<select id="block"></select></label>
     </div>
     <div class="layout">
       <section class="card" aria-label="Ejercicio de vocabulario">
         <div id="exercise">
-          <div class="top"><span id="stage" class="stage"></span><span id="round"></span></div>
+          <div class="top learning-top">
+            <span id="stage" class="stage"></span>
+            <span id="round"></span>
+          </div>
+          <p id="focus-label" class="focus-label" hidden>Palabras difíciles</p>
           <p id="prompt" class="prompt"></p>
           <h2 id="word" class="word" lang="ja" tabindex="-1"></h2>
           <figure id="scene" class="scene" hidden>
@@ -152,10 +155,6 @@
               <button id="flip" class="light" type="button" aria-controls="visual mnemonic-back">Girar para ver la escritura</button>
             </figcaption>
           </figure>
-          <div class="memory-actions">
-            <button id="recall" class="light" type="button" hidden>Ocultar escritura y practicar</button>
-            <button id="hint" class="light" type="button" hidden>Ver tarjeta</button>
-          </div>
           <form id="form" novalidate>
             <label id="answer-label" for="answer">Lectura en kana</label>
             <p id="help" class="note">Escribe en hiragana o katakana. También se acepta rōmaji.</p>
@@ -166,16 +165,30 @@
             </div>
           </form>
           <div id="feedback" class="feedback" role="status" hidden>
-            <strong id="result"></strong><p><b id="reading" lang="ja"></b> · <span id="meaning"></span></p><p id="detail"></p><p id="retry-note" hidden>Esta tarjeta volverá al final de la ronda de repaso.</p>
+            <strong id="result"></strong><p><b id="reading" lang="ja"></b> · <span id="meaning"></span></p><p id="detail" hidden></p><p id="retry-note" hidden></p>
           </div>
           <div id="continue" class="actions" hidden><button id="next" type="button">Siguiente palabra</button></div>
         </div>
-        <div id="done" class="done" hidden><h2 tabindex="-1">¡Completaste el bloque!</h2><p id="done-description"></p><div class="actions"><button id="advance" type="button">Siguiente bloque</button><a id="advance-lesson" class="module-link" hidden>Siguiente lección</a><button id="review" class="light" type="button">Repasar este bloque</button></div></div>
+        <div id="done" class="done learning-summary" hidden>
+          <div id="confetti" class="confetti" aria-hidden="true"></div>
+          <h2 id="done-title" tabindex="-1"></h2>
+          <p id="done-description"></p>
+          <ul id="difficult-words" class="difficult-words" aria-label="Palabras difíciles" hidden></ul>
+          <div class="actions">
+            <button id="advance" type="button"></button>
+            <a id="advance-lesson" class="module-link" hidden>Siguiente lección</a>
+          </div>
+        </div>
+        <audio id="round-fanfare" src="fanfarria.mp3" preload="auto"></audio>
       </section>
       <aside class="side" aria-label="Progreso">
         <h2>Tu progreso</h2>
+        <div id="round-progress" hidden>
+          <div class="progress"><span id="round-progress-label">Aciertos de la ronda</span><strong id="round-count"></strong></div>
+          <progress id="round-bar" max="1" value="0" aria-labelledby="round-progress-label"></progress>
+        </div>
         <div class="progress"><span>Palabras dominadas</span><strong id="count"></strong></div>
-        <progress id="bar" max="4" value="0" aria-label="Palabras dominadas"></progress>
+        <progress id="bar" max="1" value="0" aria-label="Palabras dominadas"></progress>
         <p id="save-note" class="save-note" role="status" hidden>Tu avance se guarda durante esta sesión.</p>
       </aside>
     </div>
@@ -195,15 +208,13 @@
 <script src="ilustraciones.js"></script>
 <script src="repaso.js"></script>
 <script src="acumulativo.js"></script>
+<script src="rondas.js"></script>
 <script>
 const byId = id => document.getElementById(id);
-const fields = Object.fromEntries("exercise stage round prompt word scene visual mnemonic-back mnemonic-term mnemonic-note mnemonic-parts mnemonic-controls flip recall form answer-label answer check hint reveal feedback result reading meaning detail continue next done done-description review advance advance-lesson retry-note count bar save-note lesson block help".split(" ").map(id => [id, byId(id)]));
+const fields = Object.fromEntries("exercise stage round focus-label prompt word scene visual mnemonic-back mnemonic-term mnemonic-note mnemonic-parts mnemonic-controls flip form answer-label answer check reveal feedback result reading meaning detail continue next done done-title done-description difficult-words advance advance-lesson retry-note count bar round-progress round-count round-bar save-note lesson help confetti round-fanfare".split(" ").map(id => [id,byId(id)]));
 const storageKey = "estacion-nihongo-l5-v1";
-const selectionKey = "estacion-nihongo-selection";
 const unlockedLessonKey = "estacion-nihongo-unlocked-lesson";
 const lastMinnaLesson = 25;
-const labels = ["Con dibujo","Pista opcional","Sin dibujo","Dominada"];
-const maxBlockSize = 12;
 const alphabet = {A:"エー",B:"ビー",C:"シー",D:"ディー",E:"イー",F:"エフ",G:"ジー",H:"エイチ",I:"アイ",J:"ジェー",K:"ケー",L:"エル",M:"エム",N:"エヌ",O:"オー",P:"ピー",Q:"キュー",R:"アール",S:"エス",T:"ティー",U:"ユー",V:"ブイ",W:"ダブリュー",X:"エックス",Y:"ワイ",Z:"ゼット"};
 
 function readDigits(text) {
@@ -346,29 +357,19 @@ for (const row of vocabulary.n5) {
 
 let storageWorks = true;
 let progress = {};
-let preferences = {};
 let unlockedLesson = 1;
 try {
   const saved = JSON.parse(localStorage.getItem(storageKey) || "{}");
-  preferences = JSON.parse(localStorage.getItem(selectionKey) || "{}") || {};
   progress = Object.fromEntries(Object.entries(saved || {}).filter(([,level]) => [0,1,2,3].includes(level)));
-  localStorage.setItem(storageKey, JSON.stringify(progress));
 } catch { storageWorks = false; }
 
 const lessonParams = new URLSearchParams(location.search);
 const requestedLesson = lessonParams.get("leccion");
 const requestedMode = lessonParams.get("modo");
 let lesson = Object.hasOwn(decks,requestedLesson) ? requestedLesson : null;
-let block = 0;
-let blockDeck = [];
-let queue = [];
-let correctRetries = [];
-let missedRetries = [];
+let session;
+let cardById;
 let current;
-let usedHint;
-let awaitingNext;
-let reviewing = false;
-let question = 0;
 const stageOf = card => progress[card.id] ?? 0;
 
 function canOpenLesson(key) {
@@ -391,13 +392,39 @@ function updateUnlockedLessons() {
   }
 }
 
-function persist() {
-  updateUnlockedLessons();
+function saveLearningSession() {
+  const mastered = session.status === "lesson-done";
+  if (mastered) {
+    if (storageWorks) {
+      try {
+        const saved = JSON.parse(localStorage.getItem(storageKey) || "{}");
+        for (const [id,level] of Object.entries(saved)) {
+          if (level === 3) progress[id] = 3;
+        }
+      } catch { storageWorks = false; }
+    }
+    for (const card of decks[lesson]) progress[card.id] = 3;
+    updateUnlockedLessons();
+    updateLessonOptions();
+  }
   if (!storageWorks) return;
   try {
-    localStorage.setItem(storageKey, JSON.stringify(progress));
-    localStorage.setItem(selectionKey, JSON.stringify({lesson, block}));
+    if (mastered) localStorage.setItem(storageKey,JSON.stringify(progress));
+    localStorage.setItem(learningSessionKey + lesson,JSON.stringify(session));
   } catch { storageWorks = false; }
+}
+
+function openLearningSession() {
+  cardById = new Map(decks[lesson].map(card => [card.id,card]));
+  const ids = [...cardById.keys()];
+  try {
+    const saved = JSON.parse(localStorage.getItem(learningSessionKey + lesson) || "null");
+    if (isLearningSession(saved,ids)) session = saved;
+  } catch { storageWorks = false; }
+  const mastered = decks[lesson].every(card => stageOf(card) === 3);
+  session ??= newLearningSession(ids,mastered);
+  saveLearningSession();
+  renderLearning();
 }
 
 function lessonUrl(key,mode) {
@@ -473,64 +500,21 @@ function shuffled(cards) {
   return result;
 }
 
-function lastUnlockedBlock() {
-  const cards = decks[lesson];
-  const pending = cards.findIndex(card => stageOf(card) < 3);
-  return Math.floor((pending < 0 ? cards.length - 1 : pending) / maxBlockSize);
-}
-
-function updateBlockOptions() {
-  const lastUnlocked = lastUnlockedBlock();
-  for (const [index,option] of Array.from(fields.block.options).entries()) {
-    const size = Math.min(maxBlockSize,decks[lesson].length - index * maxBlockSize);
-    option.disabled = index > lastUnlocked;
-    option.textContent = "Bloque " + (index+1) + " · " + size + " palabras" + (option.disabled ? " · Bloqueado" : "");
-  }
-}
-
-function startRound(cards) {
-  queue = shuffled(cards);
-  correctRetries = [];
-  missedRetries = [];
-  question = 0;
-}
-
-function selectBlock(index, moveFocus = false) {
-  if (!Number.isInteger(index) || index < 0 || index > lastUnlockedBlock()) {
-    fields.block.value = String(block);
-    return;
-  }
-  block = index;
-  fields.block.value = String(block);
-  blockDeck = decks[lesson].slice(block*maxBlockSize,(block+1)*maxBlockSize);
-  startRound(blockDeck.filter(card => stageOf(card) < 3));
-  reviewing = false;
-  persist();
-  updateBlockOptions();
-  renderCard(moveFocus);
-}
-
-function selectLesson(index) {
-  fields.block.replaceChildren();
-  for (let start=0; start<decks[lesson].length; start+=maxBlockSize) {
-    fields.block.append(new Option("",String(start/maxBlockSize)));
-  }
-  const available = lastUnlockedBlock();
-  const preferred = Number.isInteger(index) && index >= 0 ? Math.min(index,available) : available;
-  selectBlock(preferred);
-}
-
 function renderProgress() {
   const active = decks[lesson];
   const mastered = active.filter(card => stageOf(card) === 3).length;
   fields.count.textContent = mastered + " / " + active.length;
   fields.bar.max = active.length;
   fields.bar.value = mastered;
+  fields["round-progress"].hidden = session.status !== "question";
+  if (session.status === "question") {
+    const {correct,total} = learningRoundProgress(session);
+    fields["round-count"].textContent = correct + " / " + total;
+    fields["round-bar"].max = total;
+    fields["round-bar"].value = correct;
+    fields.round.textContent = correct + " de " + total + " acertadas";
+  }
   fields["save-note"].hidden = storageWorks;
-}
-
-function hasPicture(card) {
-  return Boolean(card.scene);
 }
 
 function showMnemonicFace(showWriting) {
@@ -543,9 +527,6 @@ function showPicture() {
   const card = current;
   fields.scene.hidden = false;
   fields.word.hidden = !card.asksMeaning;
-  fields.recall.hidden = true;
-  fields.form.hidden = false;
-  fields.hint.hidden = true;
   fields.prompt.textContent = card.asksMeaning ? "Escribe el significado en español" : "Mira la escena y escribe la lectura en japonés";
   fields["mnemonic-term"].textContent = card.term;
   fields["mnemonic-note"].textContent = card.mnemonic || card.meaning;
@@ -555,62 +536,123 @@ function showPicture() {
   showMnemonicFace(false);
 }
 
-function renderCard(moveFocus = false) {
+function renderLearning(moveFocus = false) {
   renderProgress();
-  if (!queue.length && (correctRetries.length || missedRetries.length)) {
-    queue = [...correctRetries,...missedRetries];
-    correctRetries = [];
-    missedRetries = [];
-  }
-  if (!queue.length) {
-    fields.exercise.hidden = true;
-    fields.done.hidden = false;
-    fields.advance.hidden = block+1 > lastUnlockedBlock();
-    const following = Number(lesson) + 1;
-    const nextLesson = fields["advance-lesson"];
-    nextLesson.hidden = block+1 < fields.block.options.length || !Number.isInteger(following)
-      || following > lastMinnaLesson || !canOpenLesson(String(following))
-      || decks[lesson].some(card => stageOf(card) < 3);
-    if (!nextLesson.hidden) nextLesson.href = lessonUrl(following);
-    fields["done-description"].textContent = reviewing ? "Terminaste el repaso de estas palabras." : "Ya completaste la práctica de este bloque.";
-    if (moveFocus) fields.done.querySelector("h2").focus();
+  if (session.status !== "question") {
+    renderLearningSummary(moveFocus);
     return;
   }
-  current = queue.shift();
-  question += 1;
-  const stage = stageOf(current);
-  const pictured = hasPicture(current);
-  usedHint = pictured && stage === 0;
-  const needsRecall = !usedHint && !current.japanesePrompt && !current.asksMeaning;
-  awaitingNext = false;
+
+  current = cardById.get(session.work.pending[0]);
+  const supported = learningHasSupport(session);
+  const pictured = supported && Boolean(current.scene);
   fields.exercise.hidden = false;
   fields.done.hidden = true;
-  fields.stage.textContent = reviewing && stage === 3 ? "Repaso sin dibujo" : pictured ? labels[stage] : "Sin dibujo";
-  fields.round.textContent = "Turno " + question;
-  fields.prompt.textContent = current.asksMeaning ? "Escribe el significado en español"
-    : needsRecall ? "Mira la escritura y luego practica de memoria" : "Escribe la lectura en kana";
+  fields["focus-label"].hidden = !session.focus;
+  fields.stage.textContent = "Ronda " + learningRound(session) + " de " + learningRoundCount
+    + (supported ? " · Con apoyo" : " · Sin apoyo");
+  fields.prompt.textContent = current.asksMeaning ? "Escribe el significado en español" : "Escribe la lectura en kana";
   fields.word.textContent = current.term;
   fields.word.hidden = false;
   fields.word.classList.toggle("compound",current.term.length > 7);
   fields.form.reset();
-  fields.form.hidden = needsRecall;
-  fields.recall.hidden = !needsRecall;
   fields.answer.disabled = false;
   fields.answer.removeAttribute("aria-invalid");
   fields.check.hidden = false;
   fields.reveal.hidden = false;
   fields.scene.hidden = true;
-  fields.hint.hidden = !pictured || stage !== 1;
   fields.feedback.hidden = true;
   fields.continue.hidden = true;
   fields["answer-label"].textContent = current.asksMeaning ? "Significado" : "Lectura en kana";
   fields.help.textContent = current.asksMeaning ? "Puedes usar una traducción equivalente."
     : "Escribe en hiragana o katakana. También se acepta rōmaji.";
-  if (usedHint) showPicture();
-  if (moveFocus) {
-    if (usedHint) (current.japanesePrompt ? fields.flip : fields.answer).focus();
-    else (needsRecall ? fields.recall : fields.word).focus();
+  if (pictured) showPicture();
+  if (session.work.feedback) renderLearningFeedback(moveFocus);
+  else if (moveFocus) {
+    if (pictured && current.japanesePrompt) fields.flip.focus();
+    else if (pictured) fields.answer.focus();
+    else fields.word.focus();
   }
+}
+
+function renderLearningSummary(moveFocus) {
+  fields.exercise.hidden = true;
+  fields.done.hidden = false;
+  const round = learningRound(session);
+  const remaining = session.work?.unresolved ?? [];
+  let title;
+  let message;
+  let action;
+  switch (session.status) {
+    case "needs-focus":
+      title = "Palabras difíciles";
+      message = remaining.length === 1
+        ? "Esta palabra sigue costando. Practícala en cuatro rondas, dos con apoyo y dos sin ayuda."
+        : "Estas " + remaining.length + " palabras siguen costando. Practícalas en cuatro rondas, dos con apoyo y dos sin ayuda.";
+      action = "Empezar práctica específica";
+      break;
+    case "focus-pending":
+      title = "Aún quedan palabras por recordar";
+      message = "Puedes continuar cuando quieras. Solo faltan las palabras pendientes de esta ronda.";
+      action = "Practicar las pendientes";
+      break;
+    case "focus-round-done":
+      title = "Ronda " + round + " de palabras difíciles completada";
+      message = round === supportedRoundCount ? "Ahora recuerda las mismas palabras sin dibujos ni explicaciones."
+        : "Las palabras vuelven a salir en un orden nuevo.";
+      action = "Empezar ronda " + (round+1);
+      break;
+    case "focus-done":
+      title = "¡Superaste la práctica de palabras difíciles!";
+      message = session.round <= supportedRoundCount ? "Ya puedes cerrar esta ronda de la lección."
+        : "Vuelve a intentar la ronda " + session.round + " con todo el vocabulario de la lección y sin ayuda.";
+      action = session.round <= supportedRoundCount ? "Volver a la lección" : "Reintentar ronda " + session.round;
+      break;
+    case "round-done":
+      title = round === 1 ? "¡Completaste la primera ronda!" : "¡Completaste la ronda " + round + "!";
+      message = round === supportedRoundCount ? "En las dos rondas que siguen verás la escritura y responderás de memoria."
+        : "En la siguiente ronda practicarás otra vez toda la lección en un orden nuevo, con apoyo visual.";
+      action = "Empezar ronda " + (round+1);
+      break;
+    case "lesson-done":
+      title = /^\d+$/.test(lesson) ? "¡Lección completada!" : "¡Práctica completada!";
+      message = "Ya puedes repasar estas palabras en el repaso acumulativo.";
+      if (!/^\d+$/.test(lesson)) message = "Has dominado las palabras de este grupo.";
+      action = "Repetir las cuatro rondas";
+      break;
+  }
+  fields["done-title"].textContent = title;
+  fields["done-description"].textContent = message;
+  fields.advance.textContent = action;
+  const following = Number(lesson) + 1;
+  fields["advance-lesson"].hidden = session.status !== "lesson-done" || following > lastMinnaLesson
+    || !Number.isInteger(following) || !canOpenLesson(String(following));
+  if (!fields["advance-lesson"].hidden) fields["advance-lesson"].href = lessonUrl(following);
+  fields["difficult-words"].hidden = session.status !== "needs-focus";
+  fields["difficult-words"].replaceChildren(...(session.status === "needs-focus" ? remaining.map(id => {
+    const item = document.createElement("li");
+    item.lang = "ja";
+    item.textContent = cardById.get(id).term;
+    return item;
+  }) : []));
+  if (moveFocus) fields["done-title"].focus();
+}
+
+function celebrateFirstRound() {
+  const colors = ["#a64b67","#f3a2b5","#eec37e","#9dc5a9","#b29acb"];
+  if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    const particles = Array.from({length:40},(_,index) => {
+      const particle = document.createElement("span");
+      particle.style.backgroundColor = colors[index % colors.length];
+      particle.style.left = (index * 23 % 100) + "%";
+      particle.style.setProperty("--confetti-drift", (Math.random() * 8 - 4) + "rem");
+      particle.style.setProperty("--confetti-delay",(Math.random() * .45) + "s");
+      return particle;
+    });
+    fields.confetti.replaceChildren(...particles);
+    setTimeout(() => fields.confetti.replaceChildren(),2500);
+  }
+  fields["round-fanfare"].play().catch(() => {});
 }
 
 function practiceAnswer(card,value) {
@@ -622,7 +664,7 @@ function matchesPracticeAnswer(card,answer) {
 }
 
 function finish(revealed) {
-  if (awaitingNext) return;
+  if (session.status !== "question" || session.work.feedback) return;
   const answer = practiceAnswer(current,fields.answer.value);
   if (!revealed && !answer) {
     fields.answer.setAttribute("aria-invalid","true");
@@ -630,68 +672,50 @@ function finish(revealed) {
     fields.answer.focus();
     return;
   }
-  const correct = !revealed && matchesPracticeAnswer(current,answer);
-  const previous = stageOf(current);
-  if (correct) {
-    if (!previous || !usedHint) progress[current.id] = Math.min(previous+1,3);
-  } else {
-    progress[current.id] = Math.max(previous-1,0);
-    if (hasPicture(current)) showPicture();
-  }
-  if (stageOf(current) < 3) {
-    (correct ? correctRetries : missedRetries).push(current);
-  }
-  fields["retry-note"].hidden = correct;
-  awaitingNext = true;
+  storeLearningAnswer(session,!revealed && matchesPracticeAnswer(current,answer),revealed);
+  saveLearningSession();
+  renderLearningFeedback(true);
+  renderProgress();
+}
+
+function renderLearningFeedback(moveFocus) {
+  const {correct,revealed} = session.work.feedback;
   fields.result.textContent = correct ? "¡Respuesta correcta!" : revealed ? "Lectura y significado"
     : current.asksMeaning ? "Revisa el significado" : "Revisa la lectura";
   fields.reading.textContent = current.kana;
   fields.meaning.textContent = current.meaning;
-  fields.detail.textContent = stageOf(current) === 3 && previous !== 3
-    ? "Ya recordaste esta palabra dos veces sin dibujo."
-    : current.mnemonic;
+  fields.detail.textContent = learningHasSupport(session) ? current.mnemonic : "";
+  fields.detail.hidden = !fields.detail.textContent;
+  fields["retry-note"].hidden = correct;
+  fields["retry-note"].textContent = !session.work.retry ? "Esta palabra volverá al final de la ronda."
+    : session.focus ? "Esta palabra queda entre las pendientes de la unidad."
+    : "Esta palabra pasa a la práctica específica.";
   fields.feedback.classList.toggle("good",correct);
   fields.feedback.hidden = false;
   fields.continue.hidden = false;
   fields.answer.removeAttribute("aria-invalid");
-  fields.next.focus();
   fields.answer.disabled = true;
   fields.check.hidden = true;
-  fields.hint.hidden = true;
   fields.reveal.hidden = true;
-  persist();
-  updateLessonOptions();
-  updateBlockOptions();
-  renderProgress();
+  if (moveFocus) fields.next.focus();
+}
+
+function runLearningTransition(action) {
+  action();
+  saveLearningSession();
+  renderLearning(true);
+  if (session.status === "round-done" && session.round === 1) celebrateFirstRound();
 }
 
 fields.form.addEventListener("submit",event => { event.preventDefault(); finish(false); });
-fields.hint.addEventListener("click",() => {
-  usedHint = true;
-  showPicture();
-  (current.japanesePrompt ? fields.flip : fields.answer).focus();
-});
 fields.flip.addEventListener("click",() => showMnemonicFace(fields["mnemonic-back"].hidden));
-fields.recall.addEventListener("click",() => {
-  fields.word.hidden = true;
-  fields.recall.hidden = true;
-  fields.form.hidden = false;
-  fields.prompt.textContent = "Escribe de memoria lo que acabas de ver";
-  fields.answer.focus();
-});
 fields.reveal.addEventListener("click",() => finish(true));
-fields.next.addEventListener("click",() => renderCard(true));
+fields.next.addEventListener("click",() => runLearningTransition(() => advanceLearningQuestion(session)));
+fields.advance.addEventListener("click",() => runLearningTransition(() => continueLearningSession(session,[...cardById.keys()])));
 fields.lesson.addEventListener("change",() => {
   const selected = fields.lesson.value;
   if (canOpenLesson(selected)) location.href = lessonUrl(selected);
   else fields.lesson.value = lesson;
-});
-fields.block.addEventListener("change",() => selectBlock(Number(fields.block.value)));
-fields.advance.addEventListener("click",() => selectBlock(block+1,true));
-fields.review.addEventListener("click",() => {
-  reviewing = true;
-  startRound(blockDeck);
-  renderCard(true);
 });
 
 updateUnlockedLessons();
@@ -718,7 +742,7 @@ if (requestedMode === "acumulativo" && !lesson) {
     modeLink.hidden = false;
     byId("lesson-practice").hidden = false;
     setupOptions();
-    selectLesson(lesson === preferences.lesson ? preferences.block : undefined);
+    openLearningSession();
   } else if (requestedMode === "flashcards") {
     modeLink.hidden = false;
     byId("minna-description").textContent = "Repasa de memoria y vuelve a las tarjetas cuando te toque.";
