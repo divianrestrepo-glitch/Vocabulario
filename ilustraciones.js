@@ -1,0 +1,287 @@
+const pictureSegments = new Intl.Segmenter("ja",{granularity:"grapheme"});
+const pictogramPositions = new Map(minnaPictograms.map((symbol,index) => [symbol,index]));
+const hasKanji = text => /[\p{Script=Han}々]/u.test(text);
+
+const trainPictures = {
+  local: [0,[1,1,1,1,1],"Tren verde con todas las estaciones marcadas como paradas."],
+  express: [1,[1,0,1,0,1],"Tren lila. Se detiene en la primera, la tercera y la última estación."],
+  limited: [2,[1,0,0,0,1],"Tren dorado. En este ejemplo solo se detiene en los extremos."],
+  bullet: [3,[],"Tren blanco y azul con un morro largo y puntiagudo."],
+  electric: [0,[],"Tren de pasajeros conectado a una línea eléctrica."],
+  metro: [-1,[],"Tren entrando por la boca de un túnel bajo los edificios."]
+};
+
+const counters = {
+  people1: ["🧍",1,"Una persona.","人 representa a una persona. Para «una persona» usa ひとり, una lectura especial."],
+  people2: ["🧍",2,"Dos personas.","人 cuenta personas. «Dos personas» se lee ふたり. A partir de tres, usa ～にん, como さんにん."],
+  people: ["🧍",3,"Tres personas en fila.","人 cuenta personas. Prueba con las tres figuras: ３人（さんにん）. Uno y dos son ひとり y ふたり."],
+  machines: ["🚙🖨️",2,"Un auto y una impresora en dos casillas.","台 cuenta vehículos y máquinas. Cada silueta ocupa una casilla: ２台（にだい）."],
+  flat: ["📄",3,"Tres hojas en tres casillas.","枚 cuenta objetos planos, como hojas, fotos o platos. Imagina una hoja por casilla: ３枚（さんまい）."],
+  cup: ["☕",2,"Una taza servida y una segunda taza ofrecida.","杯 cuenta tazas, vasos y su contenido. 一杯 es いっぱい, 二杯 es にはい y 三杯 es さんばい."],
+  times: ["🔁",3,"El mismo giro se repite tres veces.","回 cuenta repeticiones. Cada vuelta es una vez: ３回（さんかい）."],
+  manyTimes: ["🔁",5,"Una vuelta repetida varias veces.","何 pregunta «cuántas» y 回 cuenta repeticiones. Con も, 何回も significa «muchas veces»."],
+  once: ["🔁",1,"Una sola vuelta.","一 es «uno» y 度 cuenta una ocasión. 一度 se lee いちど."],
+  never: ["🔁",0,"Ninguna vuelta, marcado con cero.","一度も va con una forma negativa para expresar «ni una sola vez»."],
+  durationHours: ["🕒",2,"Dos relojes en dos casillas.","時 es «hora» y 間 señala un intervalo. ２時間（にじかん） son dos horas de duración. ２時 es la hora del reloj."],
+  durationWeeks: ["🗓️",2,"Dos semanas en dos páginas de calendario.","週 significa «semana» y 間 indica duración. ２週間（にしゅうかん） son dos semanas."],
+  durationMonths: ["🗓️",3,"Tres páginas de calendario.","月 es «mes». ３か月（さんかげつ） son tres meses de duración. ３月（さんがつ） es marzo."],
+  durationYears: ["🗓️",2,"Dos años, cada uno en su calendario.","年 significa «año». Con una duración, ２年（にねん） quiere decir «dos años»."],
+  itemsQuestion: ["🍎","?","Manzanas junto a un signo de interrogación.","Usa いくつ para preguntar cuántos objetos hay con el contador general つ."],
+  itemsRange: ["🍎","2–3","Dos o tres objetos dibujados en casillas.","Coloca dos números seguidos antes de un contador para expresar una cantidad aproximada."],
+  daysRange: ["🗓️","2–3","Dos o tres días en casillas del calendario.","日 indica días. ２、３日 se lee に、さんにち y expresa un rango aproximado."],
+  meter: ["📏",3,"Tres tramos de una regla.","メートル se escribe en katakana. Cuenta la longitud en metros: ３メートル."],
+  ordinal: ["🏁",3,"Tres turnos numerados en una fila.","番 marca el número de turno, posición o etiqueta, como ３番（さんばん）."],
+  ordinalEye: ["🟣",3,"Tres marcas numeradas con la tercera resaltada.","目 después de un contador convierte un número en posición: ３番目（さんばんめ） es «el tercero»."],
+};
+
+const standaloneNotes = {
+  "2-7":"本 también es el contador de objetos alargados cuando va detrás de un número. Aquí está solo y significa «libro».",
+  "2-8":"辞 alude a las palabras y 書 a lo escrito. Piensa en un libro que reúne palabras y sus significados.",
+  "3-30":"階 es un piso de un edificio. La forma 阝 a la izquierda es el radical de colina. １階 es いっかい y ３階 es さんがい.",
+  "3-31":"何 pregunta «qué» y 階 marca el piso de un edificio. Aquí el contador cambia a がい: なんがい.",
+  "3-32":"円 es «yen» aquí. En un precio, coloca 円 después del número: １００円（ひゃくえん）.",
+  "4-13":"時 marca la hora del reloj. Imagina un dial apuntando a las tres: ３時（さんじ）. Para duración se añade 間.",
+  "4-14":"分 señala los minutos. La lectura cambia: １分（いっぷん）, ２分（にふん）, ３分（さんぷん）.",
+  "4-15":"半 es «mitad». En un reloj, ３時半（さんじはん） indica las 3:30.",
+  "5-9":"電 aporta la idea de electricidad y 車 la de vehículo. 電車 nombra el tren eléctrico en general.",
+  "5-10":"地 es tierra, 下 es abajo y 鉄 es hierro. Imagina las vías de metal debajo de la calle.",
+  "5-11":"新 significa «nuevo», 幹 alude al tronco o eje principal y 線 a una línea. Imagina la gran línea ferroviaria de Japón y el morro alargado del tren bala.",
+  "5-31":"年 significa «año». En una fecha, va después del número y se lee ねん.",
+  "5-33":"月 puede significar «luna» o «mes». Para nombrar meses se lee がつ. Abril, julio y septiembre se dicen しがつ、しちがつ、くがつ.",
+  "5-48":"日 representa «día». Muchas fechas llevan にち, pero el 1–10, 14, 20 y 24 tienen lecturas que se practican en tarjetas aparte.",
+  "5-55":"番 identifica el número y 線 significa «línea» o «vía». Imagina el letrero sobre el andén: ３番線（さんばんせん）.",
+  "5-56":"次 apunta a lo que viene después. Imagina el punto destacado junto a la posición actual en el mapa del tren.",
+  "5-57":"普通 significa «normal» u «ordinario». 通 también aparece en palabras de paso o circulación. En la estación, el local para en todos los puntos del dibujo. Se lee ふつう.",
+  "5-58":"急 significa «prisa» y 行 es «ir». El tren con prisa deja algunas paradas atrás. Recuerda las vocales largas de きゅうこう.",
+  "5-59":"特 significa «especial» y 急 evoca la prisa. Imagina el tren especial que pasa de largo por más estaciones. La っ pequeña de とっきゅう marca una pausa breve.",
+  "5-60":"甲子園 es el nombre propio Kōshien. 園 aparece también en 公園, «parque». Asócialo con el estadio de béisbol.",
+  "11-27":"切 es «cortar» y 手 es «mano». Para memorizar 切手 imagina separar un sello perforado con la mano, antes de pegarlo en el sobre.",
+  "12-8":"暖 aparece con el radical 日 y se usa para clima o ambiente cálido. 温 aparece con 氵, agua, y se usa para algo tibio al tacto, como una taza.",
+  "16-3":"乗 es «subir a un vehículo» y 換 es «cambiar una cosa por otra». La escena muestra el cambio de una línea a otra.",
+  "22-12":"眼 significa «ojo» y 鏡, «espejo». Para memorizar 眼鏡, imagina las dos lentes delante de los ojos.",
+  "23-17":"信 alude a un mensaje o señal y 号 a una señal o número. Juntos forman la palabra del semáforo."
+};
+
+const positionPictures = {
+  above: [2,0,2,1,"Un gato arriba de una caja."],
+  under: [2,2,2,1,"Un gato debajo de una caja."],
+  front: [2,2,2,1,"El gato está delante de la caja, en primer plano."],
+  behind: [2,1,2,1,"El gato asoma por detrás de una caja."],
+  right: [4,1,2,1,"El gato está a la derecha de una caja."],
+  left: [0,1,2,1,"El gato está a la izquierda de una caja."],
+  inside: [2,1,2,1,"El gato aparece dentro de una caja."],
+  outside: [4,1,1,1,"El gato está fuera de la caja, separado de ella."],
+  beside: [3,1,2,1,"El gato está pegado al lado de la caja."],
+  near: [3,1,1,1,"El gato está cerca de la caja."],
+  between: [2,1,0,1,"El gato está en medio de dos cajas."]
+};
+
+const calendarKinds = {
+  day: ["☀️",5], week: ["🗓️",3], month: ["🗓️",3], year: ["🎆",3]
+};
+const numeralPictures = {thousand:"1.000",tenThousand:"10.000",hundredMillion:"100.000.000",hour:"3:00",minute:"3:05"};
+
+function describeStudyScene(id, meaning) {
+  const [lesson,index] = id.split("-");
+  const entry = minnaIllustrations[lesson]?.[Number(index)-1];
+  if (!entry) return null;
+  if (!entry.startsWith("@")) return {symbols:entry, alt:"Pista visual: " + meaning};
+  const kind = entry.slice(1);
+  const counter = counters[kind];
+  if (trainPictures[kind]) return {kind,alt:trainPictures[kind][2]};
+  if (positionPictures[kind]) return {kind,alt:positionPictures[kind][4]};
+  if (counter) return {kind,alt:counter[2],note:counter[3]};
+  const itemCount = kind.match(/^items(\d+)$/);
+  if (itemCount) return {kind,alt:itemCount[1] + " manzanas, una por casilla.",
+    note:"El contador general つ tiene lecturas propias del uno al nueve, como ひとつ y ふたつ. Diez se dice とお."};
+  return {kind,alt:"Pista visual: " + meaning};
+}
+
+function studyKanjiNote(id,scene) {
+  if (standaloneNotes[id]) return standaloneNotes[id];
+  if (scene?.note) return scene.note;
+  if (scene?.kind?.match(/^date\d+$/)) {
+    return "日 significa «día». Une el número resaltado del calendario a su lectura completa. Las fechas llevan varias lecturas especiales.";
+  }
+  return "";
+}
+
+function renderKanjiParts(area,card) {
+  const entries = [...new Set(card.term.match(/\p{Script=Han}/gu) || [])]
+    .map(char => [char,minnaKanji[char]]).filter(([,entry]) => entry);
+  if (!card.scene || card.scene.sheet || card.scene.flag) {
+    area.replaceChildren();
+    area.hidden = true;
+    return;
+  }
+  area.replaceChildren(...entries.map(([char,[radical,meaning]]) => {
+    const item = document.createElement("li");
+    const glyph = document.createElement("b");
+    glyph.lang = "ja";
+    glyph.textContent = char;
+    const detail = document.createElement("span");
+    detail.textContent = "Radical " + radical + " · " + meaning;
+    item.append(glyph,detail);
+    return item;
+  }));
+  area.hidden = !entries.length;
+}
+
+function artElement(className,text) {
+  const element = document.createElement("span");
+  element.className = className;
+  if (text) element.textContent = text;
+  return element;
+}
+
+function makePictogram(symbol) {
+  const index = pictogramPositions.get(symbol);
+  const icon = artElement("study-icon",index === undefined ? symbol : "");
+  if (index !== undefined) {
+    icon.classList.add("atlas-icon");
+    icon.style.setProperty("--icon-x", -(index % 16));
+    icon.style.setProperty("--icon-y", -Math.floor(index / 16));
+  }
+  return icon;
+}
+
+function makeCounterPicture(symbols,count,marked) {
+  const grid = artElement("study-count");
+  const icons = [...pictureSegments.segment(symbols)].map(part => part.segment);
+  const length = typeof count === "number" ? Math.max(1,count) : 3;
+  for (let i = 0; i < length; i++) {
+    const cell = artElement("study-token");
+    if (!count) cell.append(artElement("study-number","0"));
+    else {
+      cell.append(makePictogram(icons[i % icons.length]));
+      cell.append(artElement("study-tally",String(i+1)));
+    }
+    if (marked && i === length-1) cell.classList.add("study-current");
+    grid.append(cell);
+  }
+  if (typeof count !== "number") grid.append(artElement("study-number",count));
+  return grid;
+}
+
+function makeTrainPicture(kind) {
+  const [tile,stops] = trainPictures[kind];
+  const picture = artElement("study-train");
+  if (tile < 0) {
+    picture.append(artElement("study-tunnel"),makePictogram("🚇"));
+  } else {
+    const train = artElement("study-train-image");
+    train.style.backgroundPosition = (tile%2)*100 + "% " + Math.floor(tile/2)*100 + "%";
+    picture.append(train);
+    if (kind === "electric") picture.append(artElement("study-train-mark","⚡"));
+  }
+  if (!stops.length) return picture;
+  const route = artElement("study-route");
+  for (const isStop of stops) route.append(artElement(isStop ? "study-stop" : "study-pass"));
+  const legend = artElement("study-route-legend");
+  legend.append(artElement("","● Parada"),artElement("","○ Pasa de largo"));
+  picture.append(route,legend);
+  return picture;
+}
+
+function makePositionPicture(kind) {
+  const [catX,catY,boxX,boxY] = positionPictures[kind];
+  const box = artElement("study-position position-" + kind);
+  const objects = [["📦",boxX,boxY],["🐈",catX,catY]];
+  if (kind === "between") objects.push(["📦",4,1]);
+  for (const [symbol,x,y] of objects) {
+    const cell = artElement("study-position-cell");
+    cell.style.gridArea = (y+1) + " / " + (x+1);
+    cell.append(makePictogram(symbol));
+    box.append(cell);
+  }
+  return box;
+}
+
+function makeCalendarPicture(kind) {
+  const track = kind.match(/^(day|week|month|year)(Minus|Plus)?(\d)$/);
+  const date = kind.match(/^date(\d+)?$/);
+  if (track) {
+    const [,unit,direction,steps] = track;
+    const [icon,length] = calendarKinds[unit];
+    const middle = Math.floor(length/2);
+    const selected = middle + Number(steps)*(direction === "Minus" ? -1 : 1);
+    const row = artElement("study-count study-timeline");
+    for (let i = 0; i < length; i++) {
+      const token = artElement("study-token" + (i === selected ? " study-current" : ""));
+      token.append(makePictogram(icon));
+      if (i === middle) token.append(artElement("study-tally","hoy"));
+      row.append(token);
+    }
+    return row;
+  }
+  if (date) {
+    const page = artElement("study-calendar");
+    const number = Number(date[1]);
+    const first = number > 21 ? 22 : number > 14 ? 15 : number > 7 ? 8 : 1;
+    for (let i = first; i < first+7; i++) page.append(artElement(i === number ? "study-current" : "",String(i)));
+    return page;
+  }
+  if (kind.endsWith("Question")) return artElement("study-number","?");
+  if (kind === "month" || kind === "year") return makeCounterPicture("🗓️",3,false);
+  return null;
+}
+
+function makeStudyArtwork(scene) {
+  if (scene.flag) {
+    const flag = document.createElement("img");
+    flag.className = "mnemonic-flag";
+    flag.alt = "";
+    flag.src = scene.flag;
+    return flag;
+  }
+  if (scene.sheet) {
+    const tile = artElement("mnemonic-tile");
+    tile.style.backgroundImage = 'url("minna-1-'+scene.sheet+'.webp")';
+    tile.style.backgroundPosition = (scene.tile%4)*100/3+"% "+Math.floor(scene.tile/4)*100/3+"%";
+    return tile;
+  }
+  if (scene.symbols) {
+    const tableau = artElement("study-tableau");
+    for (const {segment} of pictureSegments.segment(scene.symbols)) tableau.append(makePictogram(segment));
+    return tableau;
+  }
+  const kind = scene.kind;
+  if (trainPictures[kind]) return makeTrainPicture(kind);
+  if (positionPictures[kind]) return makePositionPicture(kind);
+  if (counters[kind]) return makeCounterPicture(...counters[kind].slice(0,2),kind === "ordinalEye");
+  if (kind.match(/^items\d+$/)) return makeCounterPicture("🍎",Number(kind.slice(5)),false);
+  if (kind === "platform" || kind === "platform3") {
+    const poster = artElement("study-platform");
+    poster.append(artElement("study-platform-sign",kind === "platform3" ? "3" : "2"));
+    poster.append(makePictogram("🚉"));
+    return poster;
+  }
+  if (kind === "next") {
+    const route = artElement("study-count");
+    for (const label of ["●","→","◎"]) route.append(artElement("study-number",label));
+    return route;
+  }
+  if (kind === "floor" || kind === "floorQuestion") {
+    const building = artElement("study-building");
+    for (const level of [3,2,1]) {
+      building.append(artElement(level === 3 ? "study-current" : "",level === 3 && kind === "floorQuestion" ? "?" : String(level)));
+    }
+    return building;
+  }
+  if (kind === "yen") {
+    const amount = artElement("study-count");
+    amount.append(makePictogram("🪙"),artElement("study-number","¥100"));
+    return amount;
+  }
+  if (numeralPictures[kind]) return artElement("study-number",numeralPictures[kind]);
+  return makeCalendarPicture(kind);
+}
+
+function putStudyArtwork(container,scene) {
+  const artwork = makeStudyArtwork(scene);
+  artwork.setAttribute("aria-hidden","true");
+  container.classList.add("illustrated");
+  container.classList.toggle("study-illustration",!scene.sheet && !scene.flag);
+  container.setAttribute("aria-label",scene.alt);
+  container.replaceChildren(artwork);
+}

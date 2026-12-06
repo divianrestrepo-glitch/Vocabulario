@@ -109,6 +109,9 @@
       <div id="flash-back" class="flash-back mnemonic-face" tabindex="-1" hidden>
         <p id="flash-reading" lang="ja"></p>
         <p id="flash-meaning"></p>
+        <div id="flash-art" class="visual illustrated flash-art" role="img" hidden></div>
+        <p id="flash-note" hidden></p>
+        <ul id="flash-parts" class="kanji-parts" hidden></ul>
       </div>
       <div id="flash-rating" class="flash-rating" hidden>
         <button id="flash-again" class="light" type="button">No la recordé</button>
@@ -143,6 +146,7 @@
             <div id="mnemonic-back" class="mnemonic-back mnemonic-face" hidden>
               <strong id="mnemonic-term" lang="ja"></strong>
               <p id="mnemonic-note"></p>
+              <ul id="mnemonic-parts" class="kanji-parts" aria-label="Radicales y significados de los kanji" hidden></ul>
             </div>
             <figcaption id="mnemonic-controls" class="mnemonic-controls">
               <button id="flip" class="light" type="button" aria-controls="visual mnemonic-back">Girar para ver la escritura</button>
@@ -180,35 +184,20 @@
     <summary>Fuentes del vocabulario</summary>
     <p>Lecciones 1 a 25 de Minna no Nihongo I, segunda edición. Se incluyeron palabras y expresiones de estudio, con algunos nombres que aparecen en los diálogos. El repaso complementario sigue una lista comunitaria, ya que el JLPT no publica un listado cerrado de vocabulario por nivel.</p>
     <p><a href="https://github.com/vitto4/MinnaNoDS">MinnaNoDS</a>, <a href="https://nihongosenseiapp.com/minna-no-nihongo/">Nihongo Sensei</a> y glosas adaptadas. Para el complemento, <a href="https://github.com/evanclan/OpenJLPT">OpenJLPT</a> y <a href="https://www.edrdg.org/jmdict/j_jmdict.html">JMdict (EDRDG)</a>, con glosas adaptadas y correcciones. Datos de OpenJLPT y JMdict bajo <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</p>
+    <p>Radicales y glosas adaptados de <a href="https://www.edrdg.org/kanjidic/kanjd2index_legacy.html">KANJIDIC2 (EDRDG)</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Pictogramas adaptados de <a href="https://github.com/googlefonts/noto-emoji">Noto Emoji</a>, <a href="https://openfontlicense.org/open-font-license-official-text/">SIL Open Font License 1.1</a>. Ejemplos de contadores cotejados con <a href="https://marugoto.jpf.go.jp/assets/docs/download/starter_a/MarugotoStarterWordbook_KH.pdf#page=81">Marugoto, Fundación Japón</a>.</p>
     <p>Componentes de <a href="https://www.kanjipedia.jp/kanji/0002744900/">私 en Kanjipedia</a>. Banderas de <a href="https://flagcdn.com/">Flagcdn</a>.</p>
   </details>
 </main>
 <footer class="site-version" aria-label="Versión del sitio"><span data-version></span></footer>
 <script src="mazos.js"></script>
 <script src="mnemotecnias.js"></script>
+<script src="datos-ilustraciones.js"></script>
+<script src="ilustraciones.js"></script>
 <script src="repaso.js"></script>
 <script src="acumulativo.js"></script>
 <script>
-const stationCards = [
-  {id:"expreso",term:"急行",kana:"きゅうこう",latin:["kyuukou","kyūkō"],meaning:"Tren expreso",
-    clue:"Ves un tren que pasa de largo por algunas estaciones.",
-    mnemonic:"急行 se lee きゅうこう. Fíjate en cómo las dos sílabas largas terminan con う.",
-    color:"#a98af0",stops:[1,0,1,0,1]},
-  {id:"especial",term:"特急",kana:"とっきゅう",latin:["tokkyuu","tokkyū"],meaning:"Tren súper expreso",
-    clue:"La estrella marca el tren especial. Relaciónala con 特.",
-    mnemonic:"特 significa «especial». En とっきゅう, la っ pequeña se escribe justo antes de きゅう.",
-    color:"#ffbd76",stops:[1,0,0,0,1]},
-  {id:"via",term:"３番線",kana:"さんばんせん",latin:["sanbansen","sambansen"],meaning:"Vía o andén n.º 3",
-    clue:"Imagina el letrero con el número 3 sobre la vía. 番 se asocia con el número y 線 con la línea.",
-    mnemonic:"Separa la lectura en tres partes: さん・ばん・せん.",
-    platform:true},
-  {id:"local",term:"普通",kana:"ふつう",latin:["futsuu","futsū","hutuu","hutū"],meaning:"Tren local",
-    clue:"El tren de todos los días se detiene en cada punto del recorrido.",
-    mnemonic:"En la estación, 普通 indica un tren local. Su lectura acaba en う: ふつう.",
-    color:"#a8e2cd",stops:[1,1,1,1,1]}
-];
 const byId = id => document.getElementById(id);
-const fields = Object.fromEntries("exercise stage round prompt word scene visual mnemonic-back mnemonic-term mnemonic-note mnemonic-controls flip recall form answer-label answer check hint reveal feedback result reading meaning detail continue next done done-description review advance advance-lesson retry-note count bar save-note lesson block help".split(" ").map(id => [id, byId(id)]));
+const fields = Object.fromEntries("exercise stage round prompt word scene visual mnemonic-back mnemonic-term mnemonic-note mnemonic-parts mnemonic-controls flip recall form answer-label answer check hint reveal feedback result reading meaning detail continue next done done-description review advance advance-lesson retry-note count bar save-note lesson block help".split(" ").map(id => [id, byId(id)]));
 const storageKey = "estacion-nihongo-l5-v1";
 const selectionKey = "estacion-nihongo-selection";
 const unlockedLessonKey = "estacion-nihongo-unlocked-lesson";
@@ -265,6 +254,8 @@ const themes = [
   ["accion","N5 extra · Acciones y expresiones",/./],
 ];
 
+const extraReadingAnswers = {"5-57":["hutuu","hutū"]};
+
 const meaningAliases = {
   "1-2":["tú","vos","usted"],
   "1-4":["señor","señora","señorita","sufijo de respeto","sufijo de cortesía"],
@@ -283,6 +274,17 @@ const meaningAliases = {
   "3-37":["perdón","lo siento","disculpa","con permiso"],
   "3-39":["bienvenida","bienvenidos","bienvenidas"],
   "5-5":["súper","supermercado"],
+  "5-12":["bus","autobús","colectivo","camión"],
+  "5-13":["taxi"],
+  "6-26":["jugo","zumo"],
+  "7-16":["ordenador","computador","computadora","PC"],
+  "9-23":["hiragana","silabario hiragana"],
+  "10-3":["variado","variada","varios","varias","diverso","diversa"],
+  "11-1":["tener hijos","tener un hijo","tener una hija"],
+  "11-2":["estar en Japón","quedarse en Japón","vivir en Japón"],
+  "18-11":["metro","metros","contador de metros","unidad de longitud"],
+  "22-4":["ponerse las gafas","ponerse los lentes","ponerse los anteojos"],
+  "22-5":["ponerse una corbata","ponerse la corbata"],
 };
 
 function normalizeMeaning(text) {
@@ -296,15 +298,22 @@ function meaningAnswers(id,meaning) {
   const clauses = plain.split(/[,;/·]|[.!?…]\s+(?=[A-Za-zÁÉÍÓÚÜÑáéíóúüñ])/)
     .map(clause => clause.replace(/\s*\+\s*sustantivo$/i,"").trim())
     .filter(clause => !/^(?:incluye|cuando|al |en forma|se usa|para |dicho |saludo |expresi[oó]n )/i.test(clause));
-  return new Set([meaning,plain,...clauses,...(meaningAliases[id] || [])].map(normalizeMeaning).filter(Boolean));
+  const digits = id.startsWith("11-") ? Number(id.slice(3))-4 : 0;
+  const numeric = digits > 0 && digits < 10 ? [String(digits), digits === 1 ? "una" : ""] : [];
+  return new Set([meaning,plain,...clauses,...numeric,...(meaningAliases[id] || [])].map(normalizeMeaning).filter(Boolean));
 }
 
 function makeCard(row) {
   const [id,term,kana,romaji,meaning] = row;
-  const scene = id.startsWith("1-") ? minnaLessonOneMnemonics[Number(id.slice(2))-1] : null;
-  const termText = (scene?.word || term).replace(/\s+/g,"");
-  const japanesePrompt = /[\p{Script=Han}々]/u.test(termText);
-  const asksMeaning = !japanesePrompt && /[\p{Script=Hiragana}\p{Script=Katakana}]/u.test(termText);
+  const scene = id.startsWith("1-") ? minnaLessonOneMnemonics[Number(id.slice(2))-1] : describeStudyScene(id,meaning);
+  const written = (scene?.word || term).replace(/\s+/g,"");
+  const headword = id.startsWith("1-") ? written : written.replace(/［[^］]*[～〜][^］]*］/g,"");
+  const japanesePrompt = hasKanji(headword);
+  const asksMeaning = !japanesePrompt && /[\p{Script=Hiragana}\p{Script=Katakana}]/u.test(headword);
+  const context = kana.match(/［[^］]*[～〜][^］]*］/g) || [];
+  let contextIndex = 0;
+  const termText = asksMeaning ? written.replace(/［[^］]*[～〜][^］]*］/g, segment =>
+    (context[contextIndex++] || segment).replace(/\s+/g,"")) : written;
   const reading = spoken(kana).replace(/\s+/g,"");
   const latin = variants(romaji);
   const expanded = latin.flatMap(value => {
@@ -315,22 +324,18 @@ function makeCard(row) {
   });
   return {id, term:termText, kana:reading, japanesePrompt, asksMeaning, meaning, scene,
     meanings:asksMeaning ? meaningAnswers(id,meaning) : null,
-    allowed:[...variants(kana,true),...latin,...expanded], mnemonic:scene?.note || ""};
+    allowed:[...variants(kana,true),...latin,...expanded,...(extraReadingAnswers[id] || [])], mnemonic:scene?.note || studyKanjiNote(id,scene)};
 }
 
-const guided = {"5-57":stationCards[3],"5-58":stationCards[0],"5-59":stationCards[1]};
 const decks = Object.fromEntries(Array.from({length:lastMinnaLesson},(_,index) => {
   const number = String(index+1);
-  return [number,vocabulary[number].map(row => {
-    const card = makeCard(row);
-    if (!guided[card.id]) return card;
-    const guide = guided[card.id];
-    return {...card,...guide,allowed:[...card.allowed,...guide.latin.map(normalize)],japanesePrompt:true};
-  })];
+  return [number,vocabulary[number].map(makeCard)];
 }));
 decks["5"].splice(decks["5"].findIndex(card => card.id === "5-55")+1,0,{
-  ...stationCards[2],japanesePrompt:true,
-  allowed:[normalize(stationCards[2].kana),...stationCards[2].latin.map(normalize)]
+  id:"via",term:"３番線",kana:"さんばんせん",japanesePrompt:true,meaning:"Vía o andén n.º 3",
+  scene:{kind:"platform3",alt:"Letrero de la vía número tres sobre el andén."},
+  allowed:["さんばんせん","sanbansen","sambansen"],
+  mnemonic:"３ es el número del andén. 番 marca el número y 線 significa «línea» o «vía». Separa la lectura: さん・ばん・せん."
 });
 for (const [key] of themes) decks[key] = [];
 for (const row of vocabulary.n5) {
@@ -525,7 +530,7 @@ function renderProgress() {
 }
 
 function hasPicture(card) {
-  return Boolean(card.scene || card.platform || card.stops);
+  return Boolean(card.scene);
 }
 
 function showMnemonicFace(showWriting) {
@@ -541,36 +546,13 @@ function showPicture() {
   fields.recall.hidden = true;
   fields.form.hidden = false;
   fields.hint.hidden = true;
-  fields.prompt.textContent = card.asksMeaning ? "Escribe el significado en español" : "Mira la escena y escribe la palabra en japonés";
+  fields.prompt.textContent = card.asksMeaning ? "Escribe el significado en español" : "Mira la escena y escribe la lectura en japonés";
   fields["mnemonic-term"].textContent = card.term;
-  fields["mnemonic-note"].textContent = card.mnemonic;
+  fields["mnemonic-note"].textContent = card.mnemonic || card.meaning;
+  renderKanjiParts(fields["mnemonic-parts"],card);
   fields["mnemonic-controls"].hidden = !card.japanesePrompt;
-  fields.visual.classList.toggle("illustrated", Boolean(card.scene));
-  fields.visual.setAttribute("aria-label",card.scene?.alt || (card.platform ? "Letrero de la vía número 3" : "Tren y paradas del recorrido"));
+  putStudyArtwork(fields.visual,card.scene);
   showMnemonicFace(false);
-  if (card.scene) {
-    const art = document.createElement(card.scene.flag ? "img" : "span");
-    art.setAttribute("aria-hidden","true");
-    if (card.scene.flag) {
-      art.className = "mnemonic-flag";
-      art.alt = "";
-      art.src = card.scene.flag;
-    } else {
-      art.className = "mnemonic-tile";
-      art.style.backgroundImage = 'url("minna-1-'+card.scene.sheet+'.webp")';
-      art.style.backgroundPosition = (card.scene.tile%4)*100/3+"% "+Math.floor(card.scene.tile/4)*100/3+"%";
-    }
-    fields.visual.replaceChildren(art);
-    return;
-  }
-  if (card.platform) {
-    fields.visual.innerHTML = '<span class="platform">3</span>';
-    return;
-  }
-  const speed = card.id === "local" ? "" : '<div class="speed"></div>';
-  const special = card.id === "especial" ? " special" : "";
-  const stops = card.stops.map(stop => stop ? "<i></i>" : '<i class="passed"></i>').join("");
-  fields.visual.innerHTML = speed+'<div class="car'+special+'" style="--train-color:'+card.color+'"><div class="windows"><i></i><i></i><i></i></div></div><div class="stops">'+stops+'</div>';
 }
 
 function renderCard(moveFocus = false) {
