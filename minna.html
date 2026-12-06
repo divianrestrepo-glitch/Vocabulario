@@ -423,6 +423,7 @@ function openLearningSession() {
   } catch { storageWorks = false; }
   const mastered = decks[lesson].every(card => stageOf(card) === 3);
   session ??= newLearningSession(ids,mastered);
+  migrateLearningSession(session);
   saveLearningSession();
   renderLearning();
 }
@@ -687,7 +688,9 @@ function renderLearningFeedback(moveFocus) {
   fields.detail.textContent = learningHasSupport(session) ? current.mnemonic : "";
   fields.detail.hidden = !fields.detail.textContent;
   fields["retry-note"].hidden = correct;
-  fields["retry-note"].textContent = !session.work.retry ? "Esta palabra volverá al final de la ronda."
+  const directFocus = learningSendsErrorsToFocus(session);
+  fields["retry-note"].textContent = directFocus ? "Al terminar la ronda, esta palabra pasará a «Palabras difíciles»."
+    : !session.work.retry ? "Esta palabra volverá al final de la ronda."
     : session.focus ? "Esta palabra queda entre las pendientes de la unidad."
     : "Esta palabra pasa a la práctica específica.";
   fields.feedback.classList.toggle("good",correct);

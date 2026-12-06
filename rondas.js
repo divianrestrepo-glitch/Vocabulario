@@ -25,6 +25,24 @@ function learningHasSupport(session) {
   return learningRound(session) <= supportedRoundCount;
 }
 
+function learningSendsErrorsToFocus(session) {
+  return !session.focus && session.round === supportedRoundCount + 1;
+}
+
+function migrateLearningSession(session) {
+  if (session.status !== "question" || !learningSendsErrorsToFocus(session)) return;
+  const {work} = session;
+  work.unresolved.push(...work.missed);
+  work.missed = [];
+  if (work.retry) {
+    work.unresolved.push(...work.pending);
+    work.pending = [];
+    work.feedback = null;
+    work.retry = false;
+    session.status = "needs-focus";
+  }
+}
+
 function storeLearningAnswer(session,correct,revealed) {
   const {work} = session;
   if (session.status !== "question" || !work.pending.length || work.feedback) return;
@@ -35,7 +53,10 @@ function advanceLearningQuestion(session) {
   const {work} = session;
   if (session.status !== "question" || !work.feedback) return;
   const id = work.pending.shift();
-  if (!work.feedback.correct) (work.retry ? work.unresolved : work.missed).push(id);
+  if (!work.feedback.correct) {
+    const difficult = work.retry || learningSendsErrorsToFocus(session);
+    (difficult ? work.unresolved : work.missed).push(id);
+  }
   work.feedback = null;
 
   if (work.pending.length) return;
