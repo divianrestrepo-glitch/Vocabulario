@@ -69,9 +69,7 @@
         <h2>Tu progreso</h2>
         <div class="progress"><span>Palabras dominadas</span><strong id="count"></strong></div>
         <progress id="bar" max="4" value="0" aria-label="Palabras dominadas"></progress>
-        <p class="block-note">Palabras de este bloque</p>
-        <ul id="list"></ul>
-        <p id="save-note" class="save-note"></p>
+        <p id="save-note" class="save-note" role="status" hidden>Tu avance se guarda durante esta sesión.</p>
       </aside>
     </div>
   </section>
@@ -103,7 +101,7 @@ const stationCards = [
     color:"#a8e2cd",stops:[1,1,1,1,1]}
 ];
 const byId = id => document.getElementById(id);
-const fields = Object.fromEntries("exercise stage round prompt word scene visual caption form answer check hint reveal feedback result reading meaning detail continue next done done-description review advance count bar list save-note lesson block help".split(" ").map(id => [id, byId(id)]));
+const fields = Object.fromEntries("exercise stage round prompt word scene visual caption form answer check hint reveal feedback result reading meaning detail continue next done done-description review advance count bar save-note lesson block help".split(" ").map(id => [id, byId(id)]));
 const storageKey = "estacion-nihongo-l5-v1";
 const selectionKey = "estacion-nihongo-selection";
 const labels = ["Con dibujo","Pista opcional","Sin dibujo","Dominada"];
@@ -373,18 +371,7 @@ function renderProgress() {
   fields.count.textContent = mastered + " / " + active.length;
   fields.bar.max = active.length;
   fields.bar.value = mastered;
-  fields.list.replaceChildren(...blockDeck.map(card => {
-    const row = document.createElement("li");
-    row.className = "rail-row";
-    const term = document.createElement("span");
-    if (card.japanesePrompt) term.lang = "ja";
-    term.textContent = card.japanesePrompt ? card.term : card.meaning.split(/[;,.]/)[0];
-    const state = document.createElement("span");
-    state.textContent = labels[stageOf(card)];
-    row.append(term,state);
-    return row;
-  }));
-  fields["save-note"].textContent = storageWorks ? "Tu avance se guarda en este navegador." : "Tu avance se guarda durante esta sesión.";
+  fields["save-note"].hidden = storageWorks;
 }
 
 function showPicture() {
