@@ -481,3 +481,36 @@ main { padding-bottom: 4rem; }
   font: 700 2.15rem / 1.05 var(--display);
   margin-bottom: .5rem;
 }
+
+.cumulative-entry { display: grid; justify-items: center; margin: 0 0 1.2rem; }
+.cumulative-link {
+  display: flex;
+  align-items: center;
+  gap: .8rem;
+  max-width: 100%;
+  padding: .65rem 1.05rem .65rem .72rem;
+  border: 1px solid #d0a1b0;
+  border-radius: .95rem;
+  color: var(--wine);
+  background: var(--cream);
+  box-shadow: 0 4px 0 #b6818119;
+  text-decoration: none;
+}
+.cumulative-link:hover { background: #fbede7; border-color: #bb8994; }
+.cumulative-link strong, .cumulative-link small { display: block; }
+.cumulative-link strong { font-size: 1.05rem; }
+.cumulative-link small { color: var(--muted); font-size: .88rem; }
+.cumulative-icon {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 2.45rem;
+  height: 2.45rem;
+  border-radius: .65rem;
+  background: var(--rose);
+  font: 700 1.55rem/1 system-ui,sans-serif;
+}
+.cumulative-review { max-width: 650px; margin-inline: auto; }
+.cumulative-review progress { margin-top: .7rem; }
+.cumulative-review .word { margin-top: .75rem; }
+.cumulative-review form .actions:has(button:not([hidden])) { margin-bottom: .3rem; }
