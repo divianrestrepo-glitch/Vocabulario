@@ -71,7 +71,7 @@
             </div>
           </form>
           <div id="feedback" class="feedback" role="status" hidden>
-            <strong id="result"></strong><p><b id="reading" lang="ja"></b> · <span id="meaning"></span></p><p id="detail"></p>
+            <strong id="result"></strong><p><b id="reading" lang="ja"></b> · <span id="meaning"></span></p><p id="detail"></p><p id="retry-note" hidden>Esta tarjeta volverá al final de la ronda de repaso.</p>
           </div>
           <div id="continue" class="actions" hidden><button id="next" type="button">Siguiente palabra</button></div>
         </div>
@@ -115,7 +115,7 @@ const stationCards = [
     color:"#a8e2cd",stops:[1,1,1,1,1]}
 ];
 const byId = id => document.getElementById(id);
-const fields = Object.fromEntries("exercise stage round prompt word scene visual mnemonic-back mnemonic-term mnemonic-note mnemonic-controls flip recall form answer-label answer check hint reveal feedback result reading meaning detail continue next done done-description review advance count bar save-note lesson block help".split(" ").map(id => [id, byId(id)]));
+const fields = Object.fromEntries("exercise stage round prompt word scene visual mnemonic-back mnemonic-term mnemonic-note mnemonic-controls flip recall form answer-label answer check hint reveal feedback result reading meaning detail continue next done done-description review advance retry-note count bar save-note lesson block help".split(" ").map(id => [id, byId(id)]));
 const storageKey = "estacion-nihongo-l5-v1";
 const selectionKey = "estacion-nihongo-selection";
 const labels = ["Con dibujo","Pista opcional","Sin dibujo","Dominada"];
@@ -259,6 +259,8 @@ let lesson = Object.hasOwn(decks,requestedLesson) ? requestedLesson : null;
 let block = 0;
 let blockDeck = [];
 let queue = [];
+let correctRetries = [];
+let missedRetries = [];
 let current;
 let usedHint;
 let awaitingNext;
@@ -319,24 +321,60 @@ function setupOptions() {
   fields.lesson.value = lesson;
 }
 
+function shuffled(cards) {
+  const result = [...cards];
+  for (let i = result.length - 1; i > 0; i -= 1) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [result[i],result[j]] = [result[j],result[i]];
+  }
+  return result;
+}
+
+function lastUnlockedBlock() {
+  const cards = decks[lesson];
+  const pending = cards.findIndex(card => stageOf(card) < 3);
+  return Math.floor((pending < 0 ? cards.length - 1 : pending) / maxBlockSize);
+}
+
+function updateBlockOptions() {
+  const lastUnlocked = lastUnlockedBlock();
+  for (const [index,option] of Array.from(fields.block.options).entries()) {
+    const size = Math.min(maxBlockSize,decks[lesson].length - index * maxBlockSize);
+    option.disabled = index > lastUnlocked;
+    option.textContent = "Bloque " + (index+1) + " · " + size + " palabras" + (option.disabled ? " · Bloqueado" : "");
+  }
+}
+
+function startRound(cards) {
+  queue = shuffled(cards);
+  correctRetries = [];
+  missedRetries = [];
+  question = 0;
+}
+
 function selectBlock(index, moveFocus = false) {
+  if (!Number.isInteger(index) || index < 0 || index > lastUnlockedBlock()) {
+    fields.block.value = String(block);
+    return;
+  }
   block = index;
   fields.block.value = String(block);
   blockDeck = decks[lesson].slice(block*maxBlockSize,(block+1)*maxBlockSize);
-  queue = blockDeck.filter(card => stageOf(card) < 3);
+  startRound(blockDeck.filter(card => stageOf(card) < 3));
   reviewing = false;
-  question = 0;
   persist();
+  updateBlockOptions();
   renderCard(moveFocus);
 }
 
-function selectLesson(index = 0) {
+function selectLesson(index) {
   fields.block.replaceChildren();
   for (let start=0; start<decks[lesson].length; start+=maxBlockSize) {
-    const end = Math.min(start+maxBlockSize,decks[lesson].length);
-    fields.block.append(new Option("Palabras "+(start+1)+" a "+end,String(start/maxBlockSize)));
+    fields.block.append(new Option("",String(start/maxBlockSize)));
   }
-  selectBlock(Number.isInteger(index) && index >= 0 && index < fields.block.options.length ? index : 0);
+  const available = lastUnlockedBlock();
+  const preferred = Number.isInteger(index) && index >= 0 ? Math.min(index,available) : available;
+  selectBlock(preferred);
 }
 
 function renderProgress() {
@@ -399,10 +437,15 @@ function showPicture() {
 
 function renderCard(moveFocus = false) {
   renderProgress();
+  if (!queue.length && (correctRetries.length || missedRetries.length)) {
+    queue = [...correctRetries,...missedRetries];
+    correctRetries = [];
+    missedRetries = [];
+  }
   if (!queue.length) {
     fields.exercise.hidden = true;
     fields.done.hidden = false;
-    fields.advance.hidden = block+1 >= fields.block.options.length;
+    fields.advance.hidden = block+1 > lastUnlockedBlock();
     fields["done-description"].textContent = reviewing ? "Terminaste el repaso de estas palabras." : "Ya completaste la práctica de este bloque.";
     if (moveFocus) fields.done.querySelector("h2").focus();
     return;
@@ -461,7 +504,10 @@ function finish(revealed) {
     progress[current.id] = Math.max(previous-1,0);
     if (hasPicture(current)) showPicture();
   }
-  if (stageOf(current) < 3) queue.push(current);
+  if (stageOf(current) < 3) {
+    (correct ? correctRetries : missedRetries).push(current);
+  }
+  fields["retry-note"].hidden = correct;
   awaitingNext = true;
   fields.result.textContent = correct ? "¡Respuesta correcta!" : revealed ? "Lectura y significado"
     : current.asksMeaning ? "Revisa el significado" : "Revisa la lectura";
@@ -480,6 +526,7 @@ function finish(revealed) {
   fields.hint.hidden = true;
   fields.reveal.hidden = true;
   persist();
+  updateBlockOptions();
   renderProgress();
 }
 
@@ -513,8 +560,7 @@ fields.block.addEventListener("change",() => selectBlock(Number(fields.block.val
 fields.advance.addEventListener("click",() => selectBlock(block+1,true));
 fields.review.addEventListener("click",() => {
   reviewing = true;
-  queue = [...blockDeck];
-  question = 0;
+  startRound(blockDeck);
   renderCard(true);
 });
 
@@ -523,7 +569,7 @@ if (lesson) {
   byId("lesson-practice").hidden = false;
   renderLessonHeading();
   setupOptions();
-  selectLesson(lesson === preferences.lesson ? preferences.block : 0);
+  selectLesson(lesson === preferences.lesson ? preferences.block : undefined);
 } else {
   renderDirectory();
 }
