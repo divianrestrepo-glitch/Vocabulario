@@ -13,6 +13,7 @@
 <script src="tema.js"></script>
 <link rel="stylesheet" href="estilos.css">
 <script src="version.js" defer></script>
+<script src="meguru.js" defer></script>
 </head>
 <body class="study">
 <header class="masthead">
@@ -30,10 +31,18 @@
 <main>
   <div class="intro">
     <div class="hero-copy">
+      <p id="minna-lesson-number" hidden></p>
       <h1 id="minna-title">Vocabulario Minna</h1>
       <p id="minna-description">Minna no Nihongo I · Elige una de las 25 lecciones.</p>
     </div>
-    <img class="meguru" src="meguru.webp" alt="Meguru, el onigiri de Discamus Academy" width="288" height="264">
+    <button class="meguru" type="button" data-meguru aria-label="Hacer reír a Meguru">
+      <span class="meguru-figure" aria-hidden="true">
+        <img src="meguru.webp" alt="" width="288" height="264">
+        <span class="meguru-eye meguru-eye-left"></span>
+        <span class="meguru-eye meguru-eye-right"></span>
+        <span class="meguru-smile"></span>
+      </span>
+    </button>
   </div>
   <section id="lesson-directory" aria-label="Lecciones de Minna no Nihongo I">
     <div class="cumulative-entry">
@@ -222,7 +231,35 @@ const byId = id => document.getElementById(id);
 const fields = Object.fromEntries("exercise stage round focus-label prompt word scene visual mnemonic-back mnemonic-term mnemonic-note mnemonic-parts mnemonic-controls flip form answer-label answer check reveal feedback result reading meaning detail continue next done done-title done-description difficult-words advance advance-lesson retry-note count bar round-progress round-count round-bar save-note lesson help confetti round-fanfare".split(" ").map(id => [id,byId(id)]));
 const storageKey = "estacion-nihongo-l5-v1";
 const unlockedLessonKey = "estacion-nihongo-unlocked-lesson";
-const lastMinnaLesson = 25;
+// Títulos temáticos en español a partir de los diálogos y el vocabulario.
+const minnaTopics = [
+  "Presentaciones, profesiones y países",
+  "Objetos cotidianos y demostrativos",
+  "Lugares, compras y precios",
+  "Horarios, teléfonos y rutinas",
+  "Destinos, fechas y transporte",
+  "Comidas, actividades e invitaciones",
+  "Visitas, regalos y herramientas",
+  "Descripciones y visitas de cortesía",
+  "Gustos, habilidades y aficiones",
+  "Existencia y ubicación de objetos",
+  "Contadores, cantidades y envíos",
+  "Clima, festivales y comparaciones",
+  "Deseos, salidas y pedidos en un restaurante",
+  "Peticiones e indicaciones en taxi",
+  "Familia, ocupaciones y permisos",
+  "Rutinas, instrucciones y uso del cajero",
+  "Salud, obligaciones y consejos",
+  "Pasatiempos, habilidades y hábitos",
+  "Experiencias y cambios de hábitos",
+  "Estilo informal y planes entre amigos",
+  "Opiniones, noticias y citas",
+  "Vivienda, ropa y descripciones",
+  "Direcciones y manejo de aparatos",
+  "Favores, ayuda y mudanzas",
+  "Condiciones, despedidas y agradecimientos",
+];
+const lastMinnaLesson = minnaTopics.length;
 const alphabet = {A:"エー",B:"ビー",C:"シー",D:"ディー",E:"イー",F:"エフ",G:"ジー",H:"エイチ",I:"アイ",J:"ジェー",K:"ケー",L:"エル",M:"エム",N:"エヌ",O:"オー",P:"ピー",Q:"キュー",R:"アール",S:"エス",T:"ティー",U:"ユー",V:"ブイ",W:"ダブリュー",X:"エックス",Y:"ワイ",Z:"ゼット"};
 
 function readDigits(text) {
@@ -387,6 +424,7 @@ function openLearningSession() {
   migrateLearningSession(session);
   saveLearningSession();
   renderLearning();
+  if (session.status === "question" && !session.work.feedback) fields.answer.focus({preventScroll:true});
 }
 
 function lessonUrl(key,mode) {
@@ -395,7 +433,11 @@ function lessonUrl(key,mode) {
   return "minna.html?" + params;
 }
 
-function lessonCard(key,title) {
+function minnaLessonTitle(number) {
+  return "Lección " + number + " · " + minnaTopics[number-1];
+}
+
+function lessonCard(key,title,topic) {
   const cards = decks[key];
   const mastered = cards.filter(card => stageOf(card) === 3).length;
   const row = document.createElement("li");
@@ -409,7 +451,14 @@ function lessonCard(key,title) {
   const count = document.createElement("span");
   count.className = "lesson-card-count";
   count.textContent = open ? (mastered ? mastered + " de " + cards.length + " dominadas" : cards.length + " palabras") : "Bloqueada";
-  item.append(heading,count);
+  item.append(heading);
+  if (topic) {
+    const subtitle = document.createElement("span");
+    subtitle.className = "lesson-card-topic";
+    subtitle.textContent = topic;
+    item.append(subtitle);
+  }
+  item.append(count);
   row.append(item);
   return row;
 }
@@ -417,14 +466,22 @@ function lessonCard(key,title) {
 function renderDirectory() {
   byId("lesson-grid").replaceChildren(...Array.from({length:lastMinnaLesson},(_,index) => {
     const number = index+1;
-    return lessonCard(String(number),"Lección " + number);
+    return lessonCard(String(number),"Lección " + number,minnaTopics[index]);
   }));
   byId("extra-grid").replaceChildren(...themes.map(([key,title]) => lessonCard(key,title.replace("N5 extra · ",""))));
 }
 
 function renderLessonHeading() {
   const extra = themes.find(([key]) => key === lesson);
-  byId("minna-title").textContent = extra ? extra[1].replace(" · ", " – ") : "Lección " + lesson;
+  const heading = byId("minna-title");
+  heading.textContent = extra ? extra[1].replace(" · ", " – ") : minnaTopics[Number(lesson)-1];
+  if (!extra) {
+    const number = byId("minna-lesson-number");
+    number.textContent = "Lección " + lesson;
+    number.hidden = false;
+    heading.classList.add("minna-topic-title");
+    document.title = minnaLessonTitle(lesson) + " · Discamus Academy";
+  }
   byId("minna-description").textContent = "Practica la lectura y el significado de las palabras.";
 }
 
@@ -432,7 +489,7 @@ function setupOptions() {
   const main = document.createElement("optgroup");
   main.label = "Minna no Nihongo I";
   for (let number = 1; number <= lastMinnaLesson; number += 1) {
-    const option = new Option("Lección " + number + " · " + decks[number].length + " palabras",String(number));
+    const option = new Option(minnaLessonTitle(number),String(number));
     main.append(option);
   }
   const extra = document.createElement("optgroup");
@@ -447,7 +504,7 @@ function updateLessonOptions() {
   for (const option of fields.lesson.options) {
     option.disabled = !canOpenLesson(option.value);
     if (/^\d+$/.test(option.value)) {
-      option.textContent = "Lección " + option.value + " · " + decks[option.value].length + " palabras"
+      option.textContent = minnaLessonTitle(option.value) + " · " + decks[option.value].length + " palabras"
         + (option.disabled ? " · Bloqueada" : "");
     }
   }
@@ -530,11 +587,7 @@ function renderLearning(moveFocus = false) {
     : "Escribe en hiragana o katakana. También se acepta rōmaji.";
   if (pictured) showPicture();
   if (session.work.feedback) renderLearningFeedback(moveFocus);
-  else if (moveFocus) {
-    if (pictured && current.japanesePrompt) fields.flip.focus();
-    else if (pictured) fields.answer.focus();
-    else fields.word.focus();
-  }
+  else if (moveFocus) fields.answer.focus();
 }
 
 function renderLearningSummary(moveFocus) {
@@ -572,8 +625,9 @@ function renderLearningSummary(moveFocus) {
       break;
     case "round-done":
       title = round === 1 ? "¡Completaste la primera ronda!" : "¡Completaste la ronda " + round + "!";
-      message = round === supportedRoundCount ? "En las dos rondas que siguen verás la escritura y responderás de memoria."
-        : "En la siguiente ronda practicarás otra vez toda la lección en un orden nuevo, con apoyo visual.";
+      message = round < supportedRoundCount
+        ? "En la siguiente ronda practicarás otra vez toda la lección en un orden nuevo, con apoyo visual."
+        : "En la siguiente ronda verás la escritura y responderás de memoria.";
       action = "Empezar ronda " + (round+1);
       break;
     case "lesson-done":
@@ -600,7 +654,13 @@ function renderLearningSummary(moveFocus) {
   if (moveFocus) fields["done-title"].focus();
 }
 
-function celebrateFirstRound() {
+function playRoundFanfare() {
+  const fanfare = fields["round-fanfare"];
+  fanfare.currentTime = 0;
+  fanfare.play().catch(() => {});
+}
+
+function celebrateLearningRound() {
   const colors = ["#a64b67","#f3a2b5","#eec37e","#9dc5a9","#b29acb"];
   if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
     const particles = Array.from({length:40},(_,index) => {
@@ -614,7 +674,7 @@ function celebrateFirstRound() {
     fields.confetti.replaceChildren(...particles);
     setTimeout(() => fields.confetti.replaceChildren(),2500);
   }
-  fields["round-fanfare"].play().catch(() => {});
+  playRoundFanfare();
 }
 
 function practiceAnswer(card,value) {
@@ -665,10 +725,13 @@ function renderLearningFeedback(moveFocus) {
 }
 
 function runLearningTransition(action) {
+  const previous = session.status;
   action();
   saveLearningSession();
   renderLearning(true);
-  if (session.status === "round-done" && session.round === 1) celebrateFirstRound();
+  if (session.status !== previous && ["round-done","focus-round-done","focus-done","lesson-done"].includes(session.status)) {
+    celebrateLearningRound();
+  }
 }
 
 fields.form.addEventListener("submit",event => { event.preventDefault(); finish(false); });

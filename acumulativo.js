@@ -92,11 +92,14 @@ function startCumulativeReview() {
         : more ? "Hay más palabras disponibles para otra ronda."
         : nextDate ? "Próximo repaso: " + nextDate + "." : "No hay repasos pendientes.";
       ui.more.hidden = !more;
-      if (moveFocus) ui.title.focus();
+      if (moveFocus) {
+        ui.title.focus();
+        if (total) playRoundFanfare();
+      }
       return;
     }
     const {card,lesson} = current;
-    ui.lesson.textContent = "Lección " + lesson;
+    ui.lesson.textContent = minnaLessonTitle(lesson);
     ui.count.textContent = remembered + " de " + total + " resueltas";
     ui.meter.max = total;
     ui.meter.value = remembered;
@@ -112,7 +115,7 @@ function startCumulativeReview() {
     ui.check.hidden = false;
     ui.skip.hidden = false;
     ui.next.hidden = true;
-    if (moveFocus) ui.word.focus();
+    if (moveFocus) ui.answer.focus();
   }
 
   function newRound(moveFocus = false) {

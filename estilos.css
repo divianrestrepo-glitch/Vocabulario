@@ -790,3 +790,91 @@ main { padding-bottom: 4rem; }
 [data-theme="dark"] .study-building { background: #7b5068; }
 [data-theme="dark"] :is(.study-current,.study-building > .study-current) { background: #73485d; }
 [data-theme="dark"] .study-pass { background: #34232d; }
+
+.intro h1.minna-topic-title {
+  font-size: clamp(2.55rem, 6vw, 4.8rem);
+}
+#minna-lesson-number {
+  margin-bottom: .25rem;
+  color: var(--wine);
+  font-weight: 700;
+}
+.lesson-card-topic {
+  margin-top: .25rem;
+  font-size: .92rem;
+  font-weight: 700;
+  line-height: 1.23;
+  overflow-wrap: anywhere;
+}
+
+.intro .meguru,
+.intro button.meguru:not(:disabled):hover {
+  display: block;
+  min-height: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 30%;
+  background: transparent;
+  touch-action: manipulation;
+}
+.meguru-figure { position: relative; display: block; }
+.meguru-figure img { display: block; width: 100%; height: auto; }
+.meguru-eye {
+  position: absolute;
+  width: 12%;
+  height: 13%;
+  translate: -50% -50%;
+}
+.meguru-eye-left { top: 48.4%; left: 35.8%; }
+.meguru-eye-right { top: 46.5%; left: 61.6%; }
+.meguru-eye::before {
+  content: "";
+  position: absolute;
+  inset: 25%;
+  border-radius: 50%;
+  background: #44243f;
+  transform: translate(var(--gaze-x, 0%), var(--gaze-y, 0%));
+  transition: transform 85ms ease-out;
+}
+.meguru-eye::after {
+  content: "";
+  position: absolute;
+  inset: 32% 52% 52% 32%;
+  border-radius: 50%;
+  background: #fff2e7;
+  transform: translate(calc(var(--gaze-x, 0%) * 3.125), calc(var(--gaze-y, 0%) * 3.125));
+  transition: transform 85ms ease-out;
+}
+.meguru-smile {
+  display: none;
+  position: absolute;
+  top: 49.9%;
+  left: 42.8%;
+  width: 12%;
+  height: 8.2%;
+  border-radius: 20% 25% 50% 50%;
+  background: radial-gradient(ellipse at 55% 108%, #ed97a2 0 42%, #6d303e 44%);
+  box-shadow: 0 0 0 .08em #f5eedf;
+}
+.meguru.laughing .meguru-figure { animation: meguru-laugh .55s ease-in-out; }
+.meguru.laughing .meguru-smile { display: block; }
+.meguru.laughing .meguru-eye {
+  border-radius: 50%;
+  background: #f5eedf;
+}
+.meguru.laughing .meguru-eye::before {
+  inset: 40% 12% 17%;
+  background: transparent;
+  border-top: .12em solid #793c70;
+  transform: none;
+}
+.meguru.laughing .meguru-eye::after { visibility: hidden; }
+
+@keyframes meguru-laugh {
+  0%,100% { transform: none; }
+  20%,57% { transform: translateY(-5%) rotate(-5deg) scale(1.06,.96); }
+  39%,76% { transform: translateY(2%) rotate(4deg) scale(.97,1.04); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .meguru.laughing .meguru-figure { animation: none; }
+}

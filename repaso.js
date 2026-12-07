@@ -61,7 +61,10 @@ function startFlashcardReview(cards) {
       ui.message.textContent = remaining ? "Hay más tarjetas disponibles para otra ronda."
         : nextDate ? "Próximo repaso: " + nextDate + "." : "No hay tarjetas pendientes para esta lección.";
       ui.more.hidden = !remaining;
-      if (moveFocus) ui.title.focus();
+      if (moveFocus) {
+        ui.title.focus();
+        if (total) playRoundFanfare();
+      }
       return;
     }
     ui.count.textContent = completed + " de " + total + " recordadas";
