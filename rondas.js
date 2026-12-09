@@ -25,22 +25,16 @@ function learningHasSupport(session) {
   return learningRound(session) <= supportedRoundCount;
 }
 
-function learningSendsErrorsToFocus(session) {
-  return !session.focus && session.round === supportedRoundCount + 1;
-}
-
 function migrateLearningSession(session) {
-  if (session.status !== "question" || !learningSendsErrorsToFocus(session)) return;
+  if (session.focus || session.round !== supportedRoundCount + 1
+      || !["question","needs-focus"].includes(session.status)) return;
   const {work} = session;
-  work.unresolved.push(...work.missed);
-  work.missed = [];
-  if (work.retry) {
-    work.unresolved.push(...work.pending);
-    work.pending = [];
-    work.feedback = null;
-    work.retry = false;
-    session.status = "needs-focus";
-  }
+  // Older sessions saved the first error of round three as a difficult word.
+  if (work.retry || !work.unresolved.length) return;
+  work.missed.push(...work.unresolved);
+  work.unresolved = [];
+  session.status = "question";
+  settleLearningRound(session);
 }
 
 function storeLearningAnswer(session,correct,revealed) {
@@ -54,8 +48,7 @@ function advanceLearningQuestion(session) {
   if (session.status !== "question" || !work.feedback) return;
   const id = work.pending.shift();
   if (!work.feedback.correct) {
-    const difficult = work.retry || learningSendsErrorsToFocus(session);
-    (difficult ? work.unresolved : work.missed).push(id);
+    (work.retry ? work.unresolved : work.missed).push(id);
   }
   work.feedback = null;
   settleLearningRound(session);
@@ -101,13 +94,9 @@ function continueLearningSession(session,ids) {
       break;
     case "focus-done":
       session.focus = null;
-      session.work = startLearningRound(ids);
-      if (session.round <= supportedRoundCount) {
-        session.work.pending = [];
-        session.status = "round-done";
-        return;
-      }
-      break;
+      session.work = {...session.work,order:[...ids],retry:false};
+      settleLearningRound(session);
+      return;
     case "round-done":
       session.round += 1;
       session.work = startLearningRound(ids);

@@ -602,8 +602,8 @@ function renderLearningSummary(moveFocus) {
     case "needs-focus":
       title = "Palabras difíciles";
       message = remaining.length === 1
-        ? "Esta palabra sigue costando. Practícala en cuatro rondas, dos con apoyo y dos sin ayuda."
-        : "Estas " + remaining.length + " palabras siguen costando. Practícalas en cuatro rondas, dos con apoyo y dos sin ayuda.";
+        ? "Fallaste esta palabra dos veces en esta ronda. Practícala en cuatro rondas, dos con apoyo y dos sin ayuda."
+        : "Fallaste dos veces en estas " + remaining.length + " palabras. Practícalas en cuatro rondas, dos con apoyo y dos sin ayuda.";
       action = "Empezar práctica específica";
       break;
     case "focus-pending":
@@ -619,9 +619,10 @@ function renderLearningSummary(moveFocus) {
       break;
     case "focus-done":
       title = "¡Superaste la práctica de palabras difíciles!";
-      message = session.round <= supportedRoundCount ? "Ya puedes cerrar esta ronda de la lección."
-        : "Vuelve a intentar la ronda " + session.round + " con todo el vocabulario de la lección y sin ayuda.";
-      action = session.round <= supportedRoundCount ? "Volver a la lección" : "Reintentar ronda " + session.round;
+      message = session.round === learningRoundCount
+        ? "Con estas palabras completas la última ronda de la lección."
+        : "Estas palabras completan la ronda " + session.round + ". Ya puedes continuar a la siguiente.";
+      action = session.round === learningRoundCount ? "Terminar lección" : "Continuar";
       break;
     case "round-done":
       title = round === 1 ? "¡Completaste la primera ronda!" : "¡Completaste la ronda " + round + "!";
@@ -709,9 +710,7 @@ function renderLearningFeedback(moveFocus) {
   fields.detail.textContent = learningHasSupport(session) ? current.mnemonic : "";
   fields.detail.hidden = !fields.detail.textContent;
   fields["retry-note"].hidden = correct;
-  const directFocus = learningSendsErrorsToFocus(session);
-  fields["retry-note"].textContent = directFocus ? "Al terminar la ronda, esta palabra pasará a «Palabras difíciles»."
-    : !session.work.retry ? "Esta palabra volverá al final de la ronda."
+  fields["retry-note"].textContent = !session.work.retry ? "Puedes volver a intentarlo al final de esta ronda."
     : session.focus ? "Esta palabra queda entre las pendientes de la unidad."
     : "Esta palabra pasa a la práctica específica.";
   fields.feedback.classList.toggle("good",correct);
