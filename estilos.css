@@ -878,3 +878,58 @@ main { padding-bottom: 4rem; }
 @media (prefers-reduced-motion: reduce) {
   .meguru.laughing .meguru-figure { animation: none; }
 }
+
+.lesson-celebration {
+  position: fixed;
+  inset: 0;
+  overflow: visible;
+  margin: auto;
+  width: min(calc(100% - 2rem), 30rem);
+  max-height: none;
+  padding: clamp(1rem, 4vw, 1.75rem);
+  border: 1px solid var(--line);
+  border-radius: 1.6rem;
+  background: var(--cream);
+  color: var(--ink);
+  box-shadow: 0 1.6rem 5rem #28162065;
+  text-align: center;
+}
+.lesson-celebration::backdrop { background: #24141eb8; }
+.lesson-celebration.arriving {
+  background: transparent;
+  border-color: transparent;
+  box-shadow: none;
+}
+.lesson-celebration.arriving::backdrop { background: #24141e35; }
+.lesson-celebration.arriving .celebration-sign { opacity: 0; }
+.lesson-celebration .confetti { inset: 0; border-radius: inherit; }
+.meguru-in-flight { visibility: hidden; }
+.lesson-dancer {
+  position: relative;
+  width: min(clamp(6rem, 32vw, 10rem), 28dvh);
+  margin: 0 auto .5rem;
+}
+.celebration-sign { position: relative; }
+.celebration-sign h2 {
+  color: var(--wine);
+  font: 700 clamp(2.1rem, 6vw, 3.5rem) / 1 var(--display);
+  text-wrap: balance;
+}
+.celebration-detail {
+  margin: .75rem 0 0;
+  color: var(--muted);
+  font-weight: 700;
+}
+.lesson-celebration .actions { justify-content: center; }
+.lesson-dancer.dancing .meguru-figure { animation: celebratory-dance .68s ease-in-out 4; }
+.lesson-dancer.dancing .meguru-smile { display: block; }
+@keyframes celebratory-dance {
+  0%,100% { transform: none; }
+  18% { transform: translate(-10%, -14%) rotate(-15deg) scale(1.03,1.06); }
+  36% { transform: translate(-5%, 3%) rotate(-4deg) scale(1.09,.91); }
+  64% { transform: translate(12%, -20%) rotate(16deg) scale(1.05,1.1); }
+  83% { transform: translate(4%, 1%) rotate(5deg) scale(1.08,.94); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .lesson-dancer.dancing .meguru-figure { animation: none; }
+}

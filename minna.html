@@ -218,6 +218,19 @@
   </details>
 </main>
 <footer class="site-version" aria-label="Versión del sitio"><span data-version></span></footer>
+<dialog id="lesson-celebration" class="lesson-celebration" aria-labelledby="celebration-title">
+  <div class="lesson-dancer" aria-hidden="true"></div>
+  <div class="confetti" aria-hidden="true"></div>
+  <div class="celebration-sign">
+    <h2 id="celebration-title"></h2>
+    <p class="celebration-detail"></p>
+    <div class="actions">
+      <a class="module-link" hidden>Abrir siguiente lección</a>
+      <form method="dialog"><button class="light" autofocus>Cerrar</button></form>
+    </div>
+  </div>
+</dialog>
+<script src="celebracion.js"></script>
 <script src="mazos.js"></script>
 <script src="mnemotecnias.js"></script>
 <script src="datos-ilustraciones.js"></script>
@@ -661,7 +674,7 @@ function playRoundFanfare() {
   fanfare.play().catch(() => {});
 }
 
-function celebrateLearningRound() {
+function scatterCelebrationConfetti(container) {
   const colors = ["#a64b67","#f3a2b5","#eec37e","#9dc5a9","#b29acb"];
   if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
     const particles = Array.from({length:40},(_,index) => {
@@ -672,10 +685,9 @@ function celebrateLearningRound() {
       particle.style.setProperty("--confetti-delay",(Math.random() * .45) + "s");
       return particle;
     });
-    fields.confetti.replaceChildren(...particles);
-    setTimeout(() => fields.confetti.replaceChildren(),2500);
+    container.replaceChildren(...particles);
+    setTimeout(() => container.replaceChildren(),2500);
   }
-  playRoundFanfare();
 }
 
 function practiceAnswer(card,value) {
@@ -725,11 +737,22 @@ function renderLearningFeedback(moveFocus) {
 
 function runLearningTransition(action) {
   const previous = session.status;
+  const following = Number(lesson) + 1;
+  const hasNext = Number.isInteger(following) && following <= lastMinnaLesson;
+  const wasLocked = hasNext && !canOpenLesson(String(following));
   action();
   saveLearningSession();
   renderLearning(true);
-  if (session.status !== previous && ["round-done","focus-round-done","focus-done","lesson-done"].includes(session.status)) {
-    celebrateLearningRound();
+  if (session.status === previous) return;
+  if (session.status === "lesson-done") {
+    const nextLesson = hasNext && canOpenLesson(String(following))
+      ? {title:minnaLessonTitle(following),url:lessonUrl(following)}
+      : null;
+    showLessonCelebration({nextLesson,newlyUnlocked:wasLocked && Boolean(nextLesson),finalLesson:Number(lesson) === lastMinnaLesson});
+    playRoundFanfare();
+  } else if (["round-done","focus-round-done","focus-done"].includes(session.status)) {
+    scatterCelebrationConfetti(fields.confetti);
+    playRoundFanfare();
   }
 }
 
