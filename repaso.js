@@ -28,7 +28,7 @@ function startFlashcardReview(cards) {
   let localAvailable = true;
 
   try {
-    const saved = JSON.parse(localStorage.getItem(flashcardStorageKey) || "{}");
+    const saved = JSON.parse(studyStorage.getItem(flashcardStorageKey) || "{}");
     schedule = Object.fromEntries(Object.entries(saved || {}).filter(([,entry]) =>
       Number.isInteger(entry?.level) && entry.level >= 0 && entry.level <= flashcardIntervals.length
       && Number.isFinite(entry.dueAt)));
@@ -38,8 +38,8 @@ function startFlashcardReview(cards) {
     schedule[id] = entry;
     if (localAvailable) {
       try {
-        const saved = JSON.parse(localStorage.getItem(flashcardStorageKey) || "{}") || {};
-        localStorage.setItem(flashcardStorageKey,JSON.stringify({...saved,[id]:entry}));
+        const saved = JSON.parse(studyStorage.getItem(flashcardStorageKey) || "{}") || {};
+        studyStorage.setItem(flashcardStorageKey,JSON.stringify({...saved,[id]:entry}));
       } catch { localAvailable = false; }
     }
     ui.storage.hidden = localAvailable;

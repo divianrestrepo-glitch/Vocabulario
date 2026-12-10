@@ -46,7 +46,7 @@ function startCumulativeReview() {
   let hasStorage = true;
 
   try {
-    const saved = JSON.parse(localStorage.getItem(cumulativeStorageKey) || "{}");
+    const saved = JSON.parse(studyStorage.getItem(cumulativeStorageKey) || "{}");
     schedule = Object.fromEntries(Object.entries(saved || {}).filter(([,entry]) =>
       Number.isInteger(entry?.level) && entry.level >= 0 && entry.level <= flashcardIntervals.length
       && Number.isFinite(entry.dueAt)));
@@ -67,8 +67,8 @@ function startCumulativeReview() {
     schedule[card.id] = entry;
     if (hasStorage) {
       try {
-        const latest = JSON.parse(localStorage.getItem(cumulativeStorageKey) || "{}") || {};
-        localStorage.setItem(cumulativeStorageKey,JSON.stringify({...latest,[card.id]:entry}));
+        const latest = JSON.parse(studyStorage.getItem(cumulativeStorageKey) || "{}") || {};
+        studyStorage.setItem(cumulativeStorageKey,JSON.stringify({...latest,[card.id]:entry}));
       } catch { hasStorage = false; }
     }
     ui.storage.hidden = hasStorage;

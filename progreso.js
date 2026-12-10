@@ -74,6 +74,10 @@ function mergeProgressBackup(storage,incoming) {
     [cumulativeStorageKey,JSON.stringify({...local.cumulative,...incoming.cumulative})],
     ...Object.entries(incoming.sessions).map(([lesson,session]) => [learningSessionKey + lesson,JSON.stringify(session)])
   ]);
+  if (storage.writeAll) {
+    storage.writeAll(updates);
+    return;
+  }
   const previous = new Map([...updates.keys()].map(key => [key,storage.getItem(key)]));
   const written = [];
   try {
@@ -101,7 +105,7 @@ function initProgressTransfer() {
     try {
       const backup = {
         format:backupFormat,version:backupVersion,exportedAt:new Date().toISOString(),
-        progress:readProgressStorage(localStorage)
+        progress:readProgressStorage(studyStorage)
       };
       backup.progress = validateProgressBackup(backup);
       const url = URL.createObjectURL(new Blob([JSON.stringify(backup,null,2)],{type:"application/json"}));
@@ -135,7 +139,7 @@ function initProgressTransfer() {
     }
     if (progress) {
       try {
-        mergeProgressBackup(localStorage,progress);
+        mergeProgressBackup(studyStorage,progress);
         status.textContent = "¡Progreso importado! Ya puedes continuar desde el listado de lecciones.";
         fileInput.value = "";
       } catch {

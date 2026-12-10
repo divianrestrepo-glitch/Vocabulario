@@ -947,3 +947,10 @@ main { padding-bottom: 4rem; }
   font-size: .95rem;
 }
 #progress-transfer .module p.note { margin-top: .25rem; }
+
+.account-panel { margin-top: 1rem; }
+.account-panel form { max-width: 28rem; }
+.account-panel label { display: block; margin-bottom: .35rem; }
+.account-panel form + form { margin-top: 1.25rem; }
+.account-panel .actions { flex-wrap: wrap; }
+#cloud-status { margin: .5rem 0 1rem; }

@@ -44,8 +44,9 @@
       </span>
     </button>
   </div>
+  <p id="cloud-status" class="save-note" role="status" hidden></p>
   <section id="lesson-directory" aria-label="Lecciones de Minna no Nihongo I">
-    <a class="back-lessons" href="minna.html?modo=progreso">Importar o exportar progreso</a>
+    <a class="back-lessons" data-account-link href="minna.html?modo=progreso">Importar o exportar progreso</a>
     <div class="cumulative-entry">
       <a class="cumulative-link" href="minna.html?modo=acumulativo">
         <span class="cumulative-icon" aria-hidden="true">↻</span>
@@ -60,10 +61,32 @@
   </section>
   <section id="progress-transfer" aria-label="Importar o exportar progreso" hidden>
     <a class="back-lessons" href="minna.html">Todas las lecciones</a>
+    <article id="account-panel" class="module account-panel" aria-labelledby="account-title" hidden>
+      <h2 id="account-title">Iniciar sesión y sincronizar</h2>
+      <form id="account-send" hidden>
+        <label for="account-email">Correo electrónico</label>
+        <input id="account-email" type="email" autocomplete="email" required>
+        <div class="actions"><button type="submit">Enviar código</button></div>
+      </form>
+      <form id="account-verify" hidden>
+        <label for="account-code">Código del correo</label>
+        <input id="account-code" type="text" inputmode="numeric" autocomplete="one-time-code" pattern="[0-9]{6}" maxlength="6" required>
+        <div class="actions"><button type="submit">Iniciar sesión</button></div>
+      </form>
+      <div id="account-active" hidden>
+        <p>Sesión iniciada como <strong id="account-email-display"></strong></p>
+        <div class="actions">
+          <button id="account-adopt" type="button">Importar el avance de este navegador</button>
+          <button id="account-sync" class="light" type="button">Sincronizar ahora</button>
+          <button id="account-signout" class="light" type="button">Cerrar sesión</button>
+        </div>
+      </div>
+      <p id="account-status" class="save-note" role="status"></p>
+    </article>
     <div class="modules lesson-modes">
       <article class="module">
         <h2>Exportar progreso</h2>
-        <p>Descarga un respaldo de tus lecciones, rondas y repasos de este navegador.</p>
+        <p>Descarga un respaldo de tus lecciones, rondas y repasos.</p>
         <div class="actions"><button id="transfer-export" type="button">Descargar respaldo</button></div>
       </article>
       <article class="module">
@@ -260,6 +283,8 @@
 <script src="rondas.js"></script>
 <script src="respuestas.js"></script>
 <script src="progreso.js"></script>
+<script src="cuenta-config.js"></script>
+<script src="cuenta.js"></script>
 <script>
 const byId = id => document.getElementById(id);
 const fields = Object.fromEntries("exercise stage round focus-label prompt word scene visual mnemonic-back mnemonic-term mnemonic-note mnemonic-parts mnemonic-controls flip form answer-label answer check reveal feedback result reading meaning detail continue next done done-title done-description difficult-words advance advance-lesson retry-note count bar round-progress round-count round-bar save-note lesson help confetti round-fanfare".split(" ").map(id => [id,byId(id)]));
@@ -390,10 +415,12 @@ for (const row of vocabulary.n5) {
 let storageWorks = true;
 let progress = {};
 let unlockedLesson = 1;
-try {
-  const saved = JSON.parse(localStorage.getItem(storageKey) || "{}");
-  progress = Object.fromEntries(Object.entries(saved || {}).filter(([,level]) => [0,1,2,3].includes(level)));
-} catch { storageWorks = false; }
+function loadStudyProgress() {
+  try {
+    const saved = JSON.parse(studyStorage.getItem(storageKey) || "{}");
+    progress = Object.fromEntries(Object.entries(saved || {}).filter(([,level]) => [0,1,2,3].includes(level)));
+  } catch { storageWorks = false; }
+}
 
 const lessonParams = new URLSearchParams(location.search);
 const requestedLesson = lessonParams.get("leccion");
@@ -411,7 +438,7 @@ function canOpenLesson(key) {
 function updateUnlockedLessons() {
   if (storageWorks) {
     try {
-      const saved = Number(localStorage.getItem(unlockedLessonKey));
+      const saved = Number(studyStorage.getItem(unlockedLessonKey));
       if (Number.isInteger(saved) && saved > unlockedLesson && saved <= lastMinnaLesson) unlockedLesson = saved;
     } catch { storageWorks = false; }
   }
@@ -419,7 +446,7 @@ function updateUnlockedLessons() {
     unlockedLesson += 1;
   }
   if (storageWorks) {
-    try { localStorage.setItem(unlockedLessonKey,String(unlockedLesson)); }
+    try { studyStorage.setItem(unlockedLessonKey,String(unlockedLesson)); }
     catch { storageWorks = false; }
   }
 }
@@ -429,7 +456,7 @@ function saveLearningSession() {
   if (mastered) {
     if (storageWorks) {
       try {
-        const saved = JSON.parse(localStorage.getItem(storageKey) || "{}");
+        const saved = JSON.parse(studyStorage.getItem(storageKey) || "{}");
         for (const [id,level] of Object.entries(saved)) {
           if (level === 3) progress[id] = 3;
         }
@@ -441,8 +468,8 @@ function saveLearningSession() {
   }
   if (!storageWorks) return;
   try {
-    if (mastered) localStorage.setItem(storageKey,JSON.stringify(progress));
-    localStorage.setItem(learningSessionKey + lesson,JSON.stringify(session));
+    if (mastered) studyStorage.setItem(storageKey,JSON.stringify(progress));
+    studyStorage.setItem(learningSessionKey + lesson,JSON.stringify(session));
   } catch { storageWorks = false; }
 }
 
@@ -450,7 +477,7 @@ function openLearningSession() {
   cardById = new Map(decks[lesson].map(card => [card.id,card]));
   const ids = [...cardById.keys()];
   try {
-    const saved = JSON.parse(localStorage.getItem(learningSessionKey + lesson) || "null");
+    const saved = JSON.parse(studyStorage.getItem(learningSessionKey + lesson) || "null");
     session = restoreLearningSession(saved,ids,retiredMinnaCards[lesson]);
   } catch { storageWorks = false; }
   const mastered = decks[lesson].every(card => stageOf(card) === 3);
@@ -788,55 +815,62 @@ fields.lesson.addEventListener("change",() => {
   else fields.lesson.value = lesson;
 });
 
-updateUnlockedLessons();
-if (requestedMode === "progreso" && !lesson) {
-  document.title = "Mi progreso · Discamus Academy";
-  byId("lesson-directory").hidden = true;
-  byId("minna-title").textContent = "Mi progreso";
-  byId("minna-description").textContent = "Lleva tu avance de un dispositivo a otro con un archivo.";
-  byId("progress-transfer").hidden = false;
-  initProgressTransfer();
-} else if (requestedMode === "acumulativo" && !lesson) {
-  document.title = "Repaso acumulativo · Discamus Academy";
-  byId("lesson-directory").hidden = true;
-  byId("minna-title").textContent = "Repaso acumulativo";
-  byId("minna-description").textContent = "Recuerda palabras de las lecciones que ya has practicado.";
-  byId("cumulative-review").hidden = false;
-  startCumulativeReview();
-} else if (lesson) {
-  byId("lesson-directory").hidden = true;
-  byId("lesson-nav").hidden = false;
-  renderLessonHeading();
-  const modeLink = byId("lesson-mode-link");
-  modeLink.href = lessonUrl(lesson);
-  if (!canOpenLesson(lesson)) {
-    byId("minna-description").textContent = "Continúa con la lección que tienes disponible.";
-    const openLesson = byId("open-unlocked-lesson");
-    openLesson.href = lessonUrl(unlockedLesson,"aprender");
-    openLesson.textContent = "Aprender lección " + unlockedLesson;
-    byId("lesson-locked").hidden = false;
-  } else if (requestedMode === "aprender") {
-    modeLink.hidden = false;
-    byId("lesson-practice").hidden = false;
-    setupOptions();
-    openLearningSession();
-  } else if (requestedMode === "flashcards") {
-    modeLink.hidden = false;
-    byId("minna-description").textContent = "Repasa de memoria y vuelve a las tarjetas cuando te toque.";
-    byId("lesson-flashcards").hidden = false;
-    startFlashcardReview(decks[lesson]);
+async function startStudy() {
+  await openCloudStudy();
+  loadStudyProgress();
+  updateUnlockedLessons();
+  if (requestedMode === "progreso" && !lesson) {
+    document.title = "Mi progreso · Discamus Academy";
+    byId("lesson-directory").hidden = true;
+    byId("minna-title").textContent = "Mi progreso";
+    byId("minna-description").textContent = cuentaEnabled
+      ? "Usa la misma cuenta en tu computador y tu celular, o transfiere tu avance con un archivo."
+      : "Lleva tu avance de un dispositivo a otro con un archivo.";
+    byId("progress-transfer").hidden = false;
+    initProgressTransfer();
+  } else if (requestedMode === "acumulativo" && !lesson) {
+    document.title = "Repaso acumulativo · Discamus Academy";
+    byId("lesson-directory").hidden = true;
+    byId("minna-title").textContent = "Repaso acumulativo";
+    byId("minna-description").textContent = "Recuerda palabras de las lecciones que ya has practicado.";
+    byId("cumulative-review").hidden = false;
+    startCumulativeReview();
+  } else if (lesson) {
+    byId("lesson-directory").hidden = true;
+    byId("lesson-nav").hidden = false;
+    renderLessonHeading();
+    const modeLink = byId("lesson-mode-link");
+    modeLink.href = lessonUrl(lesson);
+    if (!canOpenLesson(lesson)) {
+      byId("minna-description").textContent = "Continúa con la lección que tienes disponible.";
+      const openLesson = byId("open-unlocked-lesson");
+      openLesson.href = lessonUrl(unlockedLesson,"aprender");
+      openLesson.textContent = "Aprender lección " + unlockedLesson;
+      byId("lesson-locked").hidden = false;
+    } else if (requestedMode === "aprender") {
+      modeLink.hidden = false;
+      byId("lesson-practice").hidden = false;
+      setupOptions();
+      openLearningSession();
+    } else if (requestedMode === "flashcards") {
+      modeLink.hidden = false;
+      byId("minna-description").textContent = "Repasa de memoria y vuelve a las tarjetas cuando te toque.";
+      byId("lesson-flashcards").hidden = false;
+      startFlashcardReview(decks[lesson]);
+    } else {
+      byId("minna-description").textContent = "Elige cómo quieres practicar esta lección.";
+      byId("open-flashcards").href = lessonUrl(lesson,"flashcards");
+      byId("open-learn").href = lessonUrl(lesson,"aprender");
+      byId("lesson-modes").hidden = false;
+    }
   } else {
-    byId("minna-description").textContent = "Elige cómo quieres practicar esta lección.";
-    byId("open-flashcards").href = lessonUrl(lesson,"flashcards");
-    byId("open-learn").href = lessonUrl(lesson,"aprender");
-    byId("lesson-modes").hidden = false;
+    renderDirectory();
+    window.addEventListener("pageshow",event => {
+      if (event.persisted) location.reload();
+    });
   }
-} else {
-  renderDirectory();
-  window.addEventListener("pageshow",event => {
-    if (event.persisted) location.reload();
-  });
 }
+void startStudy();
 </script>
 </body>
 </html>
