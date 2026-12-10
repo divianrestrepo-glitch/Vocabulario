@@ -45,6 +45,7 @@
     </button>
   </div>
   <section id="lesson-directory" aria-label="Lecciones de Minna no Nihongo I">
+    <a class="back-lessons" href="minna.html?modo=progreso">Importar o exportar progreso</a>
     <div class="cumulative-entry">
       <a class="cumulative-link" href="minna.html?modo=acumulativo">
         <span class="cumulative-icon" aria-hidden="true">↻</span>
@@ -56,6 +57,25 @@
       <summary>Vocabulario complementario N5</summary>
       <ul id="extra-grid" class="lesson-grid" role="list"></ul>
     </details>
+  </section>
+  <section id="progress-transfer" aria-label="Importar o exportar progreso" hidden>
+    <a class="back-lessons" href="minna.html">Todas las lecciones</a>
+    <div class="modules lesson-modes">
+      <article class="module">
+        <h2>Exportar progreso</h2>
+        <p>Descarga un respaldo de tus lecciones, rondas y repasos de este navegador.</p>
+        <div class="actions"><button id="transfer-export" type="button">Descargar respaldo</button></div>
+      </article>
+      <article class="module">
+        <h2>Importar progreso</h2>
+        <p>Elige el respaldo que descargaste en el otro dispositivo.</p>
+        <label for="transfer-file">Archivo de progreso</label>
+        <input id="transfer-file" type="file" accept=".json,application/json" aria-describedby="transfer-merge">
+        <p id="transfer-merge" class="note">Se conservan las lecciones desbloqueadas y las palabras dominadas de ambos dispositivos. Si coinciden una ronda o un repaso, se usa la versión del archivo.</p>
+        <div class="actions"><button id="transfer-import" type="button">Importar progreso</button></div>
+      </article>
+    </div>
+    <p id="transfer-status" class="save-note" role="status"></p>
   </section>
   <section id="cumulative-review" class="cumulative-review" aria-label="Quiz de repaso acumulativo" hidden>
     <div class="lesson-nav"><a class="back-lessons" href="minna.html">Todas las lecciones</a></div>
@@ -239,6 +259,7 @@
 <script src="acumulativo.js"></script>
 <script src="rondas.js"></script>
 <script src="respuestas.js"></script>
+<script src="progreso.js"></script>
 <script>
 const byId = id => document.getElementById(id);
 const fields = Object.fromEntries("exercise stage round focus-label prompt word scene visual mnemonic-back mnemonic-term mnemonic-note mnemonic-parts mnemonic-controls flip form answer-label answer check reveal feedback result reading meaning detail continue next done done-title done-description difficult-words advance advance-lesson retry-note count bar round-progress round-count round-bar save-note lesson help confetti round-fanfare".split(" ").map(id => [id,byId(id)]));
@@ -768,7 +789,14 @@ fields.lesson.addEventListener("change",() => {
 });
 
 updateUnlockedLessons();
-if (requestedMode === "acumulativo" && !lesson) {
+if (requestedMode === "progreso" && !lesson) {
+  document.title = "Mi progreso · Discamus Academy";
+  byId("lesson-directory").hidden = true;
+  byId("minna-title").textContent = "Mi progreso";
+  byId("minna-description").textContent = "Lleva tu avance de un dispositivo a otro con un archivo.";
+  byId("progress-transfer").hidden = false;
+  initProgressTransfer();
+} else if (requestedMode === "acumulativo" && !lesson) {
   document.title = "Repaso acumulativo · Discamus Academy";
   byId("lesson-directory").hidden = true;
   byId("minna-title").textContent = "Repaso acumulativo";

@@ -933,3 +933,17 @@ main { padding-bottom: 4rem; }
 @media (prefers-reduced-motion: reduce) {
   .lesson-dancer.dancing .meguru-figure { animation: none; }
 }
+
+.progress-transfer-link {
+  display: inline-block;
+  margin-top: .85rem;
+  color: var(--wine);
+  font-weight: 700;
+}
+#transfer-file {
+  max-width: 100%;
+  padding: .5rem;
+  margin: .4rem 0 .75rem;
+  font-size: .95rem;
+}
+#progress-transfer .module p.note { margin-top: .25rem; }
