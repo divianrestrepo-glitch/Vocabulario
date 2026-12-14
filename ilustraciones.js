@@ -35,8 +35,6 @@ const counters = {
 };
 
 const standaloneNotes = {
-  "2-7":"本 también es el contador de objetos alargados cuando va detrás de un número. Aquí está solo y significa «libro».",
-  "2-8":"辞 alude a las palabras y 書 a lo escrito. Piensa en un libro que reúne palabras y sus significados.",
   "3-30":"階 es un piso de un edificio. La forma 阝 a la izquierda es el radical de colina. １階 es いっかい y ３階 es さんがい.",
   "3-31":"何 pregunta «qué» y 階 marca el piso de un edificio. Aquí el contador cambia a がい: なんがい.",
   "3-32":"円 es «yen» aquí. En un precio, coloca 円 después del número: １００円（ひゃくえん）.",
@@ -131,6 +129,50 @@ const minnaLessonTwoDescriptions = [
   "Dos personas que se acaban de conocer se corresponden con una reverencia."
 ];
 
+const minnaLessonTwoKanjiNotes = {
+  "2-7":"Busca la línea pequeña cerca de la raíz de 木. Imagina que marca el origen de todas las páginas que ves en la escena.",
+  "2-8":"Imagina que una palabra del discurso (辞) se queda congelada justo donde alguien la escribió (書).",
+  "2-9":"Imagina muchos temas mezclados (雑) que terminan reunidos en una sola publicación escrita (誌).",
+  "2-10":"Imagina que escuchas (聞) algo nuevo (新) y al instante esas novedades llenan columnas de tinta.",
+  "2-12":"Imagina que tu mano (手) va anotando compromisos en un pequeño registro (帳) que siempre lleva consigo.",
+  "2-13":"Imagina que, al presentarte, clavas con un alfiler (刺) tu nombre (名) para que el otro lo recuerde.",
+  "2-15":"Imagina un pincel (筆) que cambia sus cerdas por una punta gris y pesada como el plomo (鉛).",
+  "2-19":"Imagina que cada tic cuenta (計) un trocito de tiempo (時).",
+  "2-20":"Imagina que el trazo de arriba es un techo inclinado. Debajo se apiñan cuatro personas para esquivar la lluvia.",
+  "2-27":"Imagina las dos líneas horizontales como ruedas vistas de frente, unidas por el eje vertical.",
+  "2-28":"Imagina una tablita de madera (木) apoyada en unas patas que toman la forma de 几.",
+  "2-32":"Imagina que una tierra lejana (土) produce algo (産) que termina en tu maleta.",
+  "2-33":"Imagina que los globos de palabras (語) del libro salen de la bandera británica (英) del dibujo.",
+  "2-34":"Imagina que el sol (日) sale en el origen (本) y de él brotan globos de palabras (語).",
+  "2-35":"En 語, 言 recuerda el habla. Imagina que el nombre de un país recibe al final un globo de diálogo.",
+  "2-36":"Imagina que una persona (亻) ve algo que no reconoce y abre la boca (口 dentro de 可) para preguntar.",
+  "2-43":"Imagina dos huellas (辶) que parten juntas y de pronto toman caminos distintos (違).",
+  "2-45":"Imagina que entras en un mundo nuevo (世) y una conversación (話) con alguien de allí te ayuda a entrar en confianza.",
+  "2-46":"Imagina que una petición nace de un deseo (願) y que lo expresas con respeto al estrechar un vínculo."
+};
+
+const minnaLessonTwoUsage = {
+  "2-1":"Señala algo al alcance de quien habla. Puede ocupar el lugar del sustantivo.",
+  "2-2":"Señala algo junto a quien escucha. Puede ocupar el lugar del sustantivo.",
+  "2-3":"Señala algo lejos de ambas personas. Puede ocupar el lugar del sustantivo.",
+  "2-4":"Va justo antes de un sustantivo. Lo señalado está cerca de quien habla.",
+  "2-5":"Va justo antes de un sustantivo. Lo señalado está cerca de quien escucha.",
+  "2-6":"Va justo antes de un sustantivo. Lo señalado está lejos de ambas personas.",
+  "2-32":"Llévalo al volver de un viaje o de una visita. お hace que la expresión suene más cortés.",
+  "2-35":"Prueba a colocarlo después del nombre de un país cuando cuentes qué estudias en un curso de idiomas.",
+  "2-36":"Puedes usarlo en la estructura これは…ですか para preguntar por un objeto que no reconoces.",
+  "2-37":"Úsalo como reacción breve cuando la otra persona acaba de identificar bien algo. Con です suena más cortés.",
+  "2-38":"Sirve para iniciar la conversación con alguien, por ejemplo cuando te acercas a recepción y la persona aún no te ha visto.",
+  "2-39":"Reacción espontánea a algo que te acaban de decir y que no esperabas.",
+  "2-40":"Puede acompañar un gesto, como acercar una taza, ceder el turno o abrirle la puerta a una visita.",
+  "2-41":"Se dice después de recibir algo o cuando alguien ya hizo algo por ti. ございます añade cortesía y どうも da énfasis.",
+  "2-42":"Se dice al recibir información nueva durante una conversación. Con entonación ascendente puede sonar a confirmación.",
+  "2-43":"Se usa para corregir una identificación o afirmación equivocada. ます mantiene un tono cortés.",
+  "2-44":"Se te escapa al darte cuenta de algo, por ejemplo cuando ves en el suelo lo que estabas buscando.",
+  "2-45":"Puedes decirlo al incorporarte a un equipo o al conocer a alguien que te acompañará durante un tiempo. Se refiere a la relación que empieza.",
+  "2-46":"Se usa como respuesta cuando la otra persona cierra una presentación con よろしく. こちらこそ hace recíproco el gesto."
+};
+
 function describeStudyScene(id, meaning) {
   const [lesson,index] = id.split("-");
   const tile = Number(index) - 1;
@@ -152,6 +194,7 @@ function describeStudyScene(id, meaning) {
 }
 
 function studyKanjiNote(id,scene) {
+  if (minnaLessonTwoKanjiNotes[id]) return minnaLessonTwoKanjiNotes[id];
   if (standaloneNotes[id]) return standaloneNotes[id];
   if (scene?.note) return scene.note;
   if (scene?.kind?.match(/^date\d+$/)) {

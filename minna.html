@@ -11,8 +11,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&amp;family=DM+Sans:wght@400;500;700&amp;display=swap">
 <script src="tema.js"></script>
-<link rel="stylesheet" href="estilos.css">
-<script src="version.js" defer></script>
+<link rel="stylesheet" href="estilos.css?v=1.13.2">
+<script src="version.js?v=1.13.2" defer></script>
 <script src="meguru.js" defer></script>
 </head>
 <body class="study">
@@ -180,11 +180,13 @@
           <p id="focus-label" class="focus-label" hidden>Palabras difíciles</p>
           <p id="prompt" class="prompt"></p>
           <h2 id="word" class="word" lang="ja" tabindex="-1"></h2>
+          <p id="usage-hint" class="note usage-hint" hidden></p>
           <figure id="scene" class="scene" hidden>
             <div id="visual" class="visual mnemonic-face" role="img"></div>
             <div id="mnemonic-back" class="mnemonic-back mnemonic-face" hidden>
               <strong id="mnemonic-term" lang="ja"></strong>
-              <p id="mnemonic-note"></p>
+              <p id="mnemonic-note" hidden></p>
+              <p id="mnemonic-use" hidden></p>
               <ul id="mnemonic-parts" class="kanji-parts" aria-label="Radicales y significados de los kanji" hidden></ul>
             </div>
             <figcaption id="mnemonic-controls" class="mnemonic-controls">
@@ -194,14 +196,16 @@
           <form id="form" novalidate>
             <label id="answer-label" for="answer">Lectura en kana</label>
             <p id="help" class="note">Escribe en hiragana o katakana. También se acepta rōmaji.</p>
-            <input id="answer" type="text" autocomplete="off" autocapitalize="none" spellcheck="false" aria-describedby="help">
+            <input id="answer" type="text" autocomplete="off" autocapitalize="none" spellcheck="false" aria-describedby="help usage-hint">
             <div class="actions">
               <button id="check" type="submit">Comprobar</button>
-              <button id="reveal" class="quiet" type="button">Ver respuesta</button>
+              <button id="reveal" class="quiet" type="button">Ver lectura</button>
             </div>
           </form>
           <div id="feedback" class="feedback" role="status" hidden>
-            <strong id="result"></strong><p><b id="reading" lang="ja"></b> · <span id="meaning"></span></p><p id="detail" hidden></p><p id="retry-note" hidden></p>
+            <strong id="result"></strong>
+            <p id="feedback-answer" hidden><b id="reading" lang="ja"></b><span id="meaning" hidden></span></p>
+            <p id="detail" hidden></p><p id="usage-detail" hidden></p><p id="retry-note" hidden></p>
           </div>
           <div id="continue" class="actions" hidden><button id="next" type="button">Siguiente palabra</button></div>
         </div>
@@ -254,15 +258,15 @@
 <script src="mazos.js"></script>
 <script src="mnemotecnias.js"></script>
 <script src="datos-ilustraciones.js"></script>
-<script src="ilustraciones.js"></script>
-<script src="repaso.js"></script>
+<script src="ilustraciones.js?v=1.13.2"></script>
+<script src="repaso.js?v=1.13.2"></script>
 <script src="acumulativo.js"></script>
 <script src="rondas.js"></script>
-<script src="respuestas.js"></script>
+<script src="respuestas.js?v=1.13.2"></script>
 <script src="progreso.js"></script>
 <script>
 const byId = id => document.getElementById(id);
-const fields = Object.fromEntries("exercise stage round focus-label prompt word scene visual mnemonic-back mnemonic-term mnemonic-note mnemonic-parts mnemonic-controls flip form answer-label answer check reveal feedback result reading meaning detail continue next done done-title done-description difficult-words advance advance-lesson retry-note count bar round-progress round-count round-bar save-note lesson help confetti round-fanfare".split(" ").map(id => [id,byId(id)]));
+const fields = Object.fromEntries("exercise stage round focus-label prompt word usage-hint scene visual mnemonic-back mnemonic-term mnemonic-note mnemonic-use mnemonic-parts mnemonic-controls flip form answer-label answer check reveal feedback result feedback-answer reading meaning detail usage-detail continue next done done-title done-description difficult-words advance advance-lesson retry-note count bar round-progress round-count round-bar save-note lesson help confetti round-fanfare".split(" ").map(id => [id,byId(id)]));
 const storageKey = "estacion-nihongo-l5-v1";
 const unlockedLessonKey = "estacion-nihongo-unlocked-lesson";
 // Títulos temáticos en español a partir de los diálogos y el vocabulario.
@@ -349,7 +353,8 @@ const extraReadingAnswers = {"5-57":["hutuu","hutū"]};
 function makeCard(row) {
   const [id,term,kana,romaji,meaning] = row;
   const scene = id.startsWith("1-") ? minnaLessonOneMnemonics[Number(id.slice(2))-1] : describeStudyScene(id,meaning);
-  const written = (scene?.word || term).replace(/\s+/g,"");
+  const reading = spoken(kana).replace(/\s+/g,"");
+  const written = (id === "2-22" ? reading : scene?.word || term).replace(/\s+/g,"");
   const headword = id.startsWith("1-") ? written : written.replace(/［[^］]*[～〜][^］]*］/g,"");
   const japanesePrompt = hasKanji(headword);
   const asksMeaning = !japanesePrompt && /[\p{Script=Hiragana}\p{Script=Katakana}]/u.test(headword);
@@ -357,7 +362,6 @@ function makeCard(row) {
   let contextIndex = 0;
   const termText = asksMeaning ? written.replace(/［[^］]*[～〜][^］]*］/g, segment =>
     (context[contextIndex++] || segment).replace(/\s+/g,"")) : written;
-  const reading = spoken(kana).replace(/\s+/g,"");
   const latin = variants(romaji);
   const expanded = latin.flatMap(value => {
     const standard = value.replace(/ā/g,"aa").replace(/ī/g,"ii").replace(/ū/g,"uu").replace(/ē/g,"ee");
@@ -365,7 +369,7 @@ function makeCard(row) {
     const asOo = standard.replace(/ō/g,"oo");
     return [asOu, asOo, unaccent(value)];
   });
-  return {id, term:termText, kana:reading, japanesePrompt, asksMeaning, meaning, scene,
+  return {id, term:termText, kana:reading, japanesePrompt, asksMeaning, meaning, scene,usage:minnaLessonTwoUsage[id] ?? "",
     meanings:asksMeaning ? meaningAnswers(id,meaning) : null,
     allowed:[...variants(kana,true),...latin,...expanded,...(extraReadingAnswers[id] || [])], mnemonic:scene?.note || studyKanjiNote(id,scene)};
 }
@@ -582,7 +586,10 @@ function showPicture() {
   fields.word.hidden = !card.asksMeaning;
   fields.prompt.textContent = card.asksMeaning ? "Escribe el significado en español" : "Mira la escena y escribe la lectura en japonés";
   fields["mnemonic-term"].textContent = card.term;
-  fields["mnemonic-note"].textContent = card.mnemonic || card.meaning;
+  fields["mnemonic-note"].textContent = card.mnemonic;
+  fields["mnemonic-note"].hidden = !card.mnemonic;
+  fields["mnemonic-use"].textContent = card.usage || "";
+  fields["mnemonic-use"].hidden = !card.usage;
   renderKanjiParts(fields["mnemonic-parts"],card);
   fields["mnemonic-controls"].hidden = !card.japanesePrompt;
   putStudyArtwork(fields.visual,card.scene);
@@ -613,6 +620,10 @@ function renderLearning(moveFocus = false) {
   fields.answer.removeAttribute("aria-invalid");
   fields.check.hidden = false;
   fields.reveal.hidden = false;
+  fields.reveal.textContent = current.asksMeaning ? "Saltar por ahora" : "Ver lectura";
+  const usageHint = supported && current.asksMeaning ? current.usage : "";
+  fields["usage-hint"].textContent = usageHint || "";
+  fields["usage-hint"].hidden = !usageHint;
   fields.scene.hidden = true;
   fields.feedback.hidden = true;
   fields.continue.hidden = true;
@@ -724,7 +735,7 @@ function finish(revealed) {
   const answer = practiceAnswer(current,fields.answer.value);
   if (!revealed && !answer) {
     fields.answer.setAttribute("aria-invalid","true");
-    fields.help.textContent = current.asksMeaning ? "Escribe el significado o usa «Ver respuesta»." : "Escribe la lectura o usa «Ver respuesta».";
+    fields.help.textContent = current.asksMeaning ? "Escribe el significado o usa «Saltar por ahora»." : "Escribe la lectura o usa «Ver lectura».";
     fields.answer.focus();
     return;
   }
@@ -736,12 +747,18 @@ function finish(revealed) {
 
 function renderLearningFeedback(moveFocus) {
   const {correct,revealed} = session.work.feedback;
-  fields.result.textContent = correct ? "¡Respuesta correcta!" : revealed ? "Lectura y significado"
-    : current.asksMeaning ? "Revisa el significado" : "Revisa la lectura";
-  fields.reading.textContent = current.kana;
-  fields.meaning.textContent = current.meaning;
-  fields.detail.textContent = learningHasSupport(session) ? current.mnemonic : "";
+  fields.result.textContent = correct ? "¡Respuesta correcta!" : revealed
+    ? current.asksMeaning ? "Tarjeta pospuesta" : "Lectura"
+    : current.asksMeaning ? "Intenta otro significado" : "Revisa la lectura";
+  fields["feedback-answer"].hidden = !correct && current.asksMeaning;
+  fields.reading.textContent = fields["feedback-answer"].hidden ? "" : current.kana;
+  fields.meaning.textContent = correct ? " · " + current.meaning : "";
+  fields.meaning.hidden = !correct;
+  fields.detail.textContent = correct && learningHasSupport(session) ? (current.mnemonic ?? "") : "";
   fields.detail.hidden = !fields.detail.textContent;
+  fields["usage-detail"].textContent = correct ? current.usage || "" : "";
+  fields["usage-detail"].hidden = !fields["usage-detail"].textContent;
+  if (correct) fields["usage-hint"].hidden = true;
   fields["retry-note"].hidden = correct;
   fields["retry-note"].textContent = !session.work.retry ? "Puedes volver a intentarlo al final de esta ronda."
     : session.focus ? "Esta palabra queda entre las pendientes de la unidad."

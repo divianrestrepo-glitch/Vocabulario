@@ -16,6 +16,7 @@ const meaningAliases = {
   "2-16":"esfero|esferográfico|pluma|birome|lapicero",
   "2-17":"lápiz mecánico|lápiz automático|lapicero mecánico",
   "2-21":"bolso|bolsa|maleta|maletas|cartera|morral",
+  "2-22":"disco compacto|disco de audio compacto|cd",
   "2-23":"televisor|tele|TV",
   "2-25":"cámara fotográfica|cámara de fotos",
   "2-26":"computadora|computador|PC",

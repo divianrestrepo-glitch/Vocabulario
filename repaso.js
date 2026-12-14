@@ -107,8 +107,8 @@ function startFlashcardReview(cards) {
     ui.meaning.textContent = current.meaning;
     ui.art.hidden = !current.scene;
     if (current.scene) putStudyArtwork(ui.art,current.scene);
-    ui.note.textContent = current.mnemonic;
-    ui.note.hidden = !current.mnemonic;
+    ui.note.textContent = [current.mnemonic,current.usage].filter(Boolean).join("\n");
+    ui.note.hidden = !ui.note.textContent;
     renderKanjiParts(ui.parts,current);
     ui.back.hidden = false;
     ui.rating.hidden = false;
