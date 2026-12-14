@@ -12,7 +12,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&amp;family=DM+Sans:wght@400;500;700&amp;display=swap">
 <script src="tema.js"></script>
 <link rel="stylesheet" href="estilos.css?v=1.13.4">
-<script src="version.js?v=1.13.5" defer></script>
+<script src="version.js?v=1.13.6" defer></script>
 <script src="meguru.js" defer></script>
 </head>
 <body class="study">
@@ -195,16 +195,16 @@
           </figure>
           <form id="form" novalidate>
             <label id="answer-label" for="answer">Lectura en kana</label>
-            <p id="help" class="note">Escribe en hiragana o katakana. También se acepta rōmaji.</p>
+            <p id="help" class="note">Escribe en kana o rōmaji. Puedes omitir los corchetes.</p>
             <input id="answer" type="text" autocomplete="off" autocapitalize="none" spellcheck="false" aria-describedby="help usage-hint">
             <div class="actions">
               <button id="check" type="submit">Comprobar</button>
-              <button id="reveal" class="quiet" type="button">Ver lectura</button>
+              <button id="reveal" class="quiet" type="button">Ver respuesta</button>
             </div>
           </form>
           <div id="feedback" class="feedback" role="status" hidden>
             <strong id="result"></strong>
-            <p id="feedback-answer" hidden><b id="reading" lang="ja"></b><span id="meaning" hidden></span></p>
+            <p><b id="reading" lang="ja"></b><span id="meaning"></span></p>
             <p id="usage-detail" hidden></p><p id="retry-note" hidden></p>
           </div>
           <div id="continue" class="actions" hidden><button id="next" type="button">Siguiente palabra</button></div>
@@ -235,7 +235,7 @@
   </section>
   <details class="credits">
     <summary>Fuentes del vocabulario</summary>
-    <p>Lecciones 1 a 25 de Minna no Nihongo I, segunda edición. La selección incluye palabras, expresiones y referencias reales del libro. El repaso complementario sigue una lista comunitaria, ya que el JLPT no publica un listado cerrado de vocabulario por nivel.</p>
+    <p>Lecciones 1 a 25 de Minna no Nihongo I, segunda edición. La selección reúne palabras y expresiones de uso general, además de nombres de países. El repaso complementario sigue una lista comunitaria, ya que el JLPT no publica un listado cerrado de vocabulario por nivel.</p>
     <p><a href="https://github.com/vitto4/MinnaNoDS">MinnaNoDS</a>, <a href="https://nihongosenseiapp.com/minna-no-nihongo/">Nihongo Sensei</a> y glosas adaptadas. Para el complemento, <a href="https://github.com/evanclan/OpenJLPT">OpenJLPT</a> y <a href="https://www.edrdg.org/jmdict/j_jmdict.html">JMdict (EDRDG)</a>, con glosas adaptadas y correcciones. Datos de OpenJLPT y JMdict bajo <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</p>
     <p>Radicales y glosas adaptados de <a href="https://www.edrdg.org/kanjidic/kanjd2index_legacy.html">KANJIDIC2 (EDRDG)</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Pictogramas adaptados de <a href="https://github.com/googlefonts/noto-emoji">Noto Emoji</a>, <a href="https://openfontlicense.org/open-font-license-official-text/">SIL Open Font License 1.1</a>. Ejemplos de contadores cotejados con <a href="https://marugoto.jpf.go.jp/assets/docs/download/starter_a/MarugotoStarterWordbook_KH.pdf#page=81">Marugoto, Fundación Japón</a>.</p>
     <p>Componentes de <a href="https://www.kanjipedia.jp/kanji/0002744900/">私 en Kanjipedia</a>. Banderas de <a href="https://flagcdn.com/">Flagcdn</a>.</p>
@@ -255,18 +255,18 @@
   </div>
 </dialog>
 <script src="celebracion.js"></script>
-<script src="mazos.js"></script>
+<script src="mazos.js?v=1.13.6"></script>
 <script src="mnemotecnias.js"></script>
-<script src="datos-ilustraciones.js"></script>
-<script src="ilustraciones.js?v=1.13.5"></script>
+<script src="datos-ilustraciones.js?v=1.13.6"></script>
+<script src="ilustraciones.js?v=1.13.6"></script>
 <script src="repaso.js?v=1.13.2"></script>
 <script src="acumulativo.js"></script>
-<script src="rondas.js"></script>
-<script src="respuestas.js?v=1.13.2"></script>
+<script src="rondas.js?v=1.13.6"></script>
+<script src="respuestas.js?v=1.13.6"></script>
 <script src="progreso.js"></script>
 <script>
 const byId = id => document.getElementById(id);
-const fields = Object.fromEntries("exercise stage round focus-label prompt word usage-hint scene visual mnemonic-back mnemonic-term mnemonic-note mnemonic-use mnemonic-parts mnemonic-controls flip form answer-label answer check reveal feedback result feedback-answer reading meaning usage-detail continue next done done-title done-description difficult-words advance advance-lesson retry-note count bar round-progress round-count round-bar save-note lesson help confetti round-fanfare".split(" ").map(id => [id,byId(id)]));
+const fields = Object.fromEntries("exercise stage round focus-label prompt word usage-hint scene visual mnemonic-back mnemonic-term mnemonic-note mnemonic-use mnemonic-parts mnemonic-controls flip form answer-label answer check reveal feedback result reading meaning usage-detail continue next done done-title done-description difficult-words advance advance-lesson retry-note count bar round-progress round-count round-bar save-note lesson help confetti round-fanfare".split(" ").map(id => [id,byId(id)]));
 const storageKey = "estacion-nihongo-l5-v1";
 const unlockedLessonKey = "estacion-nihongo-unlocked-lesson";
 // Títulos temáticos en español a partir de los diálogos y el vocabulario.
@@ -311,7 +311,7 @@ function spoken(text) {
 function normalize(text) {
   return text.normalize("NFKC").toLowerCase()
     .replace(/[ァ-ヶ]/g, letter => String.fromCharCode(letter.charCodeAt(0) - 0x60))
-    .replace(/[\s~〜、。・,.;:！!?？…「」"'［\]()（）\/\-－]/g, "");
+    .replace(/[\s~〜、。・,.;:！!?？…「」"'\[\]［］()（）\/\-－]/g, "");
 }
 
 function variants(text, phonetic = false) {
@@ -322,7 +322,7 @@ function variants(text, phonetic = false) {
     for (const match of value.matchAll(/\[([^\]]*)\]|\(([^)]*)\)/g)) {
       const before = value.slice(last, match.index);
       const optional = match[1] ?? match[2];
-      const isExample = /[~〜]/.test(optional);
+      const isExample = /[~〜]/.test(optional) && !/^\s*[~〜]/.test(optional);
       const isAlternate = match[2] !== undefined;
       prefixes = prefixes.flatMap(prefix => isAlternate
         ? [prefix + before, prefix + optional, optional]
@@ -348,7 +348,7 @@ const themes = [
   ["accion","N5 extra · Acciones y expresiones",/./],
 ];
 
-const extraReadingAnswers = {"5-57":["hutuu","hutū"]};
+const extraReadingAnswers = {"3-40":["omisete kudasai"],"5-57":["hutuu","hutū"]};
 
 function makeCard(row) {
   const [id,term,kana,romaji,meaning] = row;
@@ -369,9 +369,9 @@ function makeCard(row) {
     const asOo = standard.replace(/ō/g,"oo");
     return [asOu, asOo, unaccent(value)];
   });
-  return {id, term:termText, kana:reading, japanesePrompt, asksMeaning, meaning, scene,usage:minnaLessonTwoUsage[id] ?? "",
+  return {id, term:termText, kana:reading.replace(/[\[\]［］]/g,""), japanesePrompt, asksMeaning, meaning, scene,usage:minnaLessonTwoUsage[id] ?? minnaLessonThreeUsage[id] ?? "",
     meanings:asksMeaning ? meaningAnswers(id,meaning) : null,
-    allowed:[...variants(kana,true),...latin,...expanded,...(extraReadingAnswers[id] || [])], mnemonic:scene?.note || studyKanjiNote(id,scene)};
+    allowed:[...variants(kana,true),...latin,...expanded,...(extraReadingAnswers[id] || []).map(normalize)], mnemonic:scene?.note || studyKanjiNote(id,scene)};
 }
 
 const decks = Object.fromEntries(Array.from({length:lastMinnaLesson},(_,index) => {
@@ -620,7 +620,6 @@ function renderLearning(moveFocus = false) {
   fields.answer.removeAttribute("aria-invalid");
   fields.check.hidden = false;
   fields.reveal.hidden = false;
-  fields.reveal.textContent = current.asksMeaning ? "Saltar por ahora" : "Ver lectura";
   const usageHint = supported && (current.asksMeaning || !pictured) ? current.usage : "";
   fields["usage-hint"].textContent = usageHint || "";
   fields["usage-hint"].hidden = !usageHint;
@@ -629,7 +628,7 @@ function renderLearning(moveFocus = false) {
   fields.continue.hidden = true;
   fields["answer-label"].textContent = current.asksMeaning ? "Significado" : "Lectura en kana";
   fields.help.textContent = current.asksMeaning ? "Puedes usar una traducción equivalente."
-    : "Escribe en hiragana o katakana. También se acepta rōmaji.";
+    : "Escribe en kana o rōmaji. Puedes omitir los corchetes.";
   if (pictured) showPicture();
   if (session.work.feedback) renderLearningFeedback(moveFocus);
   else if (moveFocus) fields.answer.focus();
@@ -735,7 +734,7 @@ function finish(revealed) {
   const answer = practiceAnswer(current,fields.answer.value);
   if (!revealed && !answer) {
     fields.answer.setAttribute("aria-invalid","true");
-    fields.help.textContent = current.asksMeaning ? "Escribe el significado o usa «Saltar por ahora»." : "Escribe la lectura o usa «Ver lectura».";
+    fields.help.textContent = current.asksMeaning ? "Escribe el significado o usa «Ver respuesta»." : "Escribe la lectura o usa «Ver respuesta».";
     fields.answer.focus();
     return;
   }
@@ -748,13 +747,11 @@ function finish(revealed) {
 function renderLearningFeedback(moveFocus) {
   const {correct,revealed} = session.work.feedback;
   fields.result.textContent = correct ? "¡Respuesta correcta!" : revealed
-    ? current.asksMeaning ? "Tarjeta pospuesta" : "Lectura"
-    : current.asksMeaning ? "Intenta otro significado" : "Revisa la lectura";
-  fields["feedback-answer"].hidden = !correct && current.asksMeaning;
-  fields.reading.textContent = fields["feedback-answer"].hidden ? "" : current.kana;
-  fields.meaning.textContent = correct ? " · " + current.meaning : "";
-  fields.meaning.hidden = !correct;
-  fields["usage-detail"].textContent = correct && !learningHasSupport(session) ? current.usage || "" : "";
+    ? "Lectura y significado"
+    : current.asksMeaning ? "Revisa el significado" : "Revisa la lectura";
+  fields.reading.textContent = current.kana;
+  fields.meaning.textContent = " · " + current.meaning;
+  fields["usage-detail"].textContent = !learningHasSupport(session) ? current.usage || "" : "";
   fields["usage-detail"].hidden = !fields["usage-detail"].textContent;
   fields["retry-note"].hidden = correct;
   fields["retry-note"].textContent = !session.work.retry ? "Puedes volver a intentarlo al final de esta ronda."

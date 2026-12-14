@@ -112,10 +112,13 @@ function continueLearningSession(session,ids) {
 
 function restoreLearningSession(saved,ids,retiredIds = []) {
   if (isLearningSession(saved,ids)) return saved;
-  if (!retiredIds.length || !isLearningSession(saved,[...ids,...retiredIds])) return null;
+  const retired = new Set(retiredIds);
+  const previousOrder = saved?.work?.order;
+  if (!Array.isArray(previousOrder)) return null;
+  const remainingRetired = previousOrder.filter(id => retired.has(id));
+  if (!remainingRetired.length || !isLearningSession(saved,[...ids,...remainingRetired])) return null;
 
   const {work,focus} = saved;
-  const retired = new Set(retiredIds);
   const keep = id => !retired.has(id);
   if (!keep(work.pending[0])) work.feedback = null;
   for (const key of ["order","pending","missed","unresolved"]) {

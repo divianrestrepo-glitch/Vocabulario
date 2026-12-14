@@ -35,9 +35,6 @@ const counters = {
 };
 
 const standaloneNotes = {
-  "3-30":"階 es un piso de un edificio. La forma 阝 a la izquierda es el radical de colina. １階 es いっかい y ３階 es さんがい.",
-  "3-31":"何 pregunta «qué» y 階 marca el piso de un edificio. Aquí el contador cambia a がい: なんがい.",
-  "3-32":"円 es «yen» aquí. En un precio, coloca 円 después del número: １００円（ひゃくえん）.",
   "4-13":"時 marca la hora del reloj. Imagina un dial apuntando a las tres: ３時（さんじ）. Para duración se añade 間.",
   "4-14":"分 señala los minutos. La lectura cambia: １分（いっぷん）, ２分（にふん）, ３分（さんぷん）.",
   "4-15":"半 es «mitad». En un reloj, ３時半（さんじはん） indica las 3:30.",
@@ -52,7 +49,6 @@ const standaloneNotes = {
   "5-57":"普通 significa «normal» u «ordinario». 通 también aparece en palabras de paso o circulación. En la estación, el local para en todos los puntos del dibujo. Se lee ふつう.",
   "5-58":"急 significa «prisa» y 行 es «ir». El tren con prisa deja algunas paradas atrás. Recuerda las vocales largas de きゅうこう.",
   "5-59":"特 significa «especial» y 急 evoca la prisa. Imagina el tren especial que pasa de largo por más estaciones. La っ pequeña de とっきゅう marca una pausa breve.",
-  "5-60":"甲子園 es el nombre propio Kōshien. 園 aparece también en 公園, «parque». Asócialo con el estadio de béisbol.",
   "11-27":"切 es «cortar» y 手 es «mano». Para memorizar 切手 imagina separar un sello perforado con la mano, antes de pegarlo en el sobre.",
   "12-8":"暖 aparece con el radical 日 y se usa para clima o ambiente cálido. 温 aparece con 氵, agua, y se usa para algo tibio al tacto, como una taza.",
   "16-3":"乗 es «subir a un vehículo» y 換 es «cambiar una cosa por otra». La escena muestra el cambio de una línea a otra.",
@@ -174,11 +170,7 @@ const minnaLessonThreeDescriptions = [
   "Una clienta señala el producto que el vendedor va a empacar.",
   "El Coliseo de Roma y una bandera verde, blanca y roja.",
   "El Cervino sobre un pueblo alpino y una bandera roja con cruz blanca.",
-  "La torre Eiffel y una bandera azul, blanca y roja.",
-  "Un obelisco coronado por una llama dorada destaca en una ciudad de Indonesia.",
-  "El templo Wat Arun se levanta junto a un río y una bandera de Tailandia.",
-  "La Puerta de Brandeburgo y una bandera negra, roja y dorada.",
-  "Un tren bala espera en una estación elevada junto a la silueta de un castillo de Osaka."
+  "La torre Eiffel y una bandera azul, blanca y roja."
 ];
 
 const minnaLessonTwoKanjiNotes = {
@@ -225,13 +217,58 @@ const minnaLessonTwoUsage = {
   "2-46":"Se usa como respuesta cuando la otra persona cierra una presentación con よろしく. こちらこそ hace recíproco el gesto."
 };
 
+const minnaLessonThreeKanjiNotes = {
+  "3-9":"Imagina que alguien enseña (教) dentro de cuatro paredes (室), con una pizarra al fondo.",
+  "3-10":"Imagina un gran salón (堂) donde todos dejan lo que están haciendo para comer (食).",
+  "3-11":"Piensa en un asunto pendiente (事) que te lleva a cumplir una tarea (務) en un lugar concreto (所).",
+  "3-12":"Imagina que varias personas se reúnen (会) a deliberar (議) detrás de la puerta de una misma sala (室).",
+  "3-13":"Imagina que alguien recibe (受) tu nombre al llegar y te coloca (付) una credencial.",
+  "3-15":"Imagina que una parte (部) de la casa queda detrás de una cubierta (屋), reservada para ti.",
+  "3-16":"En la forma cortés, primero imagina tu mano (手) y luego el agua que usas para lavarla (洗).",
+  "3-17":"Imagina varios niveles (階) unidos por peldaños (段), como en el dibujo.",
+  "3-20":"Se mueve (動) por sí sola (自). Imagina que, al pagar, la máquina (機) vende (売) y despacha el producto (販) sin que nadie la atienda.",
+  "3-21":"Imagina una corriente eléctrica (電) que lleva una conversación (話) hasta otra persona.",
+  "3-22":"Imagina que el marco de 国 delimita un mapa y que dentro guardas una pequeña joya (玉) que representa tu lugar de origen.",
+  "3-23":"Imagina a la gente que se reúne (会) cada mañana para trabajar como una organización (社).",
+  "3-25":"Imagina que el cuero (革) cambia de forma (化) al ajustarse a tu pie.",
+  "3-28":"Imagina un espacio (場) del almacén en el que alguien se dedica a vender (売) un tipo de producto.",
+  "3-29":"Traza una línea en el suelo (地) e imagina que las escaleras siguen por debajo (下).",
+  "3-30":"Imagina que 阝 es la subida y que, cada vez que la recorres, llegas a otro nivel de lo que ves en el dibujo.",
+  "3-31":"Imagina que miras los números del panel y combinas la pregunta (何) con el nivel del edificio (階).",
+  "3-32":"Imagina que al ver el marco de 円 en una etiqueta piensas en el contorno redondo de las monedas del dibujo.",
+  "3-34":"Busca el trazo 一 sobre la forma de 白. Imagina que esa raya es la ranura de la alcancía y que por ahí entra la moneda de la tarjeta.",
+  "3-35":"Busca el trazo inclinado sobre 十. Imagina que es la mano que desliza el billete rosa por encima de la caja.",
+  "3-36":"Imagina que el primer trazo es el borde del billete y que los trazos curvos de abajo forman el pliegue al guardarlo.",
+  "3-40":"Imagina un ojo (目) sobre unas piernas (儿) que se acercan al mostrador para mirar mejor lo que sostiene el vendedor (見)."
+};
+
+const minnaLessonThreeUsage = {
+  "3-1":"Lo señalado está junto a quien habla.",
+  "3-2":"Lo señalado está cerca de quien escucha.",
+  "3-3":"Lo señalado queda lejos de las dos personas.",
+  "3-4":"Úsalo cuando buscas algo en un plano o necesitas ubicar un lugar.",
+  "3-5":"Gesto cortés para guiar a alguien hacia un lugar cercano a ti.",
+  "3-6":"Gesto cortés hacia el lugar que queda del lado de la otra persona.",
+  "3-7":"Gesto cortés para indicar un lugar lejos de ambas personas.",
+  "3-8":"Sirve para preguntar cortésmente por una dirección o por una opción entre dos.",
+  "3-22":"Con お se usa al preguntarle con cortesía a alguien de dónde viene.",
+  "3-30":"Va después de un número al hablar de un edificio.",
+  "3-31":"Útil al mirar un directorio o al entrar a un ascensor.",
+  "3-33":"Úsalo con el vendedor al preguntar por el precio de un producto.",
+  "3-37":"Puedes decirlo para llamar la atención antes de preguntar en un local.",
+  "3-38":"Funciona después de un gesto pequeño, como recibir el cambio, cuando la conversación es breve.",
+  "3-39":"Lo dice quien atiende el negocio cuando llega una visita o un cliente.",
+  "3-40":"Se usa cuando quieres examinar un producto que tiene el vendedor.",
+  "3-41":"Introduce lo que decides o propones a partir de lo que se acaba de decir.",
+  "3-42":"Úsalo para pedir el artículo que ya escogiste."
+};
+
 function describeStudyScene(id, meaning) {
   const [lesson,index] = id.split("-");
   const tile = Number(index) - 1;
   const descriptions = {"2":minnaLessonTwoDescriptions,"3":minnaLessonThreeDescriptions}[lesson];
   const alt = descriptions?.[tile];
   if (alt) {
-    if (id === "3-49") return {image:"minna-3-shin-osaka.webp",alt};
     const sheet = "abc"[Math.floor(tile / 16)];
     return {atlas:"minna-" + lesson + "-" + sheet + ".webp",tile:tile % 16,alt};
   }
@@ -250,7 +287,8 @@ function describeStudyScene(id, meaning) {
 }
 
 function studyKanjiNote(id,scene) {
-  if (minnaLessonTwoKanjiNotes[id]) return minnaLessonTwoKanjiNotes[id];
+  const studyNote = minnaLessonTwoKanjiNotes[id] ?? minnaLessonThreeKanjiNotes[id];
+  if (studyNote) return studyNote;
   if (standaloneNotes[id]) return standaloneNotes[id];
   if (scene?.note) return scene.note;
   if (scene?.kind?.match(/^date\d+$/)) {
@@ -387,13 +425,6 @@ function makeStudyArtwork(scene) {
     flag.src = scene.flag;
     return flag;
   }
-  if (scene.image) {
-    const artwork = document.createElement("img");
-    artwork.className = "mnemonic-tile";
-    artwork.alt = "";
-    artwork.src = scene.image;
-    return artwork;
-  }
   if (scene.sheet || scene.atlas) {
     const tile = artElement("mnemonic-tile");
     const atlas = scene.atlas ?? "minna-1-" + scene.sheet + ".webp";
@@ -442,7 +473,7 @@ function putStudyArtwork(container,scene) {
   const artwork = makeStudyArtwork(scene);
   artwork.setAttribute("aria-hidden","true");
   container.classList.add("illustrated");
-  container.classList.toggle("study-illustration",!scene.sheet && !scene.atlas && !scene.image && !scene.flag);
+  container.classList.toggle("study-illustration",!scene.sheet && !scene.atlas && !scene.flag);
   container.setAttribute("aria-label",scene.alt);
   container.replaceChildren(artwork);
 }
