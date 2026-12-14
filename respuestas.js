@@ -34,7 +34,7 @@ const meaningAliases = {
   "3-6":"por ahí|para ahí|por ese lado|hacia ese lado",
   "3-7":"por allí|por allá|para allá|hacia allá|por aquel lado",
   "3-8":"cuál|cuál de los dos|hacia dónde|por dónde|qué dirección",
-  "3-14":"lobby|entrada|vestíbulo de entrada",
+  "3-14":"lobby|entrada|vestíbulo de entrada|recepción|recepción del hotel|recepción de hotel|zona de recepción|área de recepción|sala de recepción",
   "3-19":"escaleras mecánicas|escalera eléctrica|escaleras eléctricas",
   "3-24":"casa|hogar|en casa|mi vivienda",
   "3-33":"cuánto cuesta|qué precio tiene|cuánto vale|cuál es el precio",

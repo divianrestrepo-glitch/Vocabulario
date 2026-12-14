@@ -251,6 +251,7 @@ const minnaLessonThreeUsage = {
   "3-6":"Gesto cortés hacia el lugar que queda del lado de la otra persona.",
   "3-7":"Gesto cortés para indicar un lugar lejos de ambas personas.",
   "3-8":"Sirve para preguntar cortésmente por una dirección o por una opción entre dos.",
+  "3-14":"Se refiere al espacio de entrada del edificio, por ejemplo donde están los sofás. El mostrador donde te atienden se llama 受付.",
   "3-22":"Con お se usa al preguntarle con cortesía a alguien de dónde viene.",
   "3-30":"Va después de un número al hablar de un edificio.",
   "3-31":"Útil al mirar un directorio o al entrar a un ascensor.",
