@@ -232,6 +232,11 @@ input {
   font-size: 1.1rem;
 }
 input:disabled { background: #f9eee6; }
+form:has(+ .feedback.good:not([hidden])) input:disabled {
+  background: #e6eee0;
+  border-color: #64865a;
+  opacity: 1;
+}
 input[aria-invalid="true"] { border-color: var(--berry); }
 .actions { justify-content: flex-start; flex-wrap: wrap; margin-top: .9rem; }
 .feedback { border: 1px solid #ebcbd0; border-radius: .78rem; background: #f8e0e3; margin-top: 1rem; padding: .7rem .9rem; }
@@ -763,6 +768,10 @@ main { padding-bottom: 4rem; }
   border-color: #977587;
 }
 [data-theme="dark"] input:disabled { background: #382531; }
+[data-theme="dark"] form:has(+ .feedback.good:not([hidden])) input:disabled {
+  background: #293f33;
+  border-color: #83b79b;
+}
 [data-theme="dark"] input[aria-invalid="true"] { border-color: var(--berry); }
 [data-theme="dark"] :is(.scene,.flash-back,.mnemonic-back,.visual.illustrated) {
   background: var(--dark-layer);
