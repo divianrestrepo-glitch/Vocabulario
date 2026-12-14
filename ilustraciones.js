@@ -129,6 +129,58 @@ const minnaLessonTwoDescriptions = [
   "Dos personas que se acaban de conocer se corresponden con una reverencia."
 ];
 
+const minnaLessonThreeDescriptions = [
+  "Una persona señala una baldosa rosa junto a sus propios pies.",
+  "Una persona señala la baldosa rosa que está junto a su interlocutor.",
+  "Dos personas miran hacia una baldosa rosa al fondo del pasillo.",
+  "Una visitante busca una sala en un plano del edificio.",
+  "La recepcionista invita a acercarse al paso que queda junto a ella.",
+  "La recepcionista indica el paso que queda junto a la otra persona.",
+  "La recepcionista muestra el camino hacia un arco lejano.",
+  "Una visitante pregunta cuál de los dos pasillos debe tomar.",
+  "Una profesora está frente a una pizarra y varias filas de pupitres.",
+  "Varias personas almuerzan con bandejas en un salón con muchas mesas.",
+  "Varias personas trabajan frente a sus computadores, rodeadas de archivadores.",
+  "Un grupo conversa alrededor de una mesa con cuadernos y una pizarra.",
+  "Una persona recibe a una visitante detrás de un mostrador con timbre.",
+  "El espacio de entrada de un hotel tiene sofás y ventanales.",
+  "Un espacio privado con cama y ventana.",
+  "Una puerta con un pictograma sanitario está junto a un lavamanos.",
+  "Una persona sube a pie por unos peldaños con baranda.",
+  "Una persona espera junto a unas puertas metálicas y un panel de botones.",
+  "Una persona sube por unos peldaños móviles entre dos pasamanos.",
+  "Una persona introduce una moneda en una máquina llena de bebidas.",
+  "Una persona habla con un auricular conectado por un cable.",
+  "Una persona señala en un globo el lugar de donde viene.",
+  "Varias personas entran a trabajar en un edificio comercial.",
+  "Una persona llega a una casa acogedora y la saludan desde la puerta.",
+  "Un par de zapatos marrones está sobre un exhibidor.",
+  "Una prenda lila anudada descansa junto al cuello de una camisa.",
+  "Una botella y una copa con una bebida roja están sobre un banco.",
+  "Una persona atiende detrás del mostrador de una sección de la tienda.",
+  "Un corte del edificio muestra un cuarto por debajo del nivel de la calle.",
+  "Un edificio muestra los números de sus niveles con uno resaltado.",
+  "Una persona mira el directorio para averiguar en qué nivel queda su destino.",
+  "Unas monedas japonesas acompañan una etiqueta con el símbolo ¥.",
+  "Una persona señala una etiqueta de precio con un signo de interrogación.",
+  "Una moneda plateada muestra el número 100.",
+  "Un billete marca 1.000.",
+  "Un billete marca 10.000.",
+  "Una persona levanta la mano para llamar discretamente la atención de quien atiende.",
+  "Una persona sonríe y hace una inclinación breve al recibir el cambio.",
+  "Una persona saluda con una reverencia a una clienta que entra a la tienda.",
+  "Un vendedor levanta una corbata para que una clienta pueda verla de cerca.",
+  "Una persona pasa de considerar unas opciones a fijarse en otro estante.",
+  "Una clienta señala el producto que el vendedor va a empacar.",
+  "El Coliseo de Roma y una bandera verde, blanca y roja.",
+  "El Cervino sobre un pueblo alpino y una bandera roja con cruz blanca.",
+  "La torre Eiffel y una bandera azul, blanca y roja.",
+  "Un obelisco coronado por una llama dorada destaca en una ciudad de Indonesia.",
+  "El templo Wat Arun se levanta junto a un río y una bandera de Tailandia.",
+  "La Puerta de Brandeburgo y una bandera negra, roja y dorada.",
+  "Un tren bala espera en una estación elevada junto a la silueta de un castillo de Osaka."
+];
+
 const minnaLessonTwoKanjiNotes = {
   "2-7":"Busca la línea pequeña cerca de la raíz de 木. Imagina que marca el origen de todas las páginas que ves en la escena.",
   "2-8":"Imagina que una palabra del discurso (辞) se queda congelada justo donde alguien la escribió (書).",
@@ -176,8 +228,12 @@ const minnaLessonTwoUsage = {
 function describeStudyScene(id, meaning) {
   const [lesson,index] = id.split("-");
   const tile = Number(index) - 1;
-  if (lesson === "2" && minnaLessonTwoDescriptions[tile]) {
-    return {atlas:"minna-2-" + "abc"[Math.floor(tile / 16)] + ".webp",tile:tile % 16,alt:minnaLessonTwoDescriptions[tile]};
+  const descriptions = {"2":minnaLessonTwoDescriptions,"3":minnaLessonThreeDescriptions}[lesson];
+  const alt = descriptions?.[tile];
+  if (alt) {
+    if (id === "3-49") return {image:"minna-3-shin-osaka.webp",alt};
+    const sheet = "abc"[Math.floor(tile / 16)];
+    return {atlas:"minna-" + lesson + "-" + sheet + ".webp",tile:tile % 16,alt};
   }
   const entry = minnaIllustrations[lesson]?.[Number(index)-1];
   if (!entry) return null;
@@ -331,6 +387,13 @@ function makeStudyArtwork(scene) {
     flag.src = scene.flag;
     return flag;
   }
+  if (scene.image) {
+    const artwork = document.createElement("img");
+    artwork.className = "mnemonic-tile";
+    artwork.alt = "";
+    artwork.src = scene.image;
+    return artwork;
+  }
   if (scene.sheet || scene.atlas) {
     const tile = artElement("mnemonic-tile");
     const atlas = scene.atlas ?? "minna-1-" + scene.sheet + ".webp";
@@ -379,7 +442,7 @@ function putStudyArtwork(container,scene) {
   const artwork = makeStudyArtwork(scene);
   artwork.setAttribute("aria-hidden","true");
   container.classList.add("illustrated");
-  container.classList.toggle("study-illustration",!scene.sheet && !scene.atlas && !scene.flag);
+  container.classList.toggle("study-illustration",!scene.sheet && !scene.atlas && !scene.image && !scene.flag);
   container.setAttribute("aria-label",scene.alt);
   container.replaceChildren(artwork);
 }
