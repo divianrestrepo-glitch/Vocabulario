@@ -81,8 +81,62 @@ const calendarKinds = {
 };
 const numeralPictures = {thousand:"1.000",tenThousand:"10.000",hundredMillion:"100.000.000",hour:"3:00",minute:"3:05"};
 
+// The atlas cells follow the vocabulary IDs in reading order, 16 per sheet.
+const minnaLessonTwoDescriptions = [
+  "La persona que habla señala la taza que tiene junto al pecho.",
+  "La persona que habla señala la taza que sostiene su interlocutora.",
+  "Dos personas señalan una taza que está lejos de ambas.",
+  "Quien habla toca el libro rosa que tiene delante.",
+  "Quien habla indica el libro rosa que está junto a la otra persona.",
+  "Dos personas señalan un libro rosa que está lejos, en un estante.",
+  "Un libro de tapa dura descansa entreabierto sobre una mesa.",
+  "Una mano consulta un diccionario abierto con columnas y pestañas.",
+  "Una revista abierta muestra una doble página de moda.",
+  "Un periódico doblado muestra columnas de noticias.",
+  "Un cuaderno abierto tiene espiral y hojas rayadas.",
+  "Una mano abre una agenda de bolsillo con una cuadrícula semanal.",
+  "Una persona entrega su tarjeta de visita con las dos manos.",
+  "Una mano sostiene una tarjeta de plástico con chip.",
+  "Un lápiz de madera muestra la punta de grafito y un borrador.",
+  "Un bolígrafo traza una línea de tinta azul.",
+  "Una mano presiona el botón de un portaminas junto a sus minas de repuesto.",
+  "Una llave metálica está unida a un aro.",
+  "Un reloj de pared tiene dos manecillas.",
+  "Un paraguas rosa abierto protege de la lluvia.",
+  "Una persona recoge un bolso de asas y correa.",
+  "Una mano sostiene un disco compacto brillante junto a su caja.",
+  "Un televisor muestra un paisaje.",
+  "Una radio tiene una rejilla, un dial y una antena.",
+  "Una cámara fotográfica con lente y correa descansa sobre una mesa.",
+  "Una computadora de escritorio tiene pantalla, teclado y ratón.",
+  "Un automóvil azul está estacionado en la calle.",
+  "Un escritorio de madera tiene cajones y una lámpara.",
+  "Una silla de madera tiene un cojín rosa.",
+  "Una barra de chocolate abierta deja ver varios trozos.",
+  "Una taza de café humea junto a unos granos.",
+  "Una persona que vuelve de viaje entrega un regalo junto a su equipaje.",
+  "Una estudiante usa auriculares y un libro con banderas del Reino Unido y Estados Unidos.",
+  "Una estudiante usa auriculares y un libro con la bandera de Japón.",
+  "Tres libros de idiomas tienen banderas distintas y globos de diálogo.",
+  "Una persona se pregunta qué hay dentro de la bolsa.",
+  "Una persona sonríe y asiente para confirmar lo que dice su interlocutor.",
+  "Una persona levanta tímidamente la mano para llamar la atención en recepción.",
+  "Una persona abre mucho los ojos, sorprendida por lo que acaba de oír.",
+  "Una anfitriona ofrece una taza a su invitada.",
+  "Una persona agradece con una reverencia que le hayan devuelto su bufanda.",
+  "Una persona escucha una explicación y muestra que ya entendió.",
+  "Una persona niega con la cabeza e indica el bolso correcto.",
+  "Una persona descubre una llave en el suelo y la señala.",
+  "Una persona que acaba de incorporarse a una oficina saluda a quien la va a guiar.",
+  "Dos personas que se acaban de conocer se corresponden con una reverencia."
+];
+
 function describeStudyScene(id, meaning) {
   const [lesson,index] = id.split("-");
+  const tile = Number(index) - 1;
+  if (lesson === "2" && minnaLessonTwoDescriptions[tile]) {
+    return {atlas:"minna-2-" + "abc"[Math.floor(tile / 16)] + ".webp",tile:tile % 16,alt:minnaLessonTwoDescriptions[tile]};
+  }
   const entry = minnaIllustrations[lesson]?.[Number(index)-1];
   if (!entry) return null;
   if (!entry.startsWith("@")) return {symbols:entry, alt:"Pista visual: " + meaning};
@@ -234,9 +288,10 @@ function makeStudyArtwork(scene) {
     flag.src = scene.flag;
     return flag;
   }
-  if (scene.sheet) {
+  if (scene.sheet || scene.atlas) {
     const tile = artElement("mnemonic-tile");
-    tile.style.backgroundImage = 'url("minna-1-'+scene.sheet+'.webp")';
+    const atlas = scene.atlas ?? "minna-1-" + scene.sheet + ".webp";
+    tile.style.backgroundImage = 'url("' + atlas + '")';
     tile.style.backgroundPosition = (scene.tile%4)*100/3+"% "+Math.floor(scene.tile/4)*100/3+"%";
     return tile;
   }
@@ -281,7 +336,7 @@ function putStudyArtwork(container,scene) {
   const artwork = makeStudyArtwork(scene);
   artwork.setAttribute("aria-hidden","true");
   container.classList.add("illustrated");
-  container.classList.toggle("study-illustration",!scene.sheet && !scene.flag);
+  container.classList.toggle("study-illustration",!scene.sheet && !scene.atlas && !scene.flag);
   container.setAttribute("aria-label",scene.alt);
   container.replaceChildren(artwork);
 }
