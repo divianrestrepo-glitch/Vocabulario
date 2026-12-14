@@ -12,7 +12,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&amp;family=DM+Sans:wght@400;500;700&amp;display=swap">
 <script src="tema.js"></script>
 <link rel="stylesheet" href="estilos.css?v=1.13.2">
-<script src="version.js?v=1.13.2" defer></script>
+<script src="version.js?v=1.13.3" defer></script>
 <script src="meguru.js" defer></script>
 </head>
 <body class="study">
@@ -205,7 +205,7 @@
           <div id="feedback" class="feedback" role="status" hidden>
             <strong id="result"></strong>
             <p id="feedback-answer" hidden><b id="reading" lang="ja"></b><span id="meaning" hidden></span></p>
-            <p id="detail" hidden></p><p id="usage-detail" hidden></p><p id="retry-note" hidden></p>
+            <p id="usage-detail" hidden></p><p id="retry-note" hidden></p>
           </div>
           <div id="continue" class="actions" hidden><button id="next" type="button">Siguiente palabra</button></div>
         </div>
@@ -266,7 +266,7 @@
 <script src="progreso.js"></script>
 <script>
 const byId = id => document.getElementById(id);
-const fields = Object.fromEntries("exercise stage round focus-label prompt word usage-hint scene visual mnemonic-back mnemonic-term mnemonic-note mnemonic-use mnemonic-parts mnemonic-controls flip form answer-label answer check reveal feedback result feedback-answer reading meaning detail usage-detail continue next done done-title done-description difficult-words advance advance-lesson retry-note count bar round-progress round-count round-bar save-note lesson help confetti round-fanfare".split(" ").map(id => [id,byId(id)]));
+const fields = Object.fromEntries("exercise stage round focus-label prompt word usage-hint scene visual mnemonic-back mnemonic-term mnemonic-note mnemonic-use mnemonic-parts mnemonic-controls flip form answer-label answer check reveal feedback result feedback-answer reading meaning usage-detail continue next done done-title done-description difficult-words advance advance-lesson retry-note count bar round-progress round-count round-bar save-note lesson help confetti round-fanfare".split(" ").map(id => [id,byId(id)]));
 const storageKey = "estacion-nihongo-l5-v1";
 const unlockedLessonKey = "estacion-nihongo-unlocked-lesson";
 // Títulos temáticos en español a partir de los diálogos y el vocabulario.
@@ -621,7 +621,7 @@ function renderLearning(moveFocus = false) {
   fields.check.hidden = false;
   fields.reveal.hidden = false;
   fields.reveal.textContent = current.asksMeaning ? "Saltar por ahora" : "Ver lectura";
-  const usageHint = supported && current.asksMeaning ? current.usage : "";
+  const usageHint = supported && (current.asksMeaning || !pictured) ? current.usage : "";
   fields["usage-hint"].textContent = usageHint || "";
   fields["usage-hint"].hidden = !usageHint;
   fields.scene.hidden = true;
@@ -754,11 +754,8 @@ function renderLearningFeedback(moveFocus) {
   fields.reading.textContent = fields["feedback-answer"].hidden ? "" : current.kana;
   fields.meaning.textContent = correct ? " · " + current.meaning : "";
   fields.meaning.hidden = !correct;
-  fields.detail.textContent = correct && learningHasSupport(session) ? (current.mnemonic ?? "") : "";
-  fields.detail.hidden = !fields.detail.textContent;
-  fields["usage-detail"].textContent = correct ? current.usage || "" : "";
+  fields["usage-detail"].textContent = correct && !learningHasSupport(session) ? current.usage || "" : "";
   fields["usage-detail"].hidden = !fields["usage-detail"].textContent;
-  if (correct) fields["usage-hint"].hidden = true;
   fields["retry-note"].hidden = correct;
   fields["retry-note"].textContent = !session.work.retry ? "Puedes volver a intentarlo al final de esta ronda."
     : session.focus ? "Esta palabra queda entre las pendientes de la unidad."
