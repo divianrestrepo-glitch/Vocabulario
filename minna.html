@@ -12,7 +12,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&amp;family=DM+Sans:wght@400;500;700&amp;display=swap">
 <script src="tema.js"></script>
 <link rel="stylesheet" href="estilos.css?v=1.13.9">
-<script src="version.js?v=1.13.14" defer></script>
+<script src="version.js?v=1.13.15" defer></script>
 <script src="meguru.js" defer></script>
 </head>
 <body class="study">
@@ -255,7 +255,9 @@
     </div>
   </div>
 </dialog>
-<script src="celebracion.js"></script>
+<audio id="answer-correct-sound" src="respuesta-acierto.wav" preload="auto"></audio>
+<audio id="answer-incorrect-sound" src="respuesta-error.wav" preload="auto"></audio>
+<script src="celebracion.js?v=1.13.15"></script>
 <script src="mazos.js?v=1.13.6"></script>
 <script src="mnemotecnias.js?v=1.13.10"></script>
 <script src="datos-ilustraciones.js?v=1.13.11"></script>
@@ -263,7 +265,7 @@
 <script src="origenes.js?v=1.13.8"></script>
 <script src="repaso.js?v=1.13.14"></script>
 <script src="teclado.js?v=1.13.12"></script>
-<script src="acumulativo.js?v=1.13.14"></script>
+<script src="acumulativo.js?v=1.13.15"></script>
 <script src="rondas.js?v=1.13.6"></script>
 <script src="respuestas.js?v=1.13.13"></script>
 <script src="progreso.js"></script>
@@ -740,7 +742,9 @@ function finish(revealed) {
     fields.answer.focus();
     return;
   }
-  storeLearningAnswer(session,!revealed && matchesPracticeAnswer(current,answer),revealed);
+  const correct = !revealed && matchesPracticeAnswer(current,answer);
+  storeLearningAnswer(session,correct,revealed);
+  if (!revealed) playAnswerSound(correct);
   saveLearningSession();
   renderLearningFeedback(true);
   renderProgress();

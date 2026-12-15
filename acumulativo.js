@@ -139,6 +139,7 @@ function startCumulativeReview() {
       return;
     }
     const correct = !skipped && matchesPracticeAnswer(card,answer);
+    if (!skipped) playAnswerSound(correct);
     record(card,correct);
     if (correct) remembered += 1;
     else queue.push(current);

@@ -56,3 +56,12 @@ function showLessonCelebration({nextLesson,newlyUnlocked,finalLesson}) {
     document.getElementById("done-title").focus();
   },{once:true});
 }
+
+let lastAnswerSound;
+function playAnswerSound(correct) {
+  const sound = document.getElementById(correct ? "answer-correct-sound" : "answer-incorrect-sound");
+  lastAnswerSound?.pause();
+  sound.currentTime = 0;
+  lastAnswerSound = sound;
+  sound.play().catch(() => {});
+}
