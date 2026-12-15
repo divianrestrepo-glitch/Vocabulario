@@ -6710,6 +6710,802 @@ Object.assign(DICTIONARY_RADICAL_BY_KANJI,{
     ]
   }
 });
+/* Lección 10: lecturas y radicales consultados en Kanjipedia y Jitenon. Datos de trazos KanjiVG © Ulrich Apel, CC BY-SA 3.0. Asociaciones mnemotécnicas y oraciones propias. */
+Object.assign(KANJIVG_STROKES,{"耳":{"paths":["M20.25,20c3.03,0.85,6.17,0.58,9.24,0.21c14.62-1.76,31.45-3.95,48.12-5.06c3.33-0.22,6.59-0.2,9.89,0.35","M36.68,22.5c1.1,1.1,1.64,2.71,1.64,4.73c0,1.6-0.33,40.02-0.33,41.52","M39.5,35.5c6.75-0.88,24-2.75,32.25-3.25","M39.25,51.25c7-0.5,24.62-2.75,32.25-3","M17.25,71c0.75,1.12,2.01,1.81,3.75,1.5c7-1.25,48-8.75,58.75-10.75","M71,18.5c1,1,1.75,2.5,1.75,4.25c0,1.05,0.18,44.73,0.23,64.75c0.01,3.74,0.02,6.64,0.02,8.25"],"sha":"bf1b4abaf12a218aa9cb8b8773ec6bcdc78bf6c5","source":"kanji/08033.svg"},"聞":{"paths":["M16.14,17.97c0.94,0.94,1.51,2.16,1.51,3.25c0,0.77-0.03,48.45-0.18,66.29c-0.03,3.16-0.05,5.37-0.07,6.21","M19.01,19.6c6.86-1.22,18.49-3.1,21.08-3.39c1.9-0.21,3.03,0.79,3,2.46c-0.04,1.84-0.59,10.46-1.44,20.02c-0.09,1.04-0.15,2-0.15,2.69","M18.81,30.43c6.94-1.05,15.82-2.55,22.41-2.9","M17.86,42.57C26.25,41.25,33,40,40.42,39.4","M66.21,14.22c0.66,0.66,1.17,1.78,1.17,2.93c0,0.56,0.12,13.19,0.17,19.1c0.02,1.71,0.03,2.83,0.03,2.91","M68.51,16.1c6.89-1.1,19.28-3.26,21.17-3.36c1.96-0.1,3.57,1.38,3.57,2.98c0,18.78-0.26,60.28-0.26,73.89c0,11.13-6.37,2.13-8.21,0.25","M68.59,25.94c5.16-0.69,18.16-2.44,23-2.71","M69.13,36.75c6.37-0.75,15.12-2,22.15-2.53","M33.5,51.24c1.71,0.31,4.02,0.25,5.71,0.06c9.6-1.05,20.21-3.05,30.66-4.05c2.83-0.27,4.57-0.1,6,0.05","M42.71,53c0.89,0.89,1.3,2.26,1.3,3.51S44,79.31,44,83.84","M45.13,61.43c4.49-0.43,13.74-2.05,19.78-2.36","M44.81,71.67c5.72-0.67,12.31-1.92,20.12-2.95","M32.51,85.14c0.99,0.86,2.2,1.23,3.25,0.92c4.87-1.43,28.2-7.83,34.76-9.39","M64.84,49.66c0.62,0.63,1.05,1.71,1.05,2.99c0,0.66,0.12,27.55,0.15,39.1c0.01,1.88,0.01,3.36,0.01,4.25"],"sha":"a62f4a806cb61f5eee50a246eeb381ec776d0aa6","source":"kanji/0805e.svg"},"言":{"paths":["M48.38,11.25c4.38,2.5,8.88,7.75,10.38,11.5","M14.88,33.98c2.52,0.54,6.91,0.76,9.42,0.54c22.95-2.02,40.82-4.02,59.99-4.73c4.2-0.16,6.73,0.26,8.83,0.53","M38.63,46.65C40,47,41,47,42.45,46.88c7.06-0.6,18.6-2.27,22.81-2.6c1.86-0.15,3.36-0.15,4.74,0.22","M37.88,61.4c1.5,0.23,2.75,0.35,4.16,0.23c7.68-0.67,20.23-2.28,24.8-2.85c2.16-0.27,3.66-0.15,5.17,0.22","M37,74.75c0.81,0.81,1.4,1.76,1.53,2.77c0.85,6.73,1.9,11.43,2.89,18.45c0.18,1.24,0.35,2.43,0.54,3.53","M39.53,76.74c9.24-1.7,22.59-3.37,30.29-4.25c2.21-0.25,3.55,1.17,3.24,2.32c-0.69,2.52-3.74,12.7-4.94,16.98","M42.2,95.16c6.19-0.53,16.55-1.39,25.32-2.22c1.33-0.13,2.73-0.12,3.95-0.12"],"sha":"9ecc15acd2314405ceffdc5d3d475bc8a93f78b6","source":"kanji/08a00.svg"},"話":{"paths":["M24.99,14c2.36,1.5,6.1,6.17,6.7,8.5","M11.37,32.83c1.41,0.42,3.07,0.29,4.51,0.17c8.29-0.7,16.95-1.9,23.59-2.81c1.28-0.17,3.22,0.11,3.87,0.23","M17.78,47.06c1.05,0.32,2.15,0.35,3.23,0.29c4.11-0.23,10.69-1.59,14.43-1.97c1.31-0.13,2.68-0.13,4.04-0.13","M18.58,59.33c1.2,0.36,2.8,0.13,4.04,0.08c3.71-0.16,8.38-0.79,12.92-1.36c1.43-0.18,2.85-0.34,4.3-0.08","M17.4,71.9c0.81,0.68,1.33,1.82,1.49,2.87c0.73,4.61,1.4,8.31,2.2,13.18c0.22,1.33,0.43,2.62,0.63,3.8","M19.64,73.54c6.67-1.14,13.31-2.75,19.46-3.66c1.85-0.27,2.96,1.26,2.7,2.51c-0.89,4.19-2.46,8.16-4.05,14.07","M22.49,89.55c4.76-0.55,8.86-1.17,14.02-1.72c0.93-0.1,1.91,0.04,2.97-0.09","M81.75,13.75c-0.12,1.25-0.79,2.39-1.66,3.06c-4.84,3.69-15.34,9.94-29.34,14.94","M45.39,45.8c1.55,0.34,4.36,0.62,6.73,0.34C62.8,44.9,76.37,43.07,91,42.23c2.28-0.13,4.49-0.01,6.75,0.29","M68.87,27.19c1.4,1.4,1.85,3.06,1.85,4.88c0,1.44-0.21,28.18-0.21,35.16","M52.07,67.83c0.93,1.17,1.22,1.76,1.35,2.34c1.38,6.2,2.13,12.33,3.08,20.33c0.13,1.14,0.27,2.31,0.42,3.53","M54.62,69.29c12.9-1.37,25.41-2.73,32.68-3.31c2.94-0.24,3.79,2.4,3.37,3.8c-1.47,4.87-3.03,11.64-5.04,18.35","M56.64,91.74c7.5-0.57,16.99-1.13,27.14-1.93c1.37-0.11,2.75-0.22,4.13-0.34"],"sha":"17d35fa8bdc7d3110e392a04c9fb1d13ade7dd97","source":"kanji/08a71.svg"},"立":{"paths":["M51.51,15c1.43,1.43,2.24,3.25,2.24,5.81c0,4.06,0,9.56,0,13.69","M22,37.86c2.62,0.51,4.75,0.34,7,0.16c11.38-0.9,36.13-3.4,50.65-4.26c2.38-0.14,4.86-0.01,6.86,0.4","M32,49c4.75,9.75,8.25,22.5,9.5,31.5","M74,39c0.75,1.38,0.81,3.29,0.5,4.5c-2.88,11.12-8.5,30.38-12.75,42","M15.25,88.8c2.33,0.45,5.89,0.53,7.82,0.39c18.3-1.32,40.31-1.94,64.83-2.75c3.24-0.11,6.14,0.05,8.47,0.88"],"sha":"a60a7c6de825d27d0cc7a45c7d85dda656f0e475","source":"kanji/07acb.svg"},"待":{"paths":["M35.33,15.25c0.15,1.08-0.22,1.8-0.92,2.65c-3.3,4-9.9,10.35-18.79,15.35","M35.84,32.75c0.07,0.75-0.17,2.1-0.64,3.03c-3.32,6.54-11.54,17.41-23.7,28.47","M25.97,52c1.01,1.01,1.41,2.5,1.41,3.88c0,5.46,0,27.73-0.05,37.12c-0.01,2.05-0.02,3.49-0.03,4","M48.11,27.78c2.02,0.35,3.66,0.24,5.4,0.02c6.01-0.75,17.57-2.51,25.74-2.93c1.72-0.09,3.42-0.18,5.11,0.21","M64.35,11.87c1.14,1.14,1.51,2.32,1.51,4c0,8.76-0.06,22.88-0.06,25.35","M39.63,44.1c2.87,0.65,5.83,0.36,8.61,0.05c15.05-1.65,30.01-3.28,42.26-4.08c2.44-0.16,4.98-0.33,7.38,0.15","M40.03,60.99c2.22,0.51,4.77,0.43,6.99,0.25c10.69-0.9,30.7-3.37,41.36-4.03c2.47-0.15,4.91-0.3,7.34,0.29","M76.25,47.5c1,1.25,1.91,3,1.91,4.9c0,12.98-0.13,36.67-0.13,40.77c0,7.31-4.78,3.71-8.05-0.04","M54.03,70.38c2.91,1.83,7.51,7.53,8.24,10.38"],"sha":"4a50081b9cc948e3f32229f1ffba6f7face6676c","source":"kanji/05f85.svg"},"周":{"paths":["M25.25,16c1.12,1.12,1.46,2.74,1.5,5c0.5,32,0.5,59-13.5,73.75","M27.25,17.75c8.39-0.88,41.3-3.77,50.11-4.57c5.74-0.52,7.62-0.19,7.64,5.94c0.03,9.63,0,63.78,0,69.13c0,12.25-6.25,4-8.83,1.42","M37.72,33.48c1.42,0.45,4.02,0.38,5.44,0.27c4.6-0.35,18.83-2.53,24.51-2.75c2.36-0.09,3.78,0.08,4.96,0.28","M53.72,21.42c0.81,0.81,1.25,2.2,1.25,3.49c0,4.34,0.07,16.84,0.07,22.62","M35.32,49.5c2.06,0.38,4.63,0.25,6.7,0.07c8.03-0.69,15.82-1.8,26.86-2.48c2.32-0.14,4.74-0.22,7.05,0.13","M39.88,62.12c0.81,0.74,1.43,2.17,1.62,3.26c0.84,4.98,1.5,9.36,2.34,14.6c0.17,1.07,0.35,2.17,0.54,3.32","M42.35,64.25c5.96-0.92,15.55-2.27,20.89-2.82c3.28-0.34,4.88,1.2,4.39,3.86c-0.72,3.9-1.64,8.07-2.9,12.59","M45.15,80.68c3.46-0.46,11.71-1.14,17.85-1.52c1.35-0.08,2.57-0.14,3.58-0.16"],"sha":"c4abee3a76a1beca3936fd61d809ed09d718b88d","source":"kanji/05468.svg"},"週":{"paths":["M45.93,17.66c1.02,1.02,1.67,2.55,1.67,4.3c0,21.04,2.53,45.54-8.1,58.79","M48.49,18.95c9.79-1.25,32.29-4.39,33.41-4.45c4.34-0.24,5.42,1.26,5.42,5.64c0,1.93,0.17,52.16,0.17,56.6c0,9.53-5.28,4.86-8.4,1.69","M55.43,31.42c0.83,0.25,2.88,0.54,3.72,0.51c4.54-0.18,13.51-1.92,16.84-2.23c1.39-0.13,2.22-0.07,2.91,0.03","M65.84,22.3c0.99,0.99,1.51,2.32,1.51,3.39c0,3.19-0.07,10.44-0.07,16.81","M53.61,44.53c1,0.35,2.64,0.41,4.31,0.23C65,44,70.38,43.38,77.01,42.4c1.84-0.27,3.25-0.4,4.81-0.26","M56.17,53.75c1.08,0.75,1.6,2.01,1.71,2.97c0.5,4.53,1.05,6.63,1.48,10.27c0.17,1.46,0.3,2.58,0.34,2.94","M58.6,55.4c5.86-1.39,13.69-2.83,16.29-3.02c1.73-0.13,2.48,1,2.28,2.58c-0.38,2.92-1.34,5.94-2.12,9.61","M60.65,67.64c2.32-0.44,8.3-1.1,13.1-1.63c1.43-0.16,2.69-0.28,3.61-0.34","M20.71,19c3.1,1.41,8.02,5.8,8.79,8","M13.25,54.95c2.25,0.92,4.29,0.84,5.25,0.48c2.5-0.93,8.31-4.06,9.75-4.68c2.88-1.24,4.14,0.9,1.5,3.78c-6.38,6.98-6,8.23-0.75,14.1c1.83,2.04,2.03,3.44-1.5,6.12c-5.25,4-7.5,5.75-10.75,8.5","M13.75,85.75c4.12-0.88,10.41-0.97,15-0.5c7.25,0.75,29.97,5.13,34.5,6c13,2.5,21.25,4.5,30.25,2.75"],"sha":"6cb366273b80cc6e3074661f9aea67e7521ea464","source":"kanji/09031.svg"}});
+Object.assign(KANJI_DETAILS,{
+  "耳": {
+    "parts": [
+      [
+        "耳",
+        "Silueta estilizada de una oreja"
+      ]
+    ],
+    "primary": "みみ",
+    "other": [
+      [
+        "じ",
+        "耳鼻科 (じびか), otorrinolaringología; 中耳 (ちゅうじ), oído medio"
+      ]
+    ],
+    "on": "じ（に, poco frecuente）",
+    "kun": "みみ",
+    "usage": "みみ es oreja u oído como sustantivo. Puedes decir 耳が痛い (みみがいたい), me duele el oído. じ aparece en compuestos, especialmente de anatomía. El kanji completo es también la pieza semántica de 聞; así puedes vincular el órgano con escuchar.",
+    "meaningMemo": "Imagina una oreja vista de perfil: el contorno alto y los pliegues horizontales se convierten en seis trazos. Compárala con 目: la oreja tiene trazos que sobresalen y no es un rectángulo cerrado.",
+    "readingMemo": "Imagina dos auriculares que repiten la nota musical «mi», una en cada oreja. Las dos notas iguales te recuerdan み・み.",
+    "hint": "Recuerda las dos notas musicales iguales de los auriculares.",
+    "examples": [
+      [
+        "耳",
+        "みみ",
+        "Oreja; oído"
+      ],
+      [
+        "左耳",
+        "ひだりみみ",
+        "Oreja izquierda"
+      ],
+      [
+        "耳元",
+        "みみもと",
+        "Junto al oído"
+      ],
+      [
+        "耳が痛い",
+        "みみがいたい",
+        "Me duele el oído (también expresión figurada)"
+      ],
+      [
+        "耳鼻科",
+        "じびか",
+        "Otorrinolaringología (vocabulario complementario)"
+      ]
+    ]
+  },
+  "聞": {
+    "parts": [
+      [
+        "門",
+        "Portón; componente exterior"
+      ],
+      [
+        "耳",
+        "Oreja; oído"
+      ]
+    ],
+    "primary": "き（く）",
+    "other": [
+      [
+        "き（こえる）",
+        "聞こえる (きこえる): oírse, ser audible, alcanzar a oír"
+      ],
+      [
+        "ぶん",
+        "新聞 (しんぶん), periódico; 見聞 (けんぶん), experiencias de lo visto y oído"
+      ],
+      [
+        "もん",
+        "聴聞 (ちょうもん), audiencia; vocabulario complementario"
+      ]
+    ],
+    "on": "ぶん・もん",
+    "kun": "き（く）・き（こえる）",
+    "usage": "聞く (きく) sirve para escuchar, oír o preguntar. 音楽を聞く significa escuchar música; 先生に聞く, preguntarle al profesor. 聞こえる indica que un sonido se oye, sin exigir una acción deliberada. 聴く también se usa para escuchar atentamente, especialmente música. 聞く es del grupo I: 聞きます (ききます), 聞かない (きかない), 聞いて (きいて), 聞いた (きいた).",
+    "meaningMemo": "Imagina una oreja pegada a un portón para escuchar lo que se dice al otro lado. Ya conoces 門 y 耳: solo debes colocar la oreja dentro. Es una asociación gráfica.",
+    "readingMemo": "Imagina que escuchas un ruido en la puerta: dos golpecitos que suenan «ki-ku». Relaciona la oreja del dibujo con las dos moras き・く. Para ぶん, aprende 新聞 como palabra completa.",
+    "hint": "Recuerda los dos sonidos breves de la escena del teclado y la terminación del verbo.",
+    "examples": [
+      [
+        "聞く",
+        "きく",
+        "Escuchar; oír; preguntar"
+      ],
+      [
+        "聞きます",
+        "ききます",
+        "Escuchar, forma cortés"
+      ],
+      [
+        "聞いて",
+        "きいて",
+        "Escucha; forma て"
+      ],
+      [
+        "聞かない",
+        "きかない",
+        "No escuchar"
+      ],
+      [
+        "聞こえる",
+        "きこえる",
+        "Oírse; ser audible"
+      ],
+      [
+        "音楽を聞く",
+        "おんがくをきく",
+        "Escuchar música"
+      ],
+      [
+        "先生に聞く",
+        "せんせいにきく",
+        "Preguntarle al profesor"
+      ]
+    ]
+  },
+  "言": {
+    "parts": [
+      [
+        "口",
+        "Boca en la parte inferior"
+      ],
+      [
+        "",
+        "Trazos superiores que recuerdan palabras saliendo de la boca"
+      ]
+    ],
+    "primary": "い（う）",
+    "other": [
+      [
+        "こと",
+        "言葉 (ことば), palabra; 一言 (ひとこと), una palabra o un breve comentario"
+      ],
+      [
+        "げん",
+        "発言 (はつげん), intervención verbal; 方言 (ほうげん), dialecto"
+      ],
+      [
+        "ごん",
+        "伝言 (でんごん), mensaje"
+      ]
+    ],
+    "on": "げん・ごん",
+    "kun": "い（う）・こと",
+    "usage": "言う significa decir algo: 「ありがとう」と言う. 話す significa hablar o conversar. 言う es del grupo I: 言います (いいます), 言わない (いわない), 言って (いって), 言った (いった). La forma て suena igual que 行って (ir), pero se escribe distinto. こと aparece en 言葉; げん y ごん se usan en compuestos.",
+    "meaningMemo": "Imagina palabras saliendo de una boca en forma de varias líneas de texto. La boca queda abajo y lo que dice se acumula encima. Usa esa imagen para reconstruir 言.",
+    "readingMemo": "Imagina que una persona pronuncia dos sonidos escritos en globos de voz, I y U. Al decir algo, recuerda い・う. Aunque en conversación suele sonar cercano a ゆう, su escritura estándar es いう.",
+    "hint": "Recuerda los dos globos de voz y escribe las vocales de la forma estándar.",
+    "examples": [
+      [
+        "言う",
+        "いう",
+        "Decir"
+      ],
+      [
+        "言います",
+        "いいます",
+        "Decir, forma cortés"
+      ],
+      [
+        "言って",
+        "いって",
+        "Di; forma て"
+      ],
+      [
+        "言わない",
+        "いわない",
+        "No decir"
+      ],
+      [
+        "一言",
+        "ひとこと",
+        "Una palabra; breve comentario"
+      ],
+      [
+        "伝言",
+        "でんごん",
+        "Mensaje"
+      ],
+      [
+        "方言",
+        "ほうげん",
+        "Dialecto"
+      ],
+      [
+        "何と言いますか",
+        "なんといいますか",
+        "¿Cómo se dice?"
+      ]
+    ]
+  },
+  "話": {
+    "parts": [
+      [
+        "言",
+        "Palabra; decir"
+      ],
+      [
+        "舌",
+        "Lengua"
+      ]
+    ],
+    "primary": "はな（す）",
+    "other": [
+      [
+        "はなし",
+        "話 (はなし): historia, relato o conversación"
+      ],
+      [
+        "わ",
+        "電話 (でんわ), teléfono; 会話 (かいわ), conversación; 話題 (わだい), tema de conversación"
+      ]
+    ],
+    "on": "わ",
+    "kun": "はな（す）・はなし",
+    "usage": "話す significa hablar o conversar: 日本語を話す, hablar japonés. 話 (はなし) es sustantivo, una historia o charla. 言う se centra más en el contenido que dices. 話す es del grupo I: 話します (はなします), 話さない (はなさない), 話して (はなして), 話した (はなした). No confundas con 離す (はなす), separar o soltar.",
+    "meaningMemo": "Imagina que las palabras de 言 se encuentran con una lengua 舌 que las pronuncia. Juntas forman la idea de hablar. La lengua es una pista visual; la explicación histórica del carácter también reconoce un componente fonético a la derecha.",
+    "readingMemo": "Imagina a una persona llamada Hana que no deja de conversar. Asocia Hana con はな y añade la terminación す. Para el sustantivo 話, cambia la última mora a し; para わ, recuerda 電話.",
+    "hint": "Recuerda el nombre de la persona de la conversación y añade la terminación verbal.",
+    "examples": [
+      [
+        "話す",
+        "はなす",
+        "Hablar"
+      ],
+      [
+        "話",
+        "はなし",
+        "Historia; charla"
+      ],
+      [
+        "話します",
+        "はなします",
+        "Hablar, forma cortés"
+      ],
+      [
+        "話して",
+        "はなして",
+        "Habla; forma て"
+      ],
+      [
+        "話さない",
+        "はなさない",
+        "No hablar"
+      ],
+      [
+        "会話",
+        "かいわ",
+        "Conversación"
+      ],
+      [
+        "日本語を話す",
+        "にほんごをはなす",
+        "Hablar japonés"
+      ],
+      [
+        "電話をかける",
+        "でんわをかける",
+        "Hacer una llamada telefónica"
+      ]
+    ]
+  },
+  "立": {
+    "parts": [
+      [
+        "立",
+        "Persona de pie sobre el suelo, forma estilizada"
+      ]
+    ],
+    "primary": "た（つ）",
+    "other": [
+      [
+        "た（てる）",
+        "立てる (たてる): levantar o colocar algo de pie"
+      ],
+      [
+        "りつ",
+        "国立 (こくりつ), nacional o estatal; 私立 (しりつ), privado"
+      ],
+      [
+        "りゅう",
+        "建立 (こんりゅう), construcción de un templo o monumento; vocabulario complementario"
+      ]
+    ],
+    "on": "りつ・りゅう",
+    "kun": "た（つ）・た（てる）",
+    "usage": "立つ (たつ) es ponerse de pie o estar de pie. 立てる (たてる) es levantar o poner algo en posición vertical; también hacer planes en 計画を立てる. 立つ es del grupo I: 立ちます (たちます), 立たない (たたない), 立って (たって), 立った (たった). Contrástalo con 座る (すわる), sentarse.",
+    "meaningMemo": "Visualiza a una persona de pie con los pies apoyados en una línea de suelo. La parte superior recuerda su cabeza y el cuerpo queda en el centro. Cuenta cinco trazos.",
+    "readingMemo": "Imagina que te pones de pie sobre un tatami. Su primera sílaba recuerda た; termina el verbo con つ. Contrasta 立つ (ponerse de pie) con 待つ (esperar), que comparte la terminación.",
+    "hint": "Recuerda el inicio de tatami y la terminación compartida con el verbo esperar.",
+    "examples": [
+      [
+        "立つ",
+        "たつ",
+        "Ponerse de pie; estar de pie"
+      ],
+      [
+        "立ちます",
+        "たちます",
+        "Ponerse de pie, forma cortés"
+      ],
+      [
+        "立たない",
+        "たたない",
+        "No ponerse de pie"
+      ],
+      [
+        "立てる",
+        "たてる",
+        "Levantar algo; ponerlo de pie"
+      ],
+      [
+        "国立",
+        "こくりつ",
+        "Nacional; estatal"
+      ],
+      [
+        "私立",
+        "しりつ",
+        "Privado"
+      ],
+      [
+        "座る",
+        "すわる",
+        "Sentarse (contraste)"
+      ]
+    ]
+  },
+  "待": {
+    "parts": [
+      [
+        "彳",
+        "Pasos; caminar"
+      ],
+      [
+        "寺",
+        "Templo budista"
+      ]
+    ],
+    "primary": "ま（つ）",
+    "other": [
+      [
+        "たい",
+        "期待 (きたい), expectativa; 招待 (しょうたい), invitación."
+      ]
+    ],
+    "on": "たい",
+    "kun": "ま（つ）",
+    "usage": "待つ significa esperar a alguien o algo: 友だちを待つ, esperar a un amigo. Es del grupo I: 待ちます (まちます), 待たない (またない), 待って (まって), 待った (まった). La expresión ちょっと待ってください es muy útil: espere un momento, por favor. No confundas 待 (esperar) con 持 (sostener), que cambia 彳 por 扌.",
+    "meaningMemo": "Imagina que vas caminando hacia un templo y te detienes en la entrada para esperar a una amistad. Los pasos 彳 se quedan junto al templo 寺. Ambos componentes ya aparecieron en las lecciones anteriores.",
+    "readingMemo": "Imagina que dices «MAñana te espero» bajo un pino japonés (まつ, homófono de 待つ). Recuerda las dos moras ま・つ y la escena de la espera. Para たい, practica 招待.",
+    "hint": "Recuerda el comienzo de mañana y la terminación del verbo que comparte con ponerse de pie.",
+    "examples": [
+      [
+        "待つ",
+        "まつ",
+        "Esperar"
+      ],
+      [
+        "待ちます",
+        "まちます",
+        "Esperar, forma cortés"
+      ],
+      [
+        "待たない",
+        "またない",
+        "No esperar"
+      ],
+      [
+        "待ち合わせ",
+        "まちあわせ",
+        "Cita; encuentro acordado"
+      ],
+      [
+        "待合室",
+        "まちあいしつ",
+        "Sala de espera"
+      ],
+      [
+        "期待",
+        "きたい",
+        "Expectativa"
+      ],
+      [
+        "招待",
+        "しょうたい",
+        "Invitación"
+      ]
+    ]
+  },
+  "周": {
+    "parts": [
+      [
+        "冂",
+        "Marco exterior abierto por abajo"
+      ],
+      [
+        "土",
+        "Forma interior semejante a tierra"
+      ],
+      [
+        "口",
+        "Boca; figura rectangular inferior"
+      ]
+    ],
+    "primary": "まわ（り）・しゅう",
+    "other": [
+      [
+        "しゅう",
+        "一周 (いっしゅう), una vuelta; 周囲 (しゅうい), alrededores; 周辺 (しゅうへん), zona circundante"
+      ]
+    ],
+    "on": "しゅう（す, poco frecuente）",
+    "kun": "まわ（り）・めぐ（る）・あまね（く）",
+    "usage": "周り (まわり) es alrededor o el entorno. しゅう aparece en palabras de circunferencia o recorrido: 一周, 周囲, 周辺. 回り también puede escribirse まわり, especialmente en contextos de giro o movimiento. 周 es el componente fonético de 週; ambos comparten しゅう, pero 周 no significa semana en el japonés cotidiano.",
+    "meaningMemo": "Imagina un recorrido que pasa alrededor de un terreno con una pequeña plaza. El marco rodea las piezas interiores y recuerda una vuelta completa. Esta es una asociación gráfica, no una etimología.",
+    "readingMemo": "Relaciona 周り con 回る (まわる), dar vueltas: comparten la base sonora まわ. Para el sustantivo alrededor añade り. La lectura しゅう se aprende con 一周 y se reutiliza en 週.",
+    "hint": "Recuerda el verbo de dar vueltas y cambia su terminación por la del sustantivo alrededor.",
+    "examples": [
+      [
+        "周り",
+        "まわり",
+        "Alrededor; alrededores"
+      ],
+      [
+        "家の周り",
+        "いえのまわり",
+        "Alrededor de la casa"
+      ],
+      [
+        "周囲",
+        "しゅうい",
+        "Entorno; alrededores"
+      ],
+      [
+        "周辺",
+        "しゅうへん",
+        "Zona cercana"
+      ],
+      [
+        "円周",
+        "えんしゅう",
+        "Circunferencia"
+      ],
+      [
+        "一周年",
+        "いっしゅうねん",
+        "Primer aniversario"
+      ]
+    ]
+  },
+  "週": {
+    "parts": [
+      [
+        "辶",
+        "Camino; movimiento, variante de 辵"
+      ],
+      [
+        "周",
+        "Vuelta; alrededor"
+      ]
+    ],
+    "primary": "しゅう",
+    "other": [
+      [
+        "しゅう",
+        "Lectura en 先週, 今週, 来週 y 毎週"
+      ],
+      [
+        "いっしゅうかん",
+        "Lectura de 一週間, una semana de duración; no es una lectura de 週 aislado"
+      ]
+    ],
+    "on": "しゅう",
+    "kun": "めぐ（る）（no habitual en el sentido de semana）",
+    "usage": "週 (しゅう) es semana. 先週 (せんしゅう) indica la semana pasada, 今週 (こんしゅう) esta semana y 来週 (らいしゅう) la próxima. 毎週 es cada semana. 一週間 (いっしゅうかん) expresa duración de una semana, con っ pequeña; 週末 (しゅうまつ) es fin de semana. 週に三回 significa tres veces por semana. Diferencia 周 (una vuelta) de 週 (semana).",
+    "meaningMemo": "Imagina que recorres un camino alrededor de un calendario hasta completar los siete días. 周 es una vuelta y 辶 sugiere desplazamiento. Una vuelta completa del calendario es una semana.",
+    "readingMemo": "No necesitas inventar otro sonido: 周 y 週 comparten しゅう. Asocia ambos al recorrido semanal y recuerda que しゅ se escribe con ゅ pequeña, seguida de う larga.",
+    "hint": "Recuerda la lectura china de 周 y la vocal larga; es el mismo sonido en los dos caracteres.",
+    "examples": [
+      [
+        "週",
+        "しゅう",
+        "Semana"
+      ],
+      [
+        "先週",
+        "せんしゅう",
+        "Semana pasada"
+      ],
+      [
+        "今週",
+        "こんしゅう",
+        "Esta semana"
+      ],
+      [
+        "来週",
+        "らいしゅう",
+        "Próxima semana"
+      ],
+      [
+        "毎週",
+        "まいしゅう",
+        "Cada semana"
+      ],
+      [
+        "二週間",
+        "にしゅうかん",
+        "Dos semanas de duración"
+      ],
+      [
+        "週末",
+        "しゅうまつ",
+        "Fin de semana"
+      ],
+      [
+        "週に三回",
+        "しゅうにさんかい",
+        "Tres veces por semana"
+      ],
+      [
+        "何週間",
+        "なんしゅうかん",
+        "Cuántas semanas"
+      ]
+    ]
+  }
+});
+Object.assign(DICTIONARY_RADICALS,{
+  "耳": {
+    "n": 128,
+    "strokes": 6,
+    "name": "みみ・みみへん",
+    "roman": "mimi / mimihen",
+    "meaning": "Oreja · audición",
+    "description": "Forma estilizada de la oreja. Se relaciona frecuentemente con el oído y escuchar. Cuando aparece a la izquierda se llama みみへん; también puede aparecer en el interior, como en 聞.",
+    "examples": [
+      [
+        "耳",
+        "oreja"
+      ],
+      [
+        "聞",
+        "escuchar"
+      ],
+      [
+        "聴",
+        "escuchar atentamente"
+      ],
+      [
+        "聖",
+        "sagrado"
+      ],
+      [
+        "聾",
+        "sordera"
+      ]
+    ]
+  },
+  "言": {
+    "n": 149,
+    "strokes": 7,
+    "name": "ことば・げん・ごんべん",
+    "roman": "kotoba / gen / gonben",
+    "meaning": "Palabra · decir",
+    "description": "Representa el habla o las palabras. A la izquierda se llama ごんべん. Es una familia frecuente en caracteres de comunicación, aunque el significado concreto depende de cada carácter.",
+    "examples": [
+      [
+        "言",
+        "decir"
+      ],
+      [
+        "話",
+        "hablar"
+      ],
+      [
+        "語",
+        "lengua; hablar"
+      ],
+      [
+        "読",
+        "leer"
+      ],
+      [
+        "記",
+        "registrar"
+      ],
+      [
+        "説",
+        "explicar"
+      ]
+    ]
+  },
+  "立": {
+    "n": 117,
+    "strokes": 5,
+    "name": "たつ・たつへん",
+    "roman": "tatsu / tatsuhen",
+    "meaning": "Estar de pie · erguirse",
+    "description": "Figura estilizada de una persona apoyada en el suelo. Como componente izquierdo se llama たつへん. No todos los caracteres de esta familia significan levantarse.",
+    "examples": [
+      [
+        "立",
+        "ponerse de pie"
+      ],
+      [
+        "端",
+        "extremo"
+      ],
+      [
+        "童",
+        "niño"
+      ],
+      [
+        "競",
+        "competir"
+      ],
+      [
+        "竜",
+        "dragón"
+      ]
+    ]
+  },
+  "辵": {
+    "n": 162,
+    "strokes": 7,
+    "name": "ちゃく・しんにょう・しんにゅう",
+    "roman": "chaku / shinnyou / shinnyuu",
+    "meaning": "Camino · desplazamiento",
+    "description": "El radical clásico 辵 tiene siete trazos. Su variante moderna 辶 rodea la parte inferior e izquierda de otros caracteres; en 週 se escribe en tres trazos. Se asocia con recorridos, movimiento o paso del tiempo.",
+    "examples": [
+      [
+        "週",
+        "semana"
+      ],
+      [
+        "道",
+        "camino"
+      ],
+      [
+        "近",
+        "cerca"
+      ],
+      [
+        "遠",
+        "lejos"
+      ],
+      [
+        "進",
+        "avanzar"
+      ],
+      [
+        "通",
+        "pasar; circular"
+      ]
+    ]
+  }
+});
+Object.assign(DICTIONARY_RADICAL_BY_KANJI,{
+  "耳": {
+    "rad": "耳",
+    "loc": "Todo el carácter es su propio radical. En 聞 aparece dentro de 門; sigue siendo el radical de clasificación.",
+    "source": "https://www.kanjipedia.jp/kanji/0002848100",
+    "components": [
+      [
+        "耳",
+        "Silueta estilizada de una oreja",
+        "Radical de diccionario de 耳."
+      ]
+    ]
+  },
+  "聞": {
+    "rad": "耳",
+    "loc": "耳 es el radical situado en el interior. Aunque 門 es el marco visible y otro radical, 聞 se clasifica bajo 耳.",
+    "source": "https://www.kanjipedia.jp/kanji/0006190200",
+    "components": [
+      [
+        "門",
+        "Portón; componente exterior",
+        "Radical n.º 169 en otros caracteres; aquí es un componente."
+      ],
+      [
+        "耳",
+        "Oreja; oído",
+        "Radical de diccionario de 聞."
+      ]
+    ]
+  },
+  "言": {
+    "rad": "言",
+    "loc": "Todo el carácter es el radical. A la izquierda de otros caracteres, como 話, recibe el nombre ごんべん.",
+    "source": "https://www.kanjipedia.jp/kanji/0001990500",
+    "components": [
+      [
+        "口",
+        "Boca en la parte inferior",
+        "Componente visual de 言"
+      ],
+      [
+        "",
+        "Trazos superiores que recuerdan palabras saliendo de la boca",
+        "Componente visual de 言"
+      ]
+    ]
+  },
+  "話": {
+    "rad": "言",
+    "loc": "言, el componente izquierdo de siete trazos, es el radical de diccionario. 舌 es un radical distinto en otros caracteres.",
+    "source": "https://www.kanjipedia.jp/kanji/0007407700",
+    "components": [
+      [
+        "言",
+        "Palabra; decir",
+        "Radical de diccionario de 話."
+      ],
+      [
+        "舌",
+        "Lengua",
+        "Radical n.º 135 en otros caracteres; aquí es un componente."
+      ]
+    ]
+  },
+  "立": {
+    "rad": "立",
+    "loc": "Todo el carácter es su propio radical. En otros kanji, como 端 o 竜, se usa como componente o criterio de clasificación.",
+    "source": "https://www.kanjipedia.jp/kanji/0007104000",
+    "components": [
+      [
+        "立",
+        "Persona de pie sobre el suelo, forma estilizada",
+        "Radical de diccionario de 立."
+      ]
+    ]
+  },
+  "待": {
+    "rad": "彳",
+    "loc": "El radical 彳, de tres trazos, está a la izquierda. 寺 es el componente derecho; no es el radical de clasificación ni se lee じ en 待つ.",
+    "source": "https://www.kanjipedia.jp/kanji/0004439400",
+    "components": [
+      [
+        "彳",
+        "Pasos; caminar",
+        "Radical de diccionario de 待."
+      ],
+      [
+        "寺",
+        "Templo budista",
+        "Componente visual de 待"
+      ]
+    ]
+  },
+  "周": {
+    "rad": "口",
+    "loc": "El radical de diccionario es 口, en la parte inferior interna, aunque visualmente destaque el marco 冂. No se clasifica bajo 冂 ni 囗.",
+    "source": "https://www.kanjipedia.jp/kanji/0003102000",
+    "components": [
+      [
+        "冂",
+        "Marco exterior abierto por abajo",
+        "Radical n.º 13 en otros caracteres; aquí es un componente."
+      ],
+      [
+        "土",
+        "Forma interior semejante a tierra",
+        "Componente visual de 周"
+      ],
+      [
+        "口",
+        "Boca; figura rectangular inferior",
+        "Radical de diccionario de 周."
+      ]
+    ]
+  },
+  "週": {
+    "rad": "辵",
+    "loc": "El radical clásico n.º 162 es 辵 (siete trazos). Aquí aparece en su variante 辶 (しんにょう), de tres trazos en 週. 周 aporta la pista de sonido しゅう y la idea de un ciclo.",
+    "source": "https://www.kanjipedia.jp/kanji/0003129900",
+    "components": [
+      [
+        "辶",
+        "Camino; movimiento, variante de 辵",
+        "Radical de diccionario de 週 (variante gráfica)."
+      ],
+      [
+        "周",
+        "Vuelta; alrededor",
+        "Componente fonético; comparte la lectura しゅう."
+      ]
+    ]
+  }
+});
 function detailData(i){return KANJI_DETAILS[i.k]||{parts:[[i.k,i.parts]],primary:i.read.split(" / ")[0],on:"",kun:"",usage:"Aprende la lectura en palabras reales.",meaningMemo:i.memo,readingMemo:READING_CUES[i.id]?.[0]||"",hint:READING_CUES[i.id]?.[1]||"",examples:i.extra?[i.extra]:[]};}
 
 function strokeDiagram(paths, step, animated=false){
