@@ -10042,6 +10042,828 @@ Object.assign(DICTIONARY_RADICAL_BY_KANJI,{
     ]
   }
 });
+/* Lección 14: lecturas, significados y radicales contrastados con las fichas individuales de Kanjipedia. Trazos KanjiVG © Ulrich Apel, CC BY-SA 3.0. Mnemotecnias en español y oraciones originales, diferenciadas de la etimología. */
+Object.assign(KANJIVG_STROKES,{"馬":{"paths":["M28.5,17c0.75,1,1.2,2.25,1.2,3.62c0,5.72,0.04,26.84-0.13,39.38c-0.03,2-0.06,3.76-0.1,5.2","M31.03,19.3c11.22-1.3,37.4-4.84,42.22-5.55c1.68-0.25,4.53-0.53,5.38-0.35","M53.13,17.82c0.62,1.18,0.82,2.18,0.82,3.55c0,6.64-0.23,28.88-0.23,39.08","M30.78,33.8C42,32.5,66.44,29.71,71.25,29c1.68-0.25,4.53-0.53,5.38-0.35","M30.78,48.05C42,46.75,66.69,43.71,71.5,43c1.68-0.25,4.53-0.53,5.38-0.35","M30.73,63.53C44,62,78.04,57.88,85.9,57.01c5.12-0.57,7.34,2.58,6.82,6.53c-1.48,11.21-4.23,19.71-7.48,27.21c-4.45,10.27-6.5,5.5-11.7,0.2","M17.31,76.25c0.44,6-0.31,13.25-1.6,17","M33.75,74.25c2.55,2.65,4.98,9.93,5.62,14.05","M51,71c2.03,2.22,5.25,9.12,5.76,12.58","M68.25,67.75c2.74,2.14,7.07,8.78,7.75,12.1"],"sha":"b22f30dc7b78b72bb350586ee52f2e41b53a6969","source":"kanji/099ac.svg"},"駅":{"paths":["M16.24,17.12c0.76,0.63,1.5,1.69,1.49,2.88c-0.04,7.8-0.57,24.25-0.67,34.5c-0.02,2.35,0.09,3.32-0.31,5.75","M18.23,18.15c4.39-0.65,17.37-2.21,22.41-2.87c1.63-0.21,3.26-0.51,4.9-0.21","M30.31,17.82c0.49,0.49,0.95,1.46,0.95,2.49c0,6.17-0.25,26.44-0.25,35.66","M18.41,32.09c5.46-0.51,16.44-2.11,21.13-2.77c1.19-0.17,3.34-0.57,4.56-0.25","M18.51,44.88c5.61-0.52,16.7-1.95,21.02-2.57c1.15-0.17,3.05-0.71,4.17-0.2","M17.74,59.65c6.17-1.41,20.29-4.04,23.68-4.63c4.33-0.76,4.19,2.81,3.95,6.45C44.7,71.81,42.59,83.13,39.75,90c-3,7.25-5.62,1.62-7.21-0.86","M9.79,73.5c0.28,6.41-0.57,12.04-0.87,13.32","M17.5,71.5c1.08,2.1,2,4.75,2.25,8.5","M25.44,68.22C26,69.25,28,72.64,28.25,76","M32.75,65.25c1.25,2.01,3.3,4.09,3.75,6.75","M55.22,20.32c1.16,0.77,2.9,0.9,4.14,0.79c7.4-0.61,19.18-2.64,21.85-2.97c3.3-0.4,4.77,1.69,4.42,3.94C84.97,26.2,83.6,34.25,82,40.32","M58.61,44.25c3.51-0.38,13.46-1.53,20.43-2.42c2.36-0.3,3.58-0.33,5.1-0.09","M56.84,21.12c0.91,0.88,1.04,2.43,1.05,3.38c0.67,41.32-3.54,54.77-10.14,66.5","M64.28,44.75c5.1,9.38,16.09,30.23,25.17,40.55c2.13,2.42,4.99,5.29,8.05,6.45"],"sha":"e442de63eac59a9e01566e9c29700eeeadb1e80a","source":"kanji/099c5.svg"},"社":{"paths":["M29.5,15.25c3.41,2.06,6.75,4.75,10,8.75","M15.5,39c2,0.75,3.05,0.8,5.55,0.17c6.2-1.55,15.6-4.05,17.7-4.67c2.5-0.75,4.46,1.23,3,3.5c-4.75,7.38-13.88,18.62-25,28.75","M30.82,55.37C32,56.5,32.21,58,32.21,59.94c0,8.57-0.15,21.05-0.3,29.06c-0.06,3.28-0.12,5.81-0.12,7","M36.25,54.5c3.67,2.41,7.6,6.03,10.75,10.25","M52.13,52.03c1.49,0.39,4.23,0.31,5.71,0.14c7.92-0.91,19.17-2.04,28.02-2.68c2.48-0.18,3.97-0.07,5.22,0.13","M69.31,17.87c1.23,1.23,1.81,3.13,1.81,5.13c0,14.25,0.13,62.57,0.13,63.07","M42.25,88.97c1.92,0.55,5.44,0.76,7.36,0.55c12.39-1.39,28.51-3.64,41.04-4.03c3.2-0.1,6.09,0.14,7.72,0.79"],"sha":"f6b5f9a735686095d0fca513991d109874773e2e","source":"kanji/0793e.svg"},"校":{"paths":["M11.53,40.68c1.1,0.32,2.6,0.45,4.53,0.32c5.4-0.35,16.57-3,23.14-4.04c1.25-0.2,2.3-0.18,3.07,0","M28.99,17.25c1.07,1.07,1.76,3.25,1.76,5.25c0,0.77-0.03,48.09-0.18,65.25c-0.03,3.03-0.05,5.16-0.07,6","M30.25,40.75c0,1.25-0.49,2.66-0.96,3.77C25.28,53.91,20.88,62.25,15,70","M33.75,51.25c2.75,1.5,6,5.25,7.25,7.75","M66.39,15.5c0.99,0.99,1.38,1.88,1.38,3.62c0,4.25-0.02,7.62-0.08,10.41","M48.12,31.71c2.3,0.29,3.9,0.44,6.09,0.2c10.28-1.16,20.32-2.66,32.45-3.53c2.35-0.17,4.03-0.01,5.33,0.32","M59.24,38.93c0.2,0.53,0.06,2.27-0.4,3.14C57,45.5,53.75,49.5,50,52.5","M79.27,38.5c4.34,3.07,8.73,8.68,10.9,12.41","M79.15,49.18c0.35,1.32,0.17,2.62-0.54,4.18C72.25,67.25,58.75,83.25,44,91.25","M55.95,55.88c6.3,3.37,21.64,22.12,31.45,30.33c2.64,2.21,5.07,4.15,8.6,4.44"],"sha":"43cbbec6ca8493b512e859e6a5b4d6a343233fd3","source":"kanji/06821.svg"},"店":{"paths":["M56.81,11.13c1.28,1.28,2.01,2.74,2.01,4.15c0,0.79,0.08,4.65-0.07,9.46","M25.63,27.23c2.62,0.77,4.72,0.67,6.39,0.54C48,26.5,63.11,24.75,84.3,23.04c2.76-0.22,4.44,0.26,5.83,0.53","M28.99,28.5c0.88,0.88,1.18,2,1.16,3.38C29.88,54.88,27.25,78.75,14.5,91","M57.87,32.88c0.93,0.93,1.62,2.62,1.62,4.09c0,3.03-0.21,27.9-0.21,32.77","M60.28,50.84c8.22-0.96,16.22-1.96,22.11-2.82c1.04-0.15,2.96,0,3.8,0.21","M39.49,71.71c1,0.98,1.37,1.56,1.64,3c1.24,6.54,2.21,13.16,3.22,20.24c0.17,1.21,0.33,2.37,0.48,3.45","M41.78,73.18c12.31-1.73,32.97-3.68,39.91-4.33c3.3-0.31,4.47,2.39,4.16,3.79c-1.04,4.67-3.04,13.25-4.41,18.9","M45.8,95.62C51.66,95,67.7,93.74,78,92.83c1.96-0.17,3.7-0.32,5.11-0.44"],"sha":"adf9d56f1be29b835e52ec66380f1fbe6dae897c","source":"kanji/05e97.svg"},"銀":{"paths":["M31.88,16.62c0.09,1.21-0.06,2.37-0.46,3.49c-2.02,5.97-11.23,20.64-19.19,27.51","M33.89,22.96c4.29,1.91,9.77,6.98,11.86,11.79","M20.14,43.37c1.4,0.38,2.79,0.43,4.16,0.13c3.91-0.66,7.79-1.31,12.65-1.88c1.43-0.25,2.86-0.2,4.29,0.13","M13.59,59.06c1.86,0.37,3.71,0.38,5.53,0.01c6.83-1.12,13.65-2.24,21.31-3.13c1.81-0.26,3.64-0.25,5.47,0.04","M30.19,44.94c0.68,0.77,1.18,2.18,1.18,3.61c0,4.3-0.08,27.08-0.08,35.02","M15.25,68.88c4.01,3.78,5.97,7.87,6.79,10.07","M43.67,62.92c0.23,1.04,0.06,1.95-0.5,2.72c-1.63,2.68-3.53,5.9-5.25,7.89","M15,91c1.7,0.77,3.22,0.71,4.56-0.18c5.59-2.95,13.54-6.92,25.69-14.07","M53.19,21.84c1.81,0.79,4.98,0.86,6.42,0.59c5.21-0.99,12.18-2.18,16.36-2.88c2.8-0.47,4.28,0.83,4.15,3.21c-0.26,4.63-1.23,13.89-2.04,19.9c-0.09,0.67-0.68,4.48-0.83,5.11","M56.11,36c4.82-0.55,17.25-2.73,21.89-3.17","M56.26,48.89c7.36-1.52,12.97-2.15,20.15-3","M53.44,22.34c0.98,0.98,1.46,2.46,1.46,3.59c0,5.32-0.03,57.86-0.03,60.61c0,5.08,0.62,5.83,4.12,2.33c2.3-2.3,6.75-7.52,8.94-10","M85.1,49.19c0,1.13-0.53,2.62-1.56,3.54C81.12,54.88,72.75,61,70,62.5","M57.19,57.81c4.45,0,22.55,21.18,30.17,26.32c3.74,2.52,5.69,3.46,8.14,4.03"],"sha":"003a4392055ba5b4a9fcfaaa8c4ef57aaf373288","source":"kanji/09280.svg"},"病":{"paths":["M57.56,11.13c1.28,1.28,1.76,2.99,1.76,4.15c0,0.79,0.08,4.65-0.07,9.46","M29.13,27.23c3.83,0.64,7.8,0.45,11.64,0.03c13.61-1.5,29.11-3.25,41.36-3.85c3.58-0.17,7.23-0.35,10.75,0.41","M30.99,28c1.07,1.07,1.48,2.59,1.41,4.88c-0.78,27.99-0.66,44.74-16.1,61.59","M15,38c2.74,1.63,7.07,6.71,7.75,9.25","M10.27,68.03c1.32,0.65,2.68,0.82,3.7,0.27c4.6-2.48,9.4-5.79,13.91-9.42","M43,42.4c2.38,0.35,5.46,0.28,7.76,0.03c7.1-0.76,22.34-2.43,31.36-2.83c2.37-0.11,4.79-0.24,7.13,0.27","M41.11,60.47c0.96,0.96,1.45,2.53,1.45,3.89c0,4,0.1,19.87,0.15,28.51c0.02,3,0.03,5.13,0.03,5.59","M43.57,62.44c6.69-0.47,40.91-4.16,42.19-4.24c2.99-0.2,4.87,1.55,4.87,4.89c0,4.66-0.07,26.67-0.07,29.39c0,8.52-5.69,2.9-8.69,0.05","M63.19,44c0.91,0.91,1.28,2.24,1.27,3.64c-0.08,14.11-4.08,30.11-15.26,37.48","M65.62,69.12c4.73,2.4,12.22,9.88,13.4,13.61"],"sha":"1b2420bf150af1714c3f3e2f725f4d229bdd146e","source":"kanji/075c5.svg"},"院":{"paths":["M12.17,21.67c1.12,0.14,2.26,0.34,3.33,0.13c6.75-1.3,11.37-2.5,13.92-3.13c3.71-0.92,5.09,1.67,3.92,4.08C31.75,26,26.33,36.17,24,39.5","M24,39.5c13.33,8.33,12.25,36,1.67,28.5","M13.37,22c0.88,0.88,1.46,2.12,1.46,3.25c0,0.88,0.05,47.33-0.13,64.25c-0.03,2.83-0.06,4.86-0.09,5.75","M62.28,13.92c0.96,0.96,1.44,2.38,1.42,3.5c-0.06,3.51-0.06,5.73-0.06,8.93","M43.51,28.14c-0.01,4.65-1.62,10.71-3.13,14.23","M45,29.25C59,27,77.81,24.5,85.52,24.47c6.73-0.02-0.6,7.57-1.77,8.35","M51.98,41.59c1.09,0.2,3.09,0.3,4.19,0.2c5.67-0.54,10.33-1.54,14.08-1.89c1.79-0.17,2.92-0.16,3.83-0.06","M42.08,56.82c1.56,0.31,4.17,0.5,5.72,0.31c9.69-1.13,24.94-3.76,33.57-4.1c2.59-0.1,4.16,0.15,5.46,0.31","M57,59.5c0.62,1,0.64,2.54,0.38,3.67C55.38,72,51.38,85.12,37.67,94","M67.44,57.87c1.03,1.03,1.51,2.38,1.54,4.06c0.15,7.52-0.15,15.82-0.15,20.93c0,7.88,1.17,10.58,13.44,10.58c11.48,0,13.37-1.7,13.37-8.38"],"sha":"4949e62c41deb0029f29bbbf78bc7a530cc2db35","source":"kanji/09662.svg"}});
+Object.assign(KANJI_DETAILS,{
+  "馬": {
+    "parts": [
+      [
+        "馬",
+        "Silueta de un caballo, radical completo"
+      ]
+    ],
+    "primary": "うま",
+    "on": "ば（め・ま, lecturas no habituales）",
+    "kun": "うま・ま",
+    "other": [
+      [
+        "ば",
+        "乗馬 (じょうば), montar a caballo; 競馬 (けいば), carreras de caballos"
+      ],
+      [
+        "ま",
+        "En algunos compuestos, como 馬子 (まご), conductor de caballos; lectura menos prioritaria."
+      ]
+    ],
+    "usage": "馬 (うま) es caballo como sustantivo. ば se utiliza en palabras como 乗馬, 競馬 y 馬車. ま aparece en algunos compuestos. 午, que aprendiste antes, representa el caballo del zodiaco tradicional, pero para el animal cotidiano se escribe 馬. Esta misma figura es el radical de 駅; históricamente los puestos de paso disponían de caballos para continuar los viajes.",
+    "meaningMemo": "Imagina un caballo de perfil: la parte superior recuerda la cabeza y la crin, el trazo curvo el cuerpo y las cuatro marcas inferiores sus patas. La forma antigua representaba un caballo; esta imagen te ayuda a reconocer la escritura moderna. No confundas las cuatro patas con el radical de fuego 灬.",
+    "readingMemo": "Imagina un caballo que se acerca a su cuidadora, llamada Uma. Repite su nombre con las dos moras う・ま al visualizar las cuatro patas del dibujo. Para ば, asocia 乗馬 con la acción de montar.",
+    "hint": "Recuerda el nombre de la cuidadora en la escena del caballo y sus dos moras.",
+    "examples": [
+      [
+        "馬",
+        "うま",
+        "Caballo"
+      ],
+      [
+        "馬に乗る",
+        "うまにのる",
+        "Montar a caballo"
+      ],
+      [
+        "競馬",
+        "けいば",
+        "Carreras de caballos"
+      ],
+      [
+        "馬車",
+        "ばしゃ",
+        "Carruaje tirado por caballos"
+      ],
+      [
+        "子馬",
+        "こうま",
+        "Potro"
+      ],
+      [
+        "木馬",
+        "もくば",
+        "Caballo de madera"
+      ],
+      [
+        "午",
+        "うま",
+        "Caballo del zodiaco (contraste)"
+      ]
+    ]
+  },
+  "駅": {
+    "parts": [
+      [
+        "馬",
+        "Caballo; radical izquierdo"
+      ],
+      [
+        "尺",
+        "Forma de medida; componente derecho de la grafía moderna"
+      ]
+    ],
+    "primary": "えき",
+    "on": "えき",
+    "kun": "うまや（lectura histórica, poco habitual）",
+    "other": [
+      [
+        "うまや",
+        "Puesto de relevo de caballos; lectura histórica, no se usa para indicar la estación ferroviaria moderna"
+      ]
+    ],
+    "usage": "駅 (えき) es la palabra cotidiana para estación ferroviaria. Para una parada de autobús se usa バス停 (バスてい). 駅前 es el espacio frente a la estación o sus alrededores inmediatos; 駅員 es un empleado de estación. Reutiliza 東口, 西口, 南口 y 北口 para orientarte. En 駅まで歩く, まで indica hasta dónde caminas; 駅で友達に会う indica el lugar del encuentro.",
+    "meaningMemo": "Imagina una antigua estación de viaje donde los viajeros cambian de caballo antes de continuar. A la derecha hay una señal para medir la distancia del siguiente tramo. 馬 conserva el recuerdo de los puestos de relevo; 尺 es una forma gráfica de la escritura simplificada, no una explicación del origen del carácter.",
+    "readingMemo": "Imagina que llegas a una estación y buscas el EQUIpaje. El inicio de «equipaje» se aproxima a え・き. Relaciona ese sonido con el cartel 駅 que acabas de encontrar.",
+    "hint": "Recuerda las primeras sílabas de aquello que llevas en un viaje.",
+    "examples": [
+      [
+        "駅",
+        "えき",
+        "Estación de tren"
+      ],
+      [
+        "駅員",
+        "えきいん",
+        "Empleado de estación"
+      ],
+      [
+        "駅長",
+        "えきちょう",
+        "Jefe de estación"
+      ],
+      [
+        "駅弁",
+        "えきべん",
+        "Comida en caja vendida en estaciones"
+      ],
+      [
+        "駅の東口",
+        "えきのひがしぐち",
+        "Salida este de la estación"
+      ],
+      [
+        "駅まで",
+        "えきまで",
+        "Hasta la estación"
+      ],
+      [
+        "駅で待つ",
+        "えきでまつ",
+        "Esperar en la estación"
+      ],
+      [
+        "バス停",
+        "バスてい",
+        "Parada de autobús (contraste)"
+      ]
+    ]
+  },
+  "社": {
+    "parts": [
+      [
+        "礻",
+        "Variante lateral de 示; altar, ritos"
+      ],
+      [
+        "土",
+        "Tierra; suelo"
+      ]
+    ],
+    "primary": "しゃ",
+    "on": "しゃ",
+    "kun": "やしろ",
+    "other": [
+      [
+        "やしろ",
+        "Santuario sintoísta; lectura nativa de 社"
+      ],
+      [
+        "じゃ",
+        "Variante sonora en 神社 (じんじゃ), santuario sintoísta"
+      ]
+    ],
+    "usage": "しゃ aparece en 会社 (かいしゃ), empresa, 会社員 (かいしゃいん), empleado de empresa, 社長 (しゃちょう), director o presidente, y 社会 (しゃかい), sociedad. Observa que 会社 y 社会 invierten el orden y no significan lo mismo. 神社 (じんじゃ) es un santuario sintoísta, no un templo budista (寺, てら). 社 (やしろ) también puede significar santuario por sí solo, pero para N5 se priorizan los compuestos de empresa.",
+    "meaningMemo": "Imagina un pequeño altar que protege un terreno compartido. Las personas se reúnen allí y forman una comunidad. El altar y la tierra evocan el santuario y te sirven para recordar también la idea de organización. No confundas 礻 con 衤, que pertenece a la familia de ropa.",
+    "readingMemo": "Recupera la palabra 会社 que ya estudiaste. Imagina a dos colegas con el nombre de su empresa en una tarjeta. Para leer 社 recuerda la segunda parte de 会社 y su ゃ pequeña. Practica también 社会 para reforzar la lectura en otra posición.",
+    "hint": "Recuerda la segunda parte de la palabra de empresa que aprendiste con 会.",
+    "examples": [
+      [
+        "会社",
+        "かいしゃ",
+        "Empresa"
+      ],
+      [
+        "社会",
+        "しゃかい",
+        "Sociedad"
+      ],
+      [
+        "社員",
+        "しゃいん",
+        "Empleado de una empresa"
+      ],
+      [
+        "社長",
+        "しゃちょう",
+        "Director; presidente de empresa"
+      ],
+      [
+        "本社",
+        "ほんしゃ",
+        "Sede principal"
+      ],
+      [
+        "入社",
+        "にゅうしゃ",
+        "Ingresar a una empresa"
+      ],
+      [
+        "神社",
+        "じんじゃ",
+        "Santuario sintoísta"
+      ],
+      [
+        "社",
+        "やしろ",
+        "Santuario (lectura nativa)"
+      ]
+    ]
+  },
+  "校": {
+    "parts": [
+      [
+        "木",
+        "Árbol; madera"
+      ],
+      [
+        "交",
+        "Cruce; intercambio"
+      ]
+    ],
+    "primary": "こう",
+    "on": "こう（きょう, poco frecuente）",
+    "kun": "くら（べる）・かんが（える）・かせ・あぜ（fuera de las lecturas habituales）",
+    "other": [
+      [
+        "こう",
+        "Escuelas: 学校 (がっこう), 小学校 (しょうがっこう), 高校 (こうこう). En otros contextos, 校正 (こうせい), corrección de textos."
+      ],
+      [
+        "きょう",
+        "Lectura menos frecuente en ciertos compuestos, no prioritaria para esta lección"
+      ]
+    ],
+    "usage": "校 se utiliza sobre todo en compuestos de educación: 学校, 小学校, 中学校, 高校, 校長. Para decir escuela como sustantivo cotidiano usa 学校, no solamente 校. En 学校 y 小学校 aparece っ pequeña por la contracción de 学 (がく → がっ), no porque cambie la lectura de 校. 高校 (こうこう) es la secundaria superior japonesa; 中学校 es la secundaria inferior. 校 también tiene sentidos de revisar o cotejar, por ejemplo 校正, corrección de textos, como vocabulario complementario.",
+    "meaningMemo": "Imagina un patio escolar con un árbol donde los estudiantes se cruzan e intercambian ideas. La madera 木 y el cruce 交 te ayudan a recordar 校. 交 también es el componente histórico que da una pista de la lectura こう; la escena de escuela es una mnemotecnia.",
+    "readingMemo": "Aprovecha dos palabras que ya conoces: 学校 y 高校. Comparten la misma terminación de vocal o larga. Visualiza la entrada de una escuela y recupera ese sonido, en lugar de memorizar una historia fonética nueva.",
+    "hint": "Recuerda la terminación que tienen en común las palabras de escuela y bachillerato.",
+    "examples": [
+      [
+        "小学校",
+        "しょうがっこう",
+        "Escuela primaria"
+      ],
+      [
+        "中学校",
+        "ちゅうがっこう",
+        "Escuela secundaria inferior"
+      ],
+      [
+        "高校",
+        "こうこう",
+        "Escuela secundaria superior; bachillerato"
+      ],
+      [
+        "校長",
+        "こうちょう",
+        "Director de escuela"
+      ],
+      [
+        "校門",
+        "こうもん",
+        "Portón de la escuela"
+      ],
+      [
+        "校舎",
+        "こうしゃ",
+        "Edificio escolar"
+      ],
+      [
+        "休校",
+        "きゅうこう",
+        "Suspensión de clases"
+      ],
+      [
+        "校正",
+        "こうせい",
+        "Corrección de textos (complementario)"
+      ]
+    ]
+  },
+  "店": {
+    "parts": [
+      [
+        "广",
+        "Cubierta de edificio"
+      ],
+      [
+        "占",
+        "Pieza que incluye 卜 y 口; componente fonético"
+      ]
+    ],
+    "primary": "みせ",
+    "on": "てん",
+    "kun": "みせ（たな, menos frecuente）",
+    "other": [
+      [
+        "てん",
+        "喫茶店 (きっさてん), cafetería; 書店 (しょてん), librería; 店員 (てんいん), dependiente"
+      ],
+      [
+        "たな",
+        "Lectura histórica o en palabras como 店子 (たなこ), inquilino; no prioritaria"
+      ]
+    ],
+    "usage": "店 (みせ) es tienda, local o establecimiento. お店 (おみせ) es una forma frecuente y cortés. てん se usa en nombres de comercios y ocupaciones: 喫茶店, 書店, 店員, 店長. 本屋 (ほんや) y 書店 son formas de decir librería, con registros algo diferentes. Para comprar algo en una tienda usa 店で買う; para ir a ella, 店に行く o 店へ行く. No confundas 店員 (dependiente) con 駅員 (empleado de estación).",
+    "meaningMemo": "Imagina una tienda con una cubierta amplia y un mostrador rectangular donde están expuestos los productos. El techo y el mostrador te ayudan a reconocer la figura. El mostrador es una asociación visual: el componente real es 占.",
+    "readingMemo": "Imagina que entras en una tienda y dices «MI SElección está aquí». MI-SE te recuerda み・せ. Para てん, recuerda el final de la palabra de cafetería.",
+    "hint": "Recuerda las sílabas iniciales de la frase de elegir productos en la tienda.",
+    "examples": [
+      [
+        "店",
+        "みせ",
+        "Tienda; establecimiento"
+      ],
+      [
+        "お店",
+        "おみせ",
+        "Tienda (forma cortés)"
+      ],
+      [
+        "店員",
+        "てんいん",
+        "Dependiente; empleado de tienda"
+      ],
+      [
+        "店長",
+        "てんちょう",
+        "Encargado de tienda"
+      ],
+      [
+        "書店",
+        "しょてん",
+        "Librería"
+      ],
+      [
+        "本屋",
+        "ほんや",
+        "Librería (forma cotidiana)"
+      ],
+      [
+        "開店",
+        "かいてん",
+        "Apertura de un comercio"
+      ],
+      [
+        "閉店",
+        "へいてん",
+        "Cierre de un comercio"
+      ],
+      [
+        "喫茶店",
+        "きっさてん",
+        "Cafetería"
+      ]
+    ]
+  },
+  "銀": {
+    "parts": [
+      [
+        "金",
+        "Metal; oro; dinero"
+      ],
+      [
+        "艮",
+        "Componente fonético, semejante a la forma inferior de 良"
+      ]
+    ],
+    "primary": "ぎん",
+    "on": "ぎん",
+    "kun": "しろがね（literaria, fuera de las lecturas habituales）",
+    "other": [
+      [
+        "しろがね",
+        "Nombre tradicional o literario de la plata; se prioriza ぎん"
+      ]
+    ],
+    "usage": "銀 (ぎん) es plata como metal. 金 (きん) es oro; お金 (おかね) significa dinero. 銀行 (ぎんこう) es banco, no literalmente un lugar donde solo se guarda plata. 銀色 (ぎんいろ) significa color plateado, 銀貨 una moneda de plata y 銀箔 una lámina de plata, término útil en trabajos de patrimonio. しろがね es una lectura tradicional o literaria. Aprende la combinación 銀行 como una palabra, no ぎんいく.",
+    "meaningMemo": "Imagina una joya de plata colocada al lado de una pieza metálica. La parte izquierda indica la familia de los metales; en la derecha reconoce 艮, que ya viste en 良, pero sin su punto superior. Es una asociación visual para distinguir 銀 de otros metales.",
+    "readingMemo": "Recupera la primera parte de 銀行, una palabra ya aprendida. Imagina una moneda de plata que depositas en un banco. El metal y el lugar comparten el sonido inicial ぎん, con una nasal final. Practica luego 銀色 para recuperar el mismo sonido en otro contexto.",
+    "hint": "Recuerda la primera parte de la palabra japonesa de banco y su nasal final.",
+    "examples": [
+      [
+        "銀",
+        "ぎん",
+        "Plata (metal)"
+      ],
+      [
+        "銀色",
+        "ぎんいろ",
+        "Color plateado"
+      ],
+      [
+        "銀行員",
+        "ぎんこういん",
+        "Empleado bancario"
+      ],
+      [
+        "銀貨",
+        "ぎんか",
+        "Moneda de plata"
+      ],
+      [
+        "銀箔",
+        "ぎんぱく",
+        "Lámina o pan de plata"
+      ],
+      [
+        "銀河",
+        "ぎんが",
+        "Galaxia; Vía Láctea según el contexto"
+      ],
+      [
+        "金",
+        "きん",
+        "Oro (contraste)"
+      ]
+    ]
+  },
+  "病": {
+    "parts": [
+      [
+        "疒",
+        "Radical asociado a enfermedad; cubierta lateral"
+      ],
+      [
+        "丙",
+        "Componente fonético; tercero de los troncos celestes"
+      ]
+    ],
+    "primary": "びょう",
+    "on": "びょう・へい",
+    "kun": "や（む）・やまい",
+    "other": [
+      [
+        "やまい",
+        "病 (やまい), enfermedad o dolencia; registro generalmente menos cotidiano que 病気"
+      ],
+      [
+        "や（む）",
+        "病む (やむ), padecer una enfermedad"
+      ],
+      [
+        "へい",
+        "疾病 (しっぺい), enfermedad en registro técnico, con variante sonora"
+      ]
+    ],
+    "usage": "びょう es la lectura prioritaria en 病気 (びょうき), enfermedad, y 病院 (びょういん), hospital. 病気です puede indicar que alguien está enfermo; 病気になる, enfermarse. 体の調子が悪い (からだのちょうしがわるい) indica que alguien no se siente bien. 病 (やまい) es otra palabra para enfermedad, de uso más literario o formal. 病む se lee やむ, no びょうむ. No confundas 病気 con 病院: la primera es el estado y la segunda un lugar.",
+    "meaningMemo": "Imagina a una persona enferma descansando bajo una cubierta, con pequeñas marcas a un lado que recuerdan síntomas. La figura de la derecha te ayuda a completar la forma. 疒 es la pista más útil para reconocer esta familia; 丙 no significa enfermedad por sí solo.",
+    "readingMemo": "Aprende juntos 病気 y 病院. Los dos comienzan con el mismo sonido, que tiene una ょ pequeña y una vocal larga. Imagina que una persona enferma va a un hospital; la misma escena enlaza los significados y la lectura.",
+    "hint": "Recuerda el inicio compartido de las palabras de enfermedad y hospital; no olvides la vocal larga.",
+    "examples": [
+      [
+        "病院",
+        "びょういん",
+        "Hospital"
+      ],
+      [
+        "病気になる",
+        "びょうきになる",
+        "Enfermarse"
+      ],
+      [
+        "病気の人",
+        "びょうきのひと",
+        "Persona enferma"
+      ],
+      [
+        "病",
+        "やまい",
+        "Enfermedad (lectura nativa)"
+      ],
+      [
+        "病む",
+        "やむ",
+        "Padecer; enfermar"
+      ],
+      [
+        "病人",
+        "びょうにん",
+        "Persona enferma"
+      ],
+      [
+        "看病",
+        "かんびょう",
+        "Cuidar a una persona enferma"
+      ],
+      [
+        "元気",
+        "げんき",
+        "Estar bien; tener energía (contraste)"
+      ]
+    ]
+  },
+  "院": {
+    "parts": [
+      [
+        "阝",
+        "Variante izquierda de 阜; colina, terreno"
+      ],
+      [
+        "完",
+        "Componente derecho, formado por 宀 sobre 元"
+      ]
+    ],
+    "primary": "いん",
+    "on": "いん",
+    "kun": "かき・かこい（lecturas antiguas o poco habituales）",
+    "other": [
+      [
+        "かき・かこい",
+        "Cerca o recinto, lecturas antiguas o poco frecuentes. Para las instituciones modernas se prioriza いん."
+      ]
+    ],
+    "usage": "院 aparece principalmente como componente de palabras para instituciones o recintos: 病院 (びょういん), hospital; 医院 (いいん), clínica o consultorio; 大学院 (だいがくいん), escuela de posgrado; 寺院 (じいん), templo budista. 美容院 (びよういん) es peluquería o salón de belleza: distingue su びよう de びょう en 病院, donde hay ょ pequeña. 院 por sí solo no es el sustantivo habitual para decir hospital. 入院 (にゅういん) es ingresar en un hospital; 退院 (たいいん) es recibir el alta. La variante 阝 a la izquierda representa 阜, mientras a la derecha representa 邑; son radicales distintos.",
+    "meaningMemo": "Imagina un recinto institucional junto a una colina. Dentro del recinto hay un edificio con techo y una figura humana de la que reconoces 元. Reutiliza los componentes conocidos para recordar 院. Es una ayuda visual, no una explicación literal de sus orígenes.",
+    "readingMemo": "La palabra inglesa INstitution y la española INstitución comienzan con un sonido cercano a いん. Imagínate entrando en una institución y recuerda la última parte de 病院. La nasal es una mora separada: い・ん.",
+    "hint": "Recuerda la primera sílaba de institución y la nasal final de la lectura japonesa.",
+    "examples": [
+      [
+        "医院",
+        "いいん",
+        "Clínica; consultorio"
+      ],
+      [
+        "入院",
+        "にゅういん",
+        "Ingreso hospitalario"
+      ],
+      [
+        "退院",
+        "たいいん",
+        "Alta hospitalaria"
+      ],
+      [
+        "院長",
+        "いんちょう",
+        "Director de una institución, por ejemplo un hospital"
+      ],
+      [
+        "大学院",
+        "だいがくいん",
+        "Escuela de posgrado"
+      ],
+      [
+        "大学院生",
+        "だいがくいんせい",
+        "Estudiante de posgrado"
+      ],
+      [
+        "美容院",
+        "びよういん",
+        "Peluquería; salón de belleza"
+      ],
+      [
+        "寺院",
+        "じいん",
+        "Templo budista"
+      ]
+    ]
+  }
+});
+Object.assign(DICTIONARY_RADICALS,{
+  "馬": {
+    "n": 187,
+    "strokes": 10,
+    "name": "うま・うまへん",
+    "roman": "uma / umahen",
+    "meaning": "Caballo",
+    "description": "Silueta estilizada de un caballo. Como radical izquierdo aparece comprimido. Algunos integrantes conservan relaciones con caballos, transporte o desplazamiento; no todos significan literalmente caballo.",
+    "examples": [
+      [
+        "馬",
+        "caballo"
+      ],
+      [
+        "駅",
+        "estación"
+      ],
+      [
+        "駐",
+        "detenerse; estacionar"
+      ],
+      [
+        "騎",
+        "montar"
+      ],
+      [
+        "駆",
+        "correr; galopar"
+      ]
+    ]
+  },
+  "示": {
+    "n": 113,
+    "strokes": 5,
+    "name": "しめす・しめすへん",
+    "roman": "shimesu / shimesuhen",
+    "meaning": "Altar · ritos · asuntos religiosos",
+    "description": "El radical clásico 示 se escribe con cinco trazos; su variante lateral 礻 suele tener cuatro en japonés moderno. Se asocia a ritos, plegarias y divinidades. Distingue 礻 de 衤, radical de ropa con cinco trazos.",
+    "examples": [
+      [
+        "示",
+        "mostrar"
+      ],
+      [
+        "社",
+        "organización; santuario"
+      ],
+      [
+        "神",
+        "divinidad"
+      ],
+      [
+        "礼",
+        "cortesía; rito"
+      ],
+      [
+        "祝",
+        "celebrar"
+      ],
+      [
+        "祈",
+        "rezar"
+      ]
+    ]
+  },
+  "疒": {
+    "n": 104,
+    "strokes": 5,
+    "name": "やまいだれ",
+    "roman": "yamaidare",
+    "meaning": "Enfermedad · dolencia",
+    "description": "Una cubierta que rodea la parte superior y la izquierda, con dos pequeñas marcas laterales. Se usa en muchos caracteres relacionados con enfermedades, síntomas y estados del cuerpo.",
+    "examples": [
+      [
+        "病",
+        "enfermedad"
+      ],
+      [
+        "痛",
+        "dolor"
+      ],
+      [
+        "疲",
+        "cansancio"
+      ],
+      [
+        "症",
+        "síntoma"
+      ],
+      [
+        "療",
+        "tratamiento"
+      ],
+      [
+        "疫",
+        "epidemia"
+      ]
+    ]
+  },
+  "阜": {
+    "n": 170,
+    "strokes": 8,
+    "name": "おか・こざとへん",
+    "roman": "oka / kozato hen",
+    "meaning": "Colina · terreno",
+    "description": "El radical clásico 阜 tiene ocho trazos; su variante lateral izquierda 阝 tiene tres. Aparece en caracteres de relieve, lugares y recintos. No confundas esta variante con 阝 a la derecha, que representa 邑 y recibe el nombre おおざと.",
+    "examples": [
+      [
+        "院",
+        "institución"
+      ],
+      [
+        "階",
+        "escalón; piso"
+      ],
+      [
+        "降",
+        "descender"
+      ],
+      [
+        "陸",
+        "tierra firme"
+      ],
+      [
+        "陽",
+        "sol; lado soleado"
+      ],
+      [
+        "防",
+        "proteger"
+      ]
+    ]
+  }
+});
+Object.assign(DICTIONARY_RADICAL_BY_KANJI,{
+  "馬": {
+    "rad": "馬",
+    "loc": "Todo el carácter constituye el radical n.º 187. En 駅 se comprime a la izquierda, donde se llama うまへん.",
+    "source": "https://www.kanjipedia.jp/kanji/0005542700",
+    "components": [
+      [
+        "馬",
+        "Silueta de un caballo, radical completo",
+        "Radical de diccionario de 馬."
+      ]
+    ]
+  },
+  "駅": {
+    "rad": "馬",
+    "loc": "馬 es el radical izquierdo de diez trazos. 尺 es el componente derecho de la forma japonesa moderna; la forma tradicional 驛 contenía 睪.",
+    "source": "https://www.kanjipedia.jp/kanji/0000419400",
+    "components": [
+      [
+        "馬",
+        "Caballo; radical izquierdo",
+        "Radical de diccionario de 駅."
+      ],
+      [
+        "尺",
+        "Forma de medida; componente derecho de la grafía moderna",
+        "Componente de la grafía japonesa simplificada de 駅."
+      ]
+    ]
+  },
+  "社": {
+    "rad": "示",
+    "loc": "礻 es la variante izquierda de 示, radical clásico n.º 113. En 社 tiene cuatro trazos; 土 es el componente derecho y no su radical de índice.",
+    "source": "https://www.kanjipedia.jp/kanji/0002966000",
+    "components": [
+      [
+        "礻",
+        "Variante lateral de 示; altar, ritos",
+        "Radical de diccionario de 社 (variante gráfica)."
+      ],
+      [
+        "土",
+        "Tierra; suelo",
+        "Radical n.º 32 en otros caracteres; aquí es un componente."
+      ]
+    ]
+  },
+  "校": {
+    "rad": "木",
+    "loc": "木 es el radical izquierdo de cuatro trazos. 交, a la derecha, es el componente fonético. No clasifiques 校 por 交.",
+    "source": "https://www.kanjipedia.jp/kanji/0002236900",
+    "components": [
+      [
+        "木",
+        "Árbol; madera",
+        "Radical de diccionario de 校."
+      ],
+      [
+        "交",
+        "Cruce; intercambio",
+        "Componente fonético histórico de 校."
+      ]
+    ]
+  },
+  "店": {
+    "rad": "广",
+    "loc": "广 es el radical de tres trazos que cubre el carácter, como en 広. 占 es la pieza interior; 口 no es el radical principal.",
+    "source": "https://www.kanjipedia.jp/kanji/0005052100",
+    "components": [
+      [
+        "广",
+        "Cubierta de edificio",
+        "Radical de diccionario de 店."
+      ],
+      [
+        "占",
+        "Pieza que incluye 卜 y 口; componente fonético",
+        "Componente fonético histórico de 店."
+      ]
+    ]
+  },
+  "銀": {
+    "rad": "金",
+    "loc": "金 es el radical izquierdo de ocho trazos. 艮, de seis trazos, es el componente fonético histórico de 銀; no significa necesariamente bueno.",
+    "source": "https://www.kanjipedia.jp/kanji/0001648300",
+    "components": [
+      [
+        "金",
+        "Metal; oro; dinero",
+        "Radical de diccionario de 銀."
+      ],
+      [
+        "艮",
+        "Componente fonético, semejante a la forma inferior de 良",
+        "Componente fonético histórico de 銀."
+      ]
+    ]
+  },
+  "病": {
+    "rad": "疒",
+    "loc": "疒, radical n.º 104, tiene cinco trazos y rodea la parte superior e izquierda. Se denomina やまいだれ. 丙 es el componente fonético interior.",
+    "source": "https://www.kanjipedia.jp/kanji/0005957400",
+    "components": [
+      [
+        "疒",
+        "Radical asociado a enfermedad; cubierta lateral",
+        "Radical de diccionario de 病."
+      ],
+      [
+        "丙",
+        "Componente fonético; tercero de los troncos celestes",
+        "Componente fonético histórico de 病."
+      ]
+    ]
+  },
+  "院": {
+    "rad": "阜",
+    "loc": "阝 a la izquierda es la variante de tres trazos del radical clásico 阜 (n.º 170, ocho trazos). En cambio, 阝 a la derecha representa 邑 (n.º 163), como en 都 y 部. 完 es el componente derecho de 院.",
+    "source": "https://www.kanjipedia.jp/kanji/0000286800",
+    "components": [
+      [
+        "阝",
+        "Variante izquierda de 阜; colina, terreno",
+        "Radical de diccionario de 院 (variante gráfica)."
+      ],
+      [
+        "完",
+        "Componente derecho, formado por 宀 sobre 元",
+        "Componente fonético histórico de 院."
+      ]
+    ]
+  }
+});
 function detailData(i){return KANJI_DETAILS[i.k]||{parts:[[i.k,i.parts]],primary:i.read.split(" / ")[0],on:"",kun:"",usage:"Aprende la lectura en palabras reales.",meaningMemo:i.memo,readingMemo:READING_CUES[i.id]?.[0]||"",hint:READING_CUES[i.id]?.[1]||"",examples:i.extra?[i.extra]:[]};}
 
 function strokeDiagram(paths, step, animated=false){
