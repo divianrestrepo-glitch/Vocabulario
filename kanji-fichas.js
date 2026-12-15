@@ -12537,6 +12537,846 @@ Object.assign(DICTIONARY_RADICAL_BY_KANJI,{
     ]
   }
 });
+/* Lección 17. Lecturas, trazos y radicales contrastados con Kanjipedia y Jitenon; variante de 今朝 confirmada en https://www.kanjipedia.jp/kotoba/0002419000; índice combinado 夂/夊 en https://www.kanjipedia.jp/sakuin/bushu/detail/3/34. Trazos KanjiVG © Ulrich Apel, CC BY-SA 3.0. Mnemotecnias y ejemplos originales. */
+Object.assign(KANJIVG_STROKES,{"春":{"paths":["M28.31,25.18c1.46,0.37,4.15,0.5,5.61,0.37c12.83-1.18,22.33-2.3,36.29-3.51c2.43-0.21,4.29-0.04,6.12,0.36","M28.5,38.67c1.54,0.38,4.11,0.3,5.65,0.13c11.6-1.3,22.23-2.92,35.13-4.38c2.7-0.31,4.72-0.16,5.88,0.12","M15.38,53.48c3.09,1.06,6.46,0.72,9.62,0.27c20.13-2.87,36.38-5.75,54.15-7.79c3.03-0.35,5.97-0.37,8.98,0.11","M52.75,11.25c1,1.5,1.02,3.53,0.54,5.9C50.12,32.62,39.5,68,12.5,80.75","M53.25,41.25c2.29,0.15,29.6,28.08,35.99,32.9c2.21,1.67,5.05,2.38,7.26,2.85","M37.77,64.94c0.83,0.83,1.28,1.93,1.28,2.97c0,0.87-0.18,22.16-0.24,29.84c-0.01,1.59-0.02,2.59-0.02,2.68","M39.76,67.17c6.94-0.86,24.26-3.55,25.85-3.68c1.67-0.13,3.11,1.38,3.11,2.72c0,1.26-0.16,20.65-0.24,29.04c-0.02,2.16-0.03,3.57-0.03,3.73","M40.08,80.98c4.54-0.35,23.04-1.98,27.22-2.31","M40.08,96.98c4.29-0.23,22.79-1.73,27.47-1.81"],"sha":"1ae7332958e1f1905b8312ef193534aa86ca6cd6","source":"kanji/06625.svg"},"夏":{"paths":["M19.75,17.56c2.06,0.37,5.85,0.54,7.9,0.37c16.1-1.31,35.23-3.18,51.51-3.76c3.43-0.12,5.5,0.18,7.21,0.36","M51.24,18.88c0.26,1,0.13,2-0.12,2.58C50,24.04,49,25.66,46.25,28","M35.25,29.57c0.96,0.96,1.46,1.8,1.46,2.98c0,0.6-0.1,13.36-0.09,21.19c0,3.31,0.03,5.75,0.09,6","M37.77,31.62c7.99-1.02,29.58-3.88,31.4-3.95c2.55-0.11,4.33,0.83,4.34,3.39c0,0.9,0.01,12.2,0.01,21.69c0,1.49,0,2.95,0,4.32","M37.89,39.64c7.86-0.76,28.11-2.76,34.79-3.17","M37.91,47.78c10.21-1.03,25.21-2.41,34.37-3.1","M38.23,57.09c9.27-0.84,25.52-2.59,33.82-3.02","M47.01,59.25c0.24,1.5-0.01,2.75-1,4.14c-3.62,5.1-12.51,15.11-24.34,20.55","M48.22,66.14c1.28,0.24,2.26,0.12,3.37-0.08c4.42-0.81,6.75-1.76,12.31-2.58c3.81-0.57,3.9,1.65,2.92,3.18C61.47,75.07,40.75,92.5,17.25,98.5","M40.75,73.72c5.25-0.22,31,16.91,41.72,20.99c2.58,0.98,4.57,1.66,7.03,1.99"],"sha":"f86dbd878a01c2e4c63c249b9a59c3b96d3e131a","source":"kanji/0590f.svg"},"秋":{"paths":["M39.62,15.38c-0.12,1.25-0.96,2.35-1.7,2.99c-5.2,4.45-12.22,8.98-23.42,13.39","M8.74,43.6c0.75,0.21,2.75,0.47,4.74,0.37c7.21-0.34,16.66-1.97,27.75-3.64c1.97-0.3,3-0.46,4.24-0.25","M29.08,28.16c1.01,1.01,1.42,2.59,1.42,4.09c0,6.99-0.05,40.67-0.05,55.5c0,2.25-0.03,4.04-0.04,5","M29.43,42.97c0,1.53-0.82,3.59-1.12,4.4c-3.6,9.6-8.94,20.27-16.31,27.88","M34,52c3.3,1.92,6.1,5.77,7.88,8.25","M51,41c1.92,2.82,4.72,10.81,5.25,13.62","M87,35.75c0.25,1.38-0.09,2.6-0.94,4.18c-1.52,2.81-5.43,9.2-9.56,13.07","M66.46,16.75c1.17,1.12,1.83,2.7,1.86,3.92C69.38,59.88,62,78.5,41.75,91.5","M67.32,55.54c6.72,12.87,16.04,24.3,22.59,30.72c1.95,1.91,3.71,3.68,6.34,4.48"],"sha":"cc1da670af479f3bd88b3cd63b40169334632e74","source":"kanji/079cb.svg"},"冬":{"paths":["M44.62,15.25c0.14,1.46-0.19,2.53-0.9,3.84c-4.05,7.46-11.32,16.3-21.98,23.66","M45.86,21.96c0.81,0.29,2.21,0.43,3.89,0.18c5.75-0.88,9.61-1.32,13.36-2.17c4.04-0.92,4.68,1.79,2.97,4.69C58.5,37.5,42.25,59.38,13.75,70.75","M38.38,32.25c6.13,4.66,30.42,20.84,42.71,27.89c3.8,2.18,8.54,4.17,12.91,4.86","M47.25,65c5.56,1.41,14.36,5.8,15.75,8","M40.5,81.75c8.91,2.65,22.25,9.62,25.5,14"],"sha":"0a6af07275659c2b656da1328b705203abb409ea","source":"kanji/051ac.svg"},"朝":{"paths":["M16.88,27.13c1.87,0.37,4.34,0.34,5.62,0.12c7.35-1.23,18.38-2.86,24.74-3.37c1.6-0.13,4.33-0.68,5.89-0.07","M33.9,11.75c1.1,1,1.76,2.5,1.76,3.7c0,0.68,0.2,16.33,0.12,20.55","M17.77,38.44c1.23,0.81,2.01,2.14,2.2,3.32c0.72,4.38,3.12,18.94,3.12,19.29c0,0.4,0.13,1.4,0.26,2.2","M20.76,39.32c8.12-1.32,23.99-3.44,29.06-3.83c2.06-0.16,3.43,1.26,3.15,3.7C52.45,43.78,51,52.5,50,57.5c-0.18,0.89-0.49,2.6-0.49,3.2","M22.87,50.38c6.5-0.88,23-3.25,27.66-3.65","M24.51,61c6.86-0.75,16.99-2.25,24.07-2.95","M10.13,75.13c2.12,0.75,5.25,0.78,6.99,0.5C31,73.38,42.55,71.25,52.62,70.5c1.8-0.13,4.61-0.19,5.51,0.06","M34.65,62c1.11,1.11,1.51,2.5,1.51,3.95c0,5.55-0.01,16.22-0.08,24.8c-0.02,2.07-0.03,3.68-0.05,4.5","M65.6,20.73c0.9,0.9,1.68,2.25,1.73,3.28C69,59.5,64.75,81.5,54.75,93","M67.86,21.83c5.79-1.02,19.48-3.54,20.83-3.83c2.32-0.5,4.58,0.62,4.58,3.29c0,2.46-0.11,49.96-0.11,70.41c0,10.8-6.41,1.8-8.44-0.23","M69.05,40.67c6.45-0.92,15.95-1.92,22.79-2.73","M67.66,60.85c6.53-0.76,16.72-1.72,24.27-2.23"],"sha":"cf899b8f0644933a7bbd61bddccd8ee004da3ad3","source":"kanji/0671d.svg"},"昼":{"paths":["M29.75,17.19c1.44,0.62,3.73,0.67,5.26,0.54c8.25-0.69,28.36-3.73,36.79-4.35c2.84-0.21,4.75,1.81,4.31,3.63c-0.76,3.15-1.86,5.86-3.08,10.08","M33.25,32.5c5.64-0.6,27.15-2.94,37.53-3.94c2.49-0.24,4.34-0.4,5.18-0.44","M32.25,18.04c0.73,0.73,1.1,1.77,1.06,2.97C32.5,41.38,27.25,62.25,15,70.58","M62,32.38C68.78,43,78.05,52.08,86.45,58.67c2.46,1.93,4.88,3.69,7.93,4.46","M33.77,54.39c0.92,0.92,1.55,2.02,1.7,3.34c0.55,4.94,2.28,22.35,2.28,22.73c0,0.43,0.14,2.18,0.27,3.05","M36.03,55.57c8.32-0.86,29.01-3.23,30.67-3.33c2.46-0.15,3.54,1.46,3.32,3.29c-0.5,4.24-1.65,16.21-2.24,22.99c-0.08,0.97-0.14,1.41-0.14,2.05","M37.75,67.21c5.25-0.34,24.13-2.34,29.72-2.57","M38.97,79.82c6.44-0.47,19.72-1.71,27.71-2.11","M19.88,92.17c2.37,0.83,5.12,1.08,7.81,0.86c16.94-1.41,35.18-3.53,54.01-3.6c3.18-0.01,5.8,0.32,7.68,1.09"],"sha":"8f29507a18d41aaade7bbcf19fa31de5f77a5d66","source":"kanji/0663c.svg"},"夕":{"paths":["M52.99,13.14c0.26,1.61,0,3.47-0.49,4.61C49,26,41.38,39.25,27.56,48.97","M54,23.5c1.75,0.5,3.47,0.6,4.78,0.33c5.22-1.08,10.97-2.58,17.56-4.58c4.26-1.29,6.14,0.55,4.41,4.53C70,48.5,48.62,78.38,17.75,93","M45.25,42.62c4.84,2.36,12.04,9.2,13.25,12.88"],"sha":"76b8f69c46a4848ac3ac6918159842cecdba6f5d","source":"kanji/05915.svg"},"方":{"paths":["M52.86,12c1.07,1.07,1.73,2.5,1.73,4.41c0,4.84-0.15,7.84-0.15,11.65","M15.5,31.61c2.5,0.64,6.38,0.89,10.02,0.55C43.97,30.41,67.12,28,85.87,27.2c3.88-0.16,6.36,0.05,9.25,0.7","M53.48,47.2c6.64,1.17,13.39,0.92,18.51,0.41c3.41-0.34,5.18,1.75,4.67,4.36c-2.03,10.4-10.53,33.53-16.54,41.1c-4.79,6.04-7.12,1.17-10.09-2.07","M54.51,32.75c0.49,1.5,0.39,3.19-0.19,4.88C50.3,49.29,38.68,72.85,20.62,83.88"],"sha":"51210233177f82bab5647c4f86d98ad99c5777ec","source":"kanji/065b9.svg"}});
+Object.assign(KANJI_DETAILS,{
+  "春": {
+    "parts": [
+      [
+        "",
+        "Forma superior de cinco trazos; referencia visual a brotes"
+      ],
+      [
+        "日",
+        "Sol; día"
+      ]
+    ],
+    "primary": "はる",
+    "on": "しゅん",
+    "kun": "はる",
+    "other": [
+      [
+        "しゅん",
+        "青春 (せいしゅん), juventud; 新春 (しんしゅん), comienzo del año; 早春 (そうしゅん), principio de la primavera"
+      ]
+    ],
+    "usage": "春 (はる) es primavera. 春に日本へ行く significa ir a Japón en primavera. Con las estaciones, に puede marcar el momento de una acción; también es frecuente 春は暖かい para describir esa época. しゅん aparece en compuestos como 青春 y 春夏秋冬 (しゅんかしゅうとう), las cuatro estaciones. 新春 se usa en expresiones de Año Nuevo y no equivale siempre a una primavera meteorológica. Contrasta 春 con 秋 (otoño).",
+    "meaningMemo": "Imagina que el sol 日 vuelve a calentar la tierra y aparecen brotes que se abren hacia los lados. Los trazos superiores son los brotes de tu dibujo mental. Así recuerdas la primavera sin confundir 春 con 日 solo. Es una asociación gráfica, no una reconstrucción histórica.",
+    "readingMemo": "Imagina a una amiga llamada Haru que te invita a ver los cerezos en flor. Asocia su nombre, de dos moras, a la primavera y recupera la misma lectura en 春休み.",
+    "hint": "Recuerda el nombre de la amiga que te invita a ver los cerezos y sus dos moras.",
+    "examples": [
+      [
+        "春",
+        "はる",
+        "Primavera"
+      ],
+      [
+        "春になる",
+        "はるになる",
+        "Llegar la primavera"
+      ],
+      [
+        "春の花",
+        "はるのはな",
+        "Flores de primavera"
+      ],
+      [
+        "春は暖かい",
+        "はるはあたたかい",
+        "En primavera hace un tiempo templado"
+      ],
+      [
+        "早春",
+        "そうしゅん",
+        "Comienzo de la primavera"
+      ],
+      [
+        "青春",
+        "せいしゅん",
+        "Juventud"
+      ],
+      [
+        "春分",
+        "しゅんぶん",
+        "Equinoccio de primavera"
+      ],
+      [
+        "春夏秋冬",
+        "しゅんかしゅうとう",
+        "Las cuatro estaciones (primavera, verano, otoño e invierno)"
+      ]
+    ]
+  },
+  "夏": {
+    "parts": [
+      [
+        "一",
+        "Horizontal superior"
+      ],
+      [
+        "自",
+        "Forma central semejante a 自"
+      ],
+      [
+        "夊",
+        "Forma inferior de tres trazos, pies o movimiento lento"
+      ]
+    ],
+    "primary": "なつ",
+    "on": "か・げ",
+    "kun": "なつ",
+    "other": [
+      [
+        "か",
+        "夏季 (かき), temporada de verano; 初夏 (しょか), principio del verano"
+      ],
+      [
+        "げ",
+        "夏至 (げし), solsticio de verano; lectura menos frecuente"
+      ]
+    ],
+    "usage": "夏 (なつ) es verano. 夏は暑い (なつはあつい) significa que en verano hace calor. Para temperatura ambiental se escribe 暑い; 熱い se usa para cosas calientes al tacto, como una bebida. 夏休み es vacaciones de verano y 夏祭り es festival de verano. か aparece en 夏季 y 初夏; げ, en 夏至. No confundas 夏, una estación, con 暑い, una característica del tiempo.",
+    "meaningMemo": "Imagina que en pleno verano alguien se protege del sol con un sombrero ancho y camina despacio por el calor. La horizontal superior recuerda el sombrero, el bloque central la persona y los trazos inferiores sus pasos. La escena es una ayuda visual; el radical se encuentra abajo.",
+    "readingMemo": "Imagina un festival de verano, 夏祭り, con un cartel que dice Natsu. Asocia el nombre del festival a las dos moras な・つ. Aprende también 夏休み, que mantiene ese sonido y reutiliza 休み. La lectura か se recupera con las cuatro estaciones en un solo compuesto.",
+    "hint": "Recuerda las dos moras del nombre del festival de verano y su terminación, que lleva つ de tamaño normal.",
+    "examples": [
+      [
+        "夏",
+        "なつ",
+        "Verano"
+      ],
+      [
+        "夏祭り",
+        "なつまつり",
+        "Festival de verano"
+      ],
+      [
+        "夏服",
+        "なつふく",
+        "Ropa de verano"
+      ],
+      [
+        "夏は暑い",
+        "なつはあつい",
+        "En verano hace calor"
+      ],
+      [
+        "真夏",
+        "まなつ",
+        "Pleno verano"
+      ],
+      [
+        "初夏",
+        "しょか",
+        "Principio del verano"
+      ],
+      [
+        "夏季",
+        "かき",
+        "Temporada estival"
+      ],
+      [
+        "夏至",
+        "げし",
+        "Solsticio de verano"
+      ]
+    ]
+  },
+  "秋": {
+    "parts": [
+      [
+        "禾",
+        "Cereal; espiga de arroz"
+      ],
+      [
+        "火",
+        "Fuego"
+      ]
+    ],
+    "primary": "あき",
+    "on": "しゅう",
+    "kun": "あき",
+    "other": [
+      [
+        "しゅう",
+        "秋分 (しゅうぶん), equinoccio de otoño; 初秋 (しょしゅう), principio del otoño; 春夏秋冬 (しゅんかしゅうとう), las cuatro estaciones"
+      ]
+    ],
+    "usage": "秋 (あき) significa otoño. 秋は涼しい (あきはすずしい) describe que en otoño hace fresco. 紅葉 (こうよう) es el cambio de color del follaje, especialmente en otoño; también se lee もみじ en otros usos. La lectura china しゅう coincide con la de 周 y 週, pero los significados son diferentes. Aprende 秋分 y 春夏秋冬 como palabras completas. El radical 禾 también aparece en 私, un carácter muy común que significa yo.",
+    "meaningMemo": "Imagina una cosecha de cereal junto a una pequeña hoguera en una tarde fresca de otoño. El cereal y el fuego reconstruyen la forma de 秋. Las espigas maduras te recuerdan la estación de la cosecha. Es una mnemotecnia visual, no una afirmación de que el carácter se originó al quemar campos.",
+    "readingMemo": "Imagina que una amistad llamada Aki recoge hojas de otoño. Su nombre tiene las dos moras あ・き. Vincúlalo con una escena de hojas rojas y recupera esa lectura en 秋祭り o 秋の空.",
+    "hint": "Recuerda el nombre de la amistad que recoge hojas otoñales.",
+    "examples": [
+      [
+        "秋",
+        "あき",
+        "Otoño"
+      ],
+      [
+        "秋の空",
+        "あきのそら",
+        "Cielo de otoño"
+      ],
+      [
+        "秋晴れ",
+        "あきばれ",
+        "Cielo despejado de otoño"
+      ],
+      [
+        "秋は涼しい",
+        "あきはすずしい",
+        "En otoño hace fresco"
+      ],
+      [
+        "紅葉",
+        "こうよう",
+        "Follaje otoñal; cambio de color de las hojas"
+      ],
+      [
+        "秋分",
+        "しゅうぶん",
+        "Equinoccio de otoño"
+      ],
+      [
+        "初秋",
+        "しょしゅう",
+        "Principio del otoño"
+      ]
+    ]
+  },
+  "冬": {
+    "parts": [
+      [
+        "夂",
+        "Forma superior de tres trazos"
+      ],
+      [
+        "冫",
+        "Hielo; dos trazos en la parte inferior"
+      ]
+    ],
+    "primary": "ふゆ",
+    "on": "とう",
+    "kun": "ふゆ",
+    "other": [
+      [
+        "とう",
+        "冬季 (とうき), temporada invernal; 冬至 (とうじ), solsticio de invierno; 冬眠 (とうみん), hibernación"
+      ]
+    ],
+    "usage": "冬 (ふゆ) significa invierno. 冬は寒い (ふゆはさむい) significa que en invierno hace frío. 寒い describe el frío ambiental, mientras 冷たい (つめたい) se utiliza para objetos o líquidos fríos al tacto. 冬休み es vacaciones de invierno. とう se usa en compuestos como 冬季 y 冬眠. Contrasta 冬 con 夏. Las cuatro estaciones en conjunto se llaman 四季 (しき) o 春夏秋冬 (しゅんかしゅうとう).",
+    "meaningMemo": "Imagina que caminas con cuidado por una superficie helada: los trazos superiores recuerdan tus pasos y las dos marcas de abajo, pequeños trozos de hielo. Esa imagen te ayuda a reconocer 冬. El radical de hielo se relaciona con el frío.",
+    "readingMemo": "Imagina que soplas aire caliente sobre tus manos en invierno: «FU», y luego ves nieve, 雪 (ゆき), cuyo primer sonido es ゆ. Combina las dos pistas para recordar ふ・ゆ. Practica 冬休み con la misma lectura.",
+    "hint": "Recuerda el soplido para calentarte las manos y el primer sonido de la palabra japonesa para nieve.",
+    "examples": [
+      [
+        "冬",
+        "ふゆ",
+        "Invierno"
+      ],
+      [
+        "冬服",
+        "ふゆふく",
+        "Ropa de invierno"
+      ],
+      [
+        "冬は寒い",
+        "ふゆはさむい",
+        "En invierno hace frío"
+      ],
+      [
+        "冬の朝",
+        "ふゆのあさ",
+        "Mañana de invierno"
+      ],
+      [
+        "冬季",
+        "とうき",
+        "Temporada invernal"
+      ],
+      [
+        "冬至",
+        "とうじ",
+        "Solsticio de invierno"
+      ],
+      [
+        "冬眠",
+        "とうみん",
+        "Hibernación"
+      ],
+      [
+        "四季",
+        "しき",
+        "Las cuatro estaciones"
+      ]
+    ]
+  },
+  "朝": {
+    "parts": [
+      [
+        "十",
+        "Forma superior izquierda, referencia visual"
+      ],
+      [
+        "日",
+        "Sol; día, en la parte izquierda"
+      ],
+      [
+        "十",
+        "Forma inferior izquierda, referencia visual"
+      ],
+      [
+        "月",
+        "Luna; radical derecho"
+      ]
+    ],
+    "primary": "あさ",
+    "on": "ちょう",
+    "kun": "あさ",
+    "other": [
+      [
+        "ちょう",
+        "早朝 (そうちょう), primeras horas de la mañana; 朝礼 (ちょうれい), reunión matutina; 王朝 (おうちょう), dinastía"
+      ],
+      [
+        "あした",
+        "Lectura antigua o literaria para la mañana; no prioritaria"
+      ],
+      [
+        "けさ",
+        "今朝 (けさ), esta mañana; lectura de la palabra completa, también こんちょう"
+      ]
+    ],
+    "usage": "朝 (あさ) indica las primeras horas del día. 毎朝 (まいあさ), todas las mañanas; 朝ご飯 (あさごはん), desayuno. No confundir con 明日 (あした), mañana en el sentido del día siguiente. 今朝 (けさ) significa esta mañana y tiene una lectura especial de la palabra completa; こんちょう es una variante más formal. ちょう aparece en 早朝. Con 朝 o 毎朝 no es obligatorio に cuando se usan como expresiones temporales generales; con una hora concreta se usa 朝七時に (あさしちじに), a las siete de la mañana. 午前 (ごぜん) es antes del mediodía y se usa para indicar a. m.",
+    "meaningMemo": "Imagina que el sol empieza a aparecer sobre el horizonte mientras la luna aún se ve en el cielo. Los trazos de la izquierda enmarcan al sol y la luna permanece a la derecha. Así recuerdas la mañana. Esta es una asociación con la grafía moderna, no una descomposición etimológica literal.",
+    "readingMemo": "Imagina que al despertarte dices «¡A SAlir de la cama!». A-SA aproxima las dos moras あ・さ. Vincula el sonido a tu rutina matinal y recupera la misma lectura en 毎朝 y 朝ご飯. 今朝 se aprende como palabra completa, con su lectura especial.",
+    "hint": "Recuerda el comienzo de la frase de levantarte de la cama, con dos moras.",
+    "examples": [
+      [
+        "朝",
+        "あさ",
+        "Mañana (parte del día)"
+      ],
+      [
+        "毎朝",
+        "まいあさ",
+        "Todas las mañanas"
+      ],
+      [
+        "朝ご飯",
+        "あさごはん",
+        "Desayuno"
+      ],
+      [
+        "朝食",
+        "ちょうしょく",
+        "Desayuno (registro más formal)"
+      ],
+      [
+        "早朝",
+        "そうちょう",
+        "Primeras horas de la mañana"
+      ],
+      [
+        "明日の朝",
+        "あしたのあさ",
+        "Mañana por la mañana"
+      ],
+      [
+        "朝七時",
+        "あさしちじ",
+        "Siete de la mañana"
+      ],
+      [
+        "午前",
+        "ごぜん",
+        "Antes del mediodía; a. m."
+      ]
+    ]
+  },
+  "昼": {
+    "parts": [
+      [
+        "尺",
+        "Forma superior de medida; componente gráfico de la forma moderna"
+      ],
+      [
+        "日",
+        "Sol; día"
+      ],
+      [
+        "一",
+        "Línea inferior"
+      ]
+    ],
+    "primary": "ひる",
+    "on": "ちゅう",
+    "kun": "ひる",
+    "other": [
+      [
+        "ちゅう",
+        "昼食 (ちゅうしょく), almuerzo; 昼夜 (ちゅうや), día y noche; 白昼 (はくちゅう), pleno día"
+      ]
+    ],
+    "usage": "昼 (ひる) puede abarcar el tiempo de luz diurna o referirse específicamente al mediodía según el contexto. 昼ご飯 (ひるごはん) es almuerzo; 昼食 (ちゅうしょく) es otra palabra de registro más formal. 昼休み (ひるやすみ) es la pausa de mediodía. 正午 (しょうご) se usa para el mediodía exacto. 午後 (ごご) indica después del mediodía (p. m.), no necesariamente la tarde final. Contrasta 昼 con 夜 (よる), noche.",
+    "meaningMemo": "Imagina que mides con una regla la altura del sol sobre el horizonte a mediodía. La forma superior recuerda 尺, debajo está el sol 日 y la línea del horizonte. La regla es una ayuda gráfica; la historia del carácter antiguo es diferente.",
+    "readingMemo": "Recupera ひ, la lectura de 日 cuando significa sol. Imagina el sol iluminando el descanso de mediodía y añade el segundo sonido de la palabra, る. Practica las dos moras de 昼 junto a 昼ご飯, sin confundirla con 春 (はる).",
+    "hint": "Recuerda la lectura nativa de sol como primera mora y distingue la palabra de mediodía de la de primavera.",
+    "examples": [
+      [
+        "昼",
+        "ひる",
+        "Mediodía; tiempo diurno"
+      ],
+      [
+        "昼間",
+        "ひるま",
+        "Durante el día"
+      ],
+      [
+        "昼休み",
+        "ひるやすみ",
+        "Pausa del mediodía"
+      ],
+      [
+        "昼寝",
+        "ひるね",
+        "Siesta"
+      ],
+      [
+        "昼食",
+        "ちゅうしょく",
+        "Almuerzo"
+      ],
+      [
+        "昼夜",
+        "ちゅうや",
+        "Día y noche"
+      ],
+      [
+        "正午",
+        "しょうご",
+        "Mediodía exacto"
+      ],
+      [
+        "午後",
+        "ごご",
+        "Después del mediodía; p. m."
+      ],
+      [
+        "夜",
+        "よる",
+        "Noche (contraste)"
+      ]
+    ]
+  },
+  "夕": {
+    "parts": [
+      [
+        "夕",
+        "Forma estilizada relacionada con la luna al anochecer"
+      ]
+    ],
+    "primary": "ゆう",
+    "on": "せき",
+    "kun": "ゆう",
+    "other": [
+      [
+        "せき",
+        "朝夕 (ちょうせき), mañana y tarde; 七夕 (しちせき), lectura de carácter chino menos habitual para Tanabata"
+      ],
+      [
+        "たなばた",
+        "七夕 (たなばた), festival de las estrellas: lectura especial de la palabra completa"
+      ]
+    ],
+    "usage": "夕 (ゆう) indica el atardecer; es más frecuente en compuestos que como sustantivo aislado. 夕方 (ゆうがた) es el final de la tarde, cuando se aproxima la noche, sin un horario fijo. 夕日 (ゆうひ) es el sol poniente; 夕ご飯 (ゆうごはん) y 晩ご飯 (ばんごはん) significan cena. 夕べ (ゆうべ) puede referirse a la tarde o noche de ayer en expresiones cotidianas. せき aparece en ciertos compuestos; 七夕 se aprende prioritariamente como たなばた. No confundir el kanji 夕 con la sílaba katakana タ.",
+    "meaningMemo": "Imagina una luna creciente que aparece cuando empieza a caer la tarde. Su contorno y la pequeña marca interior te ayudan a dibujar 夕. Ya viste esta pieza en 多 y 名. Distingue 夕 del katakana タ mediante el contexto y el tamaño de los caracteres: sus formas pueden ser prácticamente iguales.",
+    "readingMemo": "Imagina que al atardecer miras un cartel que dice «YOU» y saludas a alguien. El sonido inglés se aproxima a ゆ, pero en la palabra japonesa hay dos moras: ゆ・う. Repasa la vocal larga en 夕方 y 夕日.",
+    "hint": "Recuerda el sonido del saludo de la escena y que la vocal se prolonga durante una mora más.",
+    "examples": [
+      [
+        "夕",
+        "ゆう",
+        "Atardecer"
+      ],
+      [
+        "夕日",
+        "ゆうひ",
+        "Sol poniente"
+      ],
+      [
+        "夕焼け",
+        "ゆうやけ",
+        "Resplandor rojizo del atardecer"
+      ],
+      [
+        "夕ご飯",
+        "ゆうごはん",
+        "Cena"
+      ],
+      [
+        "夕食",
+        "ゆうしょく",
+        "Cena"
+      ],
+      [
+        "夕べ",
+        "ゆうべ",
+        "Tarde o noche; anoche según contexto"
+      ],
+      [
+        "朝夕",
+        "ちょうせき",
+        "Mañana y tarde"
+      ],
+      [
+        "七夕",
+        "たなばた",
+        "Festival de las estrellas"
+      ],
+      [
+        "晩",
+        "ばん",
+        "Tarde-noche; noche (contraste)"
+      ]
+    ]
+  },
+  "方": {
+    "parts": [
+      [
+        "方",
+        "Radical completo; figura angular de cuatro trazos"
+      ]
+    ],
+    "primary": "かた・ほう",
+    "on": "ほう",
+    "kun": "かた",
+    "other": [
+      [
+        "かた",
+        "Persona de forma respetuosa (あの方, aquella persona); manera de realizar algo (読み方, forma de leer)"
+      ],
+      [
+        "ほう",
+        "Dirección o lado (北の方, hacia el norte); comparación (こちらの方が, este es más...)"
+      ],
+      [
+        "がた",
+        "Variante sonora en 夕方 (ゆうがた), al final de la tarde; no es una lectura libre del carácter aislado"
+      ]
+    ],
+    "usage": "方 tiene dos lecturas de uso muy útil. かた es una forma respetuosa de referirse a una persona: あの方 (あのかた). También indica cómo hacer algo: raíz en forma ます sin ます + 方, por ejemplo 読み方 (よみかた) y 書き方 (かきかた). ほう significa dirección, lado o alternativa comparada: 北の方 (きたのほう), hacia el norte; こちらの方が安いです (こちらのほうがやすいです), este es más barato. En 夕方 se lee がた y señala el momento de la tarde; esa sonorización se aprende en la palabra completa. 方向 (ほうこう) es dirección y 方法 (ほうほう) método. Elige la lectura según el contexto.",
+    "meaningMemo": "Imagina una señal de orientación con una flecha que señala hacia un camino. El punto superior y la horizontal te ayudan a encontrar la parte inicial; los trazos inferiores muestran la dirección. Es una asociación visual, no una etimología.",
+    "readingMemo": "Para かた, recuerda «CAda TArea tiene su manera de hacerse» (CA-TA) y enlaza con 読み方 y 書き方. Para ほう, visualiza dos flechas de orientación y recuerda la palabra 方向 (ほうこう). Practica ambas con frases, no como un sonido intercambiable. 夕方 utiliza がた por sonorización.",
+    "hint": "Para la primera lectura, recuerda la frase sobre cómo hacer una tarea; para la segunda, el sonido inicial de la palabra dirección, con vocal larga.",
+    "examples": [
+      [
+        "あの方",
+        "あのかた",
+        "Aquella persona (respetuoso)"
+      ],
+      [
+        "書き方",
+        "かきかた",
+        "Forma de escribir"
+      ],
+      [
+        "使い方",
+        "つかいかた",
+        "Forma de usar"
+      ],
+      [
+        "食べ方",
+        "たべかた",
+        "Forma de comer"
+      ],
+      [
+        "北の方",
+        "きたのほう",
+        "Hacia el norte"
+      ],
+      [
+        "こちらの方が安い",
+        "こちらのほうがやすい",
+        "Este es más barato"
+      ],
+      [
+        "方向",
+        "ほうこう",
+        "Dirección"
+      ],
+      [
+        "方法",
+        "ほうほう",
+        "Método"
+      ],
+      [
+        "夕方",
+        "ゆうがた",
+        "Final de la tarde"
+      ]
+    ]
+  }
+});
+Object.assign(DICTIONARY_RADICALS,{
+  "夊": {
+    "n": 35,
+    "strokes": 3,
+    "name": "すいにょう・なつあし",
+    "roman": "suinyou / natsuashi",
+    "meaning": "Pasos lentos · pies",
+    "description": "Radical clásico de tres trazos, gráficamente muy parecido a 夂. Kanjipedia y Jitenon agrupan ambas formas en un índice. 夏 es el ejemplo principal de esta familia; la forma inferior no indica necesariamente verano en otros caracteres.",
+    "examples": [
+      [
+        "夏",
+        "verano"
+      ],
+      [
+        "夊",
+        "pasos lentos (forma clásica)"
+      ]
+    ]
+  },
+  "禾": {
+    "n": 115,
+    "strokes": 5,
+    "name": "のぎ・のぎへん",
+    "roman": "nogi / nogihen",
+    "meaning": "Cereal · espiga",
+    "description": "Figura de una planta de cereal con una espiga inclinada. Como componente izquierdo recibe el nombre のぎへん. Frecuente en caracteres vinculados a cosechas y agricultura, aunque no todos conservan ese significado literal. Se distingue de 木 por el trazo oblicuo superior.",
+    "examples": [
+      [
+        "禾",
+        "cereal"
+      ],
+      [
+        "秋",
+        "otoño"
+      ],
+      [
+        "私",
+        "yo; privado"
+      ],
+      [
+        "種",
+        "semilla; tipo"
+      ],
+      [
+        "稲",
+        "arroz en planta"
+      ],
+      [
+        "穂",
+        "espiga"
+      ]
+    ]
+  },
+  "冫": {
+    "n": 15,
+    "strokes": 2,
+    "name": "にすい",
+    "roman": "nisui",
+    "meaning": "Hielo · frío",
+    "description": "Dos trazos asociados al agua congelada. En 冬 aparece abajo y en otros kanji a la izquierda. No confundir con 氵 (さんずい), variante de agua de tres trazos. Algunos diccionarios también indexan 冬 bajo 夂/夊.",
+    "examples": [
+      [
+        "冬",
+        "invierno"
+      ],
+      [
+        "冷",
+        "frío"
+      ],
+      [
+        "凍",
+        "congelar"
+      ],
+      [
+        "凝",
+        "凝固: solidificar"
+      ]
+    ]
+  },
+  "方": {
+    "n": 70,
+    "strokes": 4,
+    "name": "かた・ほうへん",
+    "roman": "kata / houhen",
+    "meaning": "Dirección · manera",
+    "description": "Carácter de cuatro trazos. Como palabra o componente expresa dirección, alternativa, persona o modo de hacer algo. Como índice clasifica un grupo reducido de caracteres, no todos con esos sentidos.",
+    "examples": [
+      [
+        "方",
+        "dirección; manera"
+      ],
+      [
+        "旅",
+        "viaje"
+      ],
+      [
+        "旗",
+        "bandera"
+      ],
+      [
+        "族",
+        "grupo; familia"
+      ],
+      [
+        "施",
+        "aplicar; realizar"
+      ]
+    ]
+  }
+});
+Object.assign(DICTIONARY_RADICAL_BY_KANJI,{
+  "春": {
+    "rad": "日",
+    "loc": "日 (n.º 72) es el radical de diccionario, situado abajo. La forma superior de cinco trazos no es 大 por separado ni el radical de clasificación.",
+    "source": "https://www.kanjipedia.jp/kanji/0003229900/",
+    "components": [
+      [
+        "",
+        "Forma superior de cinco trazos; referencia visual a brotes",
+        "Componente visual de 春."
+      ],
+      [
+        "日",
+        "Sol; día",
+        "Radical de diccionario de 春."
+      ]
+    ]
+  },
+  "夏": {
+    "rad": "夊",
+    "loc": "El radical clásico 夊 (n.º 35, すいにょう) se sitúa abajo. En algunos diccionarios japoneses se agrupa con 夂 (n.º 34), como en el índice combinado de Kanjipedia y Jitenon. No es 自 ni 一. El nombre なつあし también se usa para identificarlo.",
+    "source": "https://www.kanjipedia.jp/kanji/0000672800",
+    "components": [
+      [
+        "一",
+        "Horizontal superior",
+        "Componente visual de 夏."
+      ],
+      [
+        "自",
+        "Forma central semejante a 自",
+        "Referencia visual a la forma central; no es el radical."
+      ],
+      [
+        "夊",
+        "Forma inferior de tres trazos, pies o movimiento lento",
+        "Radical de diccionario de 夏."
+      ]
+    ]
+  },
+  "秋": {
+    "rad": "禾",
+    "loc": "禾 (n.º 115) es el radical izquierdo, llamado のぎへん. 火 es un componente y también radical en otros caracteres, pero no es el índice principal de 秋.",
+    "source": "https://www.kanjipedia.jp/kanji/0003110100",
+    "components": [
+      [
+        "禾",
+        "Cereal; espiga de arroz",
+        "Radical de diccionario de 秋."
+      ],
+      [
+        "火",
+        "Fuego",
+        "Radical n.º 86 en otros kanji; aquí es componente."
+      ]
+    ]
+  },
+  "冬": {
+    "rad": "冫",
+    "loc": "冫 (n.º 15, にすい) es el índice usado por Kanjipedia y ocupa la parte inferior. Otros diccionarios permiten buscar 冬 también bajo 夂/夊, la forma superior. No confundas el hielo de dos trazos con 氵, agua de tres trazos.",
+    "source": "https://www.kanjipedia.jp/kanji/0005146200/",
+    "components": [
+      [
+        "夂",
+        "Forma superior de tres trazos",
+        "Componente superior; índice alternativo en algunos diccionarios."
+      ],
+      [
+        "冫",
+        "Hielo; dos trazos en la parte inferior",
+        "Radical de diccionario de 冬."
+      ]
+    ]
+  },
+  "朝": {
+    "rad": "月",
+    "loc": "月 (n.º 74) es el radical derecho de 朝 según Kanjipedia y Jitenon. 日 está a la izquierda como componente, pero no es el radical principal.",
+    "source": "https://www.kanjipedia.jp/kanji/0004807600",
+    "components": [
+      [
+        "十",
+        "Forma superior izquierda, referencia visual",
+        "Componente visual de 朝."
+      ],
+      [
+        "日",
+        "Sol; día, en la parte izquierda",
+        "Radical n.º 72 en otros caracteres; aquí es componente."
+      ],
+      [
+        "十",
+        "Forma inferior izquierda, referencia visual",
+        "Componente visual de 朝."
+      ],
+      [
+        "月",
+        "Luna; radical derecho",
+        "Radical de diccionario de 朝."
+      ]
+    ]
+  },
+  "昼": {
+    "rad": "日",
+    "loc": "日 (n.º 72) es el radical de 昼, integrado en la parte inferior. La forma moderna se puede reconocer como 尺 + 旦. Tanto Kanjipedia como Jitenon lo clasifican bajo 日, no 曰.",
+    "source": "https://www.kanjipedia.jp/kanji/0004743400",
+    "components": [
+      [
+        "尺",
+        "Forma superior de medida; componente gráfico de la forma moderna",
+        "Componente visual de 昼."
+      ],
+      [
+        "日",
+        "Sol; día",
+        "Radical de diccionario de 昼."
+      ],
+      [
+        "一",
+        "Línea inferior",
+        "Componente visual de 昼."
+      ]
+    ]
+  },
+  "夕": {
+    "rad": "夕",
+    "loc": "Todo el carácter es el radical n.º 36, de tres trazos, llamado ゆうべ o た. Aparece en 多 y 名; solo en algunos caracteres es el radical principal. タ es una letra katakana distinta a pesar de su gran semejanza gráfica.",
+    "source": "https://www.kanjipedia.jp/kanji/0003945200",
+    "components": [
+      [
+        "夕",
+        "Forma estilizada relacionada con la luna al anochecer",
+        "Radical de diccionario de 夕."
+      ]
+    ]
+  },
+  "方": {
+    "rad": "方",
+    "loc": "Todo el carácter es el radical n.º 70, de cuatro trazos, llamado かた o ほうへん cuando aparece a la izquierda. No se clasifica bajo 亠, aunque incluya dos trazos que recuerdan esa forma.",
+    "source": "https://www.kanjipedia.jp/kanji/0006332600",
+    "components": [
+      [
+        "方",
+        "Radical completo; figura angular de cuatro trazos",
+        "Radical de diccionario de 方."
+      ]
+    ]
+  }
+});
 function detailData(i){return KANJI_DETAILS[i.k]||{parts:[[i.k,i.parts]],primary:i.read.split(" / ")[0],on:"",kun:"",usage:"Aprende la lectura en palabras reales.",meaningMemo:i.memo,readingMemo:READING_CUES[i.id]?.[0]||"",hint:READING_CUES[i.id]?.[1]||"",examples:i.extra?[i.extra]:[]};}
 
 function strokeDiagram(paths, step, animated=false){
