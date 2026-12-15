@@ -55,7 +55,7 @@ const meaningAliases = {
   "5-12":"bus|autobús|colectivo|camión|ómnibus|microbús|guagua",
   "5-13":"taxi",
   "5-29":"año en curso|el año actual",
-  "5-50":"en qué momento|en qué fecha",
+  "5-50":"en qué momento|en qué fecha|qué fecha|qué día|en qué día|para qué día",
   "5-52":"de acuerdo|así es|eso es|sí es cierto|verdad|sí verdad",
   "5-53":"muchísimas gracias|gracias|muchas gracias por lo que hizo|muchas gracias por la ayuda",
   "5-54":"por nada|no hay de qué|no hay por qué|con gusto|a la orden",
