@@ -43,7 +43,7 @@ const meaningAliases = {
   "3-39":"bienvenida|bienvenidos|bienvenidas|bienvenido a nuestra tienda",
   "3-41":"pues entonces|bueno entonces|en ese caso|bueno|pues bien",
   "3-42":"deme|dame|dame por favor|deme esto por favor|me da por favor|me das por favor",
-  "4-7":"grandes almacenes|tienda departamental|almacén por departamentos|grandes tiendas",
+  "4-7":"gran almacén|grandes almacenes|almacén por departamentos|almacenes por departamentos|almacén de departamentos|almacenes de departamentos|almacén departamental|almacenes departamentales|tienda departamental|tiendas departamentales|tienda de departamentos|tiendas de departamentos|tiendas por departamentos|gran tienda|grandes tiendas",
   "4-23":"antes de ayer|antier",
   "4-26":"día siguiente|al día siguiente|el próximo día",
   "4-27":"dentro de dos días|en dos días",
