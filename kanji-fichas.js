@@ -15711,6 +15711,778 @@ Object.assign(DICTIONARY_RADICAL_BY_KANJI,{
   }
 });
 
+/* Lección 21: trazos de KanjiVG (CC BY-SA 3.0); referencias de lectura y radicales en Kanjipedia. Mnemotecnias originales. */
+Object.assign(KANJIVG_STROKES,{"料":{"paths":["M14.5,24.75c2.99,2.61,7.5,9.99,8.25,14.05","M48.26,19.22c0.08,0.97-0.03,1.92-0.33,2.84c-1.93,4.57-4.3,9.2-8.61,14.49","M12.1,47.8c0.8,0.28,2.95,0.54,5.06,0.28c7.71-0.96,19.07-3.16,27.7-4.05c2.12-0.22,2.66-0.28,4,0","M31.23,13.21c0.84,0.84,1.42,2.04,1.42,3.35c0,0.83,0.05,51.78,0.06,71.44c0,3.47,0,5.96,0,7.04","M31.77,46.71c0,1.41-0.44,2.8-0.85,3.85C26.95,60.89,19.37,72.97,12,79.98","M35.87,54.19c4.7,2.67,7.63,5.56,9.9,10.02","M60,24.25c3.26,1.23,8.43,5.08,9.25,7","M57.25,42c3.35,1.23,8.66,5.08,9.5,7","M53.88,63.96c1.5,0.41,3.69,0.67,5.42,0.27c10.33-2.36,24.08-6.36,33.41-7.45c1.76-0.2,3.43-0.34,4.54,0","M79.62,12.25c0.94,0.94,1.46,2.5,1.46,3.75c0,0.87,0.02,54.18,0.03,74.25c0,3.48,0,5.96,0,7"],"sha":"299bbee0df498c1ebb2d1eac61eead48b5f39aa5","source":"kanji/06599.svg"},"理":{"paths":["M11.75,27.75c1.87,0.5,3.23,0.52,5.1,0.25c6.9-1,13.82-2.25,19.42-3.25c1.21-0.22,2.49,0,3.73,0","M26.25,30.25c1,1,1.75,2.5,1.75,3.75s0,40.25,0,43","M15.25,52.09c1.25,0.19,1.98,0.58,4.25,0.19c5.88-1.02,14.39-3.36,16.75-4.09c1-0.31,1.88-0.44,3-0.44","M12.75,82.75c1.25,1,3.3,0.91,4.25,0.5c5.75-2.5,17.25-8,22-10.5","M46,18.5c1.12,1.12,1.78,2.13,2,3.2c1.33,6.47,2.58,18.93,3.5,29.28c0.12,1.32,0.23,2.62,0.34,3.88","M48.79,20.78c12.46-2.03,30.96-4.78,39.73-5.5c3.15-0.26,4.73,1.65,4.57,3.26c-0.48,4.81-2.23,18.91-3.61,28.04c-0.31,2.05-0.6,3.86-0.86,5.25","M51.2,35.59c6.05-0.84,31.05-3.47,39.14-3.53","M52.67,52.28c9.58-0.78,22.08-2.28,35.19-3.02","M67.75,20.75c0.88,0.88,1.41,1.99,1.44,3.01c0.3,12.89,0.12,59.3,0.12,63.99","M52.15,69.29c1.38,0.39,3.91,0.49,5.3,0.39c9.02-0.67,15.56-1.92,24.52-3.17c2.27-0.32,3.66-0.26,6.03-0.26","M40.13,91c1.57,0.54,4.47,0.73,6.04,0.54c16.83-2.05,35.08-4.3,47.45-4.27c2.62,0.01,4.2,0.26,5.51,0.53"],"sha":"883bebfb837744c26e823aadcd2541847503fd3f","source":"kanji/07406.svg"},"反":{"paths":["M28.13,22.29c1.84,0.48,5.22,0.64,7.06,0.48C50,21.5,64.62,19.12,79.06,18.04c3.06-0.23,4.91-0.02,6.44,0.22","M31.24,23c1.13,1.13,1.49,2.69,1.4,4.89C31.75,50,29.62,73.25,15.81,89.47","M35.09,43.98c1.81,0.37,2.76,0.74,6.4,0.37C49.88,43.5,66.25,40,70.83,38.7c3.42-0.97,5.17,1.43,3.89,4.31C64.06,66.95,51.88,83.25,26,93.51","M37.5,52.82c5.09,0.96,28.95,25.78,46.67,36.36c2.76,1.65,4.77,2.74,7.33,3.29"],"sha":"14daf0bb5bd5942646c1857a5c3068606e106c70","source":"kanji/053cd.svg"},"飯":{"paths":["M30.79,15c0.06,0.73,0.23,1.95-0.12,2.93c-2.88,8.14-11.44,19.55-20.42,26.57","M32,19.75c5.25,2.38,11.5,7.38,14.25,11.25","M30.79,32.01c0.91,0.91,1.28,2.24,1.28,3.32c0,0.93-0.08,4.91-0.08,7.2","M19.45,45.01c1.18,0.61,2.93,0.77,4.03,0.51c4.65-1.14,12.43-2.7,15.69-3.31c3.19-0.6,4.04,1.22,3.63,4.04c-0.76,5.22-1.8,12.08-2.53,16.64c-0.22,1.37-0.41,2.53-0.56,3.38","M21.71,56.53c4.67-0.91,13.79-2.53,18.78-3.16","M21.62,67.6c5.26-0.85,12.63-2.43,17.21-3.22","M19.12,45.26c1,1,1.53,2.25,1.53,3.49c0,0.93-0.08,36.68-0.08,38.97c0,4.28,0.81,4.16,3.44,2.16C26.06,88.3,34.5,82,38.75,79.5","M35.62,73.25c1.74,2.03,5.63,7.46,6.62,11.75","M51.63,24.98c1.35,0.54,3.07,0.67,4.41,0.54c9.34-0.89,20.96-3.02,27.13-3.98c2.22-0.35,3.59-0.24,4.71,0.03","M53.99,26c1.01,0.75,1.42,2.12,1.4,3.64C55,55.62,55.5,78.38,41.25,95.5","M58.83,45.98c1.34,0.37,2.5,0.42,5.18-0.13c4.74-0.97,14.36-3.72,18.26-5.15c2.78-1.02,4.26,0.74,3.26,3.81C77.67,68.47,69.12,84.38,50,94.76","M61.12,55.19c3.24,0.91,18.43,24.26,29.71,34.21c1.76,1.55,3.04,2.58,4.67,3.1"],"sha":"812b109a18c3799922f0fcb51e29c5009d9d97c5","source":"kanji/098ef.svg"},"牛":{"paths":["M35.12,21.88c0.09,1.35-0.18,2.63-0.72,3.89c-2.43,5.73-7.64,15.99-14.16,21.99","M31.13,38.67c2.08,0.21,3.96,0.02,5.35-0.12c12.02-1.17,27.02-3.67,38.51-5.88c2.27-0.44,4.72-0.57,5.88-0.38","M13.63,63.23c2.39,0.54,5.96,0.92,9.18,0.54c21.66-2.52,36.43-5.39,62.93-6.73c3.98-0.2,6.39,0.01,8.38,0.28","M53.31,11.88c1.19,1.12,2.01,2.87,2.01,4.75c0,0.78-0.07,56.95-0.19,76.12c-0.02,3.09-0.04,5.22-0.06,6"],"sha":"d190a4bb977680a5da77133a75aa1963c1c78f32","source":"kanji/0725b.svg"},"豚":{"paths":["M18.97,21.74c0.77,0.77,1.02,1.87,1.05,2.8c1.23,34.46,0.1,51.21-9.52,65.85","M20.82,23.31c4.05-0.94,12.4-2.84,13.96-2.96c2.79-0.23,3.5,1.38,3.5,3.78c0,7.46-0.03,44.81-0.03,61.93c0,12.61-4.91,4.05-6.7,2.54","M21.07,42.7c5.43-0.95,11.68-2.08,16.08-2.57","M21.01,61.4c5.49-0.9,10.64-1.78,15.79-2.2","M46.69,22.98c1.8,0.35,3.52,0.22,5.32-0.02c6.03-0.82,17.61-2.5,25.12-3.3c1.97-0.21,3.72-0.26,5.65,0.27","M63.82,24.5c0.06,0.44,0.02,1.23-0.36,1.78c-2.97,4.29-8.7,10.22-19.23,16.6","M56.88,36.38c10.88,9.88,15.62,29.38,9.62,52.87c-2.22,8.67-8.9,0.51-9.99-0.45","M60.64,44.42c0.12,1.06-0.03,1.53-0.63,2.43c-2.7,4.01-7.81,9.39-15.3,13.9","M64.53,56.71c0.1,0.87,0.03,1.69-0.31,2.5c-1.82,4.35-9.57,12.66-20.01,18.05","M83.35,36.87c0.11,0.88-0.11,1.67-0.66,2.37c-2.32,2.89-5.82,5.89-13.03,11.01","M67.79,52.25c4.46,5.13,14.97,17.72,21.32,24.52c1.76,1.89,3.61,3.3,5.57,4.92"],"sha":"14f666413f6973e9dbd91e145b6a2f880b353ed2","source":"kanji/08c5a.svg"},"鳥":{"paths":["M49.72,10.68c0.03,0.27,0.07,0.7-0.06,1.08c-0.76,2.28-5.15,7.3-11.15,10.37","M32.88,23.32c0.96,0.8,1.57,2.55,1.57,3.69c0,6.86,0.02,24.01-0.12,35.24c-0.03,2.27-0.06,4.3-0.11,5.95","M35.8,25.86c9.2-1.73,23.7-4.36,29.64-4.87c3.06-0.26,4.32,2.26,4.04,3.99c-0.15,0.92-1.49,7.58-3.2,14.78c-0.26,1.09-0.52,2.18-0.78,3.24","M35.86,35.44c3.64-0.69,26.27-4.19,30.87-4.38","M35.49,45.53c7.01-1.03,21.26-3.53,29.23-4.2","M35.78,56.05c11.22-1.3,37.15-4.84,41.97-5.55c1.68-0.25,4.53-0.28,5.38-0.1","M34.75,68.27c15.75-2.64,42-5.64,49.75-6.27c4.51-0.36,6.81,2.33,6,5.75c-2.25,9.5-5.82,18.96-9.5,25C77.5,98.5,74.75,96,71,93","M20.81,80.25c0.44,6-0.31,13.25-1.6,17","M34.38,78.38c2.97,1.96,5.79,7.37,6.54,10.43","M48.88,75.12c2.34,1.57,6.04,6.44,6.62,8.88","M62.88,72c2.69,1.68,6.95,6.89,7.62,9.5"],"sha":"07ade07f5ed51b779ef3ea1857a93c9f6d55780c","source":"kanji/09ce5.svg"},"肉":{"paths":["M19,30.27c1.11,1.11,1.44,2.82,1.44,4.56c0,5.46,0.16,39.85,0.21,53.67c0.01,3.04,0.02,5.09,0.02,5.61","M21.01,32.11c16.09-1.31,61.86-4.76,63.38-4.76c3.86,0,5.92,1.9,5.92,5.3c0,1.91,0.24,54.28,0.24,58.68c0,9.67-6.04,2.42-9.44-0.71","M53.28,12.75C54,14,54.03,15.33,54.1,16.79c0.65,13.46-8.35,34.46-24.6,38.71","M54.5,37.25c8.56,3.18,22.11,13.06,24.25,18","M52,51.38c0.12,1.22,0.05,2.34-0.47,3.45c-3.28,7.05-11.03,17.05-21.23,22.4","M52,62.25C60.47,65.03,73.88,73.68,76,78"],"sha":"a601acc7530cc1bb322e43ddf35a594630a9358c","source":"kanji/08089.svg"}});
+Object.assign(KANJI_DETAILS,{
+  "料": {
+    "parts": [
+      [
+        "米",
+        "Arroz o granos"
+      ],
+      [
+        "斗",
+        "Medida de capacidad"
+      ]
+    ],
+    "primary": "りょう",
+    "on": "りょう",
+    "kun": "",
+    "other": [],
+    "usage": "料 aparece en compuestos de ingredientes y materiales, como 材料, o de cargos, como 料金 y 入場料. En 料理 forma parte de la palabra que significa cocina, plato o preparación.",
+    "meaningMemo": "Imagina que mides arroz antes de cocinar. Esa misma idea de medir lo que usas o lo que pagas sirve para asociar materiales y tarifas.",
+    "readingMemo": "Imagina a alguien diciendo «¡el RÍO creció!» al ver que sube la marca del medidor. Junta el sonido de i con la consonante anterior y prolonga la o para aproximarte a la lectura.",
+    "hint": "Recupera qué creció en la escena del medidor. La vocal final se alarga.",
+    "examples": [
+      [
+        "料理",
+        "りょうり",
+        "cocina o plato preparado"
+      ],
+      [
+        "材料",
+        "ざいりょう",
+        "materiales o ingredientes"
+      ],
+      [
+        "無料",
+        "むりょう",
+        "gratis"
+      ],
+      [
+        "有料",
+        "ゆうりょう",
+        "de pago"
+      ],
+      [
+        "給料",
+        "きゅうりょう",
+        "sueldo"
+      ],
+      [
+        "送料",
+        "そうりょう",
+        "costo de envío"
+      ],
+      [
+        "入場料",
+        "にゅうじょうりょう",
+        "precio de la entrada"
+      ]
+    ]
+  },
+  "理": {
+    "parts": [
+      [
+        "王",
+        "Forma lateral del radical 玉"
+      ],
+      [
+        "里",
+        "Componente derecho"
+      ]
+    ],
+    "primary": "り",
+    "on": "り",
+    "kun": "",
+    "other": [],
+    "usage": "En 理由 y 理解 aparece la idea de razón o comprensión. En 整理 se relaciona con ordenar. 料理 se aprende como palabra de uso cotidiano para cocinar, la cocina o un plato, según la frase.",
+    "meaningMemo": "Imagina que ordenas piezas de jade en las casillas de 里. Cada una tiene su lugar por una razón.",
+    "readingMemo": "Imagina que sigues un RItmo para ordenar las piezas. El comienzo de ritmo te recuerda la única mora.",
+    "hint": "Recuerda lo que marcas al ordenar las piezas, como si siguieras una canción.",
+    "examples": [
+      [
+        "理由",
+        "りゆう",
+        "razón o motivo"
+      ],
+      [
+        "理解",
+        "りかい",
+        "comprensión"
+      ],
+      [
+        "整理",
+        "せいり",
+        "organización u orden"
+      ],
+      [
+        "無理",
+        "むり",
+        "imposible o excesivo, según el contexto"
+      ],
+      [
+        "理科",
+        "りか",
+        "ciencias naturales, como asignatura"
+      ],
+      [
+        "料理する",
+        "りょうりする",
+        "cocinar"
+      ],
+      [
+        "料理人",
+        "りょうりにん",
+        "cocinero o cocinera"
+      ]
+    ]
+  },
+  "反": {
+    "parts": [
+      [
+        "厂",
+        "Silueta superior que cubre la izquierda"
+      ],
+      [
+        "又",
+        "Componente inferior"
+      ]
+    ],
+    "primary": "はん",
+    "on": "はん・ほん・たん",
+    "kun": "そ（る）・そ（らす）",
+    "other": [
+      [
+        "そ（る）・そ（らす）",
+        "反る, arquearse. 反らす, arquear algo o echarlo hacia atrás."
+      ],
+      [
+        "ほん",
+        "謀反 (むほん), rebelión o traición."
+      ],
+      [
+        "たん",
+        "反物 (たんもの), rollo de tela; la lectura se relaciona con la medida tradicional."
+      ]
+    ],
+    "usage": "反対 puede significar oposición o lo contrario. 反応 es reacción. En el verbo 反る, el carácter se lee そ y describe algo que se arquea o se curva hacia atrás.",
+    "meaningMemo": "Imagina que la mano de 又 toma una tablita y le da la vuelta para mostrar la cara contraria.",
+    "readingMemo": "Imagina que das la vuelta a un PAN y dejas escapar un soplo en lugar del sonido inicial de p. Así aproximas la lectura con h y nasal final.",
+    "hint": "Recuerda qué alimento volteas en la mnemotecnia y sustituye el arranque por un soplo.",
+    "examples": [
+      [
+        "反応",
+        "はんのう",
+        "reacción"
+      ],
+      [
+        "反省",
+        "はんせい",
+        "reflexión o autocrítica"
+      ],
+      [
+        "反対側",
+        "はんたいがわ",
+        "lado contrario"
+      ],
+      [
+        "反発",
+        "はんぱつ",
+        "rechazo o resistencia"
+      ],
+      [
+        "反る",
+        "そる",
+        "arquearse"
+      ],
+      [
+        "反らす",
+        "そらす",
+        "arquear o echar hacia atrás"
+      ]
+    ]
+  },
+  "飯": {
+    "parts": [
+      [
+        "飠",
+        "Forma lateral de 食"
+      ],
+      [
+        "反",
+        "Componente de la ficha anterior"
+      ]
+    ],
+    "primary": "はん",
+    "on": "はん",
+    "kun": "めし",
+    "other": [
+      [
+        "めし",
+        "飯, arroz cocido o comida en un registro informal. 牛飯 (ぎゅうめし), arroz con carne de res."
+      ]
+    ],
+    "usage": "ご飯 significa arroz cocido o comida en general. 飯 (めし) también puede tener esos sentidos, en registros informales. 米 (こめ) se usa para los granos de arroz, especialmente sin cocer.",
+    "meaningMemo": "Imagina que volteas un cuenco para servir una porción de arroz. 食 te sitúa en la comida y 反 te recuerda el giro del cuenco.",
+    "readingMemo": "Recuerda el sonido que ya estudiaste con 反. En ご飯, va después del prefijo ご.",
+    "hint": "Busca el componente que comparte con la tarjeta anterior. Las dos fichas tienen una lectura on en común.",
+    "examples": [
+      [
+        "ご飯",
+        "ごはん",
+        "arroz cocido o comida"
+      ],
+      [
+        "昼ご飯",
+        "ひるごはん",
+        "almuerzo"
+      ],
+      [
+        "晩ご飯",
+        "ばんごはん",
+        "cena"
+      ],
+      [
+        "夕飯",
+        "ゆうはん",
+        "cena"
+      ],
+      [
+        "炊飯器",
+        "すいはんき",
+        "olla arrocera"
+      ],
+      [
+        "白いご飯",
+        "しろいごはん",
+        "arroz blanco cocido"
+      ]
+    ]
+  },
+  "牛": {
+    "parts": [
+      [
+        "",
+        "Dos líneas horizontales"
+      ],
+      [
+        "",
+        "Trazo inclinado y vertical central"
+      ]
+    ],
+    "primary": "うし",
+    "on": "ぎゅう",
+    "kun": "うし",
+    "other": [
+      [
+        "ぎゅう",
+        "牛肉, carne de res. 牛乳, leche de vaca."
+      ]
+    ],
+    "usage": "牛 (うし) nombra al animal de forma general. 牛肉 es carne de res y 牛乳 es leche de vaca. En esos dos compuestos se usa la lectura ぎゅう.",
+    "meaningMemo": "Imagina la cabeza de una res vista de frente. Las líneas horizontales sugieren los cuernos y el eje central marca la cara.",
+    "readingMemo": "Imagina que junto a la res dices «¡UH, SHH!» para que se quede quieta. Conserva la primera vocal y añade una i al segundo sonido.",
+    "hint": "Recuerda la exclamación y el gesto de pedir silencio al acercarte al animal.",
+    "examples": [
+      [
+        "牛",
+        "うし",
+        "vaca o animal bovino"
+      ],
+      [
+        "牛肉",
+        "ぎゅうにく",
+        "carne de res"
+      ],
+      [
+        "子牛",
+        "こうし",
+        "ternero"
+      ],
+      [
+        "牛丼",
+        "ぎゅうどん",
+        "tazón de arroz con carne de res"
+      ],
+      [
+        "乳牛",
+        "にゅうぎゅう",
+        "vaca lechera"
+      ],
+      [
+        "牛小屋",
+        "うしごや",
+        "establo para ganado vacuno"
+      ]
+    ]
+  },
+  "豚": {
+    "parts": [
+      [
+        "月",
+        "Forma lateral de 肉"
+      ],
+      [
+        "豕",
+        "Componente derecho"
+      ]
+    ],
+    "primary": "ぶた",
+    "on": "とん",
+    "kun": "ぶた",
+    "other": [
+      [
+        "とん",
+        "豚カツ, chuleta de cerdo empanizada. 豚汁, sopa de miso con cerdo y verduras."
+      ]
+    ],
+    "usage": "豚 (ぶた) es el cerdo y 豚肉 (ぶたにく) es su carne. En platos como とんかつ, es frecuente la lectura とん. Para 豚汁, se usan とんじる y ぶたじる.",
+    "meaningMemo": "Imagina la silueta de un cerdo a la derecha y una etiqueta de carnicería a la izquierda. Usa la escena para separar el nombre del animal de 豚肉.",
+    "readingMemo": "Imagina un cerdo empujando un BUlte junto a una TApa. Los inicios marcados te dan las dos moras.",
+    "hint": "Recuerda qué empujaba el animal y qué pieza cubría el recipiente de la escena.",
+    "examples": [
+      [
+        "子豚",
+        "こぶた",
+        "lechón o cerdito"
+      ],
+      [
+        "豚カツ",
+        "とんかつ",
+        "chuleta de cerdo empanizada"
+      ],
+      [
+        "豚汁",
+        "とんじる／ぶたじる",
+        "sopa de miso con cerdo y verduras"
+      ],
+      [
+        "豚骨",
+        "とんこつ",
+        "hueso de cerdo, también en ramen de caldo de cerdo"
+      ],
+      [
+        "豚バラ",
+        "ぶたばら",
+        "panceta de cerdo"
+      ],
+      [
+        "豚肉料理",
+        "ぶたにくりょうり",
+        "plato de carne de cerdo"
+      ]
+    ]
+  },
+  "鳥": {
+    "parts": [
+      [
+        "",
+        "Cabeza y cuerpo del ave"
+      ],
+      [
+        "灬",
+        "Cuatro trazos de la base"
+      ]
+    ],
+    "primary": "とり",
+    "on": "ちょう",
+    "kun": "とり",
+    "other": [
+      [
+        "ちょう",
+        "野鳥, ave silvestre. 白鳥, cisne."
+      ]
+    ],
+    "usage": "鳥 (とり) se usa para hablar de aves. 鶏 (にわとり) es la gallina o el pollo, y 鶏肉 (とりにく) es carne de pollo. 鳥肉 también se lee とりにく y puede referirse a carne de ave.",
+    "meaningMemo": "Imagina un ave de perfil, con el cuerpo recogido y una cola que se abre en la parte inferior.",
+    "readingMemo": "Imagina un pájaro que TOca un instrumento al lado del RÍo. Los comienzos de esas palabras aproximan las dos moras.",
+    "hint": "Recuerda qué hacía el pájaro con el instrumento y dónde lo hacía.",
+    "examples": [
+      [
+        "鳥の声",
+        "とりのこえ",
+        "canto o sonido de un ave"
+      ],
+      [
+        "鳥かご",
+        "とりかご",
+        "jaula para pájaros"
+      ],
+      [
+        "焼き鳥",
+        "やきとり",
+        "brochetas de pollo a la parrilla"
+      ],
+      [
+        "野鳥",
+        "やちょう",
+        "ave silvestre"
+      ],
+      [
+        "白鳥",
+        "はくちょう",
+        "cisne"
+      ],
+      [
+        "鳥肉",
+        "とりにく",
+        "carne de ave"
+      ],
+      [
+        "鶏肉",
+        "とりにく",
+        "carne de pollo"
+      ]
+    ]
+  },
+  "肉": {
+    "parts": [
+      [
+        "冂",
+        "Contorno abierto"
+      ],
+      [
+        "",
+        "Dos formas inclinadas en el interior"
+      ]
+    ],
+    "primary": "にく",
+    "on": "にく",
+    "kun": "",
+    "other": [],
+    "usage": "肉 (にく) se usa para la carne en general. En 牛肉, 豚肉 y 鶏肉, el primer kanji especifica el animal. También se usa en palabras como 筋肉, músculo.",
+    "meaningMemo": "Imagina un corte de carne en una bandeja. Las dos formas internas parecen fibras dentro del corte.",
+    "readingMemo": "Imagina que te sirven NI más NI menos que un CUbo de carne. Toma el primer sonido repetido y el inicio de cubo.",
+    "hint": "Recuerda la fórmula que repites al medir la porción y la forma que tiene en la bandeja.",
+    "examples": [
+      [
+        "肉屋",
+        "にくや",
+        "carnicería"
+      ],
+      [
+        "お肉",
+        "おにく",
+        "carne, con prefijo cortés"
+      ],
+      [
+        "豚肉",
+        "ぶたにく",
+        "carne de cerdo"
+      ],
+      [
+        "鶏肉",
+        "とりにく",
+        "carne de pollo"
+      ],
+      [
+        "焼き肉",
+        "やきにく",
+        "carne a la parrilla"
+      ],
+      [
+        "筋肉",
+        "きんにく",
+        "músculo"
+      ],
+      [
+        "ひき肉",
+        "ひきにく",
+        "carne molida"
+      ]
+    ]
+  }
+});
+Object.assign(DICTIONARY_RADICALS,{
+  "斗": {
+    "n": 68,
+    "strokes": 4,
+    "name": "と・ますづくり",
+    "roman": "to / masukuzukuri",
+    "meaning": "Medida de capacidad",
+    "description": "Se asocia con un recipiente para medir cantidades. En 料 aparece a la derecha.",
+    "examples": [
+      [
+        "料",
+        "ingrediente o tarifa"
+      ],
+      [
+        "斜",
+        "oblicuo"
+      ],
+      [
+        "斟",
+        "servir o dosificar"
+      ]
+    ]
+  },
+  "牛": {
+    "n": 93,
+    "strokes": 4,
+    "name": "うし・うしへん",
+    "roman": "ushi / ushihen",
+    "meaning": "Vaca · ganado vacuno",
+    "description": "牛 puede ocupar el lado izquierdo o la parte inferior. Sus trazos se ajustan para encajar con el otro componente.",
+    "examples": [
+      [
+        "物",
+        "cosa"
+      ],
+      [
+        "牧",
+        "pastorear"
+      ],
+      [
+        "特",
+        "especial"
+      ],
+      [
+        "犠",
+        "sacrificio"
+      ]
+    ]
+  },
+  "豕": {
+    "n": 152,
+    "strokes": 7,
+    "name": "いのこ・いのこへん",
+    "roman": "inoko / inokohen",
+    "meaning": "Cerdo · jabalí",
+    "description": [
+      [
+        "豚",
+        "cerdo"
+      ],
+      [
+        "象",
+        "elefante"
+      ],
+      [
+        "豪",
+        "grande o poderoso"
+      ]
+    ],
+    "examples": [
+      [
+        "豚",
+        "cerdo"
+      ],
+      [
+        "豚",
+        "cerdo"
+      ],
+      [
+        "豬",
+        "forma tradicional de 猪 en algunos repertorios"
+      ],
+      [
+        "象",
+        "elefante"
+      ],
+      [
+        "豪",
+        "grande o poderoso"
+      ]
+    ]
+  },
+  "鳥": {
+    "n": 196,
+    "strokes": 11,
+    "name": "とり・とりへん",
+    "roman": "tori / torihen",
+    "meaning": "Ave · pájaro",
+    "description": "鳥 puede aparecer como componente de caracteres de aves o del canto de los animales.",
+    "examples": [
+      [
+        "鳴",
+        "cantar, sonar o emitir un sonido"
+      ],
+      [
+        "鶏",
+        "gallina o pollo"
+      ],
+      [
+        "鴨",
+        "pato"
+      ],
+      [
+        "鶴",
+        "grulla"
+      ]
+    ]
+  },
+  "肉": {
+    "n": 130,
+    "strokes": 6,
+    "name": "にく・にくづき",
+    "roman": "niku / nikuzuki",
+    "meaning": "Carne · cuerpo",
+    "description": "La forma de componente se parece a 月 en muchos kanji sobre el cuerpo. Aprende la distinción al estudiar cada carácter.",
+    "examples": [
+      [
+        "胸",
+        "pecho"
+      ],
+      [
+        "腕",
+        "brazo"
+      ],
+      [
+        "腹",
+        "vientre"
+      ],
+      [
+        "背",
+        "espalda"
+      ]
+    ]
+  }
+});
+Object.assign(DICTIONARY_RADICAL_BY_KANJI,{
+  "料": {
+    "rad": "斗",
+    "loc": "En la clasificación tradicional, 料 se agrupa bajo 斗, a la derecha. 米 ocupa el lado izquierdo.",
+    "source": "https://www.kanjipedia.jp/kanji/0007161500",
+    "components": [
+      [
+        "米",
+        "Arroz o granos",
+        "Reconoce el carácter que estudiaste antes."
+      ],
+      [
+        "斗",
+        "Medida de capacidad",
+        "Es el radical de diccionario en la clasificación tradicional."
+      ]
+    ]
+  },
+  "理": {
+    "rad": "玉",
+    "loc": "El radical 玉 se escribe como 王 en el lado izquierdo. 里 queda a la derecha.",
+    "source": "https://www.kanjipedia.jp/kanji/0007083200",
+    "components": [
+      [
+        "王",
+        "Forma lateral del radical 玉",
+        "A la izquierda, 玉 pierde el punto."
+      ],
+      [
+        "里",
+        "Componente derecho",
+        "Observa las divisiones de arriba y la base inferior."
+      ]
+    ]
+  },
+  "反": {
+    "rad": "又",
+    "loc": "En la clasificación tradicional, 反 se agrupa bajo 又. El componente exterior se parece a 厂.",
+    "source": "https://www.kanjipedia.jp/kanji/0005720100",
+    "components": [
+      [
+        "厂",
+        "Silueta superior que cubre la izquierda",
+        "Sirve para recordar el contorno exterior."
+      ],
+      [
+        "又",
+        "Componente inferior",
+        "Es el radical de diccionario en la clasificación tradicional."
+      ]
+    ]
+  },
+  "飯": {
+    "rad": "食",
+    "loc": "El radical 食 toma la forma 飠 en el lado izquierdo. 反 queda a la derecha.",
+    "source": "https://www.kanjipedia.jp/kanji/0005755600",
+    "components": [
+      [
+        "飠",
+        "Forma lateral de 食",
+        "Es el radical y remite a la comida."
+      ],
+      [
+        "反",
+        "Componente de la ficha anterior",
+        "Te orienta hacia la lectura on compartida."
+      ]
+    ]
+  },
+  "牛": {
+    "rad": "牛",
+    "loc": "El carácter completo 牛 es el radical. Su forma lateral se adapta en caracteres como 物.",
+    "source": "https://www.kanjipedia.jp/search?k=%E7%89%9B&kt=1&sk=leftHand",
+    "components": [
+      [
+        "牛",
+        "Radical de diccionario",
+        "El carácter completo se usa como radical."
+      ],
+      [
+        "",
+        "Dos líneas horizontales",
+        "La de abajo sobresale más que la superior."
+      ],
+      [
+        "",
+        "Trazo inclinado y vertical central",
+        "Distingue la inclinación del primer trazo y el eje que baja."
+      ]
+    ]
+  },
+  "豚": {
+    "rad": "豕",
+    "loc": "La clasificación tradicional usa 豕, a la derecha. La forma de la izquierda corresponde a 肉 escrito como componente.",
+    "source": "https://www.kanjipedia.jp/kanji/0005354400",
+    "components": [
+      [
+        "月",
+        "Forma lateral de 肉",
+        "Aquí representa carne o cuerpo, no la Luna."
+      ],
+      [
+        "豕",
+        "Componente derecho",
+        "Es el radical en la clasificación tradicional y representa al cerdo."
+      ]
+    ]
+  },
+  "鳥": {
+    "rad": "鳥",
+    "loc": "El carácter completo 鳥 es el radical. Puede combinarse con otros componentes, como en 鳴.",
+    "source": "https://www.kanjipedia.jp/search?k=%E9%B3%A5&kt=1&sk=leftHand",
+    "components": [
+      [
+        "鳥",
+        "Radical de diccionario",
+        "El carácter completo se usa como radical."
+      ],
+      [
+        "",
+        "Cabeza y cuerpo del ave",
+        "La forma superior encierra parte del dibujo."
+      ],
+      [
+        "灬",
+        "Cuatro trazos de la base",
+        "Úsalos como señal visual de la cola, con el gancho del contorno."
+      ]
+    ]
+  },
+  "肉": {
+    "rad": "肉",
+    "loc": "El carácter completo 肉 es el radical. Su variante de componente se suele escribir con una forma parecida a 月.",
+    "source": "https://www.kanjipedia.jp/kanji/0005428500",
+    "components": [
+      [
+        "肉",
+        "Radical de diccionario",
+        "El carácter completo se usa como radical."
+      ],
+      [
+        "冂",
+        "Contorno abierto",
+        "Guía visual para dibujar los límites de la pieza."
+      ],
+      [
+        "",
+        "Dos formas inclinadas en el interior",
+        "Imagina fibras dentro de un corte."
+      ]
+    ]
+  }
+});
+
 function detailData(i){return KANJI_DETAILS[i.k]||{parts:[[i.k,i.parts]],primary:i.read.split(" / ")[0],on:"",kun:"",usage:"Aprende la lectura en palabras reales.",meaningMemo:i.memo,readingMemo:READING_CUES[i.id]?.[0]||"",hint:READING_CUES[i.id]?.[1]||"",examples:i.extra?[i.extra]:[]};}
 
 function strokeDiagram(paths, step, animated=false){
