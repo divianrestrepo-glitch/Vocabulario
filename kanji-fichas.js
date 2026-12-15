@@ -8390,6 +8390,809 @@ Object.assign(DICTIONARY_RADICAL_BY_KANJI,{
     ]
   }
 });
+/* Lección 12: referencias individuales de Kanjipedia; trazos KanjiVG © Ulrich Apel, CC BY-SA 3.0. Mnemotecnias y ejemplos originales en español, diferenciados de la etimología. */
+Object.assign(KANJIVG_STROKES,{"多":{"paths":["M45.82,11.92c0.18,1.08-0.22,2.3-0.66,3.01C42.5,19.25,37,26.33,28.5,31.25","M48.24,16.65c1.38,0.22,3.15,0.08,4.79-0.12c5.59-0.66,9.72-1.28,14.9-2.3c3.15-0.62,4.07,1.15,3.01,3.46c-4.46,9.74-24.82,31.44-44.28,37.66","M40,28.25c2.67,1.56,7,6.5,7.75,9","M58.5,42.25c0.25,1.5-0.11,2.78-0.48,3.6C55.25,52,48.75,59.5,33.75,68.5","M60.42,48.62c1.58,0.13,3.01,0.09,4.6-0.09c5.86-0.66,9.23-1.16,13.48-2.03c3.13-0.64,4.62,1.62,3.48,4.09c-5,10.79-23.61,34.91-54.73,48.16","M48.25,63c2.93,1.73,7.67,7.22,8.5,10"],"sha":"71e9dbee1e425d601e653ba53e9534896999938b","source":"kanji/0591a.svg"},"少":{"paths":["M53.46,14c0.9,0.9,1.76,2.23,1.76,4.33c0,12.04-0.01,37.2-0.01,40.65c0,9.77-6.71,2.04-8.21,1.17","M36.65,29.04c0.12,1.26-0.02,2.17-0.58,3.32c-2.85,5.83-11.53,15.7-18.65,20.56","M77,30c7.23,2.73,16.13,9.04,19.25,14.5","M76.75,41c0.14,1.34,0.06,3.54-0.79,5.39C68.67,62.17,49.7,86.63,24,98"],"sha":"ab343e714b090249757a302fc167a5847145daa4","source":"kanji/05c11.svg"},"広":{"paths":["M55.1,15.28c1.12,1.12,1.58,2.47,1.58,4.14c0,2.46-0.07,5.21-0.07,9.28","M25.38,31.24c2.05,0.5,5.56,0.66,7.6,0.5c13.01-1,33.26-3.37,49.47-3.67c3.41-0.06,5.46,0.24,7.17,0.49","M27.64,32.32c0.48,1.18,0.54,2.27,0.41,4.09C27.25,47.62,24.12,71.5,12,87.25","M59.48,44.99c0.39,1.51,0.14,3.51-0.73,5.26c-6.05,12.1-14,25-22.17,38.22c-1.83,2.95-1.31,4.35,1.97,3.67c9.7-2.01,29.33-6.26,42.83-8.86","M72.56,69.34C77.75,74,85.25,85.5,88,93.75"],"sha":"4394f7883ab5214f9e961cc1e51b239a3677b942","source":"kanji/05e83.svg"},"早":{"paths":["M28,16c1.25,1.25,1.82,2.05,2.25,4c1,4.5,2.75,16.75,4.13,24.98c0.32,1.91,0.49,2.52,0.96,4.27","M30.51,17.25c0.94-0.05,42.78-4.51,46.27-4c1.72,0.25,3.37,2.22,2.71,4.75c-1.01,3.87-2.86,13.89-4.73,22.06c-0.42,1.86-0.89,3.07-1.51,5.44","M33.61,31.75c9.14-1,34.52-3.12,42.21-3.5","M36.01,46.5C47.88,45.5,67,44,73,44","M14.13,66.16c1.94,0.48,5.52,0.61,7.46,0.48c16.82-1.13,52.04-3.88,67.86-3.84c3.24,0.01,5.19,0.23,6.81,0.47","M53.23,47.75c1.13,1.13,1.47,2.88,1.47,4.49c0,0.91-0.01,26.62-0.09,39.51c-0.02,2.81-0.04,5.02-0.05,6.25"],"sha":"f1c9487ded518919c0fd964466a7017643f2d9c9","source":"kanji/065e9.svg"},"長":{"paths":["M34,14.75C35.25,16,36,18,36,19.5s0,33.5,0,35.75","M37.75,16c9.6-0.15,21.73-3.26,26.63-4.2c1.97-0.38,3.9-0.41,5.87,0.06","M37.25,29.5C48.12,28.25,57,27,64,25.72c1.96-0.36,3.76-0.25,5.25,0.06","M37.5,42.5c8.88-0.86,21.62-2.62,26.75-3.53c1.97-0.35,3.88-0.32,5.75,0","M10.88,58.23c3.14,0.86,6.44,0.68,9.62,0.29c19.73-2.35,44.86-6.1,65-7.61c2.97-0.22,5.7-0.08,8.63,0.4","M31.25,60.25c0.94,0.94,1.39,2.38,1.39,4c0,11.82-0.7,28.19-0.7,30.19s1.65,3.14,3.74,1.64c2.09-1.5,17.25-11.09,20.03-12.59","M76.52,55.25c0.23,1.25-0.33,2.45-1.05,3.41C73.5,61.25,69.62,65,64.62,68.75","M46.5,62.25c8.21,0,34.52,25.9,44.28,29.5C93.12,92.61,94.51,93,97,93.5"],"sha":"585b708e4034c1fc6e02f77e69f7a12ea6cabc5c","source":"kanji/09577.svg"},"明":{"paths":["M16.75,25.22c0.89,0.89,1.32,2.29,1.32,3.66c0,1.11,0.07,27.44,0,37.63c-0.02,2.32-0.02,3.78-0.02,3.91","M19.29,27.75c5.66-0.81,19.54-2.59,21.22-2.75c1.76-0.17,2.89,1.89,2.75,2.91c-0.23,1.7-0.45,27.34-0.52,36.6c-0.01,1.9-0.02,3.11-0.02,3.29","M19.16,46.97C23.5,46.5,37,45.12,41.77,44.76","M19,66.59c8.5-0.97,14.37-1.59,22.49-2.11","M57.55,16c0.95,1.25,1.09,2.48,1.11,3.5c1.09,49.25-4.41,64.75-17.41,75.75","M59.5,17.98c6.56-1.04,21.76-3.51,23.07-3.73c2.97-0.5,5.21,0.62,5.21,4.5c0,1.49,0.19,50.25,0.19,70.5c0,11.88-7.22,3.5-8.3,2.5","M59.77,39c7.85-1,19.73-2.25,26.95-2.75","M59.25,57.75c6.62-0.62,20-1.5,27.36-2"],"sha":"1378f4b8f3b8797b1585007e75c396f5dfc412fc","source":"kanji/0660e.svg"},"好":{"paths":["M29.33,14.12c0.79,1.38,1.04,3.35,0.85,5.06c-0.94,8.36-4.83,32.78-8.96,42.56c-0.85,2.01,0.39,2.79,0.85,2.97c5.7,2.28,11.04,5.41,15.17,9.43c2.52,2.46,4.59,5.26,6.02,8.4","M41.12,35.88c0.5,1.4,0.71,2.83,0.35,4.75c-3.22,17.12-10.1,38.5-24.72,50.12","M9.75,47.46c0.75,0.99,1.88,1.17,3.01,0.99c2.15-0.34,22.82-5.19,33.86-7.59","M52.68,20.3c1.69,0.45,3.74,0.51,5.21,0.34c4.48-0.52,17.48-3.27,23.34-4.89c1.62-0.45,3.4,0.98,1.82,3.14C80.5,22.38,76.25,28.25,70,35","M67.57,36.74c9.05,8.89,10.3,31.39,6.43,49.14c-1.67,7.64-6.12,7.75-10.09,2.55","M46.03,52.68c1.46,0.61,5.04,0.84,7.65,0.42c12.32-1.98,26.07-4.36,37.44-4.33c2.64,0.01,4.97,0.2,6.73,0.81"],"sha":"fe87bedeab1c9f32bb20e3a5553f21c24e7bf93a","source":"kanji/0597d.svg"},"友":{"paths":["M17.88,37.23c2.13,0.54,5.78,0.58,7.89,0.29c17.48-2.39,35.98-4.39,54.65-5.48c3.54-0.21,5.68,0.01,7.46,0.28","M48.22,14.14c0.53,2.11,0.53,4.3,0.31,6.73C47,38,33,72.5,15.5,85.25","M42.66,54.86c1.09,0.27,2.51,0.28,3.59,0.14c6.88-0.88,16.62-3.25,22.43-4.88c3.45-0.97,4.6,1.45,3.11,4.55C66.5,65.62,48.12,87.75,24,96.5","M41.25,63.5c5.15,0.45,27.5,18.62,40.93,26.36c3.2,1.84,6.65,3.76,10.32,4.39"],"sha":"14a6d77f715b2ab95247a1d42aacfb503e659d2e","source":"kanji/053cb.svg"}});
+Object.assign(KANJI_DETAILS,{
+  "多": {
+    "parts": [
+      [
+        "夕",
+        "Atardecer, pieza superior"
+      ],
+      [
+        "夕",
+        "Atardecer, pieza inferior"
+      ]
+    ],
+    "primary": "おお（い）",
+    "on": "た",
+    "kun": "おお（い）",
+    "other": [
+      [
+        "た",
+        "多分 (たぶん), probablemente; 多数 (たすう), gran número; 多少 (たしょう), algo, cierta cantidad"
+      ]
+    ],
+    "usage": "多い describe cantidad abundante: 人が多い (hay mucha gente). 大きい describe tamaño, no cantidad. Para decir muchos libros es natural たくさんの本 o 多くの本. También puedes usar 人が多い町 (ciudad con mucha gente). Es un adjetivo en い: 多くない (おおくない), 多かった (おおかった), 多くなかった (おおくなかった). Su opuesto es 少ない. 多分 expresa probabilidad.",
+    "meaningMemo": "Imagina que acumulas tantos días de estudio que se apilan los atardeceres. Un 夕, otro 夕, cada vez hay más: 多. Es una asociación visual. Contrástala con 少.",
+    "readingMemo": "Recupera el comienzo de 大きい (おおきい): ambos empiezan por おお. Para cantidad abundante elimina la mora き y conserva la terminación い. Imagina una mesa llena de libros.",
+    "hint": "Compara el comienzo del adjetivo de gran tamaño con el de gran cantidad. Este último tiene tres moras.",
+    "examples": [
+      [
+        "多い",
+        "おおい",
+        "Mucho; numeroso"
+      ],
+      [
+        "人が多い",
+        "ひとがおおい",
+        "Hay mucha gente"
+      ],
+      [
+        "多くない",
+        "おおくない",
+        "No hay mucho"
+      ],
+      [
+        "多かった",
+        "おおかった",
+        "Había mucho"
+      ],
+      [
+        "多くの本",
+        "おおくのほん",
+        "Muchos libros"
+      ],
+      [
+        "多数",
+        "たすう",
+        "Gran número; mayoría"
+      ],
+      [
+        "多少",
+        "たしょう",
+        "Algo; cierta cantidad"
+      ],
+      [
+        "多様",
+        "たよう",
+        "Diverso (complementario)"
+      ]
+    ]
+  },
+  "少": {
+    "parts": [
+      [
+        "小",
+        "Forma de tres trazos semejante a pequeño"
+      ],
+      [
+        "丿",
+        "Trazo diagonal adicional"
+      ]
+    ],
+    "primary": "すく（ない）",
+    "on": "しょう",
+    "kun": "すく（ない）・すこ（し）",
+    "other": [
+      [
+        "すこ（し）",
+        "少し (すこし), un poco; adverbio de cantidad"
+      ],
+      [
+        "しょう",
+        "少年 (しょうねん), muchacho; 少女 (しょうじょ), muchacha"
+      ]
+    ],
+    "usage": "少ない indica cantidad escasa: 人が少ない. 少し significa un poco: 少し飲む. 小さい indica tamaño pequeño. 少ない es un adjetivo en い completo, no una negación verbal. Se conjuga 少なくない (すくなくない), 少なかった (すくなかった), 少なくなかった (すくなくなかった).",
+    "meaningMemo": "Imagina unas pocas migas que barres con un movimiento diagonal. Las migas recuerdan 小 y el barrido añade el cuarto trazo. Queda muy poco.",
+    "readingMemo": "Aprende juntos 少ない y 少し. Ambos empiezan por す, pero cambia la segunda mora. Imagina dos recipientes: uno con pocos objetos y otro con un poquito de agua. Practica す・く・な・い frente a す・こ・し.",
+    "hint": "Recuerda el contraste entre escasez y un poco; la segunda mora cambia.",
+    "examples": [
+      [
+        "少ない",
+        "すくない",
+        "Poco; escaso"
+      ],
+      [
+        "人が少ない",
+        "ひとがすくない",
+        "Hay poca gente"
+      ],
+      [
+        "少なくない",
+        "すくなくない",
+        "No es poco"
+      ],
+      [
+        "少なかった",
+        "すくなかった",
+        "Había poco"
+      ],
+      [
+        "少しずつ",
+        "すこしずつ",
+        "Poco a poco"
+      ],
+      [
+        "少年",
+        "しょうねん",
+        "Muchacho"
+      ],
+      [
+        "少女",
+        "しょうじょ",
+        "Muchacha"
+      ],
+      [
+        "少々",
+        "しょうしょう",
+        "Un poco; un momento (cortés)"
+      ]
+    ]
+  },
+  "広": {
+    "parts": [
+      [
+        "广",
+        "Cubierta lateral; edificio"
+      ],
+      [
+        "厶",
+        "Forma angular inferior"
+      ]
+    ],
+    "primary": "ひろ（い）",
+    "on": "こう",
+    "kun": "ひろ（い）・ひろ（まる）・ひろ（める）・ひろ（がる）・ひろ（げる）",
+    "other": [
+      [
+        "こう",
+        "広告 (こうこく), publicidad; 広大 (こうだい), vasto"
+      ],
+      [
+        "ひろ（がる）・ひろ（げる）",
+        "広がる, extenderse; 広げる, extender algo"
+      ]
+    ],
+    "usage": "広い describe una habitación, calle o superficie amplia: 部屋が広い. Su opuesto es 狭い (せまい), estrecho. 大きい indica tamaño general; 広い destaca el espacio. Conjugaciones: 広くない (ひろくない), 広かった (ひろかった), 広くなかった (ひろくなかった). こう aparece en compuestos.",
+    "meaningMemo": "Imagina un edificio con un techo enorme y un objeto pequeño dentro: sobra espacio. La cubierta 广 y la forma angular inferior te recuerdan un interior amplio.",
+    "readingMemo": "Imagina a una amistad llamada Hiro que vive en una casa muy espaciosa. HI-RO aproxima ひろ; añade い. Vincula el sonido con una imagen de una habitación amplia.",
+    "hint": "Recuerda el nombre de la persona de la casa espaciosa y la terminación del adjetivo.",
+    "examples": [
+      [
+        "広い",
+        "ひろい",
+        "Amplio; espacioso"
+      ],
+      [
+        "広い部屋",
+        "ひろいへや",
+        "Habitación espaciosa"
+      ],
+      [
+        "広くない",
+        "ひろくない",
+        "No es amplio"
+      ],
+      [
+        "広かった",
+        "ひろかった",
+        "Era amplio"
+      ],
+      [
+        "広告",
+        "こうこく",
+        "Publicidad; anuncio"
+      ],
+      [
+        "広大",
+        "こうだい",
+        "Vasto"
+      ],
+      [
+        "広がる",
+        "ひろがる",
+        "Extenderse"
+      ],
+      [
+        "広げる",
+        "ひろげる",
+        "Extender algo"
+      ],
+      [
+        "狭い",
+        "せまい",
+        "Estrecho (contraste)"
+      ]
+    ]
+  },
+  "早": {
+    "parts": [
+      [
+        "日",
+        "Sol; día"
+      ],
+      [
+        "十",
+        "Forma inferior en cruz"
+      ]
+    ],
+    "primary": "はや（い）",
+    "on": "そう・さっ",
+    "kun": "はや（い）・はや（まる）・はや（める）",
+    "other": [
+      [
+        "そう",
+        "早朝 (そうちょう), primera hora de la mañana; 早退 (そうたい), salir antes de tiempo"
+      ],
+      [
+        "さっ",
+        "早速 (さっそく), enseguida"
+      ],
+      [
+        "はや（める）",
+        "早める, adelantar una fecha o una hora"
+      ]
+    ],
+    "usage": "早い indica que algo ocurre temprano, antes de lo previsto o en poco tiempo. 速い (はやい) destaca velocidad de movimiento o funcionamiento. Sus usos pueden acercarse cuando importa la rapidez temporal. 早く起きる es levantarse temprano; 早く来て es ven pronto o rápido. Su opuesto temporal es 遅い (おそい). Se conjuga 早くない (はやくない), 早かった (はやかった), 早くなかった (はやくなかった).",
+    "meaningMemo": "Imagina el sol 日 saliendo encima de una señal 十 al amanecer. Llegaste tan temprano que apenas sale el sol. Es una asociación visual, no una explicación histórica.",
+    "readingMemo": "Imagina a alguien que exclama «¡HA-YA!» para que llegues pronto. Une el sonido con el despertador que suena temprano y añade い.",
+    "hint": "Recuerda la exclamación de prisa y la terminación del adjetivo.",
+    "examples": [
+      [
+        "早い",
+        "はやい",
+        "Temprano; pronto"
+      ],
+      [
+        "早く起きる",
+        "はやくおきる",
+        "Levantarse temprano"
+      ],
+      [
+        "早く来て",
+        "はやくきて",
+        "Ven pronto"
+      ],
+      [
+        "早かった",
+        "はやかった",
+        "Fue temprano"
+      ],
+      [
+        "早朝",
+        "そうちょう",
+        "Primera hora de la mañana"
+      ],
+      [
+        "早速",
+        "さっそく",
+        "Enseguida"
+      ],
+      [
+        "速い",
+        "はやい",
+        "Rápido en velocidad (contraste)"
+      ],
+      [
+        "遅い",
+        "おそい",
+        "Tarde; lento (opuesto)"
+      ]
+    ]
+  },
+  "長": {
+    "parts": [
+      [
+        "長",
+        "Figura estilizada de una persona de cabello largo"
+      ]
+    ],
+    "primary": "なが（い）",
+    "on": "ちょう",
+    "kun": "なが（い）・おさ（menos frecuente）・た（ける）（menos frecuente）",
+    "other": [
+      [
+        "ちょう",
+        "社長 (しゃちょう), presidente o director de empresa; 長男 (ちょうなん), hijo mayor; 身長 (しんちょう), estatura"
+      ],
+      [
+        "おさ",
+        "Jefe o líder; lectura menos frecuente en el nivel inicial"
+      ]
+    ],
+    "usage": "長い indica longitud o duración: 髪が長い, tener el cabello largo; 長い時間, un periodo largo. Para estatura se utiliza 背が高い. Su opuesto es 短い (みじかい). ちょう aparece en cargos como 社長, 校長 y 会長. Conjugaciones: 長くない (ながくない), 長かった (ながかった), 長くなかった (ながくなかった).",
+    "meaningMemo": "Imagina a alguien con una cabellera muy larga que cae hacia abajo. Las líneas de arriba y el trazo que se prolonga abajo recuerdan longitud. Reconoce los ocho trazos como una unidad.",
+    "readingMemo": "Imagina una NAGA, una serpiente mitológica de cuerpo muy largo. Su nombre aproxima なが; añade い. Para ちょう, asocia el sonido con cargos como 社長.",
+    "hint": "Recuerda la serpiente de cuerpo largo y la terminación del adjetivo.",
+    "examples": [
+      [
+        "長い",
+        "ながい",
+        "Largo"
+      ],
+      [
+        "髪が長い",
+        "かみがながい",
+        "Tener el cabello largo"
+      ],
+      [
+        "長い時間",
+        "ながいじかん",
+        "Un periodo largo"
+      ],
+      [
+        "長くない",
+        "ながくない",
+        "No es largo"
+      ],
+      [
+        "長かった",
+        "ながかった",
+        "Era largo"
+      ],
+      [
+        "長男",
+        "ちょうなん",
+        "Hijo mayor"
+      ],
+      [
+        "校長",
+        "こうちょう",
+        "Director de escuela"
+      ],
+      [
+        "身長",
+        "しんちょう",
+        "Estatura"
+      ],
+      [
+        "短い",
+        "みじかい",
+        "Corto (opuesto)"
+      ]
+    ]
+  },
+  "明": {
+    "parts": [
+      [
+        "日",
+        "Sol; día"
+      ],
+      [
+        "月",
+        "Luna; mes"
+      ]
+    ],
+    "primary": "あか（るい）",
+    "on": "めい・みょう",
+    "kun": "あか（り）・あか（るい）・あか（るむ）・あか（らむ）・あき（らか）・あ（ける）・あ（く）・あ（くる）・あ（かす）",
+    "other": [
+      [
+        "めい",
+        "説明 (せつめい), explicación; 明確 (めいかく), claro o preciso"
+      ],
+      [
+        "みょう",
+        "明日 (みょうにち), mañana en registro formal"
+      ],
+      [
+        "あか（り）",
+        "明かり (あかり), luz; iluminación"
+      ],
+      [
+        "あ（ける）",
+        "夜が明ける (よがあける), amanecer"
+      ]
+    ],
+    "usage": "明るい describe un lugar iluminado o una persona alegre: 部屋が明るい; 明るい人. Su opuesto es 暗い (くらい), oscuro. Conjugaciones: 明るくない (あかるくない), 明るかった (あかるかった), 明るくなかった (あかるくなかった). 明日 (あした／あす／みょうにち) significa mañana y se aprende como palabra completa; la primera lectura es cotidiana y la última formal.",
+    "meaningMemo": "Imagina que el sol y la luna iluminan juntos una habitación oscura. 日 + 月 = 明. Los dos componentes ya los conoces de la lección 3.",
+    "readingMemo": "Aprende la raíz あか con 明かり (あかり), luz, y añade るい para el adjetivo. Imagina que abres las cortinas y entra mucha luz. No confundas 明るい con 赤い (あかい), rojo.",
+    "hint": "Recuerda la palabra japonesa para luz y la terminación del adjetivo.",
+    "examples": [
+      [
+        "明るい",
+        "あかるい",
+        "Luminoso; alegre"
+      ],
+      [
+        "明るい部屋",
+        "あかるいへや",
+        "Habitación luminosa"
+      ],
+      [
+        "明るい人",
+        "あかるいひと",
+        "Persona alegre"
+      ],
+      [
+        "明るくない",
+        "あかるくない",
+        "No es luminoso"
+      ],
+      [
+        "明るかった",
+        "あかるかった",
+        "Era luminoso"
+      ],
+      [
+        "明かり",
+        "あかり",
+        "Luz; iluminación"
+      ],
+      [
+        "説明",
+        "せつめい",
+        "Explicación"
+      ],
+      [
+        "明後日",
+        "あさって／みょうごにち",
+        "Pasado mañana"
+      ],
+      [
+        "暗い",
+        "くらい",
+        "Oscuro (opuesto)"
+      ]
+    ]
+  },
+  "好": {
+    "parts": [
+      [
+        "女",
+        "Mujer"
+      ],
+      [
+        "子",
+        "Niño; hijo"
+      ]
+    ],
+    "primary": "すき",
+    "on": "こう",
+    "kun": "す（く）・この（む）",
+    "other": [
+      [
+        "この（む）",
+        "好む (このむ), preferir; 好み (このみ), gusto o preferencia"
+      ],
+      [
+        "こう",
+        "好物 (こうぶつ), cosa favorita, especialmente comida; 友好 (ゆうこう), relaciones amistosas"
+      ],
+      [
+        "よ（い）",
+        "好い (よい), bueno o favorable; grafía menos habitual"
+      ]
+    ],
+    "usage": "好き se traduce como gustar, pero funciona como adjetivo en な: 好きな本, un libro que te gusta; 日本語が好きです, me gusta el japonés. Negativo: 好きじゃない (すきじゃない); pasado: 好きだった (すきだった); pasado negativo: 好きじゃなかった. No se dice 好きくない. 大好き intensifica el gusto; 嫌い (きらい) expresa desagrado y también es adjetivo en な.",
+    "meaningMemo": "Imagina una mujer y un niño compartiendo una actividad que les gusta, como dibujar. Sus dos formas juntas te recuerdan cariño o agrado. Es una pista visual, no una regla sobre mujeres o maternidad.",
+    "readingMemo": "Imagina una comida que te encanta y una tarjeta con las dos moras す・き. Por ejemplo, el primer sonido de sushi ayuda a recordar す. Une el sonido completo a tu gusto real. 大好き reutiliza exactamente la misma lectura.",
+    "hint": "Recuerda tu comida favorita y que la palabra tiene dos moras; no añadas una い.",
+    "examples": [
+      [
+        "好き",
+        "すき",
+        "Gustar; tener afición"
+      ],
+      [
+        "好きな本",
+        "すきなほん",
+        "Libro que te gusta"
+      ],
+      [
+        "好きじゃない",
+        "すきじゃない",
+        "No gustar"
+      ],
+      [
+        "好きだった",
+        "すきだった",
+        "Gustaba"
+      ],
+      [
+        "好む",
+        "このむ",
+        "Preferir"
+      ],
+      [
+        "好み",
+        "このみ",
+        "Gusto; preferencia"
+      ],
+      [
+        "好物",
+        "こうぶつ",
+        "Comida o cosa favorita"
+      ],
+      [
+        "嫌い",
+        "きらい",
+        "No gustar; desagradar (contraste)"
+      ]
+    ]
+  },
+  "友": {
+    "parts": [
+      [
+        "𠂇",
+        "Forma superior semejante a una mano"
+      ],
+      [
+        "又",
+        "Mano; otra vez como carácter independiente"
+      ]
+    ],
+    "primary": "とも",
+    "on": "ゆう",
+    "kun": "とも",
+    "other": [
+      [
+        "ゆう",
+        "友人 (ゆうじん), amigo; 親友 (しんゆう), amigo íntimo; 友情 (ゆうじょう), amistad"
+      ]
+    ],
+    "usage": "友 (とも) significa amigo o compañero, aunque en conversación es más frecuente 友だち／友達 (ともだち). 友人 puede sonar más formal. 親友 indica una amistad íntima. 友達 puede ser singular o plural según el contexto. Distingue 友 de 右: ambos tienen una forma superior parecida, pero 友 contiene 又 y 右 contiene 口.",
+    "meaningMemo": "Imagina dos manos que se encuentran para ayudarse. Una baja y la otra la sostiene: dos amigos se apoyan. Esta asociación coincide con una explicación tradicional de la formación del carácter.",
+    "readingMemo": "Imagina que TOMO un té con un amigo. Las dos sílabas de tomo coinciden aproximadamente con と・も. Para ゆう, recuerda 友人.",
+    "hint": "Recuerda el verbo español de la escena de compartir un té con un amigo.",
+    "examples": [
+      [
+        "友",
+        "とも",
+        "Amigo; compañero"
+      ],
+      [
+        "友だち",
+        "ともだち",
+        "Amigo (grafía alternativa)"
+      ],
+      [
+        "友人",
+        "ゆうじん",
+        "Amigo"
+      ],
+      [
+        "親友",
+        "しんゆう",
+        "Amigo íntimo"
+      ],
+      [
+        "友情",
+        "ゆうじょう",
+        "Amistad"
+      ],
+      [
+        "友好",
+        "ゆうこう",
+        "Relaciones amistosas"
+      ],
+      [
+        "友達に会う",
+        "ともだちにあう",
+        "Encontrarse con un amigo"
+      ]
+    ]
+  }
+});
+Object.assign(DICTIONARY_RADICALS,{
+  "广": {
+    "n": 53,
+    "strokes": 3,
+    "name": "まだれ",
+    "roman": "madare",
+    "meaning": "Cubierta · edificio",
+    "description": "Cubierta con pared lateral que rodea la parte superior e izquierda. Ayuda a reconocer lugares interiores y construcciones, aunque la clasificación no determina su sentido. Distingue 广 de 宀.",
+    "examples": [
+      [
+        "広",
+        "amplio"
+      ],
+      [
+        "店",
+        "tienda"
+      ],
+      [
+        "度",
+        "grado; vez"
+      ],
+      [
+        "庭",
+        "jardín"
+      ],
+      [
+        "庫",
+        "almacén"
+      ],
+      [
+        "座",
+        "asiento"
+      ]
+    ]
+  },
+  "長": {
+    "n": 168,
+    "strokes": 8,
+    "name": "ながい",
+    "roman": "nagai",
+    "meaning": "Largo · longitud",
+    "description": "Figura tradicionalmente relacionada con una persona de pelo largo. El carácter completo forma un radical de un grupo muy pequeño.",
+    "examples": [
+      [
+        "長",
+        "largo"
+      ],
+      [
+        "镸",
+        "variante de 長"
+      ]
+    ]
+  },
+  "又": {
+    "n": 29,
+    "strokes": 2,
+    "name": "また",
+    "roman": "mata",
+    "meaning": "Mano · otra vez",
+    "description": "Forma estilizada de una mano. Como carácter independiente suele leerse また, otra vez o además. En otros caracteres aparece como componente o índice, no siempre con el sentido de repetición.",
+    "examples": [
+      [
+        "又",
+        "otra vez"
+      ],
+      [
+        "友",
+        "amigo"
+      ],
+      [
+        "双",
+        "par; doble"
+      ],
+      [
+        "反",
+        "opuesto"
+      ],
+      [
+        "取",
+        "tomar"
+      ]
+    ]
+  }
+});
+Object.assign(DICTIONARY_RADICAL_BY_KANJI,{
+  "多": {
+    "rad": "夕",
+    "loc": "夕 es el radical de clasificación. Las dos piezas tienen la misma forma; el carácter completo tiene seis trazos.",
+    "source": "https://www.kanjipedia.jp/kanji/0004396400",
+    "components": [
+      [
+        "夕",
+        "Atardecer, pieza superior",
+        "Radical de diccionario de 多 (pieza repetida)."
+      ],
+      [
+        "夕",
+        "Atardecer, pieza inferior",
+        "Radical de diccionario de 多 (pieza repetida)."
+      ]
+    ]
+  },
+  "少": {
+    "rad": "小",
+    "loc": "小 es el radical. La parte superior modifica ligeramente su forma; la diagonal extra distingue 少 de 小.",
+    "source": "https://www.kanjipedia.jp/kanji/0003346200",
+    "components": [
+      [
+        "小",
+        "Forma de tres trazos semejante a pequeño",
+        "Radical de diccionario de 少."
+      ],
+      [
+        "丿",
+        "Trazo diagonal adicional",
+        "Componente visual de 少"
+      ]
+    ]
+  },
+  "広": {
+    "rad": "广",
+    "loc": "广 es el radical de tres trazos. 厶 es el componente inferior de la forma japonesa moderna; la grafía antigua 廣 tiene otra estructura interior.",
+    "source": "https://www.kanjipedia.jp/kanji/0002143400/",
+    "components": [
+      [
+        "广",
+        "Cubierta lateral; edificio",
+        "Radical de diccionario de 広."
+      ],
+      [
+        "厶",
+        "Forma angular inferior",
+        "Radical n.º 28 en otros caracteres; aquí es un componente."
+      ]
+    ]
+  },
+  "早": {
+    "rad": "日",
+    "loc": "日 es el radical de clasificación. 十 es el componente visual inferior, no el radical principal.",
+    "source": "https://www.kanjipedia.jp/kanji/0004205400",
+    "components": [
+      [
+        "日",
+        "Sol; día",
+        "Radical de diccionario de 早."
+      ],
+      [
+        "十",
+        "Forma inferior en cruz",
+        "Radical n.º 24 en otros caracteres; aquí es un componente."
+      ]
+    ]
+  },
+  "長": {
+    "rad": "長",
+    "loc": "Todo el carácter es su propio radical de ocho trazos.",
+    "source": "https://www.kanjipedia.jp/kanji/0004783800",
+    "components": [
+      [
+        "長",
+        "Figura estilizada de una persona de cabello largo",
+        "Radical de diccionario de 長."
+      ]
+    ]
+  },
+  "明": {
+    "rad": "日",
+    "loc": "日 es el radical de clasificación izquierdo. 月 es el componente derecho y también es radical en otros caracteres.",
+    "source": "https://www.kanjipedia.jp/kanji/0006677500",
+    "components": [
+      [
+        "日",
+        "Sol; día",
+        "Radical de diccionario de 明."
+      ],
+      [
+        "月",
+        "Luna; mes",
+        "Radical n.º 74 en otros caracteres; aquí es un componente."
+      ]
+    ]
+  },
+  "好": {
+    "rad": "女",
+    "loc": "女 es el radical situado a la izquierda. 子 es un componente y otro radical cuando clasifica otros kanji.",
+    "source": "https://www.kanjipedia.jp/kanji/0002163400",
+    "components": [
+      [
+        "女",
+        "Mujer",
+        "Radical de diccionario de 好."
+      ],
+      [
+        "子",
+        "Niño; hijo",
+        "Radical n.º 39 en otros caracteres; aquí es un componente."
+      ]
+    ]
+  },
+  "友": {
+    "rad": "又",
+    "loc": "又 es el radical inferior, de dos trazos. La parte superior representa otra forma de mano. 右, en cambio, se clasifica bajo 口.",
+    "source": "https://www.kanjipedia.jp/kanji/0006843100",
+    "components": [
+      [
+        "𠂇",
+        "Forma superior semejante a una mano",
+        "Componente visual de 友"
+      ],
+      [
+        "又",
+        "Mano; otra vez como carácter independiente",
+        "Radical de diccionario de 友."
+      ]
+    ]
+  }
+});
 function detailData(i){return KANJI_DETAILS[i.k]||{parts:[[i.k,i.parts]],primary:i.read.split(" / ")[0],on:"",kun:"",usage:"Aprende la lectura en palabras reales.",meaningMemo:i.memo,readingMemo:READING_CUES[i.id]?.[0]||"",hint:READING_CUES[i.id]?.[1]||"",examples:i.extra?[i.extra]:[]};}
 
 function strokeDiagram(paths, step, animated=false){
