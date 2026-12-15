@@ -689,13 +689,502 @@ const DICTIONARY_RADICAL_BY_KANJI={
 function dictionaryRadical(i){
  const entry=DICTIONARY_RADICAL_BY_KANJI[i.k],rad=entry&&DICTIONARY_RADICALS[entry.rad];
  if(!rad)return '<section class="dictionary-radical"><h3>Radical de diccionario · 部首</h3><p>Clasificación por verificar para este kanji.</p></section>';
- const link='https://www.kanjipedia.jp/sakuin/bushu/detail/'+rad.strokes+'/'+rad.n;
+ const link=entry.source||'https://www.kanjipedia.jp/sakuin/bushu/detail/'+rad.strokes+'/'+rad.n;
  return '<section class="dictionary-radical"><div class="eyebrow">Radical de diccionario · 部首 (ぶしゅ)</div><div class="radical-main"><div class="radical-glyph jp" lang="ja">'+esc(entry.rad)+'</div><div><h3>'+esc(rad.meaning)+'</h3><div class="radical-name"><b lang="ja">'+esc(rad.name)+'</b> · '+esc(rad.roman)+'</div><p class="small">Radical n.º '+rad.n+' de 214 · '+rad.strokes+' '+(rad.strokes===1?'trazo':'trazos')+'</p></div></div><p>'+esc(rad.description)+'</p><p class="radical-location"><b>En '+esc(i.k)+':</b> '+esc(entry.loc)+'</p><div class="small">Otros kanji de la misma familia</div><div class="radical-family">'+rad.examples.filter(([k])=>k!==i.k).map(([k,meaning])=>'<span><b lang="ja" class="jp">'+esc(k)+'</b> '+esc(meaning)+'</span>').join('')+'</div><a class="small" target="_blank" rel="noopener noreferrer" href="'+link+'">Consultar índice de Kanjipedia ↗</a></section>';
 }
 function visualComponents(i,d){
  const entry=DICTIONARY_RADICAL_BY_KANJI[i.k],components=entry?.components||(d.parts||[]).map(([symbol,label])=>[symbol,label,symbol===entry?.rad?'Coincide con la forma del radical':'Componente visual']);
  return components.map(([symbol,label,note])=>'<div class="component-tile">'+(symbol?'<span class="jp" lang="ja">'+esc(symbol)+'</span>':'<span class="component-placeholder" aria-hidden="true">↳</span>')+'<strong>'+esc(label)+'</strong><span class="component-note">'+esc(note||'Componente visual')+'</span></div>').join('');
 }
+/* Lección 02: datos de KanjiVG (CC BY-SA 3.0); lecturas y radicales contrastados con Kanjipedia. Mnemotecnias propias. */
+Object.assign(KANJIVG_STROKES,{"百":{"paths":["M16.13,20.23c2.22,0.54,6.29,0.75,8.51,0.54c21.49-2.02,41.86-4.39,59.22-4.98c3.7-0.12,5.92,0.26,7.77,0.53","M52.31,21.75c0.19,1.38,0.19,2.5-0.38,3.93c-1.65,4.19-4.81,9.19-8.66,14.68","M30.75,42.82c0.96,0.96,1.64,2.45,1.72,4.19c0.41,8.74,0.96,32.92,1.18,43.74c0.05,2.48,0.08,4.12,0.1,4.5","M33.55,44.8c10.35-1.37,35.73-4.38,38.78-4.59c3.15-0.22,4.92,1.17,4.92,4.24c0,4.48-0.68,32-0.92,44.06c-0.06,3.02-0.1,5.05-0.11,5.48","M34.14,66.95c10.24-1.08,32.11-3.2,41.44-3.57","M34.97,92.87c8.78-0.87,30.53-2.12,40.06-2.39"],"sha":"af1086deeb4b80a84c92d95c8e9bf3a812623952","source":"kanji/0767e.svg"},"千":{"paths":["M70.38,10.17c-0.13,1.58-0.83,2.64-2.17,3.67c-5.71,4.41-21.46,11.91-41.57,16.82","M12.13,50.83c3.36,0.94,7.21,0.75,10.63,0.49c17.76-1.34,37.63-4.16,66.24-4.94c3.08-0.08,6.08-0.14,9.13,0.38","M54.56,25.25c1.03,1.03,2.01,3,2.01,5.18c0,0.9-0.07,46.38-0.19,63.58c-0.02,2.93-0.04,5.04-0.06,5.99"],"sha":"0ab0580b4fb094fcc306abbbd88caf73e4676883","source":"kanji/05343.svg"},"万":{"paths":["M14.38,24.73c2.3,0.54,6.52,0.78,8.81,0.54c21.57-2.27,44.44-5.64,64.9-5.98c3.83-0.06,6.12,0.26,8.04,0.53","M51,41.5c1.45,0.7,3.19,1.43,5.19,1.74c7.31,1.14,17.05,1.94,22.64,1.5c4.64-0.37,6.38,1.08,5.17,4.73C77.88,68,72.75,78.75,63.87,90.4c-7.6,9.97-10.12,3.22-12.62,0.2","M51.75,25.5c0.5,2,0.22,3.78-0.21,5.89C48.95,43.8,34.75,73.38,13.56,87.97"],"sha":"3996b622751d8fcb7e7f6bbda4e4dd81a65377b9","source":"kanji/04e07.svg"},"円":{"paths":["M21.75,19.8c0.91,0.91,1.47,3.23,1.5,5.45c0.2,13.9,0.03,47.69,0.03,62.5c0,2-0.03,4.99-0.03,6","M24.06,21.56c15.07-1.68,49.46-5.58,57.92-6.31c2.9-0.25,4.78,1.88,4.78,4.27c0,13.48,0,53.21,0,67.48c0,9.75-4.25,6.5-8.5,1.5","M52.25,20.75c0.88,0.88,1.5,2,1.5,3.71c0,6.76,0,27.54,0,31.04","M24.75,59.75c14.62-1.75,43-4.25,60.5-5.25"],"sha":"c1a21328e3069942e2b30cb38e1559fe72125a88","source":"kanji/05186.svg"},"口":{"paths":["M22.25,33.25c1.25,1.25,2,2.88,2.26,4.43c1.16,7.03,3.15,23.61,4.68,37.85C29.46,78.09,29.73,80.6,30,83","M25.29,35.67c17.46-2.17,41.59-5.04,55.49-5.93c3.94-0.25,6.33,2.72,5.72,5.14c-2.25,8.87-6.62,26.5-9,38.87","M30.25,77.75c10.5-0.5,30.53-2.3,44.99-3.04c2.05-0.11,3.99-0.18,5.76-0.21"],"sha":"4eda232e905d54b407f45095b953918f544c3055","source":"kanji/053e3.svg"},"目":{"paths":["M29.75,19.05c1.35,1.35,1.86,3.21,1.86,5.47c0,1.77,0.19,42.37,0.06,60.23c-0.04,4.91-0.06,8.11-0.06,8.36","M32.54,21.39c10.92-1.23,38.33-4.11,41.42-4.38c3.25-0.28,5.54,1.25,5.54,4.18c0,8.95-0.26,39.93-0.26,64.82c0,3,0.01,3.75,0.01,6","M33.05,43.64c12.45-1.51,34.83-3.51,45.18-4.09","M32.9,65.95C44.25,65,66,62.88,77.72,62.56","M33,90.5c9.75-0.5,33.25-2.5,44.79-2.53"],"sha":"75c6ba84ac6a6f5022417a7afff42da58ec2e568","source":"kanji/076ee.svg"}});
+Object.assign(KANJI_DETAILS,{
+  "百": {
+    "parts": [
+      [
+        "一",
+        "Línea superior"
+      ],
+      [
+        "白",
+        "Blanco"
+      ]
+    ],
+    "primary": "ひゃく",
+    "other": [
+      [
+        "びゃく",
+        "Variante sonora en 三百 (さんびゃく)"
+      ],
+      [
+        "ぴゃく",
+        "Variante en 六百 (ろっぴゃく) y 八百 (はっぴゃく)"
+      ]
+    ],
+    "on": "ひゃく（はく, poco usual）",
+    "kun": "もも（antiguo; no prioritario）",
+    "usage": "Para cien y los precios, recuerda ひゃく. Hay tres cambios importantes al combinar centenas: 三百, 六百 y 八百. ひゃ se escribe con ゃ pequeña; no se lee como dos sílabas separadas.",
+    "meaningMemo": "Reconoce 白 debajo de 一. Imagina una pila de cien hojas blancas con una raya en la etiqueta superior. La forma blanca y esa raya te ayudan a reconstruir 百.",
+    "readingMemo": "Imagina cien yaks en una montaña y al cuidador llamándolos «hya-ku». Practica ひゃ junto y luego く; una sola imagen une la cantidad con el sonido.",
+    "hint": "Recuerda la asociación de los yaks; la primera sílaba contiene una ゃ pequeña.",
+    "examples": [
+      [
+        "百円",
+        "ひゃくえん",
+        "Cien yenes"
+      ],
+      [
+        "二百",
+        "にひゃく",
+        "Doscientos"
+      ],
+      [
+        "六百",
+        "ろっぴゃく",
+        "Seiscientos"
+      ],
+      [
+        "八百",
+        "はっぴゃく",
+        "Ochocientos"
+      ]
+    ]
+  },
+  "千": {
+    "parts": [
+      [
+        "十",
+        "Diez"
+      ],
+      [
+        "丿",
+        "Trazo inclinado superior"
+      ]
+    ],
+    "primary": "せん",
+    "other": [
+      [
+        "ぜん",
+        "Variante sonora en 三千 (さんぜん)"
+      ],
+      [
+        "ち",
+        "Kun’yomi en nombres y palabras como 千代 (ちよ); no prioritaria"
+      ]
+    ],
+    "on": "せん",
+    "kun": "ち",
+    "usage": "千 significa mil. Se dice せん, no いちせん en el número simple. Recuerda las excepciones 三千 (さんぜん) y 八千 (はっせん).",
+    "meaningMemo": "Ponle un sombrero inclinado a 十. El número crece: ahora son diez grupos de cien, es decir, mil. Esta asociación con una forma conocida reduce lo que tienes que memorizar.",
+    "readingMemo": "Imagina mil personas sentadas en un estadio: la primera sílaba de «sentar» te recuerda せん.",
+    "hint": "Piensa en mil personas sentadas; recuerda el comienzo de «sentar».",
+    "examples": [
+      [
+        "千円",
+        "せんえん",
+        "Mil yenes"
+      ],
+      [
+        "二千",
+        "にせん",
+        "Dos mil"
+      ],
+      [
+        "八千",
+        "はっせん",
+        "Ocho mil"
+      ],
+      [
+        "五千円",
+        "ごせんえん",
+        "Cinco mil yenes"
+      ]
+    ]
+  },
+  "万": {
+    "parts": [
+      [
+        "一",
+        "Horizontal superior"
+      ],
+      [
+        "𠃌",
+        "Trazo doblado"
+      ],
+      [
+        "丿",
+        "Trazo descendente"
+      ]
+    ],
+    "primary": "まん",
+    "other": [
+      [
+        "ばん",
+        "En 万歳 (ばんざい), exclamación de celebración; no se usa para cantidades normales"
+      ]
+    ],
+    "on": "まん・ばん",
+    "kun": "よろず（literario; no prioritario）",
+    "usage": "Los números grandes en japonés se agrupan por diez mil: 一万 = 10 000, 十万 = 100 000 y 百万 = 1 000 000. A diferencia de 百 y 千, se dice 一万 para exactamente diez mil.",
+    "meaningMemo": "Imagina una etiqueta de precio de 10 000 yenes. La silueta de 万 recuerda a マ con un trazo añadido; ese es tu símbolo de una unidad de diez mil.",
+    "readingMemo": "Los dos primeros trazos recuerdan el katakana マ. Añade el sonido nasal ん y tendrás la lectura para cantidades.",
+    "hint": "Recuerda el katakana que se parece a su forma y añade el sonido nasal final.",
+    "examples": [
+      [
+        "一万",
+        "いちまん",
+        "Diez mil"
+      ],
+      [
+        "十万",
+        "じゅうまん",
+        "Cien mil"
+      ],
+      [
+        "百万",
+        "ひゃくまん",
+        "Un millón"
+      ],
+      [
+        "万年筆",
+        "まんねんひつ",
+        "Pluma estilográfica"
+      ]
+    ]
+  },
+  "円": {
+    "parts": [
+      [
+        "冂",
+        "Marco abierto por abajo"
+      ],
+      [
+        "十",
+        "Cruce interior (referencia visual)"
+      ]
+    ],
+    "primary": "えん",
+    "other": [
+      [
+        "まるい",
+        "Redondo: lectura de 円い, menos frecuente en escritura cotidiana que 丸い"
+      ]
+    ],
+    "on": "えん",
+    "kun": "まる（い）",
+    "usage": "えん sirve para la moneda japonesa y para un círculo como figura geométrica. El precio se escribe con la cantidad seguida de 円. No debes leer el kanji aislado como まるい en un precio.",
+    "meaningMemo": "Mira 円 como una ventanilla de cambio: el marco y sus barras rodean una moneda redonda que vas a cambiar por yenes. La forma te recuerda dinero y círculo.",
+    "readingMemo": "«En Japón pago en yenes». Repite ese en breve con la nasal final japonesa ん.",
+    "hint": "Recuerda la preposición española que aparece dos veces en «__ Japón pago __ yenes».",
+    "examples": [
+      [
+        "一円",
+        "いちえん",
+        "Un yen"
+      ],
+      [
+        "百円",
+        "ひゃくえん",
+        "Cien yenes"
+      ],
+      [
+        "千円",
+        "せんえん",
+        "Mil yenes"
+      ],
+      [
+        "円",
+        "えん",
+        "Círculo (también yen)"
+      ]
+    ]
+  },
+  "口": {
+    "parts": [
+      [
+        "口",
+        "Contorno de una boca abierta"
+      ]
+    ],
+    "primary": "くち",
+    "other": [
+      [
+        "ぐち",
+        "Variante sonora en 入口 (いりぐち) y 出口 (でぐち)"
+      ],
+      [
+        "こう",
+        "On’yomi en 人口 (じんこう), población"
+      ],
+      [
+        "く",
+        "On’yomi de otros compuestos, como 口調 (くちょう), tono de voz"
+      ]
+    ],
+    "on": "こう・く",
+    "kun": "くち",
+    "usage": "Cuando aparece sola como boca, se lee くち. En palabras que indican accesos, suele aparecer ぐち. こう y く se estudian en sus compuestos, no como respuesta para la palabra boca.",
+    "meaningMemo": "Una boca muy abierta se parece a un pequeño cuadrado vacío. A diferencia de 囗, este carácter puede representar la boca de una persona; como componente se relaciona a menudo con hablar o comer.",
+    "readingMemo": "Imagina que acercas un cuchillo de plástico a una boca dibujada para cortar un pastel. El inicio «cuchi» de cuchillo se parece a くち.",
+    "hint": "Recuerda la herramienta de cocina de la mnemotecnia y sus dos primeras sílabas.",
+    "examples": [
+      [
+        "口",
+        "くち",
+        "Boca"
+      ],
+      [
+        "出口",
+        "でぐち",
+        "Salida"
+      ],
+      [
+        "北口",
+        "きたぐち",
+        "Salida o acceso norte"
+      ],
+      [
+        "人口",
+        "じんこう",
+        "Población"
+      ]
+    ]
+  },
+  "目": {
+    "parts": [
+      [
+        "目",
+        "Contorno vertical y dos líneas internas"
+      ]
+    ],
+    "primary": "め",
+    "other": [
+      [
+        "め",
+        "También como sufijo ordinal: 二つ目 (ふたつめ), el segundo"
+      ],
+      [
+        "もく",
+        "On’yomi en 目的 (もくてき), objetivo; vocabulario adicional"
+      ],
+      [
+        "ぼく",
+        "On’yomi poco frecuente, no prioritario"
+      ]
+    ],
+    "on": "もく・ぼく",
+    "kun": "め・ま（en ciertos compuestos）",
+    "usage": "め es la palabra ojo y también el sufijo que indica orden, como 一つ目 y 二つ目. もく aparece en algunos compuestos. Distingue 目 de 日: el ojo tiene dos rayas interiores, el sol solo una.",
+    "meaningMemo": "Visualiza un ojo y gíralo 90 grados: el contorno queda vertical. Las dos rayas internas te recuerdan que es un ojo, no el sol 日.",
+    "readingMemo": "«Me entró polvo en el ojo». El pronombre me te recuerda directamente la lectura め.",
+    "hint": "Recuerda el pronombre de la frase del polvo en el ojo.",
+    "examples": [
+      [
+        "目",
+        "め",
+        "Ojo"
+      ],
+      [
+        "一つ目",
+        "ひとつめ",
+        "Primero / primera cosa"
+      ],
+      [
+        "三つ目",
+        "みっつめ",
+        "Tercero / tercera cosa"
+      ],
+      [
+        "一日目",
+        "いちにちめ",
+        "Primer día"
+      ],
+      [
+        "目的",
+        "もくてき",
+        "Objetivo (vocabulario adicional)"
+      ]
+    ]
+  }
+});
+Object.assign(DICTIONARY_RADICALS,{
+  "白": {
+    "n": 106,
+    "strokes": 5,
+    "name": "しろ",
+    "roman": "shiro",
+    "meaning": "Blanco",
+    "description": "Este radical tiene forma de 日 con un pequeño trazo añadido en la parte superior. Sirve como índice de diccionario; no obliga a que todos sus caracteres signifiquen blanco.",
+    "examples": [
+      [
+        "白",
+        "blanco"
+      ],
+      [
+        "的",
+        "blanco; objetivo"
+      ],
+      [
+        "皆",
+        "todos"
+      ],
+      [
+        "皇",
+        "emperador"
+      ]
+    ]
+  },
+  "冂": {
+    "n": 13,
+    "strokes": 2,
+    "name": "けいがまえ・まきがまえ",
+    "roman": "keigamae / makigamae",
+    "meaning": "Marco abierto por abajo",
+    "description": "Es un marco con techo y dos lados, pero sin línea inferior. Puede envolver otros trazos. No es el mismo radical que 囗, cerrado por los cuatro lados.",
+    "examples": [
+      [
+        "円",
+        "yen; círculo"
+      ],
+      [
+        "内",
+        "interior"
+      ],
+      [
+        "再",
+        "otra vez"
+      ],
+      [
+        "冊",
+        "volumen de libro"
+      ]
+    ]
+  },
+  "口": {
+    "n": 30,
+    "strokes": 3,
+    "name": "くち・くちへん",
+    "roman": "kuchi / kuchihen",
+    "meaning": "Boca · abertura",
+    "description": "Forma cuadrada que puede asociarse a hablar, comer, sonidos y aberturas. Cuando ocupa el lado izquierdo se llama くちへん. No debe confundirse con 囗, el marco exterior.",
+    "examples": [
+      [
+        "口",
+        "boca"
+      ],
+      [
+        "名",
+        "nombre"
+      ],
+      [
+        "右",
+        "derecha"
+      ],
+      [
+        "味",
+        "sabor"
+      ],
+      [
+        "問",
+        "preguntar"
+      ]
+    ]
+  },
+  "目": {
+    "n": 109,
+    "strokes": 5,
+    "name": "め・めへん",
+    "roman": "me / mehen",
+    "meaning": "Ojo · visión",
+    "description": "Tiene dos líneas dentro de un marco vertical. Puede asociarse a la visión y la observación. Como componente izquierdo se llama めへん.",
+    "examples": [
+      [
+        "目",
+        "ojo"
+      ],
+      [
+        "眼",
+        "ojo"
+      ],
+      [
+        "眠",
+        "dormir"
+      ],
+      [
+        "相",
+        "mutuo"
+      ]
+    ]
+  }
+});
+Object.assign(DICTIONARY_RADICAL_BY_KANJI,{
+  "百": {
+    "rad": "白",
+    "loc": "La parte inferior 白 es su radical de clasificación. 一 es un trazo superior, no el radical principal de 百.",
+    "source": "https://www.kanjipedia.jp/kanji/0005920000/",
+    "components": [
+      [
+        "一",
+        "Línea superior",
+        "Radical n.º 1 en otros caracteres; aquí es un componente."
+      ],
+      [
+        "白",
+        "Blanco",
+        "Radical de diccionario de 百."
+      ]
+    ]
+  },
+  "千": {
+    "rad": "十",
+    "loc": "Los dos trazos de la cruz forman 十. El primer trazo inclinado se añade encima.",
+    "source": "https://www.kanjipedia.jp/kanji/0004026200",
+    "components": [
+      [
+        "丿",
+        "Trazo inclinado",
+        "Radical n.º 4 en otros caracteres."
+      ],
+      [
+        "十",
+        "Diez",
+        "Radical de diccionario de 千."
+      ]
+    ]
+  },
+  "万": {
+    "rad": "一",
+    "loc": "La primera línea horizontal es el radical de clasificación; los trazos restantes completan el carácter.",
+    "source": "https://www.kanjipedia.jp/kanji/0006573600"
+  },
+  "円": {
+    "rad": "冂",
+    "loc": "El marco exterior abierto por abajo es el radical. Los trazos interiores forman una cruz visual.",
+    "source": "https://www.kanjipedia.jp/kanji/0000436000",
+    "components": [
+      [
+        "冂",
+        "Marco abierto",
+        "Radical de diccionario de 円."
+      ],
+      [
+        "十",
+        "Cruce interior",
+        "Referencia visual; no se clasifica bajo 十."
+      ]
+    ]
+  },
+  "口": {
+    "rad": "口",
+    "loc": "El kanji entero es su propio radical.",
+    "source": "https://www.kanjipedia.jp/kanji/0002117900"
+  },
+  "目": {
+    "rad": "目",
+    "loc": "El kanji entero es su propio radical. Tiene cinco trazos, incluidos dos horizontales interiores.",
+    "source": "https://www.kanjipedia.jp/kanji/0006740200"
+  }
+});
 function detailData(i){return KANJI_DETAILS[i.k]||{parts:[[i.k,i.parts]],primary:i.read.split(" / ")[0],on:"",kun:"",usage:"Aprende la lectura en palabras reales.",meaningMemo:i.memo,readingMemo:READING_CUES[i.id]?.[0]||"",hint:READING_CUES[i.id]?.[1]||"",examples:i.extra?[i.extra]:[]};}
 
 function strokeDiagram(paths, step, animated=false){
@@ -722,7 +1211,7 @@ function renderKanjiDetail(l,i,s){
  let content="";
  if(lessonTab==="parts")content='<div class="eyebrow">Forma y componentes</div><h2>Reconoce la estructura</h2><p class="muted">Un kanji puede contener varias piezas, pero se clasifica bajo un radical principal en el índice clásico. Este radical no siempre explica su significado.</p>'+dictionaryRadical(i)+'<div class="detail-split"><div><h3>Otros componentes y forma</h3><p class="muted">'+esc(i.parts)+'</p><div class="component-row">'+parts+'</div><p class="small">Los componentes visuales pueden coincidir con otros radicales, sin ser el radical de clasificación de este carácter.</p></div><div class="hintbox"><h3>En qué fijarte</h3><p>'+esc(i.hint)+'</p></div></div>';
  if(lessonTab==="meaning")content='<div class="detail-split"><div><div class="eyebrow">Significado principal</div><h2>'+esc(i.meaning.charAt(0).toUpperCase()+i.meaning.slice(1))+'</h2><p class="muted">Respuestas admitidas: '+esc(i.mean.join(', '))+'</p></div><div class="hintbox"><h3>✧ Mnemotecnia de significado</h3><p>'+esc(d.meaningMemo)+'</p><p class="small" style="margin-top:8px">Visualiza la escena; es una asociación de memoria, no una explicación histórica.</p></div></div>';
- if(lessonTab==="reading")content='<div class="eyebrow">Lecturas de uso inicial · N5</div><div class="reading-grid"><div class="readbox primary-reading"><div class="small">Prioridad para recordar</div><div class="jp" lang="ja">'+esc(d.primary)+'</div><small>Lectura general del carácter</small></div>'+other+'<div class="readbox"><div class="small">Contador tradicional</div><div class="jp" lang="ja">'+esc(i.wordRead)+'</div><p>'+esc(i.wordMeaning)+'</p></div></div><p class="reading-context">'+esc(d.usage)+'</p><div class="reading-types"><span>On’yomi 音読み: <b lang="ja">'+esc(d.on||'—')+'</b></span><span>Kun’yomi 訓読み: <b lang="ja">'+esc(d.kun||'—')+'</b></span></div><div class="hintbox"><h3>✧ Mnemotecnia de lectura</h3><p>'+esc(d.readingMemo)+'</p></div><p class="small">En la pregunta de lectura aislada se admite cualquier alternativa enseñada que sea válida para ese significado; en una palabra concreta se requiere su lectura contextual.</p>';
+ if(lessonTab==="reading")content='<div class="eyebrow">Lecturas de uso inicial · N5</div><div class="reading-grid"><div class="readbox primary-reading"><div class="small">Prioridad para recordar</div><div class="jp" lang="ja">'+esc(d.primary)+'</div><small>Lectura prioritaria para este uso</small></div>'+other+'<div class="readbox"><div class="small">'+(l.id==='l01'?'Contador tradicional':'Lectura en contexto')+'</div>'+(l.id==='l01'?'':'<strong lang="ja">'+esc(i.word)+'</strong>')+'<div class="jp" lang="ja">'+esc(i.wordRead)+'</div><p>'+esc(i.wordMeaning)+'</p></div></div><p class="reading-context">'+esc(d.usage)+'</p><div class="reading-types"><span>On’yomi 音読み: <b lang="ja">'+esc(d.on||'—')+'</b></span><span>Kun’yomi 訓読み: <b lang="ja">'+esc(d.kun||'—')+'</b></span></div><div class="hintbox"><h3>✧ Mnemotecnia de lectura</h3><p>'+esc(d.readingMemo)+'</p></div><p class="small">La pregunta de lectura indica el uso que debes recordar. En una palabra concreta se exige la lectura que corresponde a esa palabra.</p>';
  if(lessonTab==="examples")content='<div class="eyebrow">Vocabulario en contexto</div><h2>Lee el kanji en palabras reales</h2><div class="context-words">'+words.map(([word,reading,meaning,label])=>'<div class="wordrow"><div class="example-japanese" lang="ja"><span class="example-kanji jp">'+esc(word)+'</span><span class="example-reading jp" aria-label="Lectura: '+esc(reading)+'">'+esc(reading)+'</span></div><div class="example-translation"><strong>'+esc(meaning)+'</strong><br><small>'+esc(label)+'</small></div></div>').join("")+'</div><section class="example-sentence" aria-label="Oración de ejemplo"><div class="eyebrow">Oración de ejemplo</div><p class="example-sentence-ja jp" lang="ja">'+esc(i.sentence).split(esc(i.word)).join('<strong class="example-sentence-target">'+esc(i.word)+'</strong>')+'</p><p class="example-sentence-es">'+esc(i.sentenceEs)+'</p></section>';
  if(lessonTab==="strokes")content='<div class="eyebrow">Escritura · 筆順</div><h2>Orden de los trazos</h2>'+strokePanel(i);
  return '<section class="card kanji-focus"><div class="focus-hero"><div class="focus-meta"><span>'+esc(STAGES[s.stage])+'</span><span>'+ (selected+1) +' / '+l.items.length+'</span></div><div class="focus-character">'+btn(icon('back'),'prev','focus-arrow',selected===0?'disabled aria-label="Kanji anterior"':'aria-label="Kanji anterior"')+'<div><div class="focus-glyph jp" lang="ja">'+esc(i.k)+'</div><div class="focus-meaning">'+esc(i.meaning.charAt(0).toUpperCase()+i.meaning.slice(1))+'</div></div>'+btn(icon('arrow'),'next','focus-arrow',selected===l.items.length-1?'disabled aria-label="Kanji siguiente"':'aria-label="Kanji siguiente"')+'</div><div class="focus-positions" aria-label="Seleccionar posición">'+l.items.map((k,j)=>'<button type="button" class="focus-dot '+(selected===j?'active':'')+'" data-action="select:'+j+'" aria-label="Kanji '+(j+1)+'" '+(selected===j?'aria-current="step"':'')+'></button>').join("")+'</div></div><div class="detail-tabs" role="tablist" aria-label="Categorías de aprendizaje">'+tabs.map(([key,label])=>'<button type="button" id="ktab-'+key+'" role="tab" aria-selected="'+(lessonTab===key)+'" aria-controls="kanji-tab-panel" class="'+(lessonTab===key?'active':'')+'" data-action="tab:'+key+'">'+label+'</button>').join("")+'</div><div class="detail-panel" id="kanji-tab-panel" role="tabpanel" aria-labelledby="ktab-'+lessonTab+'">'+content+'</div><div class="detail-footer"><span class="small">'+(idx+1)+' / '+tabs.length+' · '+esc(tabs[idx][1])+'</span>'+(next?btn('Siguiente: '+next[1]+' '+icon('arrow'),'tab:'+next[0],'secondary smallbtn'):selected<l.items.length-1?btn('Siguiente kanji '+icon('arrow'),'next','primary smallbtn'):btn('Practicar lección '+icon('arrow'),'start:practice','primary smallbtn'))+'</div></section><p class="small detail-sources">Método de asociación visual inspirado en <a href="https://knowledge.wanikani.com/getting-started/unlocking-kanji/" target="_blank" rel="noopener">WaniKani</a> y las <a href="https://lo.jpf.go.jp/japanese-language/for-teachers/teaching-resources/gcse-picture-kanji-cards/" target="_blank" rel="noopener">tarjetas de Japan Foundation</a>. Mnemotecnias originales en español; lecturas prioritarias seleccionadas para principiantes, no una lista oficial del JLPT.</p>';
