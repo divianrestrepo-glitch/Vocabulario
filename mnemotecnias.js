@@ -39,7 +39,7 @@ const minnaLessonOneMnemonics = [
     "tile": 5,
     "word": "",
     "alt": "Una persona señala la bandera japonesa de su chaqueta.",
-    "note": "人 significa «persona». Después del nombre de un país se lee じん e indica nacionalidad, como en 日本人."
+    "note": "Imagina que le pones a una persona (人) una credencial con la bandera de su país. En japonés, ese carácter va después del nombre del país."
   },
   {
     "sheet": "a",
@@ -131,7 +131,7 @@ const minnaLessonOneMnemonics = [
     "tile": 2,
     "word": "",
     "alt": "Una persona pregunta algo a otra junto a un pastel de cumpleaños.",
-    "note": "何 significa «qué» o «cuánto» y 歳 indica años de edad. おいくつ es la alternativa cortés."
+    "note": "Imagina que alguien te pregunta (何) cuántas velas pondrías en tu pastel (歳). También existe una forma más cortés de hacer la pregunta."
   },
   {
     "sheet": "b",

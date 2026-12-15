@@ -12,26 +12,26 @@ const trainPictures = {
 };
 
 const counters = {
-  people1: ["🧍",1,"Una persona.","人 representa a una persona. Para «una persona» usa ひとり, una lectura especial."],
-  people2: ["🧍",2,"Dos personas.","人 cuenta personas. «Dos personas» se lee ふたり. A partir de tres, usa ～にん, como さんにん."],
-  people: ["🧍",3,"Tres personas en fila.","人 cuenta personas. Prueba con las tres figuras: ３人（さんにん）. Uno y dos son ひとり y ふたり."],
-  machines: ["🚙🖨️",2,"Un auto y una impresora en dos casillas.","台 cuenta vehículos y máquinas. Cada silueta ocupa una casilla: ２台（にだい）."],
-  flat: ["📄",3,"Tres hojas en tres casillas.","枚 cuenta objetos planos, como hojas, fotos o platos. Imagina una hoja por casilla: ３枚（さんまい）."],
+  people1: ["🧍",1,"Una persona.","Imagina que la raya de 一 equivale a un asiento ocupado por una persona (人). En este caso, las dos partes se leen juntas de forma especial."],
+  people2: ["🧍",2,"Dos personas.","Imagina las dos rayas de 二 como dos asientos, uno para cada persona (人). La lectura de este par es especial, igual que la de una sola persona."],
+  people: ["🧍",3,"Tres personas en fila.","Imagina que cada figura ocupa una casilla. Coloca 人 después del número para indicar que cuentas personas. Uno y dos tienen lecturas especiales."],
+  machines: ["🚙🖨️",2,"Un auto y una impresora en dos casillas.","Imagina que cada vehículo o máquina tiene su propia base (台). Cuenta una base por silueta."],
+  flat: ["📄",3,"Tres hojas en tres casillas.","Imagina una hoja, foto o plato en cada casilla plana. Acuérdate de 枚 al ir contando una superficie por casilla."],
   cup: ["☕",2,"Una taza servida y una segunda taza ofrecida.","杯 cuenta tazas, vasos y su contenido. 一杯 es いっぱい, 二杯 es にはい y 三杯 es さんばい."],
-  times: ["🔁",3,"El mismo giro se repite tres veces.","回 cuenta repeticiones. Cada vuelta es una vez: ３回（さんかい）."],
+  times: ["🔁",3,"El mismo giro se repite tres veces.","Imagina que el trazo de 回 encierra una vuelta. Cada vez que completas otra vuelta, sumas una repetición."],
   manyTimes: ["🔁",5,"Una vuelta repetida varias veces.","何 pregunta «cuántas» y 回 cuenta repeticiones. Con も, 何回も significa «muchas veces»."],
-  once: ["🔁",1,"Una sola vuelta.","一 es «uno» y 度 cuenta una ocasión. 一度 se lee いちど."],
+  once: ["🔁",1,"Una sola vuelta.","Imagina una sola raya (一) por cada ocasión (度). En el dibujo, marcas solo una vuelta."],
   never: ["🔁",0,"Ninguna vuelta, marcado con cero.","一度も va con una forma negativa para expresar «ni una sola vez»."],
-  durationHours: ["🕒",2,"Dos relojes en dos casillas.","時 es «hora» y 間 señala un intervalo. ２時間（にじかん） son dos horas de duración. ２時 es la hora del reloj."],
-  durationWeeks: ["🗓️",2,"Dos semanas en dos páginas de calendario.","週 significa «semana» y 間 indica duración. ２週間（にしゅうかん） son dos semanas."],
-  durationMonths: ["🗓️",3,"Tres páginas de calendario.","月 es «mes». ３か月（さんかげつ） son tres meses de duración. ３月（さんがつ） es marzo."],
-  durationYears: ["🗓️",2,"Dos años, cada uno en su calendario.","年 significa «año». Con una duración, ２年（にねん） quiere decir «dos años»."],
+  durationHours: ["🕒",2,"Dos relojes en dos casillas.","Imagina que entre (間) dos marcas del reloj transcurre un tramo de tiempo (時). El intervalo es la parte que estás contando."],
+  durationWeeks: ["🗓️",2,"Dos semanas en dos páginas de calendario.","Imagina una página por semana (週) y una llave que abarca todo el intervalo (間) entre el inicio y el final."],
+  durationMonths: ["🗓️",3,"Tres páginas de calendario.","Imagina varias páginas de mes (月) puestas en fila. Cuenta cuántas transcurren en lugar de señalar una página concreta del calendario."],
+  durationYears: ["🗓️",2,"Dos años, cada uno en su calendario.","Imagina que cada agenda entera representa un año (年). Cuando hablas de duración, cuenta cuántas agendas pasaron."],
   itemsQuestion: ["🍎","?","Manzanas junto a un signo de interrogación.","Usa いくつ para preguntar cuántos objetos hay con el contador general つ."],
   itemsRange: ["🍎","2–3","Dos o tres objetos dibujados en casillas.","Coloca dos números seguidos antes de un contador para expresar una cantidad aproximada."],
-  daysRange: ["🗓️","2–3","Dos o tres días en casillas del calendario.","日 indica días. ２、３日 se lee に、さんにち y expresa un rango aproximado."],
+  daysRange: ["🗓️","2–3","Dos o tres días en casillas del calendario.","Imagina que en el calendario estás dejando margen para dos o tres casillas (日). Los dos números seguidos proponen una duración aproximada."],
   meter: ["📏",3,"Tres tramos de una regla.","メートル se escribe en katakana. Cuenta la longitud en metros: ３メートル."],
-  ordinal: ["🏁",3,"Tres turnos numerados en una fila.","番 marca el número de turno, posición o etiqueta, como ３番（さんばん）."],
-  ordinalEye: ["🟣",3,"Tres marcas numeradas con la tercera resaltada.","目 después de un contador convierte un número en posición: ３番目（さんばんめ） es «el tercero»."],
+  ordinal: ["🏁",3,"Tres turnos numerados en una fila.","Imagina que le cuelgas una etiqueta a la posición que ocupa cada persona en la fila. Esa es la idea de 番."],
+  ordinalEye: ["🟣",3,"Tres marcas numeradas con la tercera resaltada.","Imagina que 目 es el ojo que se fija en una marca concreta de la fila. Después del contador, señala la posición."],
 };
 
 const standaloneNotes = {
@@ -442,7 +442,7 @@ const minnaLessonFiveKanjiNotes = {
   "5-57":"Imagina que el servicio habitual (普) pasa (通) por todas las estaciones marcadas, una tras otra.",
   "5-58":"Imagina un tren que va (行) con tanta prisa (急) que deja algunas estaciones atrás.",
   "5-59":"Imagina un servicio especial (特) que va con prisa (急) y pasa de largo por más estaciones en el dibujo.",
-  "via":"Imagina el 3 colgado como número de identificación (番) justo encima de una línea de rieles (線)."
+  "via":"Imagina que los rieles son dos hilos (糸 dentro de 線). Cuelga de ellos una etiqueta para distinguir su turno o número (番)."
 };
 
 function describeStudyScene(id, meaning) {
