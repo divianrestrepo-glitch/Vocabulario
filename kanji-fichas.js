@@ -11747,7 +11747,7 @@ Object.assign(KANJI_DETAILS,{
     ],
     "usage": "帰る significa regresar a casa o al lugar de origen. Aunque termina en える, pertenece al grupo I: 帰ります (かえります), 帰らない (かえらない), 帰って (かえって), 帰った (かえった). No digas かえて para regresar. 家に帰る o 家へ帰る indica el destino; 学校から帰る, el origen del regreso. 帰す significa mandar a alguien de vuelta; 返す (かえす) significa devolver algo, por ejemplo un libro. 戻る (もどる) es volver a un lugar o estado anterior. 帰国 es regresar al país propio.",
     "meaningMemo": "Imagina que al volver a casa encuentras una escoba junto a la puerta. Los trazos de la izquierda te recuerdan el umbral; la escoba 帚, el interior de casa. Es una asociación visual, no la etimología del carácter.",
-    "readingMemo": "Imagina que al terminar el día dices «¡a casa!» y recuerdas la palabra que has usado en tu diario para volver. Practica かえ・る junto a いく (ir) y くる (venir); la escena de regreso permite distinguirlos. かえる también es el sonido de 蛙 (rana): imagina una rana que vuelve a su estanque.",
+    "readingMemo": "Imagina una rana, 蛙 (かえる), que vuelve a su estanque al final del día. El nombre del animal y el verbo regresar se pronuncian igual. Practica el regreso a casa frente a ir y venir para distinguir las tres acciones.",
     "hint": "Recuerda el animal que vuelve a su estanque y la palabra homófona de regresar.",
     "examples": [
       [
