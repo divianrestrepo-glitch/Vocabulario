@@ -10864,6 +10864,860 @@ Object.assign(DICTIONARY_RADICAL_BY_KANJI,{
     ]
   }
 });
+/* Lección 15: lecturas, significados y radicales contrastados con Kanjipedia; clasificación de 売 y 書 contrastada también con Jitenon. Trazos KanjiVG © Ulrich Apel, CC BY-SA 3.0. Mnemotecnias y oraciones originales en español, diferenciadas de la etimología. */
+Object.assign(KANJIVG_STROKES,{"休":{"paths":["M35,16.5c0.25,1.75,0.25,4.25-0.88,6.8C28.91,35.01,22.37,46.02,10.5,60.29","M26.28,42.5c0.72,1.25,1.26,3.48,1.26,4.75c0,12.75-0.07,29.88-0.26,42.25c-0.02,1.54-0.04,2.97-0.04,4.25","M37.65,38.83c2.45,0.97,5.18,0.75,7.73,0.54c11.76-0.97,24.94-3.35,37.49-4.01c2.65-0.14,5.39-0.22,7.99,0.39","M61.43,14c0.82,0.75,1.87,2.12,1.87,3.7c0,8.8,0.05,53.72-0.12,72.05c-0.03,2.88-0.06,4.91-0.08,5.75","M62.43,38.32c0,2.18-1.1,4.31-1.9,6.04C54.57,57.4,44.96,71.84,35,78.75","M64.12,38.08c4.45,8.37,16.21,25.33,24.99,33.19c1.96,1.76,4.35,4.18,6.9,5"],"sha":"66a734a789cd36c5a6a76809bc21f48c11779ebd","source":"kanji/04f11.svg"},"走":{"paths":["M30.13,28.92c1.62,0.38,4.6,0.57,6.21,0.38C47.25,28,60.75,26,70.08,25.16c2.69-0.24,4.32,0.18,5.67,0.37","M52.01,12.37c1.25,1.25,2.05,2.85,2.05,5.01c0,4.58-0.06,25.5-0.06,26.37","M15.13,48.05c2.29,0.69,6.48,0.95,8.77,0.69c24.84-2.74,36-4.24,60.98-6.45c3.79-0.33,6.35,0.08,8.25,0.43","M53.12,49c1.13,1.13,1.78,3.13,1.78,4.75c0,6.38-0.15,21.5-0.15,27","M56.5,63.5c7.75-1,15.25-2.09,17.84-2.09c1.57,0,2.5,0.18,3.29,0.37","M36.75,60.25c0.11,1.43-0.01,2.77-0.41,4.15c-2.01,6.95-8.97,19.48-20.84,28.1","M33.75,73.5c10.2,2.44,40.07,16.59,49.72,18.89C86.44,93.1,90.1,93.73,93,94"],"sha":"e0d4f51bd45f396f760c7ce4632a13ca1645f2e1","source":"kanji/08d70.svg"},"起":{"paths":["M18.2,31.55c1.62,0.35,3.24,0.42,4.86,0.23c7.72-0.7,16-1.96,21.56-2.73c1.71-0.3,3.44-0.35,5.19-0.13","M34.09,14.62c0.83,0.83,1.33,2.03,1.33,3.89c0,10.25-0.02,23.2-0.02,26.25","M13.35,47.95c1.36,0.55,3.85,0.74,5.23,0.55c7.37-1,19.26-3.12,27.17-4c2.25-0.25,4.04-0.23,6.5,0.17","M34.55,49.25c0.97,0.97,1.47,2.25,1.47,3.75c0,3.68-0.06,19.67-0.06,24.75","M37.16,63.5c4.51-0.5,9.58-1.59,11.61-1.84c1.35-0.16,2.63-0.07,3.22,0.12","M24.9,63c0.2,1.3,0.1,2.56-0.3,3.77c-1.85,6.61-6.42,18.33-14.1,26.48","M23.6,75.25c11.51,2.08,40.24,13.29,55.89,16.38c3.34,0.66,7.48,1.15,10.76,1.37","M59.56,25.67c2.19,0.46,3.71,0.38,5.3,0.2c4.31-0.48,13.11-2.22,19.52-3.16c2.75-0.4,4.21,1.43,3.83,3.36c-0.59,3.05-2.09,6.92-3.65,14.89","M60.25,44.62c1.5,0.25,2.81,0.34,4.24,0.21c5.01-0.46,12.59-1.88,17.41-2.49c1.82-0.23,2.97-0.1,4.09,0.13","M61.49,45.21c0.9,0.9,1.56,2.03,1.55,4c-0.02,5.18-0.36,8.78-0.36,12.04c0,11.25,0.7,12.04,16.25,12.04c13.2,0,13.57-1.54,13.57-9.28"],"sha":"c7f584a0cb29d4858899d97c18746d5784f184b5","source":"kanji/08d77.svg"},"貝":{"paths":["M31.75,17.8c1.16,1.16,1.68,2.84,1.68,4.63c0,1.49-0.18,33.31-0.18,48.31c0,3.5-0.07,3.62-0.07,6.5","M33.82,19.85c7.3-0.73,30.8-3.48,37.67-4.11c2.94-0.27,4.51,1,4.51,3.66c0,3.09-0.5,32.69-0.74,47.84c-0.08,4.93-0.13,8.28-0.13,8.6","M34.76,38.26c8.99-1.26,33.57-3.64,39.78-3.64","M34.82,55.24c10.93-0.99,27.93-2.99,39.51-3.18","M34.57,73.74C45.5,73,64.12,71.05,74.08,71.05","M41.95,80.5c0.55,1.41-0.42,3.3-1.5,4.33C37.17,87.94,28.56,94.07,22,97.75","M65.75,80C72.78,84.75,81.08,93.35,83,97.5"],"sha":"43808fe65b0de60c433291664ff3f36f7f1bd229","source":"kanji/08c9d.svg"},"買":{"paths":["M20.5,14.64c0.49,0.49,1.44,1.59,1.66,2.43c1.09,4.17,1.51,6.88,2.4,11.91c0.2,1.15,0.39,2.26,0.55,3.26","M23.25,16.2c15.2-1.38,58.15-3.72,64.01-4.22c2.74-0.23,4.12,1.39,3.32,3.95c-1.08,3.44-1.82,5.56-3.62,10.4c-0.38,1.02-0.87,1.99-1.32,2.94","M43.25,16.5c0.75,0.75,0.68,1.25,0.85,2.27c0.6,3.64,1.21,7.47,1.4,9.23","M66.25,14.5c0.5,0.75,0.42,2.03,0.29,3.01c-0.54,4.37-0.79,6.62-1.29,9.24","M26.3,30.62c8.83-0.74,51.2-3.49,59.17-3.65","M34.7,38.87c1.09,1.09,1.57,2.82,1.57,4.01c0,1.2,0.07,32.68,0.07,33.28s-0.07,2.47-0.07,3.8","M37.02,40.77c8.15-0.63,32.05-3.03,34.84-3.03c2.89,0,4.19,1.26,4.19,3.7c0,2.44-0.08,19.9-0.06,33.08c0,1.35,0.04,2.86,0.04,4.34","M37.53,52.38c5.97-0.26,31.44-2.43,37.25-2.43","M37.5,64.75C46.25,64,65,62.5,74.59,62.1","M37.76,76.86c8.24-0.48,27.49-1.73,36.87-2.04","M43.77,83c0.23,1.5-0.38,2.82-1.5,3.83C38.75,90,30.5,95.5,21.5,99","M69.84,83.97C75,87.91,80.38,94.38,82.5,98.5"],"sha":"f09ad4272cba05e95d1a5aad19a4904d6e2b0e98","source":"kanji/08cb7.svg"},"売":{"paths":["M28.63,24.35c1.4,0.29,2.87,0.9,5.36,0.79C44.78,24.68,60,22.5,72.74,21.61c2.32-0.16,3.97-0.11,5.14,0.04","M52.42,9.25c1.1,1.1,1.93,2.75,1.93,4.52c0,6.51-0.05,16.19-0.05,23.58","M31.98,38.99c2.15,0.51,4.46,0.83,6.03,0.68c8.25-0.77,20.27-2.27,31.74-3.54c2.41-0.26,4.62-0.4,7.01-0.23","M18.62,52.5c-0.15,3.86-3.63,14.45-4.88,16.75","M19.75,54.73C40.38,52,69,49,86.69,48.5C99.5,48.14,88.5,57.88,85.5,60","M41.25,62.5c0.37,1.12,0.29,2.43,0.16,3.65C40.25,77,35,90.25,25.64,97.65","M59.49,58.87c1.07,1.07,1.38,2.59,1.38,4.43c0,6.08-0.2,12.57-0.2,19.45c0,14,2.09,14.77,13.59,14.77c13,0,13.63-1.39,13.63-9.62"],"sha":"16496ac95c3fc7e8e339f653709bb4817895992f","source":"kanji/058f2.svg"},"読":{"paths":["M22.38,14.75c2.25,1.63,5.81,6.71,6.37,9.25","M10.37,33.08c1.61,0.48,3.62,0.35,5.27,0.14c5.96-0.76,13.52-1.42,20.1-2.38c1.5-0.22,3.09-0.43,4.6-0.16","M16.23,46.31c1.17,0.37,2.73,0.18,3.93-0.01c3.99-0.62,8.33-1.2,11.58-1.97c1.35-0.32,3.26-0.58,4.65-0.58","M16.73,58.58c1.02,0.35,2.46,0.15,3.53,0.04c3.8-0.4,9.57-1.17,12.55-1.77c1.45-0.29,2.94-0.48,4.22-0.14","M15.64,70.4c0.71,0.61,1.08,1.37,1.12,2.29c0.79,3.76,1.71,9.85,2.52,15.05c0.16,1.05,0.32,2.06,0.48,3","M17.75,72.05c6.09-0.91,11.59-1.7,17.42-2.67c1.7-0.28,2.73,1.3,2.49,2.58c-0.85,4.46-1.61,6.91-2.88,12.78","M20.47,88.3c4.06-0.46,7.76-1.19,12.79-1.92c0.92-0.13,1.88-0.26,2.9-0.39","M46.37,26.71c2.31,0.59,4.67,0.42,7,0.15c9.97-1.14,21.82-2.23,29.77-3.06c2.36-0.25,4.38-0.21,6.71,0.14","M65.76,13.25c1.06,1.06,1.59,2.08,1.59,3.25c0,8.5-0.07,17.03-0.19,20.46","M52.53,38.58c2.22,0.42,4.15,0.3,5.98,0.08C64,38,71.21,37.1,78,36.47c1.61-0.15,3.63-0.29,5.23,0.04","M46.14,48.1c-0.11,3.93-1.7,12-2.6,14.35","M47,49.96c11.42-1.27,28-3.71,41.35-4.28c9.15-0.39,0.43,7.14-0.74,8.35","M59.49,59.25c0.5,1.52,0.71,3.09,0.29,4.83c-2.76,11.61-6.54,22.94-15.26,30.61","M71.64,56.26c1.11,1.24,1.65,2.67,1.69,4.37c0.11,4.62-0.13,16.99-0.13,24.62c0,9.5,0.8,10.52,11.3,10.52c11,0,11.38-1.02,11.38-7.31"],"sha":"e9ff894ae3c39b4da24f18129a78e2b40364efb7","source":"kanji/08aad.svg"},"書":{"paths":["M30.74,20.63c2.01,0.49,3.84,0.58,5.91,0.39c9.45-0.89,28.54-2.97,37.54-3.64c2.92-0.22,4.18,1.24,3.66,3.55c-0.4,1.76-2.56,9.62-3.88,16.56","M11.89,32.34c3.17,0.66,5.87,0.47,9.58,0.19c20.16-1.52,48.41-3.9,67.91-4.64c4.08-0.16,7.07,0.26,8.91,0.59","M29.86,41.38c1.64,0.49,3.39,0.52,4.84,0.44c9.67-0.57,27.55-2.07,37.43-2.85c1.93-0.15,3.14-0.08,4.59,0.07","M30.04,52.06c1.47,0.26,3.65,0.54,5.12,0.43c12.34-0.98,25.59-2.23,36.78-3.31c2.43-0.23,4.41-0.19,5.63-0.07","M17,63.44c2,0.58,5.67,0.57,7.66,0.41c20.78-1.7,42.92-3.93,61.09-4.48c3.33-0.1,5.33,0.15,6.99,0.42","M52.69,9.52c1.33,1.33,1.95,2.98,1.95,4.71c0,5.67,0.22,33.72,0.31,45.77","M31.25,71.75c0.43,0.46,1.24,1.44,1.43,2.7c1.11,7.42,2.22,14.33,3.18,20.74c0.18,1.2,0.34,2.38,0.49,3.57","M33.75,73.75c14.98-2.05,36.1-3.71,44.41-4.26c3.33-0.22,5.09,1.76,4.6,4.33c-0.99,5.22-2.01,11.55-3.81,19.41c-0.3,1.31-0.74,2.55-1.15,3.72","M35.5,83.75C46.79,83.03,65.75,81.5,80.25,81","M37.25,95.25c10.7-0.68,26.5-1.38,40.5-2"],"sha":"e935f73ab8934f4cba39f29849b2f7605cf9c104","source":"kanji/066f8.svg"}});
+Object.assign(KANJI_DETAILS,{
+  "休": {
+    "parts": [
+      [
+        "亻",
+        "Persona, variante de 人"
+      ],
+      [
+        "木",
+        "Árbol"
+      ]
+    ],
+    "primary": "やす（む）",
+    "on": "きゅう",
+    "kun": "やす（む）・やす（まる）・やす（める）",
+    "other": [
+      [
+        "やす（み）",
+        "休み (やすみ), descanso, día libre o vacaciones"
+      ],
+      [
+        "やす（める）",
+        "休める (やすめる), dejar descansar o aliviar; también forma potencial de 休む"
+      ],
+      [
+        "やす（まる）",
+        "休まる (やすまる), descansar o encontrar alivio"
+      ],
+      [
+        "きゅう",
+        "休日 (きゅうじつ), día libre; 休憩 (きゅうけい), pausa"
+      ]
+    ],
+    "usage": "休む (やすむ) es descansar, tomarse un día libre o faltar a una actividad. 休み es descanso, día libre o vacaciones; お休みなさい (おやすみなさい) es buenas noches al despedirse antes de dormir. 休む es del grupo I: 休みます (やすみます), 休まない (やすまない), 休んで (やすんで), 休んだ (やすんだ). 休憩する significa hacer una pausa. No confundas 休む con 寝る (ねる), acostarse o dormir.",
+    "meaningMemo": "Imagina a una persona que se sienta a la sombra de un árbol después de caminar. La persona y el árbol juntos recuerdan el descanso. Esta asociación coincide con una explicación tradicional de la formación de 休.",
+    "readingMemo": "Recupera el sonido inicial de 安い, que ya conoces: imagina que después de encontrar una oferta barata puedes descansar. Comparten las primeras dos moras, pero 休む termina en む. Memoriza también 休み como sustantivo.",
+    "hint": "Recuerda el comienzo de 安い y la terminación de un verbo del grupo I que usa んで en la forma て.",
+    "examples": [
+      [
+        "休む",
+        "やすむ",
+        "Descansar; ausentarse"
+      ],
+      [
+        "休みます",
+        "やすみます",
+        "Descansar, forma cortés"
+      ],
+      [
+        "休んで",
+        "やすんで",
+        "Descansar, forma て"
+      ],
+      [
+        "休まない",
+        "やすまない",
+        "No descansar"
+      ],
+      [
+        "夏休み",
+        "なつやすみ",
+        "Vacaciones de verano"
+      ],
+      [
+        "休日",
+        "きゅうじつ",
+        "Día libre; festivo"
+      ],
+      [
+        "休憩",
+        "きゅうけい",
+        "Pausa; descanso"
+      ],
+      [
+        "お休みなさい",
+        "おやすみなさい",
+        "Buenas noches"
+      ]
+    ]
+  },
+  "走": {
+    "parts": [
+      [
+        "土",
+        "Forma superior semejante a 土"
+      ],
+      [
+        "",
+        "Trazos inferiores que sugieren piernas en movimiento"
+      ]
+    ],
+    "primary": "はし（る）",
+    "on": "そう",
+    "kun": "はし（る）",
+    "other": [
+      [
+        "そう",
+        "走行 (そうこう), circulación o desplazamiento; 競走 (きょうそう), carrera competitiva"
+      ]
+    ],
+    "usage": "走る (はしる) significa correr; también se usa para vehículos que circulan. Es del grupo I, aunque termina en る: 走ります (はしります), 走らない (はしらない), 走って (はしって), 走った (はしった). No se dice はして. Puedes usar 公園を走る (こうえんをはしる), correr por el parque, o 公園で走る, correr en el parque. Distingue 歩く (あるく), caminar. ごちそうさま suele escribirse en kana; 御馳走 contiene 走 pero se aprende como palabra completa.",
+    "meaningMemo": "Imagina a una persona que se impulsa desde el suelo y estira las piernas para correr. Sigue la línea inferior que sale hacia la derecha, como el movimiento de una zancada. Es una ayuda visual basada en la forma.",
+    "readingMemo": "Imagina un corredor que atraviesa un puente: 橋 (はし) comparte el sonido de las dos primeras moras de 走る. Añade la terminación る para el verbo. Aprende el sonido con una escena de movimiento, no como una traducción literal del puente.",
+    "hint": "Recuerda la palabra japonesa para puente y la terminación del verbo de movimiento.",
+    "examples": [
+      [
+        "走る",
+        "はしる",
+        "Correr"
+      ],
+      [
+        "走ります",
+        "はしります",
+        "Correr, forma cortés"
+      ],
+      [
+        "走らない",
+        "はしらない",
+        "No correr"
+      ],
+      [
+        "走った",
+        "はしった",
+        "Corrió"
+      ],
+      [
+        "公園を走る",
+        "こうえんをはしる",
+        "Correr por el parque"
+      ],
+      [
+        "走行",
+        "そうこう",
+        "Circulación; desplazamiento"
+      ],
+      [
+        "競走",
+        "きょうそう",
+        "Carrera competitiva"
+      ],
+      [
+        "歩く",
+        "あるく",
+        "Caminar (contraste)"
+      ]
+    ]
+  },
+  "起": {
+    "parts": [
+      [
+        "走",
+        "Correr; desplazarse"
+      ],
+      [
+        "己",
+        "Componente derecho, pista fonética de la grafía moderna"
+      ]
+    ],
+    "primary": "お（きる）",
+    "on": "き",
+    "kun": "お（きる）・お（こる）・お（こす）",
+    "other": [
+      [
+        "お（こす）",
+        "起こす (おこす), despertar o levantar a alguien; provocar algo"
+      ],
+      [
+        "お（こる）",
+        "起こる (おこる), ocurrir o suceder"
+      ],
+      [
+        "き",
+        "起床 (きしょう), levantarse de la cama; 起立 (きりつ), ponerse de pie"
+      ]
+    ],
+    "usage": "起きる es despertarse o levantarse, también ocurrir en ciertos contextos. Es del grupo II: 起きます (おきます), 起きない (おきない), 起きて (おきて), 起きた (おきた). 起こす es despertar a alguien o provocar algo, del grupo I: 起こします, 起こさない, 起こして. 起こる significa ocurrir: 事故が起こる, ocurre un accidente. 起こる y 怒る se leen おこる pero este último significa enfadarse. Contrasta 起きる con 寝る, acostarse o dormir.",
+    "meaningMemo": "Imagina que suena el despertador y alguien se incorpora de golpe antes de salir corriendo. El movimiento de 走 y el trazo curvo de 己 te ayudan a reconstruir 起. La historia es una ayuda mnemotécnica.",
+    "readingMemo": "Recupera 早起き de la lección 12. Su última parte es la base de 起きる. Vincula ese sonido con una alarma que te hace levantar temprano y añade る.",
+    "hint": "Recuerda la parte final de la palabra madrugar que estudiaste con 早, y completa el verbo.",
+    "examples": [
+      [
+        "起きる",
+        "おきる",
+        "Despertarse; levantarse"
+      ],
+      [
+        "起きます",
+        "おきます",
+        "Levantarse, forma cortés"
+      ],
+      [
+        "起きて",
+        "おきて",
+        "Levántate; forma て"
+      ],
+      [
+        "起きない",
+        "おきない",
+        "No levantarse"
+      ],
+      [
+        "早起き",
+        "はやおき",
+        "Madrugar"
+      ],
+      [
+        "起こる",
+        "おこる",
+        "Ocurrir"
+      ],
+      [
+        "起床",
+        "きしょう",
+        "Levantarse de la cama"
+      ],
+      [
+        "起立",
+        "きりつ",
+        "Ponerse de pie"
+      ],
+      [
+        "起源",
+        "きげん",
+        "Origen (complementario)"
+      ]
+    ]
+  },
+  "貝": {
+    "parts": [
+      [
+        "貝",
+        "Silueta estilizada de una concha marina"
+      ]
+    ],
+    "primary": "かい",
+    "on": "ばい（lectura fuera de las habituales）",
+    "kun": "かい",
+    "other": [
+      [
+        "がい",
+        "Variante sonora en compuestos como 赤貝 (あかがい), un tipo de molusco"
+      ],
+      [
+        "ばい",
+        "Lectura china poco frecuente; 貝貨 (ばいか), moneda de concha"
+      ]
+    ],
+    "usage": "貝 (かい) puede referirse a una concha o a un molusco con concha. 貝殻 (かいがら) especifica la concha o caparazón. En 赤貝 aparece がい por sonorización. El radical 貝 se relaciona históricamente con objetos valiosos y comercio; aparece en 買, 費, 財 y otros caracteres. No significa que todos ellos se refieran literalmente a moluscos.",
+    "meaningMemo": "Imagina una concha marina vista de frente: su parte rectangular recuerda el caparazón y las dos marcas de abajo, su abertura. Las conchas se utilizaron antiguamente como objetos de intercambio; esa conexión histórica explica por qué 貝 aparece en muchos caracteres vinculados a dinero y comercio.",
+    "readingMemo": "Imagina que recoges una concha y se la das a una amistad llamada Kai. Su nombre coincide aproximadamente con las dos moras de esta lectura. Practica con una concha real o una imagen mental y distingue 貝 de 買う, que tiene un sonido parecido en la forma 買い.",
+    "hint": "Recuerda el nombre de la amistad que recibe la concha, de dos moras.",
+    "examples": [
+      [
+        "貝",
+        "かい",
+        "Concha; molusco"
+      ],
+      [
+        "貝を拾う",
+        "かいをひろう",
+        "Recoger conchas"
+      ],
+      [
+        "貝塚",
+        "かいづか",
+        "Conchero arqueológico"
+      ],
+      [
+        "赤貝",
+        "あかがい",
+        "Un tipo de molusco bivalvo"
+      ],
+      [
+        "貝柱",
+        "かいばしら",
+        "Músculo de un molusco bivalvo"
+      ],
+      [
+        "貝貨",
+        "ばいか",
+        "Moneda de concha (complementario)"
+      ]
+    ]
+  },
+  "買": {
+    "parts": [
+      [
+        "罒",
+        "Forma de red, variante de 网"
+      ],
+      [
+        "貝",
+        "Concha; antiguo objeto de intercambio"
+      ]
+    ],
+    "primary": "か（う）",
+    "on": "ばい",
+    "kun": "か（う）",
+    "other": [
+      [
+        "ばい",
+        "売買 (ばいばい), compraventa; 購買 (こうばい), compra o adquisición"
+      ]
+    ],
+    "usage": "買う (かう) significa comprar. Es del grupo I: 買います (かいます), 買わない (かわない), 買って (かって), 買った (かった). No se dice かあない. 買い物 (かいもの) significa compras; 買い物をする, hacer compras. Para indicar el objeto usa を; para el lugar donde compras, で: 店で本を買う. 売る es vender, el verbo opuesto. En compuestos ambos pueden leerse ばい.",
+    "meaningMemo": "Imagina una red llena de conchas valiosas que llevas al mercado para comprar algo. La red y las conchas te ayudan a reconstruir 買. La relación histórica entre las conchas y el intercambio explica la presencia de 貝; la escena del mercado es una mnemotecnia.",
+    "readingMemo": "Relaciona 買う con 貝: sus primeras moras son similares, pero el verbo de compra termina en う. Imagina que compras una concha. Repasa 買います y 買い物 para consolidar el cambio de terminación.",
+    "hint": "Recuerda la primera mora de 貝 y la terminación escrita de este verbo del grupo I.",
+    "examples": [
+      [
+        "買う",
+        "かう",
+        "Comprar"
+      ],
+      [
+        "買います",
+        "かいます",
+        "Comprar, forma cortés"
+      ],
+      [
+        "買わない",
+        "かわない",
+        "No comprar"
+      ],
+      [
+        "買って",
+        "かって",
+        "Comprar, forma て"
+      ],
+      [
+        "買った",
+        "かった",
+        "Compró"
+      ],
+      [
+        "店で本を買う",
+        "みせでほんをかう",
+        "Comprar un libro en una tienda"
+      ],
+      [
+        "売買",
+        "ばいばい",
+        "Compraventa"
+      ],
+      [
+        "購入",
+        "こうにゅう",
+        "Adquisición (sinónimo complementario)"
+      ]
+    ]
+  },
+  "売": {
+    "parts": [
+      [
+        "士",
+        "Forma superior; radical de diccionario según Kanjipedia"
+      ],
+      [
+        "冖",
+        "Cubierta"
+      ],
+      [
+        "儿",
+        "Piernas, forma inferior"
+      ]
+    ],
+    "primary": "う（る）",
+    "on": "ばい",
+    "kun": "う（る）・う（れる）",
+    "other": [
+      [
+        "う（れる）",
+        "売れる (うれる), venderse o tener éxito comercial"
+      ],
+      [
+        "ばい",
+        "売店 (ばいてん), puesto de venta; 販売 (はんばい), venta; 売買 (ばいばい), compraventa"
+      ]
+    ],
+    "usage": "売る significa vender y es del grupo I: 売ります (うります), 売らない (うらない), 売って (うって), 売った (うった). 売れる (うれる) es venderse: この本はよく売れる, este libro se vende bien; también puede expresar la posibilidad de vender. Contrasta 本を売る (vender un libro) con 本が売れる (el libro se vende). En 売買, ambos kanji se leen ばい. En 売り切れ (うりきれ) se indica que algo está agotado.",
+    "meaningMemo": "Imagina a un vendedor de pie bajo una cubierta de mercado y un cartel encima. Las piernas de abajo te recuerdan al vendedor. La grafía antigua 賣 contenía 買, de modo que la relación entre comprar y vender es histórica; la forma moderna 売 simplifica esa estructura.",
+    "readingMemo": "Imagina un vendedor que anuncia su oferta con un sonido «¡U!» y añade la terminación る. Practica el contraste en una sola escena: una persona compra y la otra vende. La lectura china es la misma en 売買; las lecturas nativas distinguen las acciones.",
+    "hint": "Recuerda el contraste con 買う: el verbo de quien ofrece el producto empieza por una vocal y acaba en る.",
+    "examples": [
+      [
+        "売る",
+        "うる",
+        "Vender"
+      ],
+      [
+        "売ります",
+        "うります",
+        "Vender, forma cortés"
+      ],
+      [
+        "売らない",
+        "うらない",
+        "No vender"
+      ],
+      [
+        "売って",
+        "うって",
+        "Vender, forma て"
+      ],
+      [
+        "売れる",
+        "うれる",
+        "Venderse; poder vender"
+      ],
+      [
+        "売り場",
+        "うりば",
+        "Zona o sección de venta"
+      ],
+      [
+        "売り切れ",
+        "うりきれ",
+        "Agotado"
+      ],
+      [
+        "販売",
+        "はんばい",
+        "Venta; comercialización"
+      ],
+      [
+        "売買",
+        "ばいばい",
+        "Compraventa"
+      ]
+    ]
+  },
+  "読": {
+    "parts": [
+      [
+        "言",
+        "Palabra; decir"
+      ],
+      [
+        "売",
+        "Componente derecho de la forma moderna"
+      ]
+    ],
+    "primary": "よ（む）",
+    "on": "どく・とく・とう",
+    "kun": "よ（む）",
+    "other": [
+      [
+        "どく",
+        "読書 (どくしょ), lectura de libros; 音読 (おんどく), lectura en voz alta"
+      ],
+      [
+        "とく",
+        "読経 (どきょう／どっきょう), recitación de sutras, con cambios fonéticos; lectura complementaria."
+      ],
+      [
+        "とう",
+        "読点 (とうてん), coma japonesa; vocabulario complementario"
+      ]
+    ],
+    "usage": "読む significa leer. Es del grupo I: 読みます (よみます), 読まない (よまない), 読んで (よんで), 読んだ (よんだ). 本を読む, leer un libro; 新聞を読む, leer el periódico. 読み方 (よみかた) significa manera de leer o lectura de una palabra. どく aparece en 読書 y 音読; las otras lecturas chinas son menos prioritarias. No confundas 読む con 書く, escribir.",
+    "meaningMemo": "Imagina a una persona leyendo en voz alta un libro que acaba de comprar en un puesto de venta. Las palabras 言 y el vendedor 売 te ayudan a recordar 読. El carácter tradicional 讀 tenía 賣 a la derecha como componente fonético; la historia del libro es una asociación visual.",
+    "readingMemo": "Imagina que lees una historia en voz alta y alguien dice «YO MUr-muro las palabras». Las dos primeras sílabas aproximan よ・む. Para どく, usa 読書 y 音読 como anclas.",
+    "hint": "Recuerda las primeras sílabas de la frase de leer en voz baja y la terminación verbal.",
+    "examples": [
+      [
+        "読む",
+        "よむ",
+        "Leer"
+      ],
+      [
+        "読みます",
+        "よみます",
+        "Leer, forma cortés"
+      ],
+      [
+        "読まない",
+        "よまない",
+        "No leer"
+      ],
+      [
+        "読んで",
+        "よんで",
+        "Leer, forma て"
+      ],
+      [
+        "読んだ",
+        "よんだ",
+        "Leyó"
+      ],
+      [
+        "読み方",
+        "よみかた",
+        "Manera de leer; lectura"
+      ],
+      [
+        "音読",
+        "おんどく",
+        "Lectura en voz alta"
+      ],
+      [
+        "新聞を読む",
+        "しんぶんをよむ",
+        "Leer el periódico"
+      ]
+    ]
+  },
+  "書": {
+    "parts": [
+      [
+        "聿",
+        "Forma de mano que sostiene un pincel"
+      ],
+      [
+        "曰",
+        "Radical de clasificación; forma inferior parecida a 日"
+      ]
+    ],
+    "primary": "か（く）",
+    "on": "しょ",
+    "kun": "か（く）",
+    "other": [
+      [
+        "しょ",
+        "図書館 (としょかん), biblioteca; 辞書 (じしょ), diccionario; 読書 (どくしょ), lectura"
+      ],
+      [
+        "ふみ",
+        "Escrito o carta; lectura literaria o poco habitual"
+      ]
+    ],
+    "usage": "書く (かく) significa escribir, del grupo I: 書きます (かきます), 書かない (かかない), 書いて (かいて), 書いた (かいた). 名前を書く, escribir el nombre. 描く (かく／えがく) se usa para dibujar o representar, según el contexto. しょ aparece en 辞書, 図書館, 読書 y 書類. Aprende la diferencia entre 読み方, forma de leer, y 書き方, forma de escribir. La lectura しょ también puede referirse a un escrito o a la caligrafía.",
+    "meaningMemo": "Imagina una mano sosteniendo un pincel y escribiendo en una hoja rectangular. Los trazos superiores recuerdan el instrumento de escritura y la parte inferior, el espacio donde quedan las palabras. Esta es una ayuda visual. Distingue la figura inferior 曰 del radical 日 (sol).",
+    "readingMemo": "Imagina que escribes una CArta con una pluma y la colocas en un CUaderno. CA-CU aproxima か・く. Para しょ, recupera la última parte de 読書 y usa 辞書 como segundo ejemplo.",
+    "hint": "Recuerda las sílabas iniciales de carta y cuaderno; son dos moras.",
+    "examples": [
+      [
+        "書く",
+        "かく",
+        "Escribir"
+      ],
+      [
+        "書きます",
+        "かきます",
+        "Escribir, forma cortés"
+      ],
+      [
+        "書かない",
+        "かかない",
+        "No escribir"
+      ],
+      [
+        "書いて",
+        "かいて",
+        "Escribir, forma て"
+      ],
+      [
+        "書いた",
+        "かいた",
+        "Escribió"
+      ],
+      [
+        "書き方",
+        "かきかた",
+        "Forma de escribir"
+      ],
+      [
+        "辞書",
+        "じしょ",
+        "Diccionario"
+      ],
+      [
+        "読書",
+        "どくしょ",
+        "Lectura de libros"
+      ],
+      [
+        "書類",
+        "しょるい",
+        "Documentos"
+      ],
+      [
+        "書道",
+        "しょどう",
+        "Caligrafía japonesa"
+      ]
+    ]
+  }
+});
+Object.assign(DICTIONARY_RADICALS,{
+  "走": {
+    "n": 156,
+    "strokes": 7,
+    "name": "はしる・そうにょう",
+    "roman": "hashiru / sounyou",
+    "meaning": "Correr · movimiento",
+    "description": "Figura relacionada con una persona que corre. Cuando rodea la parte inferior e izquierda de otro carácter recibe el nombre そうにょう. Puede indicar movimiento o cambio de estado.",
+    "examples": [
+      [
+        "走",
+        "correr"
+      ],
+      [
+        "起",
+        "levantarse"
+      ],
+      [
+        "越",
+        "cruzar; superar"
+      ],
+      [
+        "超",
+        "sobrepasar"
+      ],
+      [
+        "趣",
+        "interés; carácter"
+      ]
+    ]
+  },
+  "貝": {
+    "n": 154,
+    "strokes": 7,
+    "name": "かい・こがい・かいへん",
+    "roman": "kai / kogai / kaihen",
+    "meaning": "Concha · valor · intercambio",
+    "description": "Representación de una concha, utilizada antiguamente como moneda. Por eso muchos kanji de esta familia se relacionan con valor, bienes, dinero o intercambio, aunque la clasificación no determina cada significado.",
+    "examples": [
+      [
+        "貝",
+        "concha"
+      ],
+      [
+        "買",
+        "comprar"
+      ],
+      [
+        "財",
+        "riqueza; bienes"
+      ],
+      [
+        "費",
+        "gasto"
+      ],
+      [
+        "貸",
+        "prestar"
+      ],
+      [
+        "貯",
+        "ahorrar"
+      ],
+      [
+        "賣",
+        "forma antigua de 売"
+      ]
+    ]
+  },
+  "士": {
+    "n": 33,
+    "strokes": 3,
+    "name": "さむらい",
+    "roman": "samurai",
+    "meaning": "Guerrero · persona con una función",
+    "description": "Se distingue de 土 por la longitud de las horizontales: en 士 la superior es más larga. El sentido de guerrero no se aplica a todos los caracteres de esta familia. Kanjipedia clasifica 売 bajo este radical.",
+    "examples": [
+      [
+        "士",
+        "guerrero; profesional"
+      ],
+      [
+        "売",
+        "vender"
+      ],
+      [
+        "声",
+        "voz"
+      ],
+      [
+        "壱",
+        "uno (forma formal)"
+      ]
+    ]
+  },
+  "曰": {
+    "n": 73,
+    "strokes": 4,
+    "name": "ひらび・いわく",
+    "roman": "hirabi / iwaku",
+    "meaning": "Decir · forma rectangular",
+    "description": "Radical clásico de cuatro trazos, visualmente parecido a 日, aunque es un índice diferente. En varios caracteres la forma gráfica moderna se aproxima a 日. El significado de decir no explica necesariamente los kanji de su familia.",
+    "examples": [
+      [
+        "曰",
+        "decir (clásico)"
+      ],
+      [
+        "書",
+        "escribir"
+      ],
+      [
+        "曲",
+        "curva; música"
+      ],
+      [
+        "更",
+        "renovar"
+      ],
+      [
+        "最",
+        "el más"
+      ]
+    ]
+  }
+});
+Object.assign(DICTIONARY_RADICAL_BY_KANJI,{
+  "休": {
+    "rad": "人",
+    "loc": "亻 es la variante izquierda del radical 人 (n.º 9), llamada にんべん. 木 es un componente y también radical de otros kanji.",
+    "source": "https://www.kanjipedia.jp/kanji/0001375100/",
+    "components": [
+      [
+        "亻",
+        "Persona, variante de 人",
+        "Radical de diccionario de 休 (variante gráfica)."
+      ],
+      [
+        "木",
+        "Árbol",
+        "Componente visual de 休."
+      ]
+    ]
+  },
+  "走": {
+    "rad": "走",
+    "loc": "El carácter entero es el radical n.º 156. En 起 aparece a la izquierda y por debajo, donde se llama そうにょう. La forma superior parecida a 土 no es su radical.",
+    "source": "https://www.kanjipedia.jp/kanji/0004212700",
+    "components": [
+      [
+        "土",
+        "Forma superior semejante a 土",
+        "Componente visual de 走."
+      ],
+      [
+        "",
+        "Trazos inferiores que sugieren piernas en movimiento",
+        "Componente visual de 走."
+      ]
+    ]
+  },
+  "起": {
+    "rad": "走",
+    "loc": "走 es el radical n.º 156, situado a la izquierda y por debajo. 己 es el componente derecho de la grafía moderna; antiguamente se utilizaba una forma relacionada con 巳.",
+    "source": "https://www.kanjipedia.jp/kanji/0001224900",
+    "components": [
+      [
+        "走",
+        "Correr; desplazarse",
+        "Radical de diccionario de 起."
+      ],
+      [
+        "己",
+        "Componente derecho, pista fonética de la grafía moderna",
+        "Componente fonético de la grafía moderna."
+      ]
+    ]
+  },
+  "貝": {
+    "rad": "貝",
+    "loc": "Todo el carácter es el radical n.º 154. En 買 aparece en la parte inferior. No se clasifica bajo 目 aunque se le parezca.",
+    "source": "https://www.kanjipedia.jp/kanji/0000838600",
+    "components": [
+      [
+        "貝",
+        "Silueta estilizada de una concha marina",
+        "Radical de diccionario de 貝."
+      ]
+    ]
+  },
+  "買": {
+    "rad": "貝",
+    "loc": "貝, en la parte inferior, es el radical de clasificación. 罒 es una variante de 网 (red); no es el radical principal de 買.",
+    "source": "https://www.kanjipedia.jp/kanji/0005597500",
+    "components": [
+      [
+        "罒",
+        "Forma de red, variante de 网",
+        "Variante de 网; componente superior, no radical de 買."
+      ],
+      [
+        "貝",
+        "Concha; antiguo objeto de intercambio",
+        "Radical de diccionario de 買."
+      ]
+    ]
+  },
+  "売": {
+    "rad": "士",
+    "loc": "Kanjipedia clasifica la forma moderna 売 bajo 士 (n.º 33); otros diccionarios también permiten buscarla bajo 儿. La forma antigua 賣 se clasifica bajo 貝. Distingue 士 de 土: en 士 la horizontal superior es más larga.",
+    "source": "https://www.kanjipedia.jp/kanji/0005586300",
+    "components": [
+      [
+        "士",
+        "Forma superior; radical de diccionario según Kanjipedia",
+        "Radical de diccionario de 売."
+      ],
+      [
+        "冖",
+        "Cubierta",
+        "Componente visual de 売."
+      ],
+      [
+        "儿",
+        "Piernas, forma inferior",
+        "Componente visual de 売."
+      ]
+    ]
+  },
+  "読": {
+    "rad": "言",
+    "loc": "言 es el radical de clasificación n.º 149, llamado ごんべん cuando aparece a la izquierda. 売 es el componente derecho de la grafía moderna; no significa vender en 読.",
+    "source": "https://www.kanjipedia.jp/kanji/0005324000",
+    "components": [
+      [
+        "言",
+        "Palabra; decir",
+        "Radical de diccionario de 読."
+      ],
+      [
+        "売",
+        "Componente derecho de la forma moderna",
+        "Componente derecho de la grafía moderna; no aporta literalmente el sentido vender."
+      ]
+    ]
+  },
+  "書": {
+    "rad": "曰",
+    "loc": "曰 (n.º 73), llamado ひらび o いわく, es el radical de clasificación según Kanjipedia y Jitenon. La figura superior se parece a 聿; la inferior puede verse como 日 en la grafía moderna, pero el índice no es 日 ni 聿.",
+    "source": "https://www.kanjipedia.jp/kanji/0003288700/",
+    "components": [
+      [
+        "聿",
+        "Forma de mano que sostiene un pincel",
+        "Componente de escritura; radical n.º 129 en otros kanji."
+      ],
+      [
+        "曰",
+        "Radical de clasificación; forma inferior parecida a 日",
+        "Radical de diccionario de 書."
+      ]
+    ]
+  }
+});
 function detailData(i){return KANJI_DETAILS[i.k]||{parts:[[i.k,i.parts]],primary:i.read.split(" / ")[0],on:"",kun:"",usage:"Aprende la lectura en palabras reales.",meaningMemo:i.memo,readingMemo:READING_CUES[i.id]?.[0]||"",hint:READING_CUES[i.id]?.[1]||"",examples:i.extra?[i.extra]:[]};}
 
 function strokeDiagram(paths, step, animated=false){
