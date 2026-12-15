@@ -2815,6 +2815,635 @@ Object.assign(DICTIONARY_RADICAL_BY_KANJI,{
     ]
   }
 });
+/* Lección 05: lecturas y radicales contrastados con Kanjipedia; trazos KanjiVG © Ulrich Apel, CC BY-SA 3.0. Mnemotecnias originales como apoyos visuales y sonoros, no etimologías. */
+Object.assign(KANJIVG_STROKES,{"午":{"paths":["M37.5,9.14c0.06,0.7,0.22,1.85-0.11,2.83C35.25,18.25,27,29.62,17.5,39","M32.13,27.28c2.75,0.09,4.3-0.07,5.82-0.21c12.92-1.2,20.78-2.82,33.1-4.68c2.49-0.38,4.69-0.24,5.95,0.03","M13.88,54.53c3,0.72,7.23,0.71,9.74,0.46c19.64-1.99,42.64-4.99,63-6.16c4.22-0.24,6.77,0.22,8.89,0.45","M53.06,28.13c1.03,1.03,1.79,2.37,1.79,4.33c0,0.88-0.02,44.17-0.13,61.04c-0.02,2.88-0.03,4.96-0.05,5.88"],"sha":"a6a36433e039fa879e789bda14c61d236efd3bff","source":"kanji/05348.svg"},"門":{"paths":["M17.39,14.97c0.94,0.94,1.26,2.28,1.26,4c0,0.77-0.18,49.78-0.18,69.28c0,3.3-0.04,4.11-0.07,4.97","M19.77,17.18c6.04-0.81,20.02-2.86,21.83-2.97c1.91-0.12,2.9,1.04,3,1.96c0.11,1.07-1.17,15.69-1.78,22.84c-0.19,2.21-0.31,3.71-0.31,3.87","M20.06,30.18C27,29,36.5,27.75,42.46,27.02","M19.61,43.82c8.39-1.32,14.14-2.57,21.55-3.17","M61.96,13.47c0.89,1.19,0.92,2.64,0.91,4.04c-0.02,3.82-0.08,14.92-0.05,20.49c0.01,1.84,0.03,3.07,0.06,3.25","M63.98,15.09c6.63-0.9,21.65-3.51,23.46-3.6c1.96-0.1,3.82,1.63,3.82,2.98c0,18.78-0.52,61.53-0.51,75.14c0.01,11.13-5.24,3.63-9.49-0.12","M64.34,26.89c6.16-0.89,20.29-2.39,25.5-2.67","M64.13,39.63c8.99-1,15.87-1.63,25.9-2.47"],"sha":"1131bfab95530a477b6bf06a5b8178389849debb","source":"kanji/09580.svg"},"間":{"paths":["M18.64,15.3c0.71,0.71,1.18,1.82,1.18,3.43c0,3.89-0.05,56.65-0.19,72.77c-0.02,1.92-0.03,4.03-0.05,4.65","M21.01,16.81c5.75-0.6,18.73-2.74,20.5-2.84c1.85-0.1,2.86,0.28,2.9,2.02c0.06,2.75-0.5,16.1-0.85,20.76c-0.12,1.55-0.19,2.57-0.19,2.7","M20.95,27.27c5.99-0.61,14.92-2.02,21.88-2.6","M21.02,39.04c8.11-1.19,14.14-2.1,21.31-2.64","M63.19,13.1c0.98,0.98,1.34,2.15,1.34,2.97c0,5.8-0.08,12.65-0.06,18.93c0.01,2.01,0.02,3.4,0.06,3.58","M65.32,14.77c5.97-0.68,20.69-3.19,22.38-3.28c1.8-0.09,2.81,0.88,2.81,2.82c0,17-0.22,66.12-0.22,78.44c0,10.5-6.35,1.36-7.72,0.23","M65.63,24.79c4.49-0.42,19.73-1.99,23.35-1.99","M65.22,36.07c6.41-0.32,16.53-1.32,23.49-1.81","M40.56,50.95c0.74,0.74,1.04,1.93,1.04,2.99c0,0.83-0.08,20.84-0.05,29.06c0.01,2.25,0.02,2.77,0.05,3","M42.26,52.09c5.56-0.48,19.71-1.98,21.3-2.1c1.68-0.13,2.76,1.46,2.63,2.24c-0.21,1.24-0.41,20.66-0.48,29.02c-0.02,2.29-0.03,3.8-0.03,3.97","M42.64,66.6c5.11-0.48,17.36-1.73,21.88-2.07","M42.25,82.8c5.13-0.3,17-1.55,22.26-2.05"],"sha":"ef70602cbeff146acb469b9d7d22cf226254ac4a","source":"kanji/09593.svg"},"東":{"paths":["M30.63,25.23c2.36,0.62,4.86,0.47,7.25,0.22c8.24-0.86,22.7-2.7,32.4-3.57c2.38-0.21,4.51-0.14,6.85,0.22","M26.77,37.86c1.03,1.03,1.78,2.05,2.07,3.44c0.86,4.14,3.61,16.02,4.97,21.91c0.43,1.87,0.72,3.14,0.76,3.36","M29.55,39.31c14.7-2.12,34.45-4.37,48.18-5.5c2.89-0.24,4.02,2.01,3.49,4.2c-1.33,5.48-2.84,12.21-5.27,19.87c-0.52,1.65-1.08,3.3-1.7,4.94","M32.25,51.07c8.12-0.88,37.75-4.12,45.57-4.4","M35.76,63.99c8.99-1.05,28.37-2.68,38.3-3.23","M51.25,12.32c1.5,1.5,2.25,3.5,2.25,5.25c0,4.5,0.06,55.21-0.14,75.75c-0.04,3.7-0.07,5.29-0.11,6.25","M51.62,63.94c-0.24,1.91-0.81,2.76-1.27,3.45c-6.59,9.83-20.19,21.12-31.6,26.42","M55,64.44c7.5,7.2,21.77,17.49,29.78,22.16c2.81,1.64,6.1,3.51,9.34,4.09"],"sha":"944a010fb44b4e74034e896c25a21808b5e17e63","source":"kanji/06771.svg"},"西":{"paths":["M20.63,24.22c2.31,0.34,6.05,0.3,8.35,0.09c15.15-1.43,36.18-3.38,49.83-4.02c3.84-0.18,6.66-0.09,8.58,0.08","M18.25,48.63c1.25,1.25,2.14,3.42,2.33,4.49c1.25,6.77,3.24,20.18,5.12,33.35c0.27,1.87,0.53,3.72,0.77,5.53","M20.75,50.26c17.77-1.6,53.73-5.05,63.68-5.27c4.51-0.1,7.27,2.79,6.55,6.54c-1.6,8.35-4.1,21.97-6.49,32.97c-0.36,1.68-0.61,2.5-1.13,4.6","M42.75,26.75c0.5,1.25,0.81,3.99,0.85,5.73C43.98,48.84,42,64.5,30.64,73.77","M60.6,24.46c0.94,1.12,1.74,2.94,1.74,4.67c0,13.33-0.45,21.61-0.45,27.37c0,10.25,0.62,11.14,11.36,11.14c6.38,0,8.94-0.54,10.55-1.53","M27.34,88.55C40.75,88,66.69,86.2,83,85.97"],"sha":"07bba7042f4148cc257f5c44966a8c00facd61ac","source":"kanji/0897f.svg"},"南":{"paths":["M27.38,28.25c1.82,0.38,4.2,0.45,7.22,0.2c11.52-0.95,28.37-3.2,40.58-3.7c3.03-0.12,4.92-0.23,6.82,0","M52.35,10.75c0.95,0.95,1.55,2.86,1.55,3.96c0,7.3,0,19.47,0,28.54","M20.25,45.75c1.25,1.25,1.89,2.74,2,5c0.19,4.06,0.83,27.03,1.12,37.99c0.08,3.23,0.13,5.48,0.13,6.01","M22.78,47.6c16.31-1.76,59.32-6.35,60.97-6.35c5,0,6.25,1.62,6.25,6.75c0,5.25-0.25,37.3-0.25,43.05c0,7.7-3.5,6.45-9.5,0.95","M38.5,49.38c2.58,1.74,6.66,7.14,7.31,9.84","M66.25,45.5c0.05,0.89-0.07,1.75-0.37,2.59c-0.8,2.73-2.75,6.92-5.26,9.66","M34.78,61.67c1.81,0.39,4.55,0.55,6.36,0.39c9.11-0.8,18.63-1.54,27.63-2.39c2.99-0.28,4.83-0.32,6.33-0.12","M33.13,74.19c1.81,0.49,4.55,0.83,6.38,0.74c10.73-0.56,22.66-1.94,31.04-2.66c3-0.26,4.82-0.02,6.33,0.23","M53.5,62.5c0.75,0.75,1,2.14,0.99,3.5c-0.04,6.22-0.15,18.46-0.21,25.26c-0.02,2.19-0.03,3.81-0.03,4.49"],"sha":"374659fbeba5385c965205358637b84ad1192c48","source":"kanji/05357.svg"},"北":{"paths":["M13.25,48.75c2.61,0.5,3.52,0.51,6.12,0.25c3.76-0.38,14.13-3.38,17.63-3.75","M37.25,21.5c1.19,1.19,2,3.25,2,4.75c0,1,0.25,48,0.25,50.75","M12.75,88.75c1.88,1.12,4.29,0.87,6.5-0.25C32.5,81.75,36.5,80,43.5,76.25","M90.25,33c-0.25,1.75-1.13,3.26-2.19,4.07C82.12,41.62,73.75,46.5,65,49.75","M60.37,19.5c1.38,1.5,1.91,3.25,1.91,5.3c0,1.12-0.28,33.71-0.28,47.7c0,14,2,15.75,17.25,15.75c15.5,0,16.5-1.5,16.5-12.49"],"sha":"d35b273761063e485d162194697eb8cab5df6970","source":"kanji/05317.svg"}});
+Object.assign(KANJI_DETAILS,{
+  "午": {
+    "parts": [
+      [
+        "十",
+        "Cruz inferior"
+      ],
+      [
+        "",
+        "Trazo inclinado y horizontal superior"
+      ]
+    ],
+    "primary": "ご",
+    "other": [
+      [
+        "うま",
+        "Caballo en los signos del zodiaco tradicional; no es la forma habitual de escribir caballo (馬)."
+      ]
+    ],
+    "on": "ご",
+    "kun": "うま・ひる（lecturas no habituales en este uso）",
+    "usage": "午 se usa normalmente en compuestos. 午前 (ごぜん) indica a. m.; 午後 (ごご), p. m.; 正午 (しょうご) es exactamente mediodía. 午 también designa el signo del caballo del zodiaco tradicional, un uso menos prioritario. No se lee うま en expresiones de horas.",
+    "meaningMemo": "Imagina un reloj de sol: una varilla proyecta una sombra sobre una línea horizontal. Al llegar el mediodía, haces una marca en el centro. La escena es una ayuda visual, no la etimología.",
+    "readingMemo": "A las doce, suena un gong. Su comienzo, GO, te recuerda ご. Asocia esta lectura con 午前 y 午後.",
+    "hint": "Recuerda el instrumento que suena en la escena del mediodía y su primera sílaba.",
+    "examples": [
+      [
+        "午前",
+        "ごぜん",
+        "A. m.; antes del mediodía"
+      ],
+      [
+        "午後",
+        "ごご",
+        "P. m.; después del mediodía"
+      ],
+      [
+        "午前七時",
+        "ごぜんしちじ",
+        "Las siete de la mañana"
+      ],
+      [
+        "午後三時",
+        "ごごさんじ",
+        "Las tres de la tarde"
+      ],
+      [
+        "午前中",
+        "ごぜんちゅう",
+        "Durante la mañana"
+      ]
+    ]
+  },
+  "門": {
+    "parts": [
+      [
+        "門",
+        "Dos hojas de una puerta enfrentadas"
+      ]
+    ],
+    "primary": "もん",
+    "other": [
+      [
+        "かど",
+        "Entrada de una casa; lectura nativa menos frecuente que もん en el vocabulario habitual de esta lección."
+      ]
+    ],
+    "on": "もん",
+    "kun": "かど",
+    "usage": "もん se utiliza como sustantivo y en muchos compuestos: 校門, 正門, 専門. かど también es una lectura válida de 門 cuando se habla de la entrada de una casa. Para una puerta interior son habituales ドア o 戸 (と). No confundas 門 (portón) con 口 (boca o abertura).",
+    "meaningMemo": "Visualiza un portón japonés de dos hojas abiertas. Cada mitad del carácter representa visualmente una de las hojas. Deja el hueco central libre para poder pasar.",
+    "readingMemo": "Imagina un portón enorme en un MONasterio. El comienzo de monasterio te recuerda もん. Para かど, imagina una casa con un portón cerca de la esquina y recuerda el sonido KA-DO.",
+    "hint": "Recuerda el comienzo de monasterio o la otra lectura nativa de dos moras.",
+    "examples": [
+      [
+        "門",
+        "もん／かど",
+        "Portón; entrada"
+      ],
+      [
+        "校門",
+        "こうもん",
+        "Entrada de la escuela"
+      ],
+      [
+        "専門",
+        "せんもん",
+        "Especialidad"
+      ],
+      [
+        "入門",
+        "にゅうもん",
+        "Introducción a una disciplina"
+      ],
+      [
+        "門前",
+        "もんぜん",
+        "Delante de la puerta"
+      ]
+    ]
+  },
+  "間": {
+    "parts": [
+      [
+        "門",
+        "Portón; marco exterior"
+      ],
+      [
+        "日",
+        "Sol; luz en el interior"
+      ]
+    ],
+    "primary": "あいだ",
+    "other": [
+      [
+        "かん",
+        "Duración: 時間 (じかん), 一週間 (いっしゅうかん)"
+      ],
+      [
+        "ま",
+        "Espacio o intervalo: 昼間 (ひるま), 居間 (いま)"
+      ],
+      [
+        "けん",
+        "En ciertos compuestos y como unidad tradicional de longitud. 人間 se lee にんげん, con una variante sonora."
+      ]
+    ],
+    "on": "かん・けん",
+    "kun": "あいだ・ま",
+    "usage": "あいだ indica el espacio entre cosas o el periodo durante el que sucede algo: AとBの間. Para duración en horas y semanas se utiliza かん: 二時間, 一週間. En 二時間 se pronuncia にじかん y significa dos horas de duración, no las dos del reloj. ま aparece en 昼間 y 居間. La lectura de 人間 es にんげん.",
+    "meaningMemo": "Imagina un rayo de sol que entra por el espacio entre las hojas de un portón. Ese hueco te recuerda la idea de intervalo. La forma moderna contiene 日; en una forma antigua aparecía 月.",
+    "readingMemo": "Entre dos puertas alguien dice «¡AY, DA paso!». Une los sonidos AY y DA para recordar あいだ (tres moras: あ・い・だ). Para かん, piensa en el intervalo que se mide con un cronómetro.",
+    "hint": "Recuerda la exclamación y el comienzo de «da paso» de la escena de las puertas.",
+    "examples": [
+      [
+        "間",
+        "あいだ",
+        "Entre; durante"
+      ],
+      [
+        "時間",
+        "じかん",
+        "Tiempo; duración"
+      ],
+      [
+        "一時間",
+        "いちじかん",
+        "Una hora de duración"
+      ],
+      [
+        "一週間",
+        "いっしゅうかん",
+        "Una semana de duración"
+      ],
+      [
+        "三日間",
+        "みっかかん",
+        "Durante tres días"
+      ],
+      [
+        "人間",
+        "にんげん",
+        "Ser humano"
+      ],
+      [
+        "昼間",
+        "ひるま",
+        "Durante el día"
+      ],
+      [
+        "居間",
+        "いま",
+        "Sala de estar"
+      ]
+    ]
+  },
+  "東": {
+    "parts": [
+      [
+        "木",
+        "Forma de árbol visible en el conjunto"
+      ],
+      [
+        "日",
+        "Forma rectangular atravesada por el tronco"
+      ]
+    ],
+    "primary": "ひがし",
+    "other": [
+      [
+        "とう",
+        "Compuestos: 東京 (とうきょう), 関東 (かんとう)"
+      ],
+      [
+        "あずま",
+        "Lectura tradicional de nombres y expresiones; no prioritaria."
+      ]
+    ],
+    "on": "とう",
+    "kun": "ひがし",
+    "usage": "ひがし es la dirección este; とう aparece en 東京 (Tokio) y otros compuestos. Para la salida este de una estación usa 東口 (ひがしぐち). 東西 (とうざい) expresa este y oeste.",
+    "meaningMemo": "Imagina el sol naciente entre las ramas de un árbol. Su luz viene del este. Reconocer 木 y una forma de sol es una mnemotecnia visual; no es el origen histórico comprobado del carácter.",
+    "readingMemo": "En el este, el sol calienta una HIguera y un GAto se sienta en la SHIlla. HI-GA-SHI te ayuda a recordar ひがし. Usa una única escena, no tres historias separadas.",
+    "hint": "Recuerda la higuera, el gato y la silla de la escena del amanecer.",
+    "examples": [
+      [
+        "東",
+        "ひがし",
+        "Este"
+      ],
+      [
+        "東口",
+        "ひがしぐち",
+        "Salida este"
+      ],
+      [
+        "東側",
+        "ひがしがわ",
+        "Lado este"
+      ],
+      [
+        "東の方",
+        "ひがしのほう",
+        "Hacia el este"
+      ],
+      [
+        "関東",
+        "かんとう",
+        "Región de Kantō"
+      ],
+      [
+        "東西",
+        "とうざい",
+        "Este y oeste"
+      ]
+    ]
+  },
+  "西": {
+    "parts": [
+      [
+        "一",
+        "Horizontal superior"
+      ],
+      [
+        "",
+        "Recinto inferior con dos trazos internos"
+      ]
+    ],
+    "primary": "にし",
+    "other": [
+      [
+        "さい",
+        "関西 (かんさい), región de Kansai"
+      ],
+      [
+        "せい",
+        "西洋 (せいよう), Occidente; 北西 (ほくせい), noroeste"
+      ]
+    ],
+    "on": "せい・さい",
+    "kun": "にし",
+    "usage": "にし es el punto cardinal oeste. 西口 (にしぐち) es la salida oeste. En compuestos se utilizan さい o せい; 東西 (とうざい) presenta una variante sonora. Aprende 関西 (かんさい) como nombre de región.",
+    "meaningMemo": "Al atardecer, imagina dos pájaros que regresan a un nido bajo su techo. Asocia la escena del regreso con el oeste, donde se pone el sol. No lo confundas con 四.",
+    "readingMemo": "En el oeste, dos NIños miran el atardecer sentados en SHIllas. NI-SHI te recuerda にし.",
+    "hint": "Recuerda las dos palabras clave de la escena del atardecer y sus sílabas iniciales.",
+    "examples": [
+      [
+        "西",
+        "にし",
+        "Oeste"
+      ],
+      [
+        "西口",
+        "にしぐち",
+        "Salida oeste"
+      ],
+      [
+        "西側",
+        "にしがわ",
+        "Lado oeste"
+      ],
+      [
+        "西の方",
+        "にしのほう",
+        "Hacia el oeste"
+      ],
+      [
+        "西洋",
+        "せいよう",
+        "Occidente"
+      ],
+      [
+        "北西",
+        "ほくせい",
+        "Noroeste"
+      ]
+    ]
+  },
+  "南": {
+    "parts": [
+      [
+        "十",
+        "Cruz superior"
+      ],
+      [
+        "冂",
+        "Marco abierto por abajo"
+      ],
+      [
+        "",
+        "Dos marcas interiores y líneas horizontales con vertical"
+      ]
+    ],
+    "primary": "みなみ",
+    "other": [
+      [
+        "なん",
+        "南北 (なんぼく), norte y sur; 南極 (なんきょく), polo sur"
+      ]
+    ],
+    "on": "なん・な",
+    "kun": "みなみ",
+    "usage": "みなみ es la lectura cotidiana de sur. 南口 (みなみぐち) indica la salida sur. En compuestos suele aparecer なん; 南北 (なんぼく) significa norte y sur. La lectura な queda en usos menos habituales y no se prioriza aquí.",
+    "meaningMemo": "Imagina una brújula dentro de una caseta. La aguja apunta hacia el sur y el techo lleva una cruz. Usa el marco y la cruz para reconstruir 南; no atribuyas este relato a su origen histórico.",
+    "readingMemo": "Imagina que dices «MI NAve MIra al sur». Las sílabas MI-NA-MI recuerdan みなみ.",
+    "hint": "Recuerda el posesivo, el vehículo y la acción de la frase de la brújula.",
+    "examples": [
+      [
+        "南",
+        "みなみ",
+        "Sur"
+      ],
+      [
+        "南側",
+        "みなみがわ",
+        "Lado sur"
+      ],
+      [
+        "南の方",
+        "みなみのほう",
+        "Hacia el sur"
+      ],
+      [
+        "南北",
+        "なんぼく",
+        "Norte y sur"
+      ],
+      [
+        "南極",
+        "なんきょく",
+        "Polo sur"
+      ],
+      [
+        "東南",
+        "とうなん",
+        "Sureste"
+      ]
+    ]
+  },
+  "北": {
+    "parts": [
+      [
+        "",
+        "Forma izquierda semejante a una persona de espaldas"
+      ],
+      [
+        "匕",
+        "Forma derecha curva, como una cuchara"
+      ]
+    ],
+    "primary": "きた",
+    "other": [
+      [
+        "ほく・ぼく",
+        "北極 (ほっきょく), polo norte; 北海道 (ほっかいどう), Hokkaidō; 南北 (なんぼく), variante sonora"
+      ]
+    ],
+    "on": "ほく",
+    "kun": "きた",
+    "usage": "きた es norte en expresiones de dirección; 北口 (きたぐち) es la salida norte. ほく aparece en compuestos, con cambios de sonido en 北海道 y 北極; en 南北 se lee ぼく. El kanji también puede aparecer con otros sentidos en palabras más avanzadas, como 敗北 (derrota).",
+    "meaningMemo": "Imagina dos personas espalda con espalda: una mira hacia el sur, la otra al norte. Usa esa imagen para reconocer la forma y recordar su dirección.",
+    "readingMemo": "En el norte hace frío. Imagina un KIt de abrigo con una TArjeta del mapa. KI-TA te ayuda a recordar きた.",
+    "hint": "Recuerda el kit de abrigo y la tarjeta del mapa.",
+    "examples": [
+      [
+        "北",
+        "きた",
+        "Norte"
+      ],
+      [
+        "北口",
+        "きたぐち",
+        "Salida norte"
+      ],
+      [
+        "北側",
+        "きたがわ",
+        "Lado norte"
+      ],
+      [
+        "北の方",
+        "きたのほう",
+        "Hacia el norte"
+      ],
+      [
+        "北極",
+        "ほっきょく",
+        "Polo norte"
+      ],
+      [
+        "北東",
+        "ほくとう",
+        "Noreste"
+      ],
+      [
+        "南北",
+        "なんぼく",
+        "Norte y sur"
+      ]
+    ]
+  }
+});
+Object.assign(DICTIONARY_RADICALS,{
+  "門": {
+    "n": 169,
+    "strokes": 8,
+    "name": "もん・もんがまえ",
+    "roman": "mon / mongamae",
+    "meaning": "Portón · puerta de entrada",
+    "description": "Dos hojas de un portón. Cuando rodea otros trazos recibe el nombre もんがまえ. Se asocia frecuentemente a accesos, apertura, cierre o espacios delimitados.",
+    "examples": [
+      [
+        "門",
+        "portón"
+      ],
+      [
+        "間",
+        "intervalo"
+      ],
+      [
+        "開",
+        "abrir"
+      ],
+      [
+        "閉",
+        "cerrar"
+      ],
+      [
+        "関",
+        "barrera; relación"
+      ]
+    ]
+  },
+  "襾": {
+    "n": 146,
+    "strokes": 6,
+    "name": "おおいかんむり・にし",
+    "roman": "ooikanmuri / nishi",
+    "meaning": "Cubierta · grupo de 西",
+    "description": "Agrupa las formas 襾, 覀 y 西 por la semejanza gráfica. 西 tiene origen propio, pero se indexa en esta familia. No atribuyas el significado de oeste a todos los caracteres del grupo.",
+    "examples": [
+      [
+        "西",
+        "oeste"
+      ],
+      [
+        "要",
+        "necesitar; esencial"
+      ],
+      [
+        "覆",
+        "cubrir"
+      ],
+      [
+        "覇",
+        "hegemonía"
+      ]
+    ]
+  },
+  "匕": {
+    "n": 21,
+    "strokes": 2,
+    "name": "ひ・さじ・さじのひ",
+    "roman": "hi / saji / saji no hi",
+    "meaning": "Cuchara · forma curva",
+    "description": "Dos trazos que recuerdan una cuchara o una figura humana invertida según el carácter. Se utiliza como índice de diccionario; en 北 no significa literalmente cuchara.",
+    "examples": [
+      [
+        "匕",
+        "cuchara"
+      ],
+      [
+        "化",
+        "transformar"
+      ],
+      [
+        "北",
+        "norte"
+      ],
+      [
+        "匙",
+        "cuchara"
+      ]
+    ]
+  }
+});
+Object.assign(DICTIONARY_RADICAL_BY_KANJI,{
+  "午": {
+    "rad": "十",
+    "loc": "El radical de clasificación es 十. La vertical central no sobresale por encima de la horizontal superior, a diferencia de 牛. 午 tiene cuatro trazos; 千 tiene tres.",
+    "source": "https://www.kanjipedia.jp/kanji/0002089200",
+    "components": [
+      [
+        "十",
+        "Cruz inferior",
+        "Radical de diccionario de 午"
+      ],
+      [
+        "",
+        "Trazo inclinado y horizontal superior",
+        "Componente visual de 午"
+      ]
+    ]
+  },
+  "門": {
+    "rad": "門",
+    "loc": "El carácter entero es su propio radical. Cuando encierra otra pieza se denomina もんがまえ, como en 間, 開 y 閉.",
+    "source": "https://www.kanjipedia.jp/kanji/0006766200",
+    "components": [
+      [
+        "門",
+        "Dos hojas de una puerta enfrentadas",
+        "Radical de diccionario de 門"
+      ]
+    ]
+  },
+  "間": {
+    "rad": "門",
+    "loc": "門 rodea el componente 日. Es el radical de diccionario. 日, dentro, es una pieza distinta, no el radical principal.",
+    "source": "https://www.kanjipedia.jp/kanji/0001083500",
+    "components": [
+      [
+        "門",
+        "Portón; marco exterior",
+        "Radical de diccionario de 間"
+      ],
+      [
+        "日",
+        "Sol; luz en el interior",
+        "Componente visual; radical n.º 72 en otros caracteres."
+      ]
+    ]
+  },
+  "東": {
+    "rad": "木",
+    "loc": "Se clasifica bajo 木; la estructura visual del árbol se integra en la figura central. La asociación con un sol entre árboles sirve para memorizar, no para afirmar su etimología.",
+    "source": "https://www.kanjipedia.jp/kanji/0005164200",
+    "components": [
+      [
+        "木",
+        "Forma de árbol visible en el conjunto",
+        "Radical de diccionario de 東"
+      ],
+      [
+        "日",
+        "Forma rectangular atravesada por el tronco",
+        "Componente visual; radical n.º 72 en otros caracteres."
+      ]
+    ]
+  },
+  "西": {
+    "rad": "襾",
+    "loc": "西 se clasifica en el radical n.º 146, 襾, junto con la forma 覀. En este carácter se escribe 西 completo; comparte la familia de clasificación por semejanza gráfica, no por un origen necesariamente común.",
+    "source": "https://www.kanjipedia.jp/kanji/0003852100",
+    "components": [
+      [
+        "一",
+        "Horizontal superior",
+        "Parte visual de 西; el índice clásico es 襾."
+      ],
+      [
+        "",
+        "Recinto inferior con dos trazos internos",
+        "Parte visual de 西; el índice clásico es 襾."
+      ]
+    ]
+  },
+  "南": {
+    "rad": "十",
+    "loc": "十 es el radical de clasificación, en la parte superior. El marco inferior y los trazos interiores forman el resto del carácter.",
+    "source": "https://www.kanjipedia.jp/kanji/0005406400",
+    "components": [
+      [
+        "十",
+        "Cruz superior",
+        "Radical de diccionario de 南"
+      ],
+      [
+        "冂",
+        "Marco abierto por abajo",
+        "Componente visual; radical n.º 13 en otros caracteres."
+      ],
+      [
+        "",
+        "Dos marcas interiores y líneas horizontales con vertical",
+        "Componente visual de 南"
+      ]
+    ]
+  },
+  "北": {
+    "rad": "匕",
+    "loc": "La forma de la derecha corresponde a 匕, radical de clasificación. El carácter completo recuerda dos figuras que dan la espalda una a la otra.",
+    "source": "https://www.kanjipedia.jp/kanji/0006467400/",
+    "components": [
+      [
+        "",
+        "Forma izquierda semejante a una persona de espaldas",
+        "Componente visual de 北"
+      ],
+      [
+        "匕",
+        "Forma derecha curva, como una cuchara",
+        "Radical de diccionario de 北"
+      ]
+    ]
+  }
+});
 function detailData(i){return KANJI_DETAILS[i.k]||{parts:[[i.k,i.parts]],primary:i.read.split(" / ")[0],on:"",kun:"",usage:"Aprende la lectura en palabras reales.",meaningMemo:i.memo,readingMemo:READING_CUES[i.id]?.[0]||"",hint:READING_CUES[i.id]?.[1]||"",examples:i.extra?[i.extra]:[]};}
 
 function strokeDiagram(paths, step, animated=false){
