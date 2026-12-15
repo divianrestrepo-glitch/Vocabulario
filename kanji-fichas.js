@@ -14914,6 +14914,803 @@ Object.assign(DICTIONARY_RADICAL_BY_KANJI,{
   }
 });
 
+/* Lección 20: trazos de KanjiVG (CC BY-SA 3.0); referencias de lectura y radicales en Kanjipedia. Mnemotecnias originales. */
+Object.assign(KANJIVG_STROKES,{"天":{"paths":["M21.63,24.83c1.81,0.46,5.14,0.4,6.94,0.21c14.55-1.53,35.18-4.16,50.1-5.25c3.01-0.22,4.83,0.22,6.34,0.45","M25.31,51.64c2.09,0.31,3.47,0.4,5.94,0.11c10.62-1.25,35.88-4.38,45.96-4.93c1.74-0.1,3.62,0.03,5.99,0.45","M50.32,26c0.68,1,1.3,3.43,1.29,5.37c-0.24,30.51-14.86,50.88-33.86,60.25","M50.1,51.39C58.71,60,75.07,78.48,86.59,87.05c2.33,1.73,4.41,3.08,7.91,4.2"],"sha":"79e0fcb8f7a2c38c9c6ae409d91b3c329573cfe4","source":"kanji/05929.svg"},"赤":{"paths":["M30.13,29.42c2.55,0.64,5.18,0.48,7.76,0.15c9.53-1.23,23.14-3.87,31.61-4.52c2.51-0.19,4.9-0.13,7.38,0.25","M52.24,12.45c1.53,1.53,2.01,3.55,2.01,5.05c0,3.33,0.04,25.2,0,26.25","M14.38,49.17c2.64,0.58,4.98,0.91,10.12,0.13c18.5-2.8,40.29-6,58.24-7.47c3.33-0.27,6.79-0.66,10.13-0.3","M42.78,49.89c0.97,1.23,1.22,3.09,1.2,4.53c-0.22,15.82,0.15,26.07-8.72,37.82","M61.02,46.83c1.39,1.39,2.01,2.92,2.01,5.02c0,13.52-0.06,30.44-0.06,35.4c0,12.25-3.71,5.75-6.71,2.75","M28.53,63.89c0.35,1.23,0.25,2.31-0.02,3.18c-1.63,5.43-4.42,9.93-9.26,15.93","M78.77,63.83c3.86,3.92,9.11,12.92,10.98,19.17"],"sha":"51183496b95fe30261dcdf1e25f5202f693a0f3d","source":"kanji/08d64.svg"},"青":{"paths":["M32.13,21.42c1.62,0.38,4.59,0.54,6.21,0.38c9.16-0.92,21.57-2.3,34.18-3.13c2.69-0.18,3.81-0.09,5.23-0.02","M52.81,8.63c1.15,1.15,1.76,2.62,1.76,4.42c0,0.43-0.09,28.62-0.07,30.19","M34,33.37c2.39,0.62,4.73,0.4,7.13,0.05c9.07-1.31,22.36-2.96,28.71-3.46c2.21-0.17,3.85-0.08,5.03-0.02","M13.5,47c2.5,0.75,5.8,0.86,8.88,0.55c19.41-1.93,51.54-5.05,65.69-5.8c3.1-0.16,7.07,0,9.3,0.73","M36.26,54.19c1.09,1.09,1.59,2.89,1.59,3.52c0,4.92,0,20.42,0,34.56c0,2.23-0.1,4.11-0.1,6.24","M38.2,55.78c0.59-0.03,29.02-2.73,30.58-2.8c2.47-0.11,3.73,0.89,3.73,3.05c0,3.72,0.08,26.23,0.08,38.15c0,10.58-6.97,1.31-7.86,0.57","M39.2,67.61c5.93-0.23,24.72-2.4,32.25-2.4","M39.12,79.23c5.88-0.35,24.26-1.98,32.13-2.31"],"sha":"9aec6beee762c5c5f8eb3c96ca95040910ed5c5b","source":"kanji/09752.svg"},"白":{"paths":["M55,13c0.38,1.5,0,3.25-0.57,4.29C51.32,22.93,46,31.12,36.81,40.22","M25.5,40.47c1.14,1.14,1.63,2.81,1.63,4.63c0,1.55,0.95,32.47,1.32,47.14c0.06,2.58,0.13,4.66,0.18,6","M28.27,43.98c13.98-1.73,39.08-4.47,49.67-5.48c5.19-0.5,7.37,0.76,7.06,5.38c-0.62,9.12-2.09,30.3-3.29,46.88c-0.17,2.42-0.33,4.65-0.46,6.57","M29.13,67.44C42.25,66,72.38,63.62,82.57,63.4","M29.69,94.49C43,93.75,66.62,92,80.19,91.41"],"sha":"3fa6bc1c46f59477bf934d934ab744041e277d7c","source":"kanji/0767d.svg"},"黒":{"paths":["M29.11,18.41c0.8,0.8,1.14,1.84,1.4,3.33c1.05,6.1,2.44,15.14,3.45,22.03c0.2,1.34,0.38,2.59,0.54,3.73","M31.26,20.14c14.95-1.85,32.51-3.41,46.55-4.69c3.6-0.33,4.93,2.06,4.76,3.76c-0.35,3.51-2.57,13.12-4.73,20.58c-0.5,1.74-0.77,2.63-1.27,4.07","M33.82,32.24c6.81-0.74,37.68-3.74,45.65-3.91","M35.47,43.91c11.53-1.16,28.06-3.11,41.12-3.86","M53.29,19.56c0.98,0.93,1.45,1.98,1.49,3.11C55.14,32.86,55.05,57.6,55,67.75","M33.88,57.14c1.48,0.28,4.2,0.38,5.68,0.28c9.66-0.67,21.01-2.54,32.19-3.22c2.46-0.15,3.95,0.13,5.19,0.27","M20.63,70.47c2.16,0.4,6.14,0.56,8.29,0.4c18.27-1.37,34.62-3,52.13-3.34c3.6-0.07,5.77,0.19,7.57,0.39","M24.75,81.88c-1.27,6.05-7.36,13.11-9,14.62","M42,79.5c1.71,2.87,4.25,10.5,3.76,15.25","M62.75,78.5c2.65,2.69,6.5,10.5,6.5,15.25","M83.71,79.08c4.27,2.63,11.03,10.8,12.1,14.88"],"sha":"c82772d782e6613eb1742bb9736145bc4a4f0cbd","source":"kanji/09ed2.svg"},"色":{"paths":["M45.25,13.25c0.17,1.43-0.1,2.57-0.83,3.84c-3.13,5.47-13.88,15.19-21.17,20.16","M45,18.63c1,0.37,2.33,0.44,4.03,0.25c5.6-0.63,11.85-1.63,15.41-1.89c2.57-0.19,3.31,1.14,1.81,2.76C61.69,24.69,55.75,32.25,51,39","M26.86,42.28c1.64,1.35,5.23,0.67,6.68,0.46c14.93-2.18,31.33-4.39,39.68-5.21c2.79-0.27,3.92,1.73,3.69,3.81c-0.4,3.68-1.02,8.04-1.65,13.54c-0.12,1.09-0.38,2.12-0.38,3.5","M50.66,42.39c0.91,0.91,1.62,2.37,1.45,3.91c-0.6,5.45-0.85,7.45-1.1,11.7","M30.1,61.37c4.1-0.3,32.05-3.82,43.4-5.11","M28.11,43.28c0.64,0.72,0.97,1.42,0.97,2.95c0,9.03-0.08,27.91-0.08,33.28c0,14.5,3.25,15.87,29.84,15.87c29.16,0,30.18-2.62,30.18-13.12"],"sha":"d1db2d58e51beee043c40415e3d24b5bdac0aa19","source":"kanji/08272.svg"},"魚":{"paths":["M48,13c0.14,1.21-0.07,2.22-0.59,3.32C45.08,21.29,37,30.31,26.25,36","M49,19.13c1.25,0.37,2.35,0.4,3.8,0.24c4.73-0.53,10.95-1.37,14.14-2.13c2.5-0.6,3.69,1.64,2.06,3.51c-4.94,5.7-9.5,11.12-14.25,17.25","M27.49,40.98c1.2,1.2,1.88,2.4,2.11,3.82c0.85,5.2,2.43,14.61,3.41,22.71c0.17,1.36,0.32,2.69,0.47,3.96","M30.27,42.78C45.25,40.62,67,37.75,78.41,37.3c3.85-0.15,5.83,1.46,5.59,3.95c-0.5,5.12-1.85,15.04-3.39,23.73c-0.2,1.15-0.41,2.25-0.61,3.27","M53.75,41.5c1,0.75,1.12,1.88,1.16,2.98C55.13,50.39,55,65.45,55,66.25","M32.47,55.61C43.5,54.38,69.88,52,81.21,51.64","M34.2,69.54c12.92-1.29,30.42-3.04,45.8-3.79","M26.25,81c0,5.25-5.75,13-7.25,14.5","M42.52,79.08c3.15,2.76,6.15,10.84,6.94,15.13","M62.37,77.83c3.15,2.76,8.15,11.34,8.93,15.63","M84.27,78.58c4.16,2.63,10.75,10.8,11.79,14.88"],"sha":"a1fd1ae3e98b9776fbcff5440d8c15aec2db541e","source":"kanji/09b5a.svg"},"犬":{"paths":["M18.38,46.36c2.37,0.64,5.38,0.73,7.74,0.47c14.39-1.58,36.51-4.46,51.25-5.75c2.51-0.22,6-0.33,7.89,0.42","M50.25,15.75c1,1.08,1.61,2.16,1.74,4.32C53.75,48.25,46.5,79.75,17,92.25","M51.5,45c8.29,11.97,23.78,31.58,35.16,41.85c2.37,2.14,4.59,4.15,8.09,5.4","M67.33,20.25c6.9,3.89,8.78,6.85,10.92,10.5"],"sha":"f31f50698e871997fe365ae24443fbc1995a2de3","source":"kanji/072ac.svg"}});
+Object.assign(KANJI_DETAILS,{
+  "天": {
+    "parts": [
+      [
+        "一",
+        "Trazo horizontal superior"
+      ],
+      [
+        "大",
+        "Figura con brazos extendidos"
+      ]
+    ],
+    "primary": "てん",
+    "on": "てん",
+    "kun": "あめ・あま",
+    "other": [
+      [
+        "あま",
+        "天の川, Vía Láctea."
+      ],
+      [
+        "あめ",
+        "Lectura literaria de 天, de menor prioridad para esta lección."
+      ]
+    ],
+    "usage": "天 (てん) aparece en palabras como 天気 y 天国. Para nombrar el cielo que ves al mirar hacia arriba, 空 (そら) suele ser la opción cotidiana. 天の川 conserva la lectura あま y designa la Vía Láctea.",
+    "meaningMemo": "Imagina una persona con los brazos abiertos. Dibuja una línea muy alta sobre su cabeza para representar el cielo.",
+    "readingMemo": "Imagina un cartel que dice «TEN cuidado» justo encima de la cabeza. La primera palabra te recuerda la lectura, que termina con una mora nasal.",
+    "hint": "Recupera el imperativo del cartel de la ficha. El sonido final es nasal.",
+    "examples": [
+      [
+        "天気予報",
+        "てんきよほう",
+        "pronóstico del tiempo"
+      ],
+      [
+        "天国",
+        "てんごく",
+        "paraíso o cielo"
+      ],
+      [
+        "天井",
+        "てんじょう",
+        "techo interior"
+      ],
+      [
+        "天然",
+        "てんねん",
+        "natural o de origen natural"
+      ],
+      [
+        "天の川",
+        "あまのがわ",
+        "Vía Láctea"
+      ],
+      [
+        "天才",
+        "てんさい",
+        "genio o persona de talento excepcional"
+      ]
+    ]
+  },
+  "赤": {
+    "parts": [
+      [
+        "土",
+        "Silueta parecida a 土 arriba"
+      ],
+      [
+        "",
+        "Cuatro trazos debajo"
+      ]
+    ],
+    "primary": "あか",
+    "on": "せき・しゃく",
+    "kun": "あか・あか（い）・あか（らむ）・あか（らめる）",
+    "other": [
+      [
+        "せき",
+        "赤道, ecuador. 赤外線, rayos infrarrojos."
+      ],
+      [
+        "しゃく",
+        "Lectura de 赤 en 赤銅 (しゃくどう), una aleación de cobre y oro."
+      ]
+    ],
+    "usage": "赤 (あか) nombra el color y 赤い (あかい) lo describe. 赤ちゃん significa bebé; se aprende como palabra completa.",
+    "meaningMemo": "Imagina unas brasas bajo una capa de tierra. Su brillo te ayuda a recordar el color de 赤.",
+    "readingMemo": "Imagina que señalas la brasa diciendo «¡ACÁ está!». Las dos sílabas de acá aproximan la lectura japonesa.",
+    "hint": "Recuerda el adverbio que usas para señalar algo cerca de ti en la escena de las brasas.",
+    "examples": [
+      [
+        "赤い",
+        "あかい",
+        "rojo, adjetivo"
+      ],
+      [
+        "赤い花",
+        "あかいはな",
+        "flor roja"
+      ],
+      [
+        "赤信号",
+        "あかしんごう",
+        "luz roja del semáforo"
+      ],
+      [
+        "赤字",
+        "あかじ",
+        "déficit o números rojos"
+      ],
+      [
+        "赤道",
+        "せきどう",
+        "ecuador terrestre"
+      ],
+      [
+        "真っ赤",
+        "まっか",
+        "completamente rojo o rojo intenso"
+      ]
+    ]
+  },
+  "青": {
+    "parts": [
+      [
+        "",
+        "Tres líneas atravesadas por una vertical"
+      ],
+      [
+        "月",
+        "Silueta inferior parecida a 月"
+      ]
+    ],
+    "primary": "あお",
+    "on": "せい・しょう",
+    "kun": "あお・あお（い）",
+    "other": [
+      [
+        "せい",
+        "青春, juventud. 青年, joven."
+      ],
+      [
+        "しょう",
+        "緑青 (ろくしょう), pátina verde del cobre."
+      ]
+    ],
+    "usage": "青 (あお) nombra el azul y 青い (あおい) lo describe. En expresiones como 青信号 y 青りんご, 青 puede referirse a algo que en español llamamos verde. Para nombrar el verde como color, practica 緑 (みどり).",
+    "meaningMemo": "Imagina un cielo despejado sobre una ventana. La parte de abajo parece la ventana por la que lo miras.",
+    "readingMemo": "Al abrir la ventana imagina que dices «¡AH, OH!» mirando el cielo. Las vocales de las dos exclamaciones aproximan la lectura.",
+    "hint": "Recuerda las dos exclamaciones de la ficha. Solo necesitas sus vocales.",
+    "examples": [
+      [
+        "青い",
+        "あおい",
+        "azul, adjetivo"
+      ],
+      [
+        "青信号",
+        "あおしんごう",
+        "luz verde del semáforo"
+      ],
+      [
+        "青りんご",
+        "あおりんご",
+        "manzana verde"
+      ],
+      [
+        "青年",
+        "せいねん",
+        "joven"
+      ],
+      [
+        "青春",
+        "せいしゅん",
+        "juventud"
+      ],
+      [
+        "真っ青",
+        "まっさお",
+        "azul intenso o muy pálido, según el contexto"
+      ]
+    ]
+  },
+  "白": {
+    "parts": [
+      [
+        "",
+        "Pequeño trazo inclinado arriba"
+      ],
+      [
+        "日",
+        "Contorno inferior parecido a 日"
+      ]
+    ],
+    "primary": "しろ",
+    "on": "はく・びゃく",
+    "kun": "しろ・しら・しろ（い）",
+    "other": [
+      [
+        "しら",
+        "白髪, canas. 白雪, nieve blanca."
+      ],
+      [
+        "はく",
+        "白紙, papel en blanco. 白鳥, cisne."
+      ],
+      [
+        "びゃく",
+        "白夜, noche blanca."
+      ]
+    ],
+    "usage": "白 (しろ) nombra el color y 白い (しろい) es el adjetivo. Algunos compuestos usan しら, como 白髪. También encontrarás las lecturas on はく y びゃく.",
+    "meaningMemo": "Imagina una etiqueta vacía. El trazo de arriba es la pequeña pestaña por donde la despegas.",
+    "readingMemo": "Pega la etiqueta a una taza con un poco de espuma. En la escena dices «SHH» y luego recuerdas el inicio de ROtulador. Piensa en dos moras y abre el primer sonido con una i.",
+    "hint": "Recuerda el gesto de silencio y el objeto con el que ibas a escribir en la etiqueta.",
+    "examples": [
+      [
+        "白い",
+        "しろい",
+        "blanco, adjetivo"
+      ],
+      [
+        "白い犬",
+        "しろいいぬ",
+        "perro blanco"
+      ],
+      [
+        "白髪",
+        "しらが",
+        "canas"
+      ],
+      [
+        "白鳥",
+        "はくちょう",
+        "cisne"
+      ],
+      [
+        "白夜",
+        "びゃくや",
+        "noche blanca"
+      ],
+      [
+        "真っ白",
+        "まっしろ",
+        "completamente blanco"
+      ]
+    ]
+  },
+  "黒": {
+    "parts": [
+      [
+        "里",
+        "Silueta superior parecida a 里"
+      ],
+      [
+        "灬",
+        "Cuatro puntos inferiores"
+      ]
+    ],
+    "primary": "くろ",
+    "on": "こく",
+    "kun": "くろ・くろ（い）",
+    "other": [
+      [
+        "こく",
+        "黒板, pizarra. 黒曜石, obsidiana."
+      ]
+    ],
+    "usage": "黒 (くろ) nombra el color y 黒い (くろい) lo describe. 黒字 son números negros o superávit; compáralo con 赤字, déficit.",
+    "meaningMemo": "Imagina una bandeja encima de unas brasas. Cuando la levantas, el hollín se ha pegado a la parte de abajo.",
+    "readingMemo": "En la escena usas un CUbo para limpiar el hollín y luego pasas un ROdillo. Los comienzos de esos objetos aproximan las dos moras.",
+    "hint": "Recuerda los dos objetos de limpieza, en el orden en que aparecen en la escena.",
+    "examples": [
+      [
+        "黒い",
+        "くろい",
+        "negro, adjetivo"
+      ],
+      [
+        "黒猫",
+        "くろねこ",
+        "gato negro"
+      ],
+      [
+        "黒字",
+        "くろじ",
+        "superávit"
+      ],
+      [
+        "白黒",
+        "しろくろ",
+        "blanco y negro"
+      ],
+      [
+        "真っ黒",
+        "まっくろ",
+        "completamente negro"
+      ],
+      [
+        "黒曜石",
+        "こくようせき",
+        "obsidiana"
+      ]
+    ]
+  },
+  "色": {
+    "parts": [
+      [
+        "⺈",
+        "Dos trazos arriba"
+      ],
+      [
+        "巴",
+        "Silueta inferior con un gancho"
+      ]
+    ],
+    "primary": "いろ",
+    "on": "しょく・しき",
+    "kun": "いろ",
+    "other": [
+      [
+        "しょく",
+        "一色 (いっしょく), un solo color."
+      ],
+      [
+        "しき",
+        "色彩, colorido o gama de colores."
+      ]
+    ],
+    "usage": "色 (いろ) se usa para preguntar por un color, como en 何色 (なにいろ). Aparece al final de muchos nombres de colores. 茶色 designa el marrón.",
+    "meaningMemo": "Imagina que el gancho de abajo sostiene un muestrario de pintura. Cada tarjeta tiene un tono distinto.",
+    "readingMemo": "Imagina que tomas el muestrario y dices «voy a IR al ROjo». El inicio de ir y rojo te recuerda las dos moras.",
+    "hint": "Recuerda la acción de desplazarte y el tono que ibas a elegir en la escena.",
+    "examples": [
+      [
+        "何色",
+        "なにいろ",
+        "qué color"
+      ],
+      [
+        "水色",
+        "みずいろ",
+        "azul claro"
+      ],
+      [
+        "黄色",
+        "きいろ",
+        "amarillo"
+      ],
+      [
+        "色鉛筆",
+        "いろえんぴつ",
+        "lápiz de color"
+      ],
+      [
+        "色々",
+        "いろいろ",
+        "varios o diversos, frecuente también en hiragana"
+      ],
+      [
+        "色彩",
+        "しきさい",
+        "colorido o gama de colores"
+      ]
+    ]
+  },
+  "魚": {
+    "parts": [
+      [
+        "⺈",
+        "Dos trazos sobre el cuerpo"
+      ],
+      [
+        "田",
+        "Centro cuadriculado parecido a 田"
+      ],
+      [
+        "灬",
+        "Cuatro puntos en la base"
+      ]
+    ],
+    "primary": "さかな",
+    "on": "ぎょ",
+    "kun": "さかな・うお",
+    "other": [
+      [
+        "うお",
+        "魚市場, mercado de pescado."
+      ],
+      [
+        "ぎょ",
+        "金魚, pez dorado. 人魚, sirena."
+      ]
+    ],
+    "usage": "魚 (さかな) puede ser un pez vivo o pescado como alimento. La lectura うお aparece en palabras como 魚市場. En 金魚 y 人魚 se lee ぎょ.",
+    "meaningMemo": "Imagina una cabeza arriba, un cuerpo con escamas en el centro y la cola de cuatro puntas abajo.",
+    "readingMemo": "Imagina que dejas SAL, CArne y NAbos junto al pez para elegir qué preparas. Toma el inicio de esos tres ingredientes para recordar la lectura.",
+    "hint": "Recuerda los tres ingredientes de la escena de cocina, en el mismo orden. La lectura tiene tres moras.",
+    "examples": [
+      [
+        "魚を食べる",
+        "さかなをたべる",
+        "comer pescado"
+      ],
+      [
+        "魚屋",
+        "さかなや",
+        "pescadería"
+      ],
+      [
+        "焼き魚",
+        "やきざかな",
+        "pescado asado"
+      ],
+      [
+        "魚市場",
+        "うおいちば",
+        "mercado de pescado"
+      ],
+      [
+        "人魚",
+        "にんぎょ",
+        "sirena"
+      ],
+      [
+        "魚介類",
+        "ぎょかいるい",
+        "pescados y mariscos"
+      ]
+    ]
+  },
+  "犬": {
+    "parts": [
+      [
+        "大",
+        "Silueta parecida a 大"
+      ],
+      [
+        "丶",
+        "Punto en la parte superior derecha"
+      ]
+    ],
+    "primary": "いぬ",
+    "on": "けん",
+    "kun": "いぬ",
+    "other": [
+      [
+        "けん",
+        "番犬, perro guardián. 盲導犬, perro guía."
+      ]
+    ],
+    "usage": "犬 (いぬ) es la palabra cotidiana para perro. En compuestos como 番犬 y 盲導犬 se lee けん. 子犬 y 小犬 se leen こいぬ; 子犬 se refiere al cachorro y 小犬 puede referirse a un perro pequeño.",
+    "meaningMemo": "Imagina a un perro grande. El punto extra es la chapita que sobresale de su collar cuando corre.",
+    "readingMemo": "Imagina que señalas al perro junto a una NUbe y dices «¿Y la NUbe?». La conjunción y el comienzo de nube aproximan las dos moras.",
+    "hint": "Recuerda la conjunción al comienzo de la pregunta y lo que señalas sobre el perro.",
+    "examples": [
+      [
+        "犬を飼う",
+        "いぬをかう",
+        "tener un perro como mascota"
+      ],
+      [
+        "犬小屋",
+        "いぬごや",
+        "caseta para perro"
+      ],
+      [
+        "犬の散歩",
+        "いぬのさんぽ",
+        "paseo del perro"
+      ],
+      [
+        "番犬",
+        "ばんけん",
+        "perro guardián"
+      ],
+      [
+        "盲導犬",
+        "もうどうけん",
+        "perro guía"
+      ],
+      [
+        "野犬",
+        "やけん",
+        "perro asilvestrado o vagabundo"
+      ]
+    ]
+  }
+});
+Object.assign(DICTIONARY_RADICALS,{
+  "赤": {
+    "n": 155,
+    "strokes": 7,
+    "name": "あか",
+    "roman": "aka",
+    "meaning": "Rojo",
+    "description": "La forma completa actúa como radical. Aparece en una familia reducida de caracteres.",
+    "examples": [
+      [
+        "赧",
+        "enrojecer de vergüenza"
+      ],
+      [
+        "赫",
+        "resplandeciente"
+      ]
+    ]
+  },
+  "青": {
+    "n": 174,
+    "strokes": 8,
+    "name": "あお",
+    "roman": "ao",
+    "meaning": "Azul",
+    "description": "La forma japonesa moderna tiene ocho trazos. 青 también puede aparecer como pieza de caracteres que pertenecen a otras familias.",
+    "examples": [
+      [
+        "静",
+        "silencio o calma"
+      ],
+      [
+        "靖",
+        "pacífico o apaciguar"
+      ]
+    ]
+  },
+  "黒": {
+    "n": 203,
+    "strokes": 11,
+    "name": "くろ",
+    "roman": "kuro",
+    "meaning": "Negro",
+    "description": "El índice se escribe 黒 en su forma japonesa moderna. La forma tradicional 黑 añade un trazo.",
+    "examples": [
+      [
+        "黙",
+        "guardar silencio"
+      ],
+      [
+        "黛",
+        "pigmento oscuro o lápiz para cejas"
+      ]
+    ]
+  },
+  "色": {
+    "n": 139,
+    "strokes": 6,
+    "name": "いろ",
+    "roman": "iro",
+    "meaning": "Color",
+    "description": "色 constituye el radical. Su familia como índice de diccionario es pequeña.",
+    "examples": [
+      [
+        "艶",
+        "brillo o lustre"
+      ],
+      [
+        "艷",
+        "forma antigua de 艶"
+      ]
+    ]
+  },
+  "魚": {
+    "n": 195,
+    "strokes": 11,
+    "name": "うお・うおへん",
+    "roman": "uo / uohen",
+    "meaning": "Pez · pescado",
+    "description": "Al aparecer a la izquierda, 魚 se comprime. Es habitual en caracteres que designan distintos peces.",
+    "examples": [
+      [
+        "鮭",
+        "salmón"
+      ],
+      [
+        "鯛",
+        "besugo"
+      ],
+      [
+        "鯉",
+        "carpa"
+      ],
+      [
+        "鮪",
+        "atún"
+      ]
+    ]
+  },
+  "犬": {
+    "n": 94,
+    "strokes": 4,
+    "name": "いぬ・けものへん",
+    "roman": "inu / kemonohen",
+    "meaning": "Perro · animal",
+    "description": "犬 se escribe con cuatro trazos. Cuando ocupa el lado izquierdo suele reducirse a 犭, de tres trazos.",
+    "examples": [
+      [
+        "猫",
+        "gato"
+      ],
+      [
+        "狼",
+        "lobo"
+      ],
+      [
+        "猿",
+        "mono"
+      ],
+      [
+        "狩",
+        "cazar"
+      ]
+    ]
+  }
+});
+Object.assign(DICTIONARY_RADICAL_BY_KANJI,{
+  "天": {
+    "rad": "大",
+    "loc": "En la clasificación tradicional, 天 se agrupa bajo 大. Visualmente, parece 大 con una línea por encima.",
+    "source": "https://www.kanjipedia.jp/search?k=%E5%A4%A9&kt=1&sk=leftHand",
+    "components": [
+      [
+        "一",
+        "Trazo horizontal superior",
+        "Marca que puedes imaginar sobre la cabeza."
+      ],
+      [
+        "大",
+        "Figura con brazos extendidos",
+        "Radical de diccionario en la clasificación tradicional."
+      ]
+    ]
+  },
+  "赤": {
+    "rad": "赤",
+    "loc": "El carácter completo 赤 es el radical. Para escribirlo, distingue la parte superior y los trazos que se abren debajo.",
+    "source": "https://www.kanjipedia.jp/search?k=%E8%B5%A4&kt=1&sk=leftHand",
+    "components": [
+      [
+        "赤",
+        "Radical de diccionario",
+        "El carácter completo se usa como radical."
+      ],
+      [
+        "土",
+        "Silueta parecida a 土 arriba",
+        "Referencia para recordar la forma."
+      ],
+      [
+        "",
+        "Cuatro trazos debajo",
+        "Observa el gancho y los trazos que se abren a los lados."
+      ]
+    ]
+  },
+  "青": {
+    "rad": "青",
+    "loc": "El carácter completo 青 es el radical. La parte de abajo se parece a 月 en la escritura moderna.",
+    "source": "https://www.kanjipedia.jp/kanji/0003865600",
+    "components": [
+      [
+        "青",
+        "Radical de diccionario",
+        "El carácter completo se usa como radical."
+      ],
+      [
+        "",
+        "Tres líneas atravesadas por una vertical",
+        "Reconoce la parte superior del carácter."
+      ],
+      [
+        "月",
+        "Silueta inferior parecida a 月",
+        "Es una referencia gráfica para escribirla."
+      ]
+    ]
+  },
+  "白": {
+    "rad": "白",
+    "loc": "El carácter completo 白 es el radical. Se reconoce por el pequeño trazo inclinado encima del contorno.",
+    "source": "https://www.kanjipedia.jp/search?k=%E7%99%BD&kt=1&sk=leftHand",
+    "components": [
+      [
+        "白",
+        "Radical de diccionario",
+        "El carácter completo se usa como radical."
+      ],
+      [
+        "",
+        "Pequeño trazo inclinado arriba",
+        "Distingue este carácter de 日."
+      ],
+      [
+        "日",
+        "Contorno inferior parecido a 日",
+        "Referencia gráfica para recordar la forma."
+      ]
+    ]
+  },
+  "黒": {
+    "rad": "黒",
+    "loc": "El carácter completo 黒 es el radical en su forma japonesa moderna. Se escribe con once trazos; la forma tradicional 黑 tiene doce.",
+    "source": "https://www.kanjipedia.jp/kanji/0002380300",
+    "components": [
+      [
+        "黒",
+        "Radical de diccionario",
+        "El carácter completo se usa como radical."
+      ],
+      [
+        "里",
+        "Silueta superior parecida a 里",
+        "Sirve como guía visual para distinguir la parte de arriba."
+      ],
+      [
+        "灬",
+        "Cuatro puntos inferiores",
+        "Dibujan la base del carácter; el radical es el conjunto."
+      ]
+    ]
+  },
+  "色": {
+    "rad": "色",
+    "loc": "El carácter completo 色 es el radical. Distingue los dos trazos de arriba y la forma curva de abajo.",
+    "source": "https://www.kanjipedia.jp/search?k=%E8%89%B2&kt=1&sk=leftHand",
+    "components": [
+      [
+        "色",
+        "Radical de diccionario",
+        "El carácter completo se usa como radical."
+      ],
+      [
+        "⺈",
+        "Dos trazos arriba",
+        "Sección superior para guiar la escritura."
+      ],
+      [
+        "巴",
+        "Silueta inferior con un gancho",
+        "Úsala como referencia visual para recordar el cierre del carácter."
+      ]
+    ]
+  },
+  "魚": {
+    "rad": "魚",
+    "loc": "El carácter completo 魚 es el radical. Aparece a la izquierda en varios nombres de peces.",
+    "source": "https://www.kanjipedia.jp/kanji/0001450900",
+    "components": [
+      [
+        "魚",
+        "Radical de diccionario",
+        "El carácter completo se usa como radical."
+      ],
+      [
+        "⺈",
+        "Dos trazos sobre el cuerpo",
+        "Puedes imaginar la cabeza en esta parte."
+      ],
+      [
+        "田",
+        "Centro cuadriculado parecido a 田",
+        "Guía visual para dibujar el cuerpo."
+      ],
+      [
+        "灬",
+        "Cuatro puntos en la base",
+        "Puedes imaginarlos como una cola extendida."
+      ]
+    ]
+  },
+  "犬": {
+    "rad": "犬",
+    "loc": "El radical es el carácter completo 犬. Su variante izquierda es 犭, de tres trazos.",
+    "source": "https://www.kanjipedia.jp/kanji/0001892600",
+    "components": [
+      [
+        "犬",
+        "Radical de diccionario",
+        "El carácter completo se usa como radical."
+      ],
+      [
+        "大",
+        "Silueta parecida a 大",
+        "Punto de partida para dibujar el cuerpo."
+      ],
+      [
+        "丶",
+        "Punto en la parte superior derecha",
+        "Distingue 犬 de 大."
+      ]
+    ]
+  }
+});
+
 function detailData(i){return KANJI_DETAILS[i.k]||{parts:[[i.k,i.parts]],primary:i.read.split(" / ")[0],on:"",kun:"",usage:"Aprende la lectura en palabras reales.",meaningMemo:i.memo,readingMemo:READING_CUES[i.id]?.[0]||"",hint:READING_CUES[i.id]?.[1]||"",examples:i.extra?[i.extra]:[]};}
 
 function strokeDiagram(paths, step, animated=false){
