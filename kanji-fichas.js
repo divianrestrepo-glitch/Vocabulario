@@ -13616,7 +13616,7 @@ Object.assign(KANJI_DETAILS,{
     "usage": "手 (て) es mano y, según el contexto, puede referirse al brazo o a una técnica. 手を洗う significa lavarse las manos; 手を上げる, levantar la mano. 手紙 significa carta de correspondencia; no se interpreta literalmente como papel de la mano. 上手 (じょうず) y 下手 (へた) son adjetivos en な que expresan habilidad o falta de habilidad: 日本語が上手です, habla bien japonés; 絵が下手です, se le da mal dibujar. 得意 (とくい) es una forma frecuente de hablar de aquello que a uno se le da bien. 手伝う (てつだう) significa ayudar.",
     "meaningMemo": "Mira tu mano abierta: imagina los dedos extendidos y el trazo que une la palma con la muñeca. La figura de cuatro trazos se relaciona históricamente con una mano. Cuando se comprime a la izquierda se convierte en 扌, que ya estudiaste con 持.",
     "readingMemo": "Imagina que sostienes una taza de TÉ con una mano. La palabra té aproxima la única mora て. Usa la escena de escribir una carta a mano para recuperar la misma lectura en 手紙. Para しゅ, practica 選手.",
-    "hint": "Recuerda la bebida caliente que sostienes en una mano; es una sola mora.",
+    "hint": "Imagina la taza que sostienes en la escena de la ficha y recuerda qué había dentro. La lectura tiene una sola mora.",
     "examples": [
       [
         "手",
@@ -13847,7 +13847,7 @@ Object.assign(KANJI_DETAILS,{
     "usage": "首 (くび) significa cuello en el uso cotidiano. 手首 (てくび) es muñeca; 足首 (あしくび), tobillo. 首輪 (くびわ) significa collar de un animal. しゅ aparece en 首都 (capital), 首相 (primer ministro) y 部首 (radical de diccionario), palabra que resulta útil para estudiar kanji. 首 también representa la cabeza, el comienzo o la persona que dirige un grupo en ciertos compuestos. No confundas 首 (cuello) con 頭 (あたま, cabeza) en el vocabulario cotidiano.",
     "meaningMemo": "Imagina la cabeza de una persona con dos mechones de pelo encima y la parte del cuello que sostiene la cabeza. La forma antigua representaba la cabeza humana; la escena sirve para recordar la grafía moderna. No confundas su parte inferior con 目 sin el trazo adicional de arriba.",
     "readingMemo": "Imagina que CU-bres tu cuello con una bufanda BI-color. CU-BI aproxima く・び. Practica 手首 y 足首 para reutilizar la lectura sin inventar una palabra nueva.",
-    "hint": "Recuerda las sílabas iniciales de cubrir y bicolor, en la escena de la bufanda.",
+    "hint": "Recuerda la escena de la bufanda de dos colores. La lectura tiene dos moras y la segunda empieza con b.",
     "examples": [
       [
         "首",
@@ -13922,7 +13922,7 @@ Object.assign(KANJI_DETAILS,{
     "usage": "道 (みち) significa camino, calle o vía. 道を歩く (みちをあるく), caminar por el camino; この道をまっすぐ行く, seguir recto por esta calle. 道路 (どうろ) es carretera o vía. 道具 (どうぐ) es herramienta o utensilio; 書道, 弓道 y 柔道 utilizan 道 en el sentido de disciplina o camino de aprendizaje. En 北海道 (ほっかいどう), Hokkaidō, también se lee どう. La lectura とう se encuentra en 神道 (しんとう). Para hablar de indicaciones, combina 道 con 右, 左, 前, 後 y 駅, que ya estudiaste.",
     "meaningMemo": "Imagina una persona que dirige la mirada hacia delante y sigue un camino. Su cabeza 首 te orienta, y 辶 dibuja el recorrido. Reutiliza el radical de movimiento de 週 y el carácter anterior 首. Esta escena de orientación es una ayuda de memoria; la formación histórica es más compleja.",
     "readingMemo": "Imagina que alguien te dice «MI CHIca conoce el camino de regreso». Las dos sílabas destacadas aproximan み・ち. Para どう, recupera el sonido final de 弓道 y 書道, dos disciplinas que ya conoces.",
-    "hint": "Recuerda las dos primeras palabras de la escena de una persona que te guía y el sonido compartido de las disciplinas.",
+    "hint": "Recupera la frase de la ficha sobre quién conoce el camino. La lectura tiene dos moras y las dos comparten la vocal i.",
     "examples": [
       [
         "道",
