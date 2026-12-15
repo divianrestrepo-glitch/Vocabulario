@@ -11,8 +11,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&amp;family=DM+Sans:wght@400;500;700&amp;display=swap">
 <script src="tema.js"></script>
-<link rel="stylesheet" href="estilos.css?v=1.13.4">
-<script src="version.js?v=1.13.8" defer></script>
+<link rel="stylesheet" href="estilos.css?v=1.13.9">
+<script src="version.js?v=1.13.9" defer></script>
 <script src="meguru.js" defer></script>
 </head>
 <body class="study">
@@ -89,7 +89,8 @@
       <form id="cumulative-form" novalidate>
         <label id="cumulative-label" for="cumulative-answer"></label>
         <p id="cumulative-help" class="note"></p>
-        <input id="cumulative-answer" type="text" autocomplete="off" autocapitalize="none" spellcheck="false" aria-describedby="cumulative-help">
+        <input id="cumulative-answer" type="text" autocomplete="off" autocapitalize="none" spellcheck="false" inputmode="none" readonly aria-describedby="cumulative-help">
+        <div id="cumulative-keyboard" class="study-keyboard" role="group" aria-label="Teclado de práctica" hidden></div>
         <div class="actions">
           <button id="cumulative-check" type="submit">Comprobar</button>
           <button id="cumulative-skip" class="quiet" type="button">Pasar</button>
@@ -194,8 +195,9 @@
           </figure>
           <form id="form" novalidate>
             <label id="answer-label" for="answer">Lectura en hiragana</label>
-            <p id="help" class="note">Escribe la lectura en hiragana. Puedes omitir los corchetes.</p>
-            <input id="answer" type="text" autocomplete="off" autocapitalize="none" spellcheck="false" aria-describedby="help usage-hint">
+            <p id="help" class="note">Escribe con letras. El teclado las convierte en hiragana.</p>
+            <input id="answer" type="text" autocomplete="off" autocapitalize="none" spellcheck="false" inputmode="none" readonly aria-describedby="help usage-hint">
+            <div id="keyboard" class="study-keyboard" role="group" aria-label="Teclado de práctica" hidden></div>
             <div class="actions">
               <button id="check" type="submit">Comprobar</button>
               <button id="reveal" class="quiet" type="button">Ver respuesta</button>
@@ -260,13 +262,15 @@
 <script src="ilustraciones.js?v=1.13.7"></script>
 <script src="origenes.js?v=1.13.8"></script>
 <script src="repaso.js?v=1.13.8"></script>
-<script src="acumulativo.js?v=1.13.8"></script>
+<script src="teclado.js?v=1.13.9"></script>
+<script src="acumulativo.js?v=1.13.9"></script>
 <script src="rondas.js?v=1.13.6"></script>
 <script src="respuestas.js?v=1.13.7"></script>
 <script src="progreso.js"></script>
 <script>
 const byId = id => document.getElementById(id);
 const fields = Object.fromEntries("exercise stage round focus-label prompt word usage-hint scene visual mnemonic-back mnemonic-term mnemonic-note mnemonic-use mnemonic-parts mnemonic-controls flip form answer-label answer check reveal feedback result reading meaning usage-detail continue next done done-title done-description difficult-words advance advance-lesson retry-note count bar round-progress round-count round-bar save-note lesson help confetti round-fanfare".split(" ").map(id => [id,byId(id)]));
+const learningKeyboard = createStudyKeyboard(fields.answer,byId("keyboard"));
 const storageKey = "estacion-nihongo-l5-v1";
 const unlockedLessonKey = "estacion-nihongo-unlocked-lesson";
 // Títulos temáticos en español a partir de los diálogos y el vocabulario.
@@ -608,7 +612,7 @@ function renderLearning(moveFocus = false) {
   fields.word.textContent = current.term;
   fields.word.hidden = false;
   fields.word.classList.toggle("compound",current.term.length > 7);
-  fields.form.reset();
+  learningKeyboard.reset(current.asksMeaning);
   fields.answer.disabled = false;
   fields.answer.removeAttribute("aria-invalid");
   fields.check.hidden = false;
@@ -621,7 +625,7 @@ function renderLearning(moveFocus = false) {
   fields.continue.hidden = true;
   fields["answer-label"].textContent = current.asksMeaning ? "Significado" : "Lectura en hiragana";
   fields.help.textContent = current.asksMeaning ? "Puedes usar una traducción equivalente."
-    : "Escribe la lectura en hiragana. Puedes omitir los corchetes.";
+    : "Escribe con letras. El teclado las convierte en hiragana.";
   if (pictured) showPicture();
   if (session.work.feedback) renderLearningFeedback(moveFocus);
   else if (moveFocus) fields.answer.focus();
@@ -726,10 +730,10 @@ function matchesPracticeAnswer(card,answer) {
 
 function finish(revealed) {
   if (session.status !== "question" || session.work.feedback) return;
-  const answer = practiceAnswer(current,fields.answer.value);
+  const answer = practiceAnswer(current,revealed ? "" : learningKeyboard.commit());
   if (!revealed && !answer) {
     fields.answer.setAttribute("aria-invalid","true");
-    fields.help.textContent = current.asksMeaning ? "Escribe el significado o usa «Ver respuesta»." : "Escribe la lectura en hiragana o usa «Ver respuesta».";
+    fields.help.textContent = current.asksMeaning ? "Escribe el significado o usa «Ver respuesta»." : "Escribe la lectura con el teclado o usa «Ver respuesta».";
     fields.answer.focus();
     return;
   }
@@ -757,6 +761,7 @@ function renderLearningFeedback(moveFocus) {
   fields.continue.hidden = false;
   fields.answer.removeAttribute("aria-invalid");
   fields.answer.disabled = true;
+  learningKeyboard.hide();
   fields.check.hidden = true;
   fields.reveal.hidden = true;
   if (moveFocus) fields.next.focus();

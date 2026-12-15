@@ -37,6 +37,7 @@ function cumulativeBatch(entries,schedule,now) {
 function startCumulativeReview() {
   const widget = id => document.getElementById("cumulative-" + id);
   const ui = Object.fromEntries("session lesson count meter word label help form answer check skip feedback result reading meaning detail next done title message more storage".split(" ").map(id => [id,widget(id)]));
+  const keyboard = createStudyKeyboard(ui.answer,widget("keyboard"));
   let schedule = {};
   let queue = [];
   let current;
@@ -107,8 +108,8 @@ function startCumulativeReview() {
     ui.word.classList.toggle("compound",card.term.length > 7);
     ui.label.textContent = card.asksMeaning ? "Escribe el significado en español" : "Escribe la lectura en hiragana";
     ui.help.textContent = card.asksMeaning ? "Puedes usar una traducción equivalente."
-      : "Puedes omitir los corchetes.";
-    ui.form.reset();
+      : "Escribe con letras. El teclado las convierte en hiragana.";
+    keyboard.reset(card.asksMeaning);
     ui.answer.disabled = false;
     ui.answer.removeAttribute("aria-invalid");
     ui.feedback.hidden = true;
@@ -128,11 +129,11 @@ function startCumulativeReview() {
   function finish(skipped) {
     if (!current || awaitingNext) return;
     const {card} = current;
-    const answer = practiceAnswer(card,ui.answer.value);
+    const answer = practiceAnswer(card,skipped ? "" : keyboard.commit());
     if (!skipped && !answer) {
       ui.answer.setAttribute("aria-invalid","true");
       ui.help.textContent = card.asksMeaning ? "Escribe una respuesta o pulsa «Pasar»."
-        : "Escribe la lectura en hiragana o pulsa «Pasar».";
+        : "Escribe la lectura con el teclado o pulsa «Pasar».";
       ui.answer.focus();
       return;
     }
@@ -148,6 +149,7 @@ function startCumulativeReview() {
     ui.feedback.classList.toggle("good",correct);
     ui.feedback.hidden = false;
     ui.answer.disabled = true;
+    keyboard.hide();
     ui.answer.removeAttribute("aria-invalid");
     ui.check.hidden = true;
     ui.skip.hidden = true;
