@@ -9193,6 +9193,855 @@ Object.assign(DICTIONARY_RADICAL_BY_KANJI,{
     ]
   }
 });
+/* Lección 13: lecturas, significados y radicales contrastados con Kanjipedia (enlaces individuales); variantes de 入口 contrastadas con diccionarios japoneses en Kotobank. Trazos KanjiVG © Ulrich Apel, CC BY-SA 3.0. Mnemotecnias y ejemplos originales en español, diferenciados de la etimología. */
+Object.assign(KANJIVG_STROKES,{"入":{"paths":["M54.75,48.75c-0.5,2-1.1,3.2-2.07,4.62C44.22,65.8,27.98,81.44,14.5,88","M36.5,20c8.25,1.38,15.12,34,48.81,62.08c2.71,2.26,5.56,4.8,9.44,6.42"],"sha":"3402c5c64a82d31a6f0016fd4156529043fd9dea","source":"kanji/05165.svg"},"出":{"paths":["M52.76,13.38c1.42,1.42,1.86,2.91,1.86,5.31c0,3.18,0.19,61.81,0.19,68.31","M29.02,36.13c0.98,1.12,1.23,2.87,1.06,4.04c-0.4,2.82-1.02,7.67-2.78,13.4c-0.43,1.41,0.07,2.84,1.55,2.39c10.61-3.24,33.9-5.33,55.97-6.28","M86.31,30.63c0.94,1.37,1.17,3,0.94,4.87c-0.62,5.12-0.86,7.07-1.66,13.48c-0.15,1.19-0.34,1.9-0.51,3.4","M25.27,71.13c1.11,1.11,1.6,2.74,1.31,4.29c-0.53,2.8-1.27,8.92-3.03,14.65c-0.43,1.41,0.57,3.11,2.05,2.64c12.9-4.08,41.9-6.21,59.47-7.03","M85.06,66.88c1.06,1.49,1.56,3.12,1.44,5.37c-0.27,4.8-0.23,9.14-0.45,13.51c-0.08,1.54-0.17,3.17-0.3,4.99"],"sha":"ec9927fbfec33bc3e05da4c750ee12a72a4b6f6d","source":"kanji/051fa.svg"},"市":{"paths":["M52.86,12c1.26,1.26,1.48,2.5,1.48,4.66c0,4.84-0.15,6.46-0.15,8.9","M15.5,28.96c3.65,0.76,7.24,0.69,9.36,0.46c16.74-1.8,45.31-4.8,60.95-5.6c3.62-0.19,5.48,0.04,8.18,0.59","M27.31,46c1.22,1.22,1.6,2.75,1.6,4.61c0,3.34-0.06,19.8-0.16,28.65c-0.02,2.13-0.05,3.8-0.08,4.72","M30.28,48.5c12.28-1.24,45.6-4.38,48.37-4.38c3.6,0,5.35,0.87,5.35,5.09c0,9.3-0.25,21.16-1.4,29.97c-1.06,8.11-6.24,0.06-7.73-1.27","M53.53,32.88c1.17,1.17,1.85,2.87,1.85,4.36c0,5.51-0.27,35.65-0.32,54.26c-0.01,2.28-0.01,4.31-0.01,6"],"sha":"4956e9b9ecefd9e0c0670e1a5db4bf359b35b15b","source":"kanji/05e02.svg"},"町":{"paths":["M11.25,30.5c1.12,1.12,1.5,2.12,1.65,3.26C13.69,39.98,13.97,58,14.54,71c0.08,1.89,0.16,2.49,0.23,4.25","M13.75,32.29c7.37-0.79,21.04-2.87,25.07-3.05c2-0.09,3.01,1.91,2.9,3.93c-0.35,6.55-1.51,24.68-2.05,36.33c-0.07,1.5-0.18,2.62-0.43,3.75","M25.31,31.8c0.94,0.95,1.48,2.28,1.47,3.7c-0.02,6.52,0.13,33.79,0.13,34.55","M14.43,51.84c2.37-0.37,23.45-2.56,25.41-2.56","M15.15,71.79c6.98-0.42,15.85-1.42,24.06-1.88","M49,27.6c1.48,0.42,4.18,0.56,5.66,0.42c10.97-1.02,25.72-2.9,37.18-3.63c2.45-0.16,3.91-0.01,5.16,0.41","M71.77,29.08c1.2,1.2,2,2.75,2,5.81c0,17.98,0,51.3,0,56.3c0,11.06-6.02,2.81-9.21-0.25"],"sha":"7e185ee546cfbc0b24409fe3fcf53dd48e22b5a4","source":"kanji/0753a.svg"},"村":{"paths":["M12.78,39.23c1.97,0.4,3.24,0.35,4.68,0.23c6.92-0.58,18.93-1.85,28.85-2.73c1.44-0.13,1.8-0.18,2.71,0","M34.11,13.5c1.13,1.13,2.29,3,2.29,5.34c0,0.83-0.08,48.97-0.22,67.91c-0.03,3.54-0.05,6.55-0.08,7.5","M35.44,39.32c0,0.93-0.26,1.58-0.6,2.35C30.38,51.75,23,63.5,15.11,72.76","M40.72,48.97c2.53,1.53,6.78,7.28,8.66,11.26","M52.62,41.52c2.29,0.48,4.16,0.6,6.01,0.4c13.35-1.44,23.8-3.3,34.15-3.71c1.83-0.07,4.26-0.22,5.84,0.14","M79.89,13.25c1.49,1.49,2.26,3.12,2.26,5.52c0,14.56,0.32,65.91,0.24,70.87c-0.14,8.74-5.18,4.78-9.71,0.25","M59.58,56.78c2.74,2.07,7.07,8.52,7.75,11.75"],"sha":"4551e01e3a07059539a0f1e50ac844df9d0525d5","source":"kanji/06751.svg"},"雨":{"paths":["M25.75,22.37c1.87,0.4,4.47,0.62,6.32,0.4c11.68-1.39,28.28-3.77,41.25-4.64c2.49-0.17,4.37-0.12,7.18,0.28","M15.5,41.25c1.25,1.5,1.66,3.26,1.89,5.19c1.24,10.69,2.19,26.61,2.66,36.31c0.13,2.7,0.2,5,0.2,6","M18.25,44.25c1.42-0.09,62.76-5.33,69.5-6c2.5-0.25,4.61,1,4.5,3.75c-0.5,12.75-1.77,28.11-6,44.75c-1.88,7.38-5.38,1.88-8.5-1.25","M52.25,23.5C53.31,24.56,54,26.25,54,28c0,0.82-0.25,37.8-0.43,53c-0.04,3.43-0.07,5.74-0.07,6.25","M31,53.5c4.21,1.24,8.95,3.94,11.25,6","M30.5,68.75c3.8,1.26,9.68,5.89,11.75,8","M66.88,48.88c4.98,1.99,10.63,5.97,12.62,7.62","M67.25,66.5c2.75,1,9,5.5,11,7.75"],"sha":"3e6fa1ce273848669f0ea38514b6894ce2f16917","source":"kanji/096e8.svg"},"電":{"paths":["M34.66,16.19c2.31,0.7,4.78,0.25,7.11-0.04c6.03-0.75,16.15-1.97,23.49-2.76c2.19-0.23,4.03-0.14,6.05,0.1","M19.51,29.11c-0.2,5.55-1.93,11.7-3.21,17.3","M20.85,32.18C37.62,30.38,70,25.62,86.4,25.2c9.1-0.24,2.35,6.05-0.78,9.53","M50.92,17.26c1.1,1.1,1.83,2.49,1.83,3.76c0,3.98-0.16,17.08-0.23,23.73c-0.02,2.1-0.04,3.56-0.04,3.89","M32.75,36.46c3.42,0.53,8.09,2.12,9.96,3","M31.25,45c3.16,0.57,8.05,2.68,9.77,3.64","M65.5,33.47c3.66,0.79,7.81,2.37,9.28,3.03","M65.54,41.89c2.82,0.77,6.67,3.06,8.21,4.34","M25.86,55.87c0.89,1.04,1.07,1.52,1.21,2.88c0.47,4.62,2.55,21.84,2.55,22.22c0,0.43,0.19,1.93,0.37,2.79","M28.04,57.11c10.79-1,41.49-4.23,43.85-4.37c4.11-0.24,5.36,1.76,4.73,4.82c-0.27,1.31-2.37,9.94-4.05,17.74c-0.2,0.95-0.69,2.39-0.69,3.04","M29.46,68.34c7.42-0.97,36.17-3.47,44.14-3.8","M31.02,80.34C42.25,79,59.5,77.75,71.25,76.75","M48.42,57.62c1.08,1.13,1.45,2.8,1.45,4.78c0,4.85-0.1,12.75-0.1,18.85c0,12.75,1.48,14.5,20.5,14.5c19.23,0,20.18-2.75,20.18-10.82"],"sha":"76f51c42976c04a0d154e515dd1aca874938e285","source":"kanji/096fb.svg"},"車":{"paths":["M26,26c2.85,0.69,6.1,0.14,8.98-0.1c11.09-0.93,25.8-2.64,38.89-3.51c2.68-0.18,5.22-0.16,7.88,0.23","M27.5,37.92c0.81,0.5,1.83,2.39,1.98,3.05c0.85,3.73,1.83,11.31,2.95,18.54c0.32,2.09,0.41,3.2,0.75,5.24","M30.36,39.49c14.52-1.61,36.14-4.11,47.63-4.5c3.46-0.12,4.17,1.57,4.03,3.08c-0.42,4.32-2.01,13.81-3.5,20.19c-0.21,0.89-0.51,1.87-0.76,3","M32.5,51.25c13.75-1.5,34.25-3.75,47-4.25","M34.25,63.25C46,61.62,65,59.75,77,59.25","M16,77.86c3.62,0.89,7.38,0.77,10.63,0.39c18.51-2.14,39.85-4.55,57.12-5.45c3.05-0.16,6.5-0.05,9.5,0.63","M52.5,11.51c1.36,1.36,2.06,2.78,2.14,6.02c0.03,1.07-0.07,48.79-0.19,70.7c-0.02,4.27-0.05,7.36-0.07,8.65"],"sha":"95e821cbae2846ebaad376ecb14bc729de99683b","source":"kanji/08eca.svg"}});
+Object.assign(KANJI_DETAILS,{
+  "入": {
+    "parts": [
+      [
+        "入",
+        "Dos trazos convergentes que recuerdan una entrada"
+      ]
+    ],
+    "primary": "はい（る）",
+    "on": "にゅう",
+    "kun": "い（る）・い（れる）・は（いる）",
+    "other": [
+      [
+        "い（れる）",
+        "入れる (いれる), meter o introducir algo"
+      ],
+      [
+        "い（る）",
+        "入る (いる), lectura válida en expresiones como 気に入る (きにいる), gustar algo"
+      ],
+      [
+        "にゅう",
+        "入学 (にゅうがく), ingreso en una escuela; 入場 (にゅうじょう), entrada a un recinto"
+      ]
+    ],
+    "usage": "入る (はいる) es entrar; 入れる (いれる) es meter algo. Compara 部屋に入る (へやにはいる), entrar en una habitación, con かばんに本を入れる (かばんにほんをいれる), meter un libro en el bolso. 入る es del grupo I: 入ります (はいります), 入らない (はいらない), 入って (はいって), 入った (はいった). 入れる es del grupo II: 入れます (いれます), 入れない (いれない), 入れて (いれて). En 入口 se prioriza いりぐち; también existen いりくち, はいりぐち y はいりくち. 気に入る se lee きにいる. No confundas はいる con 要る (いる), necesitar, ni 居る (いる), estar o existir.",
+    "meaningMemo": "Imagina el perfil de una tienda de campaña. El trazo de la derecha forma una abertura por la que puedes entrar. Distingue 入 de 人: los dos trazos se unen de otra manera; observa el comienzo y el orden de los trazos en la animación.",
+    "readingMemo": "Aprende 入る junto a una escena real: dices はい (sí) y entras por una puerta. Une はい con る. Para 入れる, recuerda la acción de introducir algo: son verbos diferentes.",
+    "hint": "Recuerda la respuesta afirmativa al pedir permiso para entrar, seguida de la terminación verbal.",
+    "examples": [
+      [
+        "入る",
+        "はいる",
+        "Entrar"
+      ],
+      [
+        "入れる",
+        "いれる",
+        "Meter; introducir"
+      ],
+      [
+        "入ります",
+        "はいります",
+        "Entrar, forma cortés"
+      ],
+      [
+        "入って",
+        "はいって",
+        "Entrar, forma て"
+      ],
+      [
+        "入れて",
+        "いれて",
+        "Meter, forma て"
+      ],
+      [
+        "部屋に入る",
+        "へやにはいる",
+        "Entrar en una habitación"
+      ],
+      [
+        "入学",
+        "にゅうがく",
+        "Ingreso en una escuela"
+      ],
+      [
+        "入場",
+        "にゅうじょう",
+        "Entrada a un recinto"
+      ],
+      [
+        "気に入る",
+        "きにいる",
+        "Gustar; quedar satisfecho con algo"
+      ]
+    ]
+  },
+  "出": {
+    "parts": [
+      [
+        "凵",
+        "Recinto abierto por arriba"
+      ],
+      [
+        "",
+        "Trazos centrales y superiores que sobresalen del recinto"
+      ]
+    ],
+    "primary": "で（る）",
+    "on": "しゅつ・すい",
+    "kun": "で（る）・だ（す）",
+    "other": [
+      [
+        "だ（す）",
+        "出す (だす), sacar, presentar o emitir algo"
+      ],
+      [
+        "しゅつ",
+        "外出 (がいしゅつ), salir de casa; 出発 (しゅっぱつ), partida (con contracción)"
+      ],
+      [
+        "すい",
+        "出納 (すいとう), ingresos y pagos; lectura complementaria"
+      ]
+    ],
+    "usage": "出る es salir, aparecer o participar según el contexto; 出す significa sacar, presentar o emitir algo. 部屋を出る (へやをでる) es salir de una habitación; かばんから本を出す (かばんからほんをだす), sacar un libro del bolso. 出る es del grupo II: 出ます (でます), 出ない (でない), 出て (でて), 出た (でた). 出す es del grupo I: 出します (だします), 出さない (ださない), 出して (だして), 出した (だした). Con 出発 se contrae しゅつ a しゅっ. Recuerda la oposición 入口 / 出口.",
+    "meaningMemo": "Imagina una segunda montaña que sale por encima de la primera. La figura sobresale del recinto inferior: algo ha salido. Es una asociación visual, no una descomposición literal en dos caracteres 山 ni una explicación de su origen.",
+    "readingMemo": "Imagina que sales DE un lugar. El sonido de la preposición de te recuerda で; añade る. Contrasta con 出す (だす): si tú haces salir un objeto, cambia el sonido y la terminación.",
+    "hint": "Recuerda la preposición española de en salir de un lugar y la terminación verbal.",
+    "examples": [
+      [
+        "出る",
+        "でる",
+        "Salir"
+      ],
+      [
+        "出す",
+        "だす",
+        "Sacar; entregar"
+      ],
+      [
+        "出ます",
+        "でます",
+        "Salir, forma cortés"
+      ],
+      [
+        "出て",
+        "でて",
+        "Salir, forma て"
+      ],
+      [
+        "出して",
+        "だして",
+        "Sacar, forma て"
+      ],
+      [
+        "部屋を出る",
+        "へやをでる",
+        "Salir de la habitación"
+      ],
+      [
+        "外出",
+        "がいしゅつ",
+        "Salir de casa"
+      ],
+      [
+        "出発",
+        "しゅっぱつ",
+        "Partida; salida"
+      ],
+      [
+        "出かける",
+        "でかける",
+        "Salir de casa; ir a algún lugar"
+      ],
+      [
+        "非常口",
+        "ひじょうぐち",
+        "Salida de emergencia"
+      ]
+    ]
+  },
+  "市": {
+    "parts": [
+      [
+        "亠",
+        "Cubierta superior"
+      ],
+      [
+        "巾",
+        "Tela; paño colgante"
+      ]
+    ],
+    "primary": "し・いち",
+    "on": "し",
+    "kun": "いち",
+    "other": [
+      [
+        "し",
+        "Ciudad o municipio: 京都市 (きょうとし), ciudad de Kioto; 市役所 (しやくしょ), ayuntamiento"
+      ],
+      [
+        "いち",
+        "Mercado: 朝市 (あさいち), mercado matutino; 市場 (いちば), mercado de puestos"
+      ]
+    ],
+    "usage": "市 se lee し cuando indica una ciudad como municipio: 横浜市 (よこはまし), ciudad de Yokohama. いち se refiere a un mercado. 市場 se lee normalmente いちば si hablamos de puestos o un lugar donde se compra; しじょう si se trata del mercado como ámbito económico, por ejemplo el mercado financiero. 町 (まち) se usa en el lenguaje cotidiano para pueblo, barrio o zona urbana, sin exigir que sea un municipio de tipo 市.",
+    "meaningMemo": "Imagina una plaza de mercado con puestos cubiertos por telas. El techo de arriba y el paño de abajo te ayudan a reconocer 市. Los mercados reúnen a personas en un centro urbano. Esta es una ayuda visual, no su etimología.",
+    "readingMemo": "Para ciudad, asocia し al comienzo de la palabra inglesa city; el sonido es aproximado. Para mercado, recuerda que 市場 (いちば) comienza con el mismo sonido que 一 (いち). Imagina un único puesto de mercado.",
+    "hint": "Recuerda el sonido inicial de city o la lectura de 一, según el sentido.",
+    "examples": [
+      [
+        "市",
+        "し",
+        "Ciudad; municipio"
+      ],
+      [
+        "市",
+        "いち",
+        "Mercado"
+      ],
+      [
+        "市役所",
+        "しやくしょ",
+        "Ayuntamiento"
+      ],
+      [
+        "京都市",
+        "きょうとし",
+        "Ciudad de Kioto"
+      ],
+      [
+        "市民",
+        "しみん",
+        "Ciudadano; residente de una ciudad"
+      ],
+      [
+        "朝市",
+        "あさいち",
+        "Mercado matutino"
+      ],
+      [
+        "市場",
+        "しじょう",
+        "Mercado en sentido económico"
+      ],
+      [
+        "都市",
+        "とし",
+        "Ciudad; centro urbano"
+      ],
+      [
+        "市内",
+        "しない",
+        "Dentro de la ciudad"
+      ]
+    ]
+  },
+  "町": {
+    "parts": [
+      [
+        "田",
+        "Arrozal; terreno dividido"
+      ],
+      [
+        "丁",
+        "Forma de clavo o marca de división"
+      ]
+    ],
+    "primary": "まち",
+    "on": "ちょう",
+    "kun": "まち",
+    "other": [
+      [
+        "ちょう",
+        "En topónimos y vocabulario administrativo: 町内 (ちょうない), zona o comunidad local; 町長 (ちょうちょう), alcalde de un pueblo"
+      ]
+    ],
+    "usage": "町 (まち) significa pueblo, barrio, localidad o zona de una ciudad. 街 (まち) se utiliza también para una zona urbana, especialmente cuando se enfatizan sus calles y edificios. En términos administrativos y nombres de lugares, 町 puede leerse ちょう o まち. No supongas una única lectura para todos los topónimos. Distingue 市 (し), municipio con categoría de ciudad, y 村 (むら), aldea o municipio rural.",
+    "meaningMemo": "Imagina un arrozal dividido en parcelas, al lado de un poste que señala la primera calle de un pueblo. El terreno y la marca te ayudan a reconstruir 町. No hace falta que todos los pueblos tengan arrozales: es una asociación gráfica.",
+    "readingMemo": "Imagina un pueblo donde te comes un MAíz CHIquito en la plaza. Las sílabas MA-CHI recuerdan まち. Para ちょう, asocia el sonido con 町内.",
+    "hint": "Recuerda las primeras sílabas de las dos palabras que describen el maíz de la plaza.",
+    "examples": [
+      [
+        "町",
+        "まち",
+        "Pueblo; barrio; localidad"
+      ],
+      [
+        "この町",
+        "このまち",
+        "Este pueblo o barrio"
+      ],
+      [
+        "町の中",
+        "まちのなか",
+        "Dentro de la localidad"
+      ],
+      [
+        "下町",
+        "したまち",
+        "Barrio tradicional popular"
+      ],
+      [
+        "町長",
+        "ちょうちょう",
+        "Alcalde de un pueblo"
+      ],
+      [
+        "街",
+        "まち",
+        "Zona urbana; calles (grafía relacionada)"
+      ],
+      [
+        "町内会",
+        "ちょうないかい",
+        "Asociación vecinal (complementario)"
+      ]
+    ]
+  },
+  "村": {
+    "parts": [
+      [
+        "木",
+        "Árbol; madera"
+      ],
+      [
+        "寸",
+        "Unidad tradicional de longitud; forma de medida"
+      ]
+    ],
+    "primary": "むら",
+    "on": "そん",
+    "kun": "むら",
+    "other": [
+      [
+        "そん",
+        "農村 (のうそん), comunidad agrícola; 山村 (さんそん), aldea de montaña; 市町村 (しちょうそん), municipios"
+      ]
+    ],
+    "usage": "村 (むら) es una aldea, pueblo rural o municipio de categoría de aldea. そん se utiliza en compuestos como 農村 y 市町村. La diferencia entre 市, 町 y 村 no se reduce al tamaño: en Japón también son categorías municipales. Para el nivel inicial basta distinguir sus significados y lecturas habituales. 村 puede aparecer en apellidos: 中村 (なかむら).",
+    "meaningMemo": "Imagina una aldea rodeada de árboles donde los habitantes miden la madera para construir sus casas. El árbol 木 y la medida 寸 te ayudan a reconstruir 村. Es una historia visual, no una explicación de la etimología.",
+    "readingMemo": "Imagina los MURAles pintados en las paredes de una aldea. Las dos primeras sílabas de murales se aproximan a む・ら. Relaciona el sonido con el lugar rural.",
+    "hint": "Recuerda las primeras sílabas de las pinturas que adornan las paredes de la aldea.",
+    "examples": [
+      [
+        "村",
+        "むら",
+        "Aldea; pueblo rural"
+      ],
+      [
+        "村人",
+        "むらびと",
+        "Habitante de una aldea"
+      ],
+      [
+        "山村",
+        "さんそん",
+        "Aldea de montaña"
+      ],
+      [
+        "市町村",
+        "しちょうそん",
+        "Municipios: ciudades, pueblos y aldeas"
+      ],
+      [
+        "中村",
+        "なかむら",
+        "Nakamura (apellido)"
+      ],
+      [
+        "村の中",
+        "むらのなか",
+        "Dentro de la aldea"
+      ]
+    ]
+  },
+  "雨": {
+    "parts": [
+      [
+        "雨",
+        "Nube o cubierta superior, con gotas de lluvia en el interior"
+      ]
+    ],
+    "primary": "あめ",
+    "on": "う",
+    "kun": "あめ・あま",
+    "other": [
+      [
+        "あま",
+        "雨雲 (あまぐも), nube de lluvia; 雨具 (あまぐ), artículos para la lluvia"
+      ],
+      [
+        "う",
+        "雨天 (うてん), tiempo lluvioso; 豪雨 (ごうう), lluvia intensa"
+      ]
+    ],
+    "usage": "雨 (あめ) significa lluvia; 雨が降る (あめがふる) es llover. 雨です indica que llueve o hay tiempo lluvioso. あま aparece en compuestos como 雨雲; う en 雨天. 飴 también se lee あめ, pero significa caramelo y es otro carácter. La cubierta de lluvia forma el radical de 電, 雪 y otros caracteres relacionados originalmente con fenómenos atmosféricos.",
+    "meaningMemo": "Imagina que miras por una ventana mientras caen cuatro gotas de lluvia. Las líneas forman la ventana y las cuatro marcas interiores son las gotas. Reconoce la misma cubierta con gotas arriba de 電.",
+    "readingMemo": "Imagina que al comenzar la lluvia una amiga llamada Ame te presta un paraguas. Relaciona ese nombre con las dos moras あ・め. Repite 雨の日 y 大雨 en voz alta para consolidar el sonido en palabras reales.",
+    "hint": "Recuerda la escena de las cuatro gotas y la lectura nativa de dos moras.",
+    "examples": [
+      [
+        "雨",
+        "あめ",
+        "Lluvia"
+      ],
+      [
+        "雨が降る",
+        "あめがふる",
+        "Llover"
+      ],
+      [
+        "雨の日",
+        "あめのひ",
+        "Día lluvioso"
+      ],
+      [
+        "雨雲",
+        "あまぐも",
+        "Nube de lluvia"
+      ],
+      [
+        "雨具",
+        "あまぐ",
+        "Artículos para la lluvia"
+      ],
+      [
+        "雨天",
+        "うてん",
+        "Tiempo lluvioso"
+      ],
+      [
+        "小雨",
+        "こさめ",
+        "Llovizna"
+      ],
+      [
+        "梅雨",
+        "つゆ／ばいう",
+        "Temporada de lluvias"
+      ]
+    ]
+  },
+  "電": {
+    "parts": [
+      [
+        "雨",
+        "Lluvia; cubierta superior"
+      ],
+      [
+        "",
+        "Forma inferior con un trazo curvo que sale hacia la derecha"
+      ]
+    ],
+    "primary": "でん",
+    "on": "でん",
+    "kun": "いなずま（lectura fuera de las habituales）",
+    "other": [
+      [
+        "でん",
+        "電気 (でんき), electricidad; 電話 (でんわ), teléfono; 電車 (でんしゃ), tren eléctrico"
+      ],
+      [
+        "いなずま",
+        "Relámpago: lectura no habitual de 電, que en el japonés corriente suele escribirse 稲妻 (いなずま)."
+      ]
+    ],
+    "usage": "でん es la lectura cotidiana del carácter en compuestos. 電気 es electricidad o luz eléctrica, 電話 es teléfono, 電車 es tren eléctrico. 電池 (でんち) es pila o batería y 電子 (でんし) significa electrón o electrónico según el compuesto. No se usa normalmente 電 solo para pedir electricidad. El radical 雨 se relaciona con el sentido antiguo de relámpago.",
+    "meaningMemo": "Imagina una tormenta: arriba están la nube y las gotas, y abajo un relámpago recorre el cielo y se curva. De la imagen del rayo pasa a la electricidad de una lámpara. El kanji se reconoce por su cubierta de lluvia y su parte inferior.",
+    "readingMemo": "Asocia でん con una lámpara encendida y repite tres palabras que comienzan igual: 電気, 電話 y 電車. La imagen común de la electricidad te ayuda a recuperar la lectura de dos moras sin una historia fonética artificial.",
+    "hint": "Recuerda el comienzo compartido de las palabras de electricidad, teléfono y tren.",
+    "examples": [
+      [
+        "電気",
+        "でんき",
+        "Electricidad; luz eléctrica"
+      ],
+      [
+        "電話",
+        "でんわ",
+        "Teléfono"
+      ],
+      [
+        "電車",
+        "でんしゃ",
+        "Tren eléctrico"
+      ],
+      [
+        "電池",
+        "でんち",
+        "Pila; batería"
+      ],
+      [
+        "電子",
+        "でんし",
+        "Electrón; electrónico en compuestos"
+      ],
+      [
+        "充電",
+        "じゅうでん",
+        "Carga de una batería"
+      ],
+      [
+        "電気を消す",
+        "でんきをけす",
+        "Apagar la luz"
+      ],
+      [
+        "終電",
+        "しゅうでん",
+        "Último tren"
+      ]
+    ]
+  },
+  "車": {
+    "parts": [
+      [
+        "車",
+        "Forma estilizada de un vehículo y su eje"
+      ]
+    ],
+    "primary": "くるま",
+    "on": "しゃ",
+    "kun": "くるま",
+    "other": [
+      [
+        "しゃ",
+        "電車 (でんしゃ), tren eléctrico; 自転車 (じてんしゃ), bicicleta; 自動車 (じどうしゃ), automóvil"
+      ],
+      [
+        "ぐるま",
+        "Variante sonora en compuestos nativos como 水車 (みずぐるま), rueda hidráulica (también すいしゃ)"
+      ]
+    ],
+    "usage": "車 (くるま) significa vehículo o coche y es la palabra usual para automóvil en conversación. しゃ aparece en compuestos: 電車, 自転車 y 自動車. Para transporte usa 電車で行く (でんしゃでいく), ir en tren; 電車に乗る (でんしゃにのる), subir al tren; 電車を降りる (でんしゃをおりる), bajarse del tren. 列車 (れっしゃ) es tren en sentido más general; 地下鉄 (ちかてつ) es metro. Aprende la lectura completa de cada palabra.",
+    "meaningMemo": "Imagina un carro visto desde arriba: la vertical central es su eje visual y las horizontales forman las partes que lo rodean. La figura rectangular central te ayuda a reconocerlo. Es una asociación gráfica; no identifiques cada trazo con una pieza mecánica histórica.",
+    "readingMemo": "Imagina una carretilla que rueda: «KU-RU» recuerda el giro, y MA completa el nombre del vehículo. Practica く・る・ま mientras visualizas un coche. Distingue くるま de 来る (くる), venir, que solo tiene dos moras.",
+    "hint": "Recuerda el sonido de la palabra venir y una mora adicional para el vehículo.",
+    "examples": [
+      [
+        "車",
+        "くるま",
+        "Coche; vehículo"
+      ],
+      [
+        "自動車",
+        "じどうしゃ",
+        "Automóvil"
+      ],
+      [
+        "自転車",
+        "じてんしゃ",
+        "Bicicleta"
+      ],
+      [
+        "電車に乗る",
+        "でんしゃにのる",
+        "Subir al tren"
+      ],
+      [
+        "電車を降りる",
+        "でんしゃをおりる",
+        "Bajarse del tren"
+      ],
+      [
+        "列車",
+        "れっしゃ",
+        "Tren"
+      ],
+      [
+        "地下鉄",
+        "ちかてつ",
+        "Metro"
+      ],
+      [
+        "駐車場",
+        "ちゅうしゃじょう",
+        "Estacionamiento"
+      ],
+      [
+        "車で行く",
+        "くるまでいく",
+        "Ir en coche"
+      ]
+    ]
+  }
+});
+Object.assign(DICTIONARY_RADICALS,{
+  "入": {
+    "n": 11,
+    "strokes": 2,
+    "name": "いる・いりがしら・いりやね",
+    "roman": "iru / irigashira / iriyane",
+    "meaning": "Entrar · introducir",
+    "description": "Dos trazos que se juntan en la parte superior. Como índice de diccionario se distingue de 人 (persona) y 八 (ocho). Es una familia de pocos caracteres.",
+    "examples": [
+      [
+        "入",
+        "entrar"
+      ],
+      [
+        "全",
+        "total; entero"
+      ],
+      [
+        "內",
+        "forma antigua de 内"
+      ]
+    ]
+  },
+  "凵": {
+    "n": 17,
+    "strokes": 2,
+    "name": "うけばこ・かんにょう",
+    "roman": "ukebako / kannyou",
+    "meaning": "Recinto abierto · recipiente",
+    "description": "Una figura abierta por arriba, que se integra como índice de clasificación en varios caracteres. No siempre aporta el significado literal de recipiente.",
+    "examples": [
+      [
+        "凵",
+        "recinto"
+      ],
+      [
+        "出",
+        "salir"
+      ],
+      [
+        "凹",
+        "cóncavo"
+      ],
+      [
+        "凸",
+        "convexo"
+      ],
+      [
+        "函",
+        "caja"
+      ]
+    ]
+  },
+  "巾": {
+    "n": 50,
+    "strokes": 3,
+    "name": "はば・はばへん・きんべん",
+    "roman": "haba / habahen / kinben",
+    "meaning": "Tela · paño",
+    "description": "Forma de una tela colgante con un trazo vertical central. Aparece en kanji de tejidos y objetos, pero no todos los caracteres clasificados aquí conservan esa relación semántica.",
+    "examples": [
+      [
+        "巾",
+        "paño"
+      ],
+      [
+        "市",
+        "mercado; ciudad"
+      ],
+      [
+        "布",
+        "tela"
+      ],
+      [
+        "帆",
+        "vela de barco"
+      ],
+      [
+        "帽",
+        "sombrero"
+      ],
+      [
+        "帯",
+        "cinturón; banda"
+      ]
+    ]
+  },
+  "雨": {
+    "n": 173,
+    "strokes": 8,
+    "name": "あめ・あめかんむり",
+    "roman": "ame / amekanmuri",
+    "meaning": "Lluvia · fenómenos atmosféricos",
+    "description": "Forma estilizada de gotas que caen desde una cubierta. Como componente superior se llama あめかんむり. Se relaciona con fenómenos del cielo y del tiempo, aunque algunas palabras desarrollaron otros sentidos.",
+    "examples": [
+      [
+        "雨",
+        "lluvia"
+      ],
+      [
+        "電",
+        "electricidad"
+      ],
+      [
+        "雪",
+        "nieve"
+      ],
+      [
+        "雲",
+        "nube"
+      ],
+      [
+        "雷",
+        "trueno"
+      ],
+      [
+        "霧",
+        "niebla"
+      ]
+    ]
+  },
+  "車": {
+    "n": 159,
+    "strokes": 7,
+    "name": "くるま・くるまへん",
+    "roman": "kuruma / kurumahen",
+    "meaning": "Vehículo · rueda",
+    "description": "Representación estilizada de un carro o vehículo. Como radical izquierdo aparece comprimido en otros kanji. Frecuente en vocabulario de movimiento, ruedas y transporte.",
+    "examples": [
+      [
+        "車",
+        "vehículo"
+      ],
+      [
+        "輪",
+        "rueda; anillo"
+      ],
+      [
+        "転",
+        "girar"
+      ],
+      [
+        "軽",
+        "ligero"
+      ],
+      [
+        "輸",
+        "transportar"
+      ],
+      [
+        "軸",
+        "eje"
+      ]
+    ]
+  }
+});
+Object.assign(DICTIONARY_RADICAL_BY_KANJI,{
+  "入": {
+    "rad": "入",
+    "loc": "Todo el carácter es el radical n.º 11, de dos trazos. Aunque se parece a 人 y 八, son tres radicales distintos.",
+    "source": "https://www.kanjipedia.jp/kanji/0005444700",
+    "components": [
+      [
+        "入",
+        "Dos trazos convergentes que recuerdan una entrada",
+        "Radical de diccionario de 入."
+      ]
+    ]
+  },
+  "出": {
+    "rad": "凵",
+    "loc": "El radical clásico es 凵 (n.º 17, dos trazos). Su forma se integra en el contorno de 出; no lo confundas con 山.",
+    "source": "https://www.kanjipedia.jp/kanji/0003214000",
+    "components": [
+      [
+        "凵",
+        "Recinto abierto por arriba",
+        "Radical de diccionario de 出."
+      ],
+      [
+        "",
+        "Trazos centrales y superiores que sobresalen del recinto",
+        "Componente visual de 出."
+      ]
+    ]
+  },
+  "市": {
+    "rad": "巾",
+    "loc": "巾, de tres trazos, es el radical inferior de diccionario. 亠 es la forma superior y no el radical principal.",
+    "source": "https://www.kanjipedia.jp/kanji/0002721600",
+    "components": [
+      [
+        "亠",
+        "Cubierta superior",
+        "Radical n.º 8 en otros caracteres; aquí es un componente."
+      ],
+      [
+        "巾",
+        "Tela; paño colgante",
+        "Radical de diccionario de 市."
+      ]
+    ]
+  },
+  "町": {
+    "rad": "田",
+    "loc": "田 es el radical de clasificación a la izquierda. 丁 funciona históricamente como componente fonético y sirve de pista para la grafía.",
+    "source": "https://www.kanjipedia.jp/kanji/0004781400",
+    "components": [
+      [
+        "田",
+        "Arrozal; terreno dividido",
+        "Radical de diccionario de 町."
+      ],
+      [
+        "丁",
+        "Forma de clavo o marca de división",
+        "Componente fonético histórico de 町."
+      ]
+    ]
+  },
+  "村": {
+    "rad": "木",
+    "loc": "木, a la izquierda, es el radical. 寸 está a la derecha y funciona como componente fonético histórico.",
+    "source": "https://www.kanjipedia.jp/kanji/0004380300",
+    "components": [
+      [
+        "木",
+        "Árbol; madera",
+        "Radical de diccionario de 村."
+      ],
+      [
+        "寸",
+        "Unidad tradicional de longitud; forma de medida",
+        "Componente fonético histórico; radical n.º 41 en otros caracteres."
+      ]
+    ]
+  },
+  "雨": {
+    "rad": "雨",
+    "loc": "Todo el carácter es el radical n.º 173. En la parte superior de 電, 雪 y otros se llama あめかんむり y su forma se adapta al espacio.",
+    "source": "https://www.kanjipedia.jp/kanji/0000315200",
+    "components": [
+      [
+        "雨",
+        "Nube o cubierta superior, con gotas de lluvia en el interior",
+        "Radical de diccionario de 雨."
+      ]
+    ]
+  },
+  "電": {
+    "rad": "雨",
+    "loc": "雨 es el radical de ocho trazos que aparece arriba, en su forma de cubierta. 電 tiene trece trazos en total; la parte inferior no es el radical.",
+    "source": "https://www.kanjipedia.jp/kanji/0005093700",
+    "components": [
+      [
+        "雨",
+        "Lluvia; cubierta superior",
+        "Radical de diccionario de 電."
+      ],
+      [
+        "",
+        "Forma inferior con un trazo curvo que sale hacia la derecha",
+        "Componente visual de 電."
+      ]
+    ]
+  },
+  "車": {
+    "rad": "車",
+    "loc": "Todo el carácter es el radical n.º 159, de siete trazos. A la izquierda de otros caracteres se llama くるまへん.",
+    "source": "https://www.kanjipedia.jp/kanji/0002968300",
+    "components": [
+      [
+        "車",
+        "Forma estilizada de un vehículo y su eje",
+        "Radical de diccionario de 車."
+      ]
+    ]
+  }
+});
 function detailData(i){return KANJI_DETAILS[i.k]||{parts:[[i.k,i.parts]],primary:i.read.split(" / ")[0],on:"",kun:"",usage:"Aprende la lectura en palabras reales.",meaningMemo:i.memo,readingMemo:READING_CUES[i.id]?.[0]||"",hint:READING_CUES[i.id]?.[1]||"",examples:i.extra?[i.extra]:[]};}
 
 function strokeDiagram(paths, step, animated=false){
