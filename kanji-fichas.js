@@ -3444,6 +3444,873 @@ Object.assign(DICTIONARY_RADICAL_BY_KANJI,{
     ]
   }
 });
+/* Unidad de calendario (lección 03): lecturas y radicales contrastados con Kanjipedia. KanjiVG © Ulrich Apel, CC BY-SA 3.0. Mnemotecnias y ejemplos propios. */
+Object.assign(KANJIVG_STROKES,{"日":{"paths":["M31.5,24.5c1.12,1.12,1.74,2.75,1.74,4.75c0,1.6-0.16,38.11-0.09,53.5c0.02,3.82,0.05,6.35,0.09,6.75","M33.48,26c0.8-0.05,37.67-3.01,40.77-3.25c3.19-0.25,5,1.75,5,4.25c0,4-0.22,40.84-0.23,56c0,3.48,0,5.72,0,6","M34.22,55.25c7.78-0.5,35.9-2.5,44.06-2.75","M34.23,86.5c10.52-0.75,34.15-2.12,43.81-2.25"],"sha":"0b7e905d14b2fe078693947749a1ca84557b7f19","source":"kanji/065e5.svg"},"月":{"paths":["M34.25,16.25c1,1,1.48,2.38,1.5,4c0.38,33.62,2.38,59.38-11,73.25","M36.25,19c4.12-0.62,31.49-4.78,33.25-5c4-0.5,5.5,1.12,5.5,4.75c0,2.76-0.5,49.25-0.5,69.5c0,13-6.25,4-8.75,1.75","M37.25,38c10.25-1.5,27.25-3.75,36.25-4.5","M37,58.25c8.75-1.12,27-3.5,36.25-4"],"sha":"f8476e62755ce6348fb191d3f53ed6f24b717563","source":"kanji/06708.svg"},"火":{"paths":["M24.25,34c3.27,3.33,8.5,13,9.5,17.75","M83,27.25c0.5,1.38,0.22,2.74-0.5,4.25c-2.38,5-7.5,12.12-12.75,17.25","M52.5,14.25c1,1.25,1.5,3.12,1.5,5C54,69,39.62,80,21,91.5","M52.75,50c12.49,14.06,25.01,28.42,33.62,36.13c2.7,2.42,4.9,4.02,8.38,4.87"],"sha":"d1622ddcad8aa190b60ae87e4603515fbbae543a","source":"kanji/0706b.svg"},"水":{"paths":["M52.77,15.08c1.08,1.08,1.67,2.49,1.76,5.52c0.4,14.55-0.26,62.16-0.26,67.12c0,9.78-7.52,0.03-9.02-1.22","M17.5,45.75c1.75,0.62,3.73,0.43,5.25,0C25.88,44.88,36.09,41,38.59,40s4.47,1.24,3.75,3.5C39,54,28.25,69,19,74.75","M81.22,27.5c-0.22,1.25-0.72,2.25-1.52,2.97c-5.64,5.1-12.45,9.78-22.45,13.78","M57,46c8.82,10.73,19.23,21.46,28.42,27.42c2.16,1.4,4.52,3,7.08,3.58"],"sha":"106727018825bed7ff683a964c89ebd5b31fb9d9","source":"kanji/06c34.svg"},"木":{"paths":["M19.5,39.86c2.45,0.57,5.23,0.8,8.04,0.57C40.75,39.38,63,36.5,79.78,36.15c2.8-0.06,4.54,0.1,7.34,0.5","M51.75,10.5c1.19,1.19,2,3,2,5c0,8.65,0,55.15-0.14,74.75c-0.03,4.19-0.07,7.15-0.11,8.25","M50.75,39.5c0,1.12-0.61,2.44-1.42,3.95C41.75,57.5,26.7,73.93,15.75,80.25","M54.5,39c4.62,6,23,25.75,31.76,34.61c2.27,2.29,4.61,4.39,7.49,5.64"],"sha":"88915aea803fe18a1fced47ed419eaf925e16510","source":"kanji/06728.svg"},"金":{"paths":["M51.75,11.88c0.25,1.52-0.22,3.57-0.8,4.84C47.73,23.79,33.13,47.1,14.5,58","M52.25,18.25c9.5,7.5,34.14,30.88,37.21,32.67c3.12,1.82,4.14,2.66,5.54,2.83","M34.02,47.08c1.69,0.65,3.85,0.36,5.6,0.21c6.91-0.6,14.33-1.69,23.99-2.64c2.07-0.2,4.1-0.4,6.15,0.12","M30.18,64.96c1.95,0.67,4.47,0.31,6.47,0.12c9.24-0.87,17.42-1.58,31.35-2.53c2.3-0.16,4.68-0.36,6.96,0.08","M51.47,48.82c0.89,0.85,0.89,3.76,0.89,4.43c0,3.64,0.27,38.71,0.22,39.82","M31,74.75c3.25,3,7.48,9.27,8.5,12","M73.01,72.11c0.24,1.14,0.11,2.46-0.54,3.51C70.38,79,66.44,83.22,63,86","M18.5,94.86c2.88,1.01,6.41,0.4,9.37,0.15c16.55-1.42,32.95-2.12,51.51-3c3.13-0.15,6.32-0.27,9.38,0.59"],"sha":"1d94fe4f274dea8e0382d7acb53c481c246ec1e2","source":"kanji/091d1.svg"},"土":{"paths":["M26.63,50.89c1.63,0.4,4.64,0.6,6.26,0.4C43.5,50,62.12,48,75.66,46.92c2.71-0.22,4.36,0.19,5.72,0.39","M52.17,17.37c1.17,1.17,2.02,3.13,2.02,4.64c0,10.25,0.14,61.06,0.14,63.36","M15.38,87.73c2.12,0.54,6.01,0.73,8.12,0.54C46,86.25,69,84.62,90.34,83.79c3.53-0.14,5.65,0.26,7.41,0.53"],"sha":"829f511b024a68335b23eec1c4adf0e7398780c0","source":"kanji/0571f.svg"},"曜":{"paths":["M15.5,29.81c1,0.69,1.61,2.1,1.61,3.52c0,1.42-0.2,40.33-0.2,41.04c0,0.71-0.05,1.76-0.05,2.88","M18.06,31.1c4.41-0.66,14.19-2.61,15.41-2.61c1.78,0,2.54,1.75,2.54,3.02c0,2.14-0.31,25.27-0.3,40.9c0,1.61-0.1,2.31-0.1,3.38","M18.42,51.59c3.71-0.46,11.71-1.59,15.98-2.03","M18.12,74.29c4.38-0.42,10.63-1.67,16.08-2.17","M41.5,16.5c1.5,0.75,2.5,0.75,4.75,0.5S56.5,15.5,58,15.25s3.5,1.5,3.5,3c0,1.22-0.17,14.07-0.23,20c-0.01,1.35-0.02,2.33-0.02,2.75","M43.75,28.25c1.25,0.38,2.98,0.16,4,0c2.38-0.38,9.75-2,12-2.25","M45,38.75c1.25,0.38,2.5,0.25,3.5,0s9.25-2,11.5-2.25","M70.75,14.75c1.5,0.75,2.75,1,5,0.75s12.5-1.75,14-2s3.5,1.5,3.5,3c0,1.19-0.16,13.38-0.22,19.5C93.01,37.6,93,38.78,93,39.25","M74.25,24.5c1.25,0.5,2.99,0.45,4,0.25c2.5-0.5,11.25-2,13.5-2.25","M74,35.75c1.5,0.38,3,0.25,4,0s11.5-2,13.75-2.25","M54.25,45c0.15,1.27-0.04,2.93-0.52,4.02c-3.07,6.93-6.95,12.8-13.98,21.23","M50.55,57.79c0.45,0.96,0.65,1.7,0.7,2.95c0.24,7.07-0.2,22.81-0.27,31.26c-0.02,2.51-0.01,4.47,0.06,5.5","M74.25,42.75c0.05,0.54-0.01,1.25-0.17,1.72c-1,2.96-2.27,5.25-4.57,8.86","M50.98,56.53c5.87-0.68,25.46-2.41,34.02-3.27c1.92-0.19,3.25-0.26,4.86,0.08","M69.83,55.88c0.67,1.12,1.12,2.27,1.12,2.83c0,5.71,0.29,22.65,0.08,31.64","M52.51,68.36c5.25-0.53,21.05-2.1,29.5-2.84c2-0.17,3.25-0.02,4.91,0.03","M52.18,79.71c5.66-0.46,22.39-1.91,31.08-2.66c2.3-0.2,3.23-0.05,4.61,0.09","M52.11,93.02c5.61-0.65,26.25-2.06,36.63-2.86c2.93-0.23,4.26-0.16,5.7,0"],"sha":"b89047afe505856d123eb39307d994d5c21334fb","source":"kanji/066dc.svg"}});
+Object.assign(KANJI_DETAILS,{
+  "日": {
+    "parts": [
+      [
+        "日",
+        "Disco solar representado de forma rectangular"
+      ]
+    ],
+    "primary": "ひ",
+    "other": [
+      [
+        "にち",
+        "日曜日 (にちようび), domingo; 毎日 (まいにち), todos los días; fechas regulares"
+      ],
+      [
+        "じつ",
+        "休日 (きゅうじつ), día de descanso"
+      ],
+      [
+        "か",
+        "二日 (ふつか), 三日 (みっか) y otras fechas con lecturas tradicionales"
+      ],
+      [
+        "び",
+        "Variante sonora en 誕生日 (たんじょうび) y 曜日 (ようび)"
+      ]
+    ],
+    "on": "にち・じつ",
+    "kun": "ひ・か",
+    "usage": "ひ sirve para el sol y un día determinado. En las fechas regulares suele usarse にち, y en los primeros diez días hay formas especiales. 一日 se lee ついたち para el primer día del mes e いちにち para una duración de un día. 今日 (きょう), 昨日 (きのう) y 明日 (あした) son lecturas de palabras completas. Para las fechas, recuerda también 十四日 (じゅうよっか), 二十日 (はつか) y 二十四日 (にじゅうよっか).",
+    "meaningMemo": "Imagina un sol dibujado dentro de un marco. En la escritura actual el círculo se volvió rectangular y la línea central ayuda a reconocerlo. Compáralo con 目, que tiene dos líneas interiores.",
+    "readingMemo": "Imagina un sol que da calor y hace que exclames «hi». Relaciona la imagen con el sonido japonés ひ. Para にち, asocia el domingo y las fechas del calendario.",
+    "hint": "Recuerda la exclamación breve del sol y la lectura nativa de una mora.",
+    "examples": [
+      [
+        "日",
+        "ひ",
+        "Sol; día"
+      ],
+      [
+        "毎日",
+        "まいにち",
+        "Todos los días"
+      ],
+      [
+        "一日",
+        "ついたち",
+        "Primer día del mes"
+      ],
+      [
+        "一日",
+        "いちにち",
+        "Un día de duración"
+      ],
+      [
+        "二日",
+        "ふつか",
+        "Día dos; dos días"
+      ],
+      [
+        "三日",
+        "みっか",
+        "Día tres; tres días"
+      ],
+      [
+        "四日",
+        "よっか",
+        "Día cuatro; cuatro días"
+      ],
+      [
+        "五日",
+        "いつか",
+        "Día cinco; cinco días"
+      ],
+      [
+        "六日",
+        "むいか",
+        "Día seis; seis días"
+      ],
+      [
+        "七日",
+        "なのか",
+        "Día siete; siete días"
+      ],
+      [
+        "八日",
+        "ようか",
+        "Día ocho; ocho días"
+      ],
+      [
+        "九日",
+        "ここのか",
+        "Día nueve; nueve días"
+      ],
+      [
+        "十日",
+        "とおか",
+        "Día diez; diez días"
+      ],
+      [
+        "十一日",
+        "じゅういちにち",
+        "Día once"
+      ],
+      [
+        "十四日",
+        "じゅうよっか",
+        "Día catorce"
+      ],
+      [
+        "二十日",
+        "はつか",
+        "Día veinte; veinte días"
+      ],
+      [
+        "二十四日",
+        "にじゅうよっか",
+        "Día veinticuatro"
+      ],
+      [
+        "今日",
+        "きょう",
+        "Hoy"
+      ],
+      [
+        "昨日",
+        "きのう",
+        "Ayer"
+      ],
+      [
+        "明日",
+        "あした／あす",
+        "Mañana"
+      ],
+      [
+        "誕生日",
+        "たんじょうび",
+        "Cumpleaños"
+      ],
+      [
+        "休日",
+        "きゅうじつ",
+        "Día de descanso"
+      ]
+    ]
+  },
+  "月": {
+    "parts": [
+      [
+        "月",
+        "Silueta de la luna"
+      ]
+    ],
+    "primary": "つき",
+    "other": [
+      [
+        "がつ",
+        "Nombre de un mes: 一月 (いちがつ), enero; 四月 (しがつ), abril"
+      ],
+      [
+        "げつ",
+        "月曜日 (げつようび), lunes; 今月 (こんげつ), este mes"
+      ],
+      [
+        "かげつ",
+        "En el contador か月／ヶ月: 一か月 (いっかげつ), un mes de duración"
+      ]
+    ],
+    "on": "げつ・がつ",
+    "kun": "つき",
+    "usage": "つき significa luna como sustantivo. がつ nombra los meses del año (no la duración): 七月 se lee しちがつ y 九月, くがつ. げつ aparece en 月曜日, 先月, 今月 y 来月. Para duración se usa か月／ヶ月, por ejemplo 三か月 (さんかげつ). No confundas 月 con el componente de carne ⺼, que puede parecer idéntico en algunos kanji.",
+    "meaningMemo": "Imagina una luna creciente que se dibuja con un contorno alargado. Las marcas internas te ayudan a reconstruir su forma. Relaciona el ciclo de la luna con los meses.",
+    "readingMemo": "Imagina que la luna toca el cielo con dos pequeñas marcas. Recuerda la palabra japonesa つき como una sola unidad sonora; para げつ y がつ, memoriza las palabras del calendario.",
+    "hint": "Recuerda la lectura nativa de dos moras; no uses la lectura de los meses del calendario.",
+    "examples": [
+      [
+        "月",
+        "つき",
+        "Luna"
+      ],
+      [
+        "一月",
+        "いちがつ",
+        "Enero"
+      ],
+      [
+        "四月",
+        "しがつ",
+        "Abril"
+      ],
+      [
+        "七月",
+        "しちがつ",
+        "Julio"
+      ],
+      [
+        "九月",
+        "くがつ",
+        "Septiembre"
+      ],
+      [
+        "何月",
+        "なんがつ",
+        "Qué mes"
+      ],
+      [
+        "先月",
+        "せんげつ",
+        "El mes pasado"
+      ],
+      [
+        "今月",
+        "こんげつ",
+        "Este mes"
+      ],
+      [
+        "来月",
+        "らいげつ",
+        "El próximo mes"
+      ],
+      [
+        "一か月",
+        "いっかげつ",
+        "Un mes de duración"
+      ],
+      [
+        "三か月",
+        "さんかげつ",
+        "Tres meses de duración"
+      ],
+      [
+        "満月",
+        "まんげつ",
+        "Luna llena"
+      ]
+    ]
+  },
+  "火": {
+    "parts": [
+      [
+        "火",
+        "Llamas que se elevan desde el centro"
+      ]
+    ],
+    "primary": "ひ",
+    "other": [
+      [
+        "か",
+        "火曜日 (かようび), martes; 火山 (かざん), volcán"
+      ],
+      [
+        "び",
+        "Variante sonora: 花火 (はなび), fuegos artificiales"
+      ],
+      [
+        "ほ",
+        "En palabras como 火影 (ほかげ), luz o sombra del fuego; menos prioritaria"
+      ]
+    ],
+    "on": "か",
+    "kun": "ひ・ほ",
+    "usage": "ひ es fuego como palabra independiente. か se usa en 火曜日, 火事 y 火山. En 花火 cambia a び. La forma 灬 suele aparecer debajo como variante del radical de fuego, por ejemplo en 熱. 日 y 火 se pronuncian ひ de forma aislada, pero tienen significados y grafías distintos.",
+    "meaningMemo": "Visualiza una fogata: las llamas del centro son altas y las chispas pequeñas quedan a los lados. La silueta de las llamas te recuerda el fuego.",
+    "readingMemo": "Piensa en la luz y el calor. 日 y 火 comparten ひ, pero sus formas distinguen el sol del fuego. Para か, relaciona 火 con el comienzo de 火曜日.",
+    "hint": "Recuerda la lectura nativa que también comparte el kanji del sol.",
+    "examples": [
+      [
+        "火",
+        "ひ",
+        "Fuego"
+      ],
+      [
+        "火事",
+        "かじ",
+        "Incendio"
+      ],
+      [
+        "火山",
+        "かざん",
+        "Volcán"
+      ],
+      [
+        "花火",
+        "はなび",
+        "Fuegos artificiales"
+      ],
+      [
+        "火をつける",
+        "ひをつける",
+        "Encender el fuego"
+      ]
+    ]
+  },
+  "水": {
+    "parts": [
+      [
+        "水",
+        "Corriente central con agua que se desvía a los lados"
+      ]
+    ],
+    "primary": "みず",
+    "other": [
+      [
+        "すい",
+        "水曜日 (すいようび), miércoles; 水泳 (すいえい), natación"
+      ]
+    ],
+    "on": "すい",
+    "kun": "みず",
+    "usage": "みず es agua como sustantivo. すい aparece en compuestos como 水曜日, 水道 y 水泳. Para pedir agua de manera cortés puedes usar お水 (おみず). La variante de radical 氵, de tres trazos, se encuentra a la izquierda de muchos kanji relacionados con agua.",
+    "meaningMemo": "Imagina un arroyo que fluye por el centro y salpica hacia los lados. Las ramificaciones representan visualmente el movimiento del agua.",
+    "readingMemo": "Imagina MI ZUmo servido con agua. MI y ZU recuerdan みず; la z japonesa no tiene exactamente el mismo sonido que en español. Para すい, piensa en 水曜日 y una piscina (水泳).",
+    "hint": "Recuerda el posesivo y el inicio de la palabra de la bebida de la escena.",
+    "examples": [
+      [
+        "水",
+        "みず",
+        "Agua"
+      ],
+      [
+        "お水",
+        "おみず",
+        "Agua (forma cortés)"
+      ],
+      [
+        "水道",
+        "すいどう",
+        "Suministro de agua"
+      ],
+      [
+        "水泳",
+        "すいえい",
+        "Natación"
+      ],
+      [
+        "水を飲む",
+        "みずをのむ",
+        "Beber agua"
+      ]
+    ]
+  },
+  "木": {
+    "parts": [
+      [
+        "木",
+        "Tronco, ramas y raíces"
+      ]
+    ],
+    "primary": "き",
+    "other": [
+      [
+        "もく",
+        "木曜日 (もくようび), jueves; 木材 (もくざい), madera"
+      ],
+      [
+        "ぼく",
+        "木刀 (ぼくとう), espada de madera"
+      ],
+      [
+        "こ",
+        "En compuestos nativos como 木の葉 (このは), hoja de árbol"
+      ]
+    ],
+    "on": "もく・ぼく",
+    "kun": "き・こ",
+    "usage": "き es árbol o madera cuando aparece solo. もく se usa en 木曜日 y 木材; ぼく aparece en 木刀. No confundas 木 con 本 (libro u origen): 本 añade una raya que señala la base.",
+    "meaningMemo": "Dibuja un árbol sencillo: la vertical es el tronco y los trazos laterales son ramas o raíces. Dos 木 forman 林 y tres forman 森, una asociación visual que ayuda a reconocer familias.",
+    "readingMemo": "Imagina que plantas un KIwi junto a un árbol. El inicio de kiwi recuerda き. Para もく, asocia 木曜日 con el árbol de la semana.",
+    "hint": "Recuerda la fruta de dos sílabas de la escena y su primer sonido.",
+    "examples": [
+      [
+        "木",
+        "き",
+        "Árbol; madera"
+      ],
+      [
+        "木材",
+        "もくざい",
+        "Madera como material"
+      ],
+      [
+        "木刀",
+        "ぼくとう",
+        "Espada de madera"
+      ],
+      [
+        "木の葉",
+        "このは",
+        "Hoja de árbol"
+      ],
+      [
+        "林",
+        "はやし",
+        "Arboleda"
+      ],
+      [
+        "森",
+        "もり",
+        "Bosque"
+      ]
+    ]
+  },
+  "金": {
+    "parts": [
+      [
+        "𠆢",
+        "Forma superior de techo"
+      ],
+      [
+        "",
+        "Trazos centrales y dos pequeñas marcas inferiores"
+      ]
+    ],
+    "primary": "かね",
+    "other": [
+      [
+        "きん",
+        "Oro: 金 (きん); viernes: 金曜日 (きんようび); 金色 (きんいろ), dorado"
+      ],
+      [
+        "かな",
+        "En compuestos como 金物 (かなもの), objetos de metal"
+      ],
+      [
+        "こん",
+        "En compuestos como 黄金 (おうごん), oro"
+      ]
+    ],
+    "on": "きん・こん",
+    "kun": "かね・かな（こがね, menos frecuente）",
+    "usage": "かね es dinero; en conversación es frecuente お金 (おかね). きん es oro y aparece en 金曜日, 現金 y 貯金. Para oro aislado, きん es válido; la pregunta de lectura especifica dinero para evitar confundir los sentidos. かな aparece en ciertos compuestos.",
+    "meaningMemo": "Imagina un cofre bajo un techo, lleno de pequeñas pepitas de oro que brillan entre los trazos. Asocia el metal con el dinero. Es una ayuda de memoria, no una explicación literal de cada trazo.",
+    "readingMemo": "Imagina una CAja NEgra llena de dinero. CA-NE ayuda a recordar かね. Para きん, asocia el oro con 金曜日 y 金色.",
+    "hint": "Recuerda las primeras sílabas del recipiente y su color.",
+    "examples": [
+      [
+        "金",
+        "かね",
+        "Dinero"
+      ],
+      [
+        "お金",
+        "おかね",
+        "Dinero (forma cortés)"
+      ],
+      [
+        "金",
+        "きん",
+        "Oro"
+      ],
+      [
+        "現金",
+        "げんきん",
+        "Efectivo"
+      ],
+      [
+        "貯金",
+        "ちょきん",
+        "Ahorros"
+      ],
+      [
+        "金色",
+        "きんいろ",
+        "Color dorado"
+      ],
+      [
+        "金物",
+        "かなもの",
+        "Objetos metálicos"
+      ]
+    ]
+  },
+  "土": {
+    "parts": [
+      [
+        "土",
+        "Marca vertical sobre una base ancha"
+      ]
+    ],
+    "primary": "つち",
+    "other": [
+      [
+        "ど",
+        "土曜日 (どようび), sábado; 粘土 (ねんど), arcilla"
+      ],
+      [
+        "と",
+        "土地 (とち), terreno; 土産 (みやげ) es lectura de palabra completa"
+      ]
+    ],
+    "on": "ど・と",
+    "kun": "つち",
+    "usage": "つち es tierra o suelo. ど se usa en 土曜日 y 粘土 (ねんど), arcilla. と aparece en 土地. 土産 (みやげ), generalmente お土産, es una lectura especial de palabra completa. No lo confundas con 士.",
+    "meaningMemo": "Imagina una pequeña planta que brota de una línea ancha de tierra. La horizontal de abajo es la base. Distingue 土 de 士: en 土 la línea inferior es más larga.",
+    "readingMemo": "Imagina que una pequeña planta sale de la tierra y dices su nombre, つち, al tocar el suelo. Repite el contraste つ・ち con el sonido de dos moras, sin convertirlo en ちち. Para ど, piensa en 土曜日.",
+    "hint": "Recuerda las dos moras distintas de la lectura nativa y la pequeña planta en la tierra.",
+    "examples": [
+      [
+        "土",
+        "つち",
+        "Tierra; suelo"
+      ],
+      [
+        "土地",
+        "とち",
+        "Terreno"
+      ],
+      [
+        "粘土",
+        "ねんど",
+        "Arcilla"
+      ],
+      [
+        "お土産",
+        "おみやげ",
+        "Recuerdo o regalo de viaje"
+      ],
+      [
+        "土の中",
+        "つちのなか",
+        "Dentro de la tierra"
+      ]
+    ]
+  },
+  "曜": {
+    "parts": [
+      [
+        "日",
+        "Sol; día"
+      ],
+      [
+        "羽",
+        "Plumas; alas"
+      ],
+      [
+        "隹",
+        "Ave de cola corta"
+      ]
+    ],
+    "primary": "よう",
+    "other": [
+      [
+        "ようび",
+        "曜日 es la palabra completa para día de la semana; 曜 solo aporta よう."
+      ],
+      [
+        "かがやく",
+        "Brillar; lectura rara en comparación con 輝く, no prioritaria"
+      ]
+    ],
+    "on": "よう",
+    "kun": "かがや（く）（lectura no prioritaria）",
+    "usage": "曜 se utiliza sobre todo en 曜日 y en los siete nombres de los días. No suele decirse solo para nombrar un día. El patrón es el astro o elemento + ようび. 日曜日 corresponde al sol; 月曜日 a la luna; 火・水・木・金・土 se asocian tradicionalmente a los cinco planetas visibles. En calendarios es habitual abreviar cada día con su primer carácter.",
+    "meaningMemo": "Imagina un ave con dos alas que brilla al sol cada día. 日 aporta la pista del sol y del día; las alas y el ave te permiten reconstruir la parte derecha sin memorizar dieciocho trazos sueltos.",
+    "readingMemo": "Imagina que YO miro el calendario cada día. Alarga la o de YO para recordar よう. Aprende 曜日 (ようび) como una unidad: よう + び.",
+    "hint": "Recuerda el pronombre español y la vocal japonesa larga.",
+    "examples": [
+      [
+        "日曜日",
+        "にちようび",
+        "Domingo"
+      ],
+      [
+        "月曜日",
+        "げつようび",
+        "Lunes"
+      ],
+      [
+        "火曜日",
+        "かようび",
+        "Martes"
+      ],
+      [
+        "水曜日",
+        "すいようび",
+        "Miércoles"
+      ],
+      [
+        "木曜日",
+        "もくようび",
+        "Jueves"
+      ],
+      [
+        "金曜日",
+        "きんようび",
+        "Viernes"
+      ],
+      [
+        "土曜日",
+        "どようび",
+        "Sábado"
+      ],
+      [
+        "何曜日",
+        "なんようび",
+        "Qué día de la semana"
+      ]
+    ]
+  }
+});
+Object.assign(DICTIONARY_RADICALS,{
+  "月": {
+    "n": 74,
+    "strokes": 4,
+    "name": "つき・つきへん",
+    "roman": "tsuki / tsukihen",
+    "meaning": "Luna · mes",
+    "description": "Representa la luna. En palabras relacionadas con periodos puede evocar el paso del tiempo. En ciertos caracteres una forma semejante corresponde al radical de carne 肉, no a la luna.",
+    "examples": [
+      [
+        "月",
+        "luna"
+      ],
+      [
+        "期",
+        "periodo"
+      ],
+      [
+        "朝",
+        "mañana"
+      ],
+      [
+        "望",
+        "esperar; luna llena"
+      ],
+      [
+        "朗",
+        "claro"
+      ]
+    ]
+  },
+  "火": {
+    "n": 86,
+    "strokes": 4,
+    "name": "ひ・ひへん・れっか（れんが）",
+    "roman": "hi / hihen / rekka (renga)",
+    "meaning": "Fuego · calor",
+    "description": "Forma de una llama. Como variante inferior puede escribirse 灬. Ayuda a reconocer kanji vinculados al fuego, calor o combustión.",
+    "examples": [
+      [
+        "火",
+        "fuego"
+      ],
+      [
+        "炎",
+        "llama"
+      ],
+      [
+        "焼",
+        "quemar; asar"
+      ],
+      [
+        "熱",
+        "calor"
+      ],
+      [
+        "照",
+        "iluminar"
+      ]
+    ]
+  },
+  "水": {
+    "n": 85,
+    "strokes": 4,
+    "name": "みず・さんずい",
+    "roman": "mizu / sanzui",
+    "meaning": "Agua · líquido",
+    "description": "La forma independiente tiene cuatro trazos; su variante izquierda 氵, llamada さんずい, tiene tres. Frecuentemente aparece en caracteres relacionados con agua, fluidos y lugares acuáticos.",
+    "examples": [
+      [
+        "水",
+        "agua"
+      ],
+      [
+        "氷",
+        "hielo"
+      ],
+      [
+        "海",
+        "mar"
+      ],
+      [
+        "池",
+        "estanque"
+      ],
+      [
+        "泳",
+        "nadar"
+      ]
+    ]
+  },
+  "金": {
+    "n": 167,
+    "strokes": 8,
+    "name": "かね・かねへん",
+    "roman": "kane / kanehen",
+    "meaning": "Metal · oro · dinero",
+    "description": "Agrupa kanji relacionados con metales y objetos metálicos. Se conserva como 金 en la escritura japonesa y aparece comprimido cuando ocupa el lado izquierdo.",
+    "examples": [
+      [
+        "金",
+        "oro; dinero"
+      ],
+      [
+        "銀",
+        "plata"
+      ],
+      [
+        "鉄",
+        "hierro"
+      ],
+      [
+        "銅",
+        "cobre"
+      ],
+      [
+        "針",
+        "aguja"
+      ]
+    ]
+  },
+  "土": {
+    "n": 32,
+    "strokes": 3,
+    "name": "つち・つちへん",
+    "roman": "tsuchi / tsuchihen",
+    "meaning": "Tierra · suelo",
+    "description": "Tiene una horizontal inferior larga. Se relaciona con terreno, construcciones y materiales de tierra. Se distingue de 士.",
+    "examples": [
+      [
+        "土",
+        "tierra"
+      ],
+      [
+        "地",
+        "suelo; tierra"
+      ],
+      [
+        "坂",
+        "cuesta"
+      ],
+      [
+        "城",
+        "castillo"
+      ],
+      [
+        "場",
+        "lugar"
+      ]
+    ]
+  }
+});
+Object.assign(DICTIONARY_RADICAL_BY_KANJI,{
+  "日": {
+    "rad": "日",
+    "loc": "Todo el carácter es el radical. Su forma se reconoce en 時, 間 (como componente interno) y 曜.",
+    "source": "https://www.kanjipedia.jp/kanji/0005435400",
+    "components": [
+      [
+        "日",
+        "Disco solar representado de forma rectangular",
+        "Radical de diccionario de 日"
+      ]
+    ]
+  },
+  "月": {
+    "rad": "月",
+    "loc": "El carácter completo es el radical 月. Distingue esta familia del componente de carne ⺼, parecido gráficamente.",
+    "source": "https://www.kanjipedia.jp/kanji/0001884000",
+    "components": [
+      [
+        "月",
+        "Silueta de la luna",
+        "Radical de diccionario de 月"
+      ]
+    ]
+  },
+  "火": {
+    "rad": "火",
+    "loc": "Todo el carácter es el radical; puede aparecer como 火 o 灬 en otros caracteres.",
+    "source": "https://www.kanjipedia.jp/kanji/0000622700",
+    "components": [
+      [
+        "火",
+        "Llamas que se elevan desde el centro",
+        "Radical de diccionario de 火"
+      ]
+    ]
+  },
+  "水": {
+    "rad": "水",
+    "loc": "El carácter entero es el radical; su variante lateral 氵 se llama さんずい.",
+    "source": "https://www.kanjipedia.jp/kanji/0003723800/",
+    "components": [
+      [
+        "水",
+        "Corriente central con agua que se desvía a los lados",
+        "Radical de diccionario de 水"
+      ]
+    ]
+  },
+  "木": {
+    "rad": "木",
+    "loc": "Todo el carácter es el radical. A la izquierda de otros kanji se llama きへん.",
+    "source": "https://www.kanjipedia.jp/kanji/0006470400",
+    "components": [
+      [
+        "木",
+        "Tronco, ramas y raíces",
+        "Radical de diccionario de 木"
+      ]
+    ]
+  },
+  "金": {
+    "rad": "金",
+    "loc": "El carácter entero es su radical. A la izquierda de otros caracteres aparece como 金, llamado かねへん.",
+    "source": "https://www.kanjipedia.jp/kanji/0001604700",
+    "components": [
+      [
+        "𠆢",
+        "Forma superior de techo",
+        "Componente visual de 金"
+      ],
+      [
+        "",
+        "Trazos centrales y dos pequeñas marcas inferiores",
+        "Componente visual de 金"
+      ]
+    ]
+  },
+  "土": {
+    "rad": "土",
+    "loc": "Todo el kanji es el radical. Se distingue de 士 por la longitud de las horizontales.",
+    "source": "https://www.kanjipedia.jp/kanji/0005127900",
+    "components": [
+      [
+        "土",
+        "Marca vertical sobre una base ancha",
+        "Radical de diccionario de 土"
+      ]
+    ]
+  },
+  "曜": {
+    "rad": "日",
+    "loc": "日 es el radical a la izquierda. 翟, formado visualmente por 羽 y 隹, es el componente derecho; no se clasifica por 羽 ni 隹.",
+    "source": "https://www.kanjipedia.jp/kanji/0006983200",
+    "components": [
+      [
+        "日",
+        "Sol; día",
+        "Radical de diccionario de 曜"
+      ],
+      [
+        "羽",
+        "Plumas; alas",
+        "Radical n.º 124 en otros caracteres; aquí forma parte de 翟."
+      ],
+      [
+        "隹",
+        "Ave de cola corta",
+        "Radical n.º 172 en otros caracteres; aquí forma parte de 翟."
+      ]
+    ]
+  }
+});
 function detailData(i){return KANJI_DETAILS[i.k]||{parts:[[i.k,i.parts]],primary:i.read.split(" / ")[0],on:"",kun:"",usage:"Aprende la lectura en palabras reales.",meaningMemo:i.memo,readingMemo:READING_CUES[i.id]?.[0]||"",hint:READING_CUES[i.id]?.[1]||"",examples:i.extra?[i.extra]:[]};}
 
 function strokeDiagram(paths, step, animated=false){
