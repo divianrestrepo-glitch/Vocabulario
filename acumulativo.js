@@ -94,7 +94,8 @@ function startCumulativeReview() {
         : nextDate ? "Próximo repaso: " + nextDate + "." : "No hay repasos pendientes.";
       ui.more.hidden = !more;
       if (moveFocus) {
-        ui.title.focus();
+        const target = ui.more.hidden ? ui.title : ui.more;
+        target.focus();
         if (total) playRoundFanfare();
       }
       return;

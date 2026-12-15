@@ -62,7 +62,8 @@ function startFlashcardReview(cards) {
         : nextDate ? "Próximo repaso: " + nextDate + "." : "No hay tarjetas pendientes para esta lección.";
       ui.more.hidden = !remaining;
       if (moveFocus) {
-        ui.title.focus();
+        const target = ui.more.hidden ? ui.title : ui.more;
+        target.focus();
         if (total) playRoundFanfare();
       }
       return;
