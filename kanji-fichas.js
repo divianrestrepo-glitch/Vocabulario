@@ -690,7 +690,7 @@ function dictionaryRadical(i){
  const entry=DICTIONARY_RADICAL_BY_KANJI[i.k],rad=entry&&DICTIONARY_RADICALS[entry.rad];
  if(!rad)return '<section class="dictionary-radical"><h3>Radical de diccionario · 部首</h3><p>Clasificación por verificar para este kanji.</p></section>';
  const link=entry.source||'https://www.kanjipedia.jp/sakuin/bushu/detail/'+rad.strokes+'/'+rad.n;
- return '<section class="dictionary-radical"><div class="eyebrow">Radical de diccionario · 部首 (ぶしゅ)</div><div class="radical-main"><div class="radical-glyph jp" lang="ja">'+esc(entry.rad)+'</div><div><h3>'+esc(rad.meaning)+'</h3><div class="radical-name"><b lang="ja">'+esc(rad.name)+'</b> · '+esc(rad.roman)+'</div><p class="small">Radical n.º '+rad.n+' de 214 · '+rad.strokes+' '+(rad.strokes===1?'trazo':'trazos')+'</p></div></div><p>'+esc(rad.description)+'</p><p class="radical-location"><b>En '+esc(i.k)+':</b> '+esc(entry.loc)+'</p><div class="small">Otros kanji de la misma familia</div><div class="radical-family">'+rad.examples.filter(([k])=>k!==i.k).map(([k,meaning])=>'<span><b lang="ja" class="jp">'+esc(k)+'</b> '+esc(meaning)+'</span>').join('')+'</div><a class="small" target="_blank" rel="noopener noreferrer" href="'+link+'">Consultar índice de Kanjipedia ↗</a></section>';
+ return '<section class="dictionary-radical"><div class="eyebrow">Radical de diccionario · 部首 (ぶしゅ)</div><div class="radical-main"><div class="radical-glyph jp" lang="ja">'+esc(entry.rad)+'</div><div><h3>'+esc(rad.meaning)+'</h3><div class="radical-name"><b lang="ja">'+esc(rad.name)+'</b> · '+esc(rad.roman)+'</div><p class="small">Radical n.º '+rad.n+' de 214 · '+rad.strokes+' '+(rad.strokes===1?'trazo':'trazos')+'</p></div></div><p>'+esc(rad.description)+'</p><p class="radical-location"><b>En '+esc(i.k)+':</b> '+esc(entry.loc)+'</p><div class="small">Otros kanji de la misma familia</div><div class="radical-family">'+rad.examples.filter(([k])=>k!==i.k).map(([k,meaning])=>'<span><b lang="ja" class="jp">'+esc(k)+'</b> '+esc(meaning)+'</span>').join('')+'</div><a class="small" target="_blank" rel="noopener noreferrer" href="'+link+'">Consultar Kanjipedia ↗</a></section>';
 }
 function visualComponents(i,d){
  const entry=DICTIONARY_RADICAL_BY_KANJI[i.k],components=entry?.components||(d.parts||[]).map(([symbol,label])=>[symbol,label,symbol===entry?.rad?'Coincide con la forma del radical':'Componente visual']);
@@ -1185,6 +1185,806 @@ Object.assign(DICTIONARY_RADICAL_BY_KANJI,{
     "source": "https://www.kanjipedia.jp/kanji/0006740200"
   }
 });
+/* Lección 03: Kanjipedia; KanjiVG © Ulrich Apel, CC BY-SA 3.0. Mnemotecnias y oraciones propias. */
+Object.assign(KANJIVG_STROKES,{"本":{"paths":["M20.5,33.5c1.93,0.62,4.91,1.07,8.1,0.75C42.43,32.88,66,30.75,79.64,30c3.2-0.18,7.22,0.25,9.23,0.5","M52.1,11.12c1.25,1.25,2.05,3.23,2.05,4.99c0,0.84,0,57.16-0.02,76.76c-0.01,3.96-0.01,6.42-0.02,6.62","M51.75,33.5c0,1-0.41,2.22-1.29,3.88C43.62,50.25,30.12,65.5,13.25,75.5","M54.75,35.5c4.92,5.74,23.48,23.33,32.85,31.27c2.58,2.18,5.16,4.41,8.52,5.23","M33.88,73.92c1.5,0.46,2.74,0.75,5.3,0.59c9.95-0.63,21.2-2.13,27.96-2.95c1.93-0.23,3.62-0.31,6-0.02"],"sha":"9117e5d0c9cbc020da927f90abdcff143fa31df7","source":"kanji/0672c.svg"},"人":{"paths":["M54.5,20c0.37,2.12,0.23,4.03-0.22,6.27C51.68,39.48,38.25,72.25,16.5,87.25","M46,54.25c6.12,6,25.51,22.24,35.52,29.72c3.66,2.73,6.94,4.64,11.48,5.53"],"sha":"ad07f02b12d421ad840be1b8d92c380895939bea","source":"kanji/04eba.svg"},"今":{"paths":["M49.42,14.25c0.1,1.11-0.11,2.93-0.71,4.47C44.5,29.5,32,47.25,11.5,61.75","M50.66,18.99c6.1,7.28,32.37,31.03,39.1,36.36c2.28,1.81,5.21,2.58,7.49,3.09","M39.23,50.26c1.27,0.24,2.64,0.37,4.13,0.18c5.39-0.68,11.02-1.69,15.86-2.31c1.8-0.23,3.66-0.38,4.8-0.08","M33.25,67.75c2.12,0.38,3.57,0.61,6,0.25c6.31-0.93,18.5-3.25,25.24-4.44C68.48,62.85,70,65,68,68.75C63.33,77.5,58.75,85,53,94.5"],"sha":"0071a01ba358c1c0ed3e3dd066db26039e845f5f","source":"kanji/04eca.svg"},"寺":{"paths":["M29.88,28.28c1.66,0.31,3.87,0.6,6.37,0.31c10.23-1.18,24.38-2.59,37.19-3.31c2.76-0.16,4.43,0.15,5.82,0.3","M52.55,10.37c1.2,1.13,1.82,2.62,1.82,4.6c0,8.45,0.13,26.9,0.13,27.79","M13.38,45.54c2.71,0.64,7.69,0.85,10.39,0.64c20.86-1.56,45.36-3.47,61.38-3.94c4.51-0.13,7.22,0.31,9.48,0.63","M21.13,64.99c1.9,0.46,5.39,0.54,7.3,0.46c16.2-0.7,40.2-3.2,55.42-3.64c3.17-0.09,5.07,0.22,6.66,0.44","M66.07,49.33c0.99,0.99,1.65,2.79,1.65,4.81c0,12.04-0.15,34.92-0.15,39.02c0,9.83-5.96,1.47-7.96,0.21","M36,74.25c3.18,1.9,8.21,7.8,9,10.75"],"sha":"449e7b5ee219028d6fd8acc216354b952e464fdb","source":"kanji/05bfa.svg"},"時":{"paths":["M16,29.84c0.75,0.66,1.21,1.62,1.21,3.07c0,1.18-0.16,30.08-0.21,40.85c-0.01,2.42-0.02,3.95-0.02,4.08","M17.78,30.74c4.65-0.63,16.12-2.07,17.6-2.25c1.52-0.18,3,1.5,2.88,2.57c-0.24,2.17-0.36,24.9-0.35,40.79c0,1.63-0.12,3.35-0.12,4.43","M18.75,52c4.5-0.75,13.5-2.12,18.22-2.35","M17.8,74.52c6.2-0.92,11.45-1.89,18.94-2.7","M51.44,29.03c1.37,0.44,3.63,0.34,5,0.19c9.79-1.09,16.34-2.34,25.62-3.08c2.27-0.18,3.9-0.04,5.04,0.18","M67.59,11.37c0.89,0.9,1.59,2.24,1.59,3.75c0,8.39,0.03,27.02,0.03,27.6","M45.38,45.35c1.49,0.44,4.21,0.59,5.71,0.44c11.29-1.16,25.66-3.29,39.2-3.99c2.48-0.13,3.97,0.21,5.21,0.43","M46,60.99c1.43,0.46,4.04,0.58,5.49,0.46c12.01-1.07,26.89-3.07,39.07-3.89c2.38-0.16,4.41,0.22,5.6,0.44","M78.07,46.08c1.11,1.11,1.66,2.56,1.71,5.06c0.23,12.03-0.09,34.43-0.09,38.52c0,9.83-5.42,2.19-7.66-0.04","M56.75,70.38c2.87,1.76,6.55,6.38,7.27,9.12"],"sha":"8a275c8007534ce799ab3316b9388a3ad4ce9455","source":"kanji/06642.svg"},"半":{"paths":["M26.02,22.58c3.9,2.41,10.07,9.89,11.04,13.63","M82.75,18.75c0.16,1.19-0.39,2.25-1.01,3.2c-2.57,3.96-7.16,8.76-12.62,12.92","M28.3,48.57c1.78,0.38,5.07,0.21,6.83,0.03c10.62-1.09,29.12-2.99,38.5-3.67c2.97-0.22,4.75-0.17,6.24,0.02","M13.5,67.22c2.25,0.91,6.85,1.03,9.22,0.78c18.28-1.87,40.4-3.58,62.61-4.38c4-0.14,6.41,0.25,8.42,0.52","M52.67,11.5c1.23,1.23,1.85,3.17,1.85,4.4c0,7.6,0.1,54.35,0.1,75.1c0,3.18-0.07,5.46-0.11,6.5"],"sha":"641fc9f9d464fda1dc3d1e0061e168c3e1bf4088","source":"kanji/0534a.svg"},"刀":{"paths":["M23.34,27.56c2.19,0.76,4.95,0.62,6.87,0.41c15.78-1.72,41.52-5.94,50.19-6.72c5.64-0.51,8.15,2.77,7.83,6.31c-0.83,9.35-7.98,45.4-15.67,56.15C67,91.5,63.75,89,59.54,83.94","M49.81,29.06c0.7,2.01,0.74,3.8,0.37,5.63C46.59,52,36.12,73,16.62,86.88"],"sha":"11dbe0f1974800e09fac68bd3543d2deba177bbe","source":"kanji/05200.svg"},"分":{"paths":["M41.12,19.38c0.25,1.24-0.44,3.01-1.1,4.08C34.31,32.72,27.13,40.62,13,51.25","M54.69,13.75c7.56-0.12,20.68,19.17,29.41,25.95c3.07,2.39,6.02,4.05,10.4,5.3","M29.35,55.37c2.42,0.83,4.97,0.75,7.42,0.37c11.06-1.7,28.87-5.3,34.1-5.76c3.69-0.33,5.08,1.48,4.88,3.77c-0.54,6.05-5.94,29.03-10.5,36.3c-4.99,7.96-5.74,4.21-9.84-0.49","M49.12,57.25c0.15,1.49,0.06,2.72-0.56,4.08C43.5,72.5,35.75,82,22.5,90.75"],"sha":"f09cc55e27e4fd03061021713beb892af8f3129f","source":"kanji/05206.svg"}});
+Object.assign(KANJI_DETAILS,{
+  "本": {
+    "parts": [
+      [
+        "木",
+        "Árbol"
+      ],
+      [
+        "一",
+        "Marca horizontal en la base"
+      ]
+    ],
+    "primary": "ほん",
+    "other": [
+      [
+        "もと",
+        "Origen o base"
+      ],
+      [
+        "ぽん・ぼん",
+        "Cambios del contador de objetos alargados"
+      ]
+    ],
+    "on": "ほん",
+    "kun": "もと",
+    "usage": "本 como libro se lee ほん; como origen, もと. También cuenta objetos largos como bolígrafos y botellas. Para contar libros se usa 冊, no 本. El contador cambia de sonido en 1, 3, 6, 8 y 10.",
+    "meaningMemo": "Marca la base de un árbol con una raya. De la madera del árbol imagina que salen las hojas de un libro; así unes origen y libro.",
+    "readingMemo": "Imagina un libro con la etiqueta HON. Relaciona el inicio de «honda» con ほん.",
+    "hint": "Recuerda el inicio de «honda», con nasal final.",
+    "examples": [
+      [
+        "本",
+        "ほん",
+        "Libro"
+      ],
+      [
+        "日本",
+        "にほん／にっぽん",
+        "Japón"
+      ],
+      [
+        "二本",
+        "にほん",
+        "Dos objetos largos"
+      ],
+      [
+        "三本",
+        "さんぼん",
+        "Tres objetos largos"
+      ],
+      [
+        "六本",
+        "ろっぽん",
+        "Seis objetos largos"
+      ],
+      [
+        "八本",
+        "はっぽん",
+        "Ocho objetos largos"
+      ],
+      [
+        "十本",
+        "じゅっぽん／じっぽん",
+        "Diez objetos largos"
+      ],
+      [
+        "本屋",
+        "ほんや",
+        "Librería"
+      ],
+      [
+        "本当",
+        "ほんとう",
+        "Verdad; de verdad"
+      ]
+    ]
+  },
+  "人": {
+    "parts": [
+      [
+        "人",
+        "Silueta de una persona"
+      ]
+    ],
+    "primary": "ひと",
+    "other": [
+      [
+        "にん",
+        "Contador de personas: 三人, 何人"
+      ],
+      [
+        "じん",
+        "Nacionalidad: 日本人, 外国人"
+      ]
+    ],
+    "on": "じん・にん",
+    "kun": "ひと",
+    "usage": "ひと es persona cuando aparece solo. Para contar personas se usa にん, con 一人 (ひとり) y 二人 (ふたり) como excepciones. En 四人 se dice よにん. Para nacionalidades suele usarse じん.",
+    "meaningMemo": "Imagina una persona dando un gran paso: los dos trazos dibujan sus piernas.",
+    "readingMemo": "Piensa en una persona famosa que es un HIT. Añade una o para recordar ひと.",
+    "hint": "Recuerda una canción muy popular en inglés y añade una o.",
+    "examples": [
+      [
+        "人",
+        "ひと",
+        "Persona"
+      ],
+      [
+        "一人",
+        "ひとり",
+        "Una persona"
+      ],
+      [
+        "二人",
+        "ふたり",
+        "Dos personas"
+      ],
+      [
+        "四人",
+        "よにん",
+        "Cuatro personas"
+      ],
+      [
+        "何人",
+        "なんにん",
+        "Cuántas personas"
+      ],
+      [
+        "日本人",
+        "にほんじん／にっぽんじん",
+        "Persona japonesa"
+      ],
+      [
+        "外国人",
+        "がいこくじん",
+        "Persona extranjera"
+      ]
+    ]
+  },
+  "今": {
+    "parts": [
+      [
+        "𠆢",
+        "Techo: variante superior de 人"
+      ],
+      [
+        "",
+        "Trazo corto y forma doblada inferior"
+      ]
+    ],
+    "primary": "いま",
+    "other": [
+      [
+        "こん",
+        "今週, 今月, 今晩"
+      ],
+      [
+        "きょう・けさ・ことし",
+        "Lecturas de palabras completas: 今日, 今朝, 今年"
+      ]
+    ],
+    "on": "こん・きん",
+    "kun": "いま",
+    "usage": "今 solo se lee いま. En varios compuestos se utiliza こん. 今日 (きょう), 今朝 (けさ) y 今年 (ことし) se memorizan como palabras completas, no como lecturas del kanji aislado.",
+    "meaningMemo": "Bajo un techo hay un reloj que marca el instante presente. Solo importa el momento que estás viviendo ahora.",
+    "readingMemo": "Imagina una imagen que aparece en este mismo instante. El inicio de «imagen» recuerda いま.",
+    "hint": "Recuerda el inicio de la palabra española que designa una representación visual.",
+    "examples": [
+      [
+        "今",
+        "いま",
+        "Ahora"
+      ],
+      [
+        "今日",
+        "きょう",
+        "Hoy"
+      ],
+      [
+        "今朝",
+        "けさ",
+        "Esta mañana"
+      ],
+      [
+        "今月",
+        "こんげつ",
+        "Este mes"
+      ],
+      [
+        "今年",
+        "ことし",
+        "Este año"
+      ],
+      [
+        "今晩",
+        "こんばん",
+        "Esta noche"
+      ],
+      [
+        "今度",
+        "こんど",
+        "Esta vez; la próxima vez"
+      ]
+    ]
+  },
+  "寺": {
+    "parts": [
+      [
+        "土",
+        "Tierra, suelo"
+      ],
+      [
+        "寸",
+        "Medida tradicional; forma asociada a la mano"
+      ]
+    ],
+    "primary": "てら",
+    "other": [
+      [
+        "じ",
+        "寺院 (じいん) y nombres como 東大寺 (とうだいじ)"
+      ]
+    ],
+    "on": "じ",
+    "kun": "てら",
+    "usage": "寺 (てら) y お寺 (おてら) significan templo budista. じ aparece en compuestos y nombres de templos. Un santuario sintoísta se llama 神社 (じんじゃ). Este carácter también ayuda a reconocer 時.",
+    "meaningMemo": "Imagina el suelo de un templo y unas manos colocando una pequeña ofrenda. Relaciona las dos piezas con un templo budista.",
+    "readingMemo": "Imagina un templo de terracota. Las sílabas te-ra de terracota recuerdan てら.",
+    "hint": "Recuerda un material cerámico rojizo y el comienzo de su nombre.",
+    "examples": [
+      [
+        "寺",
+        "てら",
+        "Templo budista"
+      ],
+      [
+        "寺院",
+        "じいん",
+        "Templo budista (formal)"
+      ],
+      [
+        "東大寺",
+        "とうだいじ",
+        "Tōdai-ji, templo de Nara"
+      ]
+    ]
+  },
+  "時": {
+    "parts": [
+      [
+        "日",
+        "Sol, día"
+      ],
+      [
+        "寺",
+        "Templo budista"
+      ]
+    ],
+    "primary": "じ",
+    "other": [
+      [
+        "とき",
+        "Momento u ocasión: lectura de 時 aislado que se evalúa"
+      ],
+      [
+        "とけい",
+        "Lectura de la palabra completa 時計, reloj"
+      ]
+    ],
+    "on": "じ",
+    "kun": "とき",
+    "usage": "じ es prioritario para decir las horas. 時 aislado como momento se lee とき. 時間 (じかん) expresa tiempo o duración. Las horas 四時, 七時 y 九時 tienen lecturas numéricas particulares. 時計 (とけい) se aprende como palabra completa.",
+    "meaningMemo": "El sol se mueve junto al templo. Observa la sombra y escucha las campanas para saber qué hora es.",
+    "readingMemo": "寺 y 時 comparten la lectura china じ: el templo te ayuda a recordar las horas. Para とき imagina el tic-toc de un reloj y asocia el sonido con el momento.",
+    "hint": "Recuerda el sonido de un reloj y la lectura nativa de dos moras.",
+    "examples": [
+      [
+        "時",
+        "とき",
+        "Momento u ocasión"
+      ],
+      [
+        "一時",
+        "いちじ",
+        "La una"
+      ],
+      [
+        "七時",
+        "しちじ",
+        "Las siete"
+      ],
+      [
+        "九時",
+        "くじ",
+        "Las nueve"
+      ],
+      [
+        "何時",
+        "なんじ",
+        "Qué hora"
+      ],
+      [
+        "時間",
+        "じかん",
+        "Tiempo o duración"
+      ],
+      [
+        "二時間",
+        "にじかん",
+        "Dos horas de duración"
+      ],
+      [
+        "時計",
+        "とけい",
+        "Reloj"
+      ]
+    ]
+  },
+  "半": {
+    "parts": [
+      [
+        "十",
+        "Cruz central"
+      ],
+      [
+        "",
+        "Dos trazos superiores y otra horizontal"
+      ]
+    ],
+    "primary": "はん",
+    "other": [
+      [
+        "なかば",
+        "Mitad o punto intermedio: 半ば, lectura menos prioritaria"
+      ]
+    ],
+    "on": "はん",
+    "kun": "なか（ば）",
+    "usage": "半 indica la mitad. Para decir treinta minutos después de una hora, añade 半: 五時半. 半分 (はんぶん) es la mitad de algo; 半年 (はんとし) es medio año.",
+    "meaningMemo": "Imagina un pastel cortado por la línea vertical en dos mitades iguales.",
+    "readingMemo": "Parte una hamburguesa en dos mitades. El inicio de «hamburguesa» recuerda はん.",
+    "hint": "Recuerda una comida redonda de la mnemotecnia y el inicio de su nombre.",
+    "examples": [
+      [
+        "半分",
+        "はんぶん",
+        "La mitad"
+      ],
+      [
+        "一時半",
+        "いちじはん",
+        "La una y media"
+      ],
+      [
+        "四時半",
+        "よじはん",
+        "Las cuatro y media"
+      ],
+      [
+        "半年",
+        "はんとし",
+        "Medio año"
+      ]
+    ]
+  },
+  "刀": {
+    "parts": [
+      [
+        "刀",
+        "Silueta de una espada o de su hoja"
+      ]
+    ],
+    "primary": "かたな",
+    "other": [
+      [
+        "とう",
+        "日本刀 (にほんとう), 木刀 (ぼくとう)"
+      ]
+    ],
+    "on": "とう",
+    "kun": "かたな",
+    "usage": "刀 aislado se lee かたな. とう aparece en nombres de tipos de espada. Se incluye por el orden de tu libro y porque ayuda a reconocer el componente de 分; este vocabulario es menos prioritario para N5 que la hora.",
+    "meaningMemo": "Reconoce la silueta de la hoja de una espada japonesa.",
+    "readingMemo": "Katana ya se utiliza en español para nombrar la espada japonesa. Relaciona esa palabra con かたな.",
+    "hint": "Recuerda el nombre habitual de la espada japonesa en español.",
+    "examples": [
+      [
+        "刀",
+        "かたな",
+        "Espada"
+      ],
+      [
+        "木刀",
+        "ぼくとう",
+        "Espada de madera"
+      ],
+      [
+        "竹刀",
+        "しない",
+        "Espada de bambú de kendō (lectura especial)"
+      ]
+    ]
+  },
+  "分": {
+    "parts": [
+      [
+        "八",
+        "Trazos que se separan"
+      ],
+      [
+        "刀",
+        "Hoja; cortar"
+      ]
+    ],
+    "primary": "ふん",
+    "other": [
+      [
+        "ぷん",
+        "Minutos: 一分, 三分, 六分"
+      ],
+      [
+        "ぶん",
+        "Parte o porción: 半分, 自分"
+      ],
+      [
+        "わ（かる）",
+        "分かる = entender"
+      ],
+      [
+        "わ（ける）",
+        "分ける = dividir, repartir"
+      ]
+    ],
+    "on": "ぶん・ふん・ぶ",
+    "kun": "わ（ける）・わ（かれる）・わ（かる）・わ（かつ）",
+    "usage": "Para los minutos se alternan ふん y ぷん. Los números 1, 3, 4, 6, 8 y 10 usan habitualmente ぷん, con variantes válidas en 4, 8 y 10. 2, 5, 7 y 9 usan ふん. En 半分 se usa ぶん. 分かる y 分ける tienen lectura nativa. Distingue 十分 (じゅっぷん, diez minutos) de 十分 (じゅうぶん, suficiente).",
+    "meaningMemo": "Imagina dividir un pastel en porciones. La hoja separa dos partes. El reloj divide una hora en sesenta minutos.",
+    "readingMemo": "Imagina un cronómetro que hace «pun» al finalizar un minuto. Recuerda ふん como base y ぷん como variante. Asocia ぶん a una porción de pastel.",
+    "hint": "Recuerda el sonido base del contador y su variante con p.",
+    "examples": [
+      [
+        "二分",
+        "にふん",
+        "Dos minutos"
+      ],
+      [
+        "三分",
+        "さんぷん",
+        "Tres minutos"
+      ],
+      [
+        "四分",
+        "よんぷん／よんふん",
+        "Cuatro minutos"
+      ],
+      [
+        "五分",
+        "ごふん",
+        "Cinco minutos"
+      ],
+      [
+        "六分",
+        "ろっぷん",
+        "Seis minutos"
+      ],
+      [
+        "七分",
+        "ななふん",
+        "Siete minutos"
+      ],
+      [
+        "八分",
+        "はっぷん／はちふん",
+        "Ocho minutos"
+      ],
+      [
+        "九分",
+        "きゅうふん",
+        "Nueve minutos"
+      ],
+      [
+        "十分",
+        "じゅっぷん／じっぷん",
+        "Diez minutos"
+      ],
+      [
+        "何分",
+        "なんぷん",
+        "Cuántos minutos"
+      ],
+      [
+        "半分",
+        "はんぶん",
+        "La mitad"
+      ],
+      [
+        "十分",
+        "じゅうぶん",
+        "Suficiente"
+      ],
+      [
+        "分かる",
+        "わかる",
+        "Entender"
+      ],
+      [
+        "分ける",
+        "わける",
+        "Dividir, repartir"
+      ],
+      [
+        "自分",
+        "じぶん",
+        "Uno mismo"
+      ]
+    ]
+  }
+});
+Object.assign(DICTIONARY_RADICALS,{
+  "木": {
+    "n": 75,
+    "strokes": 4,
+    "name": "き・きへん",
+    "roman": "ki / kihen",
+    "meaning": "Árbol · madera",
+    "description": "Un tronco con ramas y raíces. Se relaciona frecuentemente con árboles, madera y objetos fabricados con ella, aunque la clasificación no determina el significado.",
+    "examples": [
+      [
+        "木",
+        "árbol"
+      ],
+      [
+        "本",
+        "libro; origen"
+      ],
+      [
+        "林",
+        "arboleda"
+      ],
+      [
+        "森",
+        "bosque"
+      ],
+      [
+        "机",
+        "escritorio"
+      ]
+    ]
+  },
+  "人": {
+    "n": 9,
+    "strokes": 2,
+    "name": "ひと・にんべん・ひとやね",
+    "roman": "hito / ninben / hitoyane",
+    "meaning": "Persona",
+    "description": "Su forma independiente es 人. A la izquierda suele aparecer como 亻 (にんべん) y encima como 𠆢 (ひとやね).",
+    "examples": [
+      [
+        "人",
+        "persona"
+      ],
+      [
+        "今",
+        "ahora"
+      ],
+      [
+        "休",
+        "descansar"
+      ],
+      [
+        "体",
+        "cuerpo"
+      ],
+      [
+        "何",
+        "qué"
+      ]
+    ]
+  },
+  "寸": {
+    "n": 41,
+    "strokes": 3,
+    "name": "すん",
+    "roman": "sun",
+    "meaning": "Medida tradicional · mano",
+    "description": "Una antigua unidad de longitud de aproximadamente tres centímetros. La forma se asocia históricamente a la mano, pero no siempre expresa una medida.",
+    "examples": [
+      [
+        "寸",
+        "medida"
+      ],
+      [
+        "寺",
+        "templo"
+      ],
+      [
+        "対",
+        "opuesto"
+      ],
+      [
+        "専",
+        "especializado"
+      ],
+      [
+        "尊",
+        "respetar"
+      ]
+    ]
+  },
+  "日": {
+    "n": 72,
+    "strokes": 4,
+    "name": "ひ・ひへん・にちへん",
+    "roman": "hi / hihen / nichihen",
+    "meaning": "Sol · día",
+    "description": "Marco rectangular con una línea interior. Suele relacionarse con el sol, la luz, los días y el tiempo. 目 tiene dos líneas interiores.",
+    "examples": [
+      [
+        "日",
+        "sol; día"
+      ],
+      [
+        "時",
+        "hora"
+      ],
+      [
+        "明",
+        "brillante"
+      ],
+      [
+        "早",
+        "temprano"
+      ],
+      [
+        "晴",
+        "despejado"
+      ]
+    ]
+  },
+  "刀": {
+    "n": 18,
+    "strokes": 2,
+    "name": "かたな・りっとう",
+    "roman": "katana / rittou",
+    "meaning": "Hoja · cuchillo · espada",
+    "description": "Puede aparecer como 刀 o a la derecha como 刂 (りっとう). Se asocia frecuentemente con cortar o separar.",
+    "examples": [
+      [
+        "刀",
+        "espada"
+      ],
+      [
+        "分",
+        "dividir"
+      ],
+      [
+        "切",
+        "cortar"
+      ],
+      [
+        "初",
+        "primero"
+      ],
+      [
+        "別",
+        "separar"
+      ]
+    ]
+  }
+});
+Object.assign(DICTIONARY_RADICAL_BY_KANJI,{
+  "本": {
+    "rad": "木",
+    "loc": "La estructura principal es 木; la raya corta marca la parte baja del tronco.",
+    "source": "https://www.kanjipedia.jp/kanji/0006505700",
+    "components": [
+      [
+        "木",
+        "Árbol",
+        "Radical de diccionario de 本"
+      ],
+      [
+        "一",
+        "Marca horizontal en la base",
+        "Componente visual de 本"
+      ]
+    ]
+  },
+  "人": {
+    "rad": "人",
+    "loc": "Todo el kanji es su propio radical.",
+    "source": "https://www.kanjipedia.jp/kanji/0003678400",
+    "components": [
+      [
+        "人",
+        "Silueta de una persona",
+        "Radical de diccionario de 人"
+      ]
+    ]
+  },
+  "今": {
+    "rad": "人",
+    "loc": "El techo 𠆢 es la variante superior de 人. Los trazos de debajo completan la forma.",
+    "source": "https://www.kanjipedia.jp/kanji/0002417400",
+    "components": [
+      [
+        "𠆢",
+        "Techo: variante superior de 人",
+        "Radical de diccionario de 今"
+      ],
+      [
+        "",
+        "Trazo corto y forma doblada inferior",
+        "Componente visual de 今"
+      ]
+    ]
+  },
+  "寺": {
+    "rad": "寸",
+    "loc": "寸 es la parte inferior y el radical. 土, en la parte superior, es otro componente.",
+    "source": "https://www.kanjipedia.jp/kanji/0002844800/",
+    "components": [
+      [
+        "土",
+        "Tierra, suelo",
+        "Componente visual de 寺"
+      ],
+      [
+        "寸",
+        "Medida tradicional; forma asociada a la mano",
+        "Radical de diccionario de 寺"
+      ]
+    ]
+  },
+  "時": {
+    "rad": "日",
+    "loc": "日 es el radical de clasificación a la izquierda; 寺 es el componente fonético que ayuda a recordar じ.",
+    "source": "https://www.kanjipedia.jp/kanji/0002876900",
+    "components": [
+      [
+        "日",
+        "Sol, día",
+        "Radical de diccionario de 時"
+      ],
+      [
+        "寺",
+        "Templo budista",
+        "Componente fonético; comparte じ."
+      ]
+    ]
+  },
+  "半": {
+    "rad": "十",
+    "loc": "半 se clasifica bajo 十. La cruz central ayuda a identificar su forma; no es una explicación etimológica.",
+    "source": "https://www.kanjipedia.jp/kanji/0005726200",
+    "components": [
+      [
+        "十",
+        "Cruz central",
+        "Radical de diccionario de 半"
+      ],
+      [
+        "",
+        "Dos trazos superiores y otra horizontal",
+        "Componente visual de 半"
+      ]
+    ]
+  },
+  "刀": {
+    "rad": "刀",
+    "loc": "El carácter entero es su propio radical. También existe la forma lateral 刂.",
+    "source": "https://www.kanjipedia.jp/kanji/0005143800/",
+    "components": [
+      [
+        "刀",
+        "Silueta de una espada o de su hoja",
+        "Radical de diccionario de 刀"
+      ]
+    ]
+  },
+  "分": {
+    "rad": "刀",
+    "loc": "刀 es el radical, debajo de 八. Los dos trazos superiores evocan separación.",
+    "source": "https://www.kanjipedia.jp/kanji/0006175200",
+    "components": [
+      [
+        "八",
+        "Trazos que se separan",
+        "Componente visual de 分"
+      ],
+      [
+        "刀",
+        "Hoja; cortar",
+        "Radical de diccionario de 分"
+      ]
+    ]
+  }
+});
 function detailData(i){return KANJI_DETAILS[i.k]||{parts:[[i.k,i.parts]],primary:i.read.split(" / ")[0],on:"",kun:"",usage:"Aprende la lectura en palabras reales.",meaningMemo:i.memo,readingMemo:READING_CUES[i.id]?.[0]||"",hint:READING_CUES[i.id]?.[1]||"",examples:i.extra?[i.extra]:[]};}
 
 function strokeDiagram(paths, step, animated=false){
@@ -1207,11 +2007,11 @@ function renderKanjiDetail(l,i,s){
  const idx=tabs.findIndex(t=>t[0]===lessonTab),next=tabs[idx+1];
  const parts=visualComponents(i,d);
  const other=(d.other||[]).map(([reading,use])=>'<div class="readbox"><div class="small">Otra lectura útil</div><div class="jp" lang="ja">'+esc(reading)+'</div><p>'+esc(use)+'</p></div>').join("");
- const words=[[i.word,i.wordRead,i.wordMeaning,"Se evalúa"],...(d.examples||[]).map(x=>[...x,"Ejemplo de contexto"])];
+ const words=[[i.word,i.wordReadKana?.join('／')||i.wordRead,i.wordMeaning,"Se evalúa"],...(d.examples||[]).map(x=>[...x,"Ejemplo de contexto"])];
  let content="";
  if(lessonTab==="parts")content='<div class="eyebrow">Forma y componentes</div><h2>Reconoce la estructura</h2><p class="muted">Un kanji puede contener varias piezas, pero se clasifica bajo un radical principal en el índice clásico. Este radical no siempre explica su significado.</p>'+dictionaryRadical(i)+'<div class="detail-split"><div><h3>Otros componentes y forma</h3><p class="muted">'+esc(i.parts)+'</p><div class="component-row">'+parts+'</div><p class="small">Los componentes visuales pueden coincidir con otros radicales, sin ser el radical de clasificación de este carácter.</p></div><div class="hintbox"><h3>En qué fijarte</h3><p>'+esc(i.hint)+'</p></div></div>';
  if(lessonTab==="meaning")content='<div class="detail-split"><div><div class="eyebrow">Significado principal</div><h2>'+esc(i.meaning.charAt(0).toUpperCase()+i.meaning.slice(1))+'</h2><p class="muted">Respuestas admitidas: '+esc(i.mean.join(', '))+'</p></div><div class="hintbox"><h3>✧ Mnemotecnia de significado</h3><p>'+esc(d.meaningMemo)+'</p><p class="small" style="margin-top:8px">Visualiza la escena; es una asociación de memoria, no una explicación histórica.</p></div></div>';
- if(lessonTab==="reading")content='<div class="eyebrow">Lecturas de uso inicial · N5</div><div class="reading-grid"><div class="readbox primary-reading"><div class="small">Prioridad para recordar</div><div class="jp" lang="ja">'+esc(d.primary)+'</div><small>Lectura prioritaria para este uso</small></div>'+other+'<div class="readbox"><div class="small">'+(l.id==='l01'?'Contador tradicional':'Lectura en contexto')+'</div>'+(l.id==='l01'?'':'<strong lang="ja">'+esc(i.word)+'</strong>')+'<div class="jp" lang="ja">'+esc(i.wordRead)+'</div><p>'+esc(i.wordMeaning)+'</p></div></div><p class="reading-context">'+esc(d.usage)+'</p><div class="reading-types"><span>On’yomi 音読み: <b lang="ja">'+esc(d.on||'—')+'</b></span><span>Kun’yomi 訓読み: <b lang="ja">'+esc(d.kun||'—')+'</b></span></div><div class="hintbox"><h3>✧ Mnemotecnia de lectura</h3><p>'+esc(d.readingMemo)+'</p></div><p class="small">La pregunta de lectura indica el uso que debes recordar. En una palabra concreta se exige la lectura que corresponde a esa palabra.</p>';
+ if(lessonTab==="reading")content='<div class="eyebrow">Lecturas de uso inicial · N5</div><div class="reading-grid"><div class="readbox primary-reading"><div class="small">Prioridad para recordar</div><div class="jp" lang="ja">'+esc(d.primary)+'</div><small>Lectura prioritaria para este uso</small></div>'+other+'<div class="readbox"><div class="small">'+(l.id==='l01'?'Contador tradicional':'Lectura en contexto')+'</div>'+(l.id==='l01'?'':'<strong lang="ja">'+esc(i.word)+'</strong>')+'<div class="jp" lang="ja">'+esc(i.wordReadKana?.join('／')||i.wordRead)+'</div><p>'+esc(i.wordMeaning)+'</p></div></div><p class="reading-context">'+esc(d.usage)+'</p><div class="reading-types"><span>On’yomi 音読み: <b lang="ja">'+esc(d.on||'—')+'</b></span><span>Kun’yomi 訓読み: <b lang="ja">'+esc(d.kun||'—')+'</b></span></div><div class="hintbox"><h3>✧ Mnemotecnia de lectura</h3><p>'+esc(d.readingMemo)+'</p></div><p class="small">La pregunta de lectura indica el uso que debes recordar. En una palabra concreta se exige la lectura que corresponde a esa palabra.</p>';
  if(lessonTab==="examples")content='<div class="eyebrow">Vocabulario en contexto</div><h2>Lee el kanji en palabras reales</h2><div class="context-words">'+words.map(([word,reading,meaning,label])=>'<div class="wordrow"><div class="example-japanese" lang="ja"><span class="example-kanji jp">'+esc(word)+'</span><span class="example-reading jp" aria-label="Lectura: '+esc(reading)+'">'+esc(reading)+'</span></div><div class="example-translation"><strong>'+esc(meaning)+'</strong><br><small>'+esc(label)+'</small></div></div>').join("")+'</div><section class="example-sentence" aria-label="Oración de ejemplo"><div class="eyebrow">Oración de ejemplo</div><p class="example-sentence-ja jp" lang="ja">'+esc(i.sentence).split(esc(i.word)).join('<strong class="example-sentence-target">'+esc(i.word)+'</strong>')+'</p><p class="example-sentence-es">'+esc(i.sentenceEs)+'</p></section>';
  if(lessonTab==="strokes")content='<div class="eyebrow">Escritura · 筆順</div><h2>Orden de los trazos</h2>'+strokePanel(i);
  return '<section class="card kanji-focus"><div class="focus-hero"><div class="focus-meta"><span>'+esc(STAGES[s.stage])+'</span><span>'+ (selected+1) +' / '+l.items.length+'</span></div><div class="focus-character">'+btn(icon('back'),'prev','focus-arrow',selected===0?'disabled aria-label="Kanji anterior"':'aria-label="Kanji anterior"')+'<div><div class="focus-glyph jp" lang="ja">'+esc(i.k)+'</div><div class="focus-meaning">'+esc(i.meaning.charAt(0).toUpperCase()+i.meaning.slice(1))+'</div></div>'+btn(icon('arrow'),'next','focus-arrow',selected===l.items.length-1?'disabled aria-label="Kanji siguiente"':'aria-label="Kanji siguiente"')+'</div><div class="focus-positions" aria-label="Seleccionar posición">'+l.items.map((k,j)=>'<button type="button" class="focus-dot '+(selected===j?'active':'')+'" data-action="select:'+j+'" aria-label="Kanji '+(j+1)+'" '+(selected===j?'aria-current="step"':'')+'></button>').join("")+'</div></div><div class="detail-tabs" role="tablist" aria-label="Categorías de aprendizaje">'+tabs.map(([key,label])=>'<button type="button" id="ktab-'+key+'" role="tab" aria-selected="'+(lessonTab===key)+'" aria-controls="kanji-tab-panel" class="'+(lessonTab===key?'active':'')+'" data-action="tab:'+key+'">'+label+'</button>').join("")+'</div><div class="detail-panel" id="kanji-tab-panel" role="tabpanel" aria-labelledby="ktab-'+lessonTab+'">'+content+'</div><div class="detail-footer"><span class="small">'+(idx+1)+' / '+tabs.length+' · '+esc(tabs[idx][1])+'</span>'+(next?btn('Siguiente: '+next[1]+' '+icon('arrow'),'tab:'+next[0],'secondary smallbtn'):selected<l.items.length-1?btn('Siguiente kanji '+icon('arrow'),'next','primary smallbtn'):btn('Practicar lección '+icon('arrow'),'start:practice','primary smallbtn'))+'</div></section><p class="small detail-sources">Método de asociación visual inspirado en <a href="https://knowledge.wanikani.com/getting-started/unlocking-kanji/" target="_blank" rel="noopener">WaniKani</a> y las <a href="https://lo.jpf.go.jp/japanese-language/for-teachers/teaching-resources/gcse-picture-kanji-cards/" target="_blank" rel="noopener">tarjetas de Japan Foundation</a>. Mnemotecnias originales en español; lecturas prioritarias seleccionadas para principiantes, no una lista oficial del JLPT.</p>';
