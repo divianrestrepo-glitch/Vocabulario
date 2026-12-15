@@ -5866,6 +5866,850 @@ Object.assign(DICTIONARY_RADICAL_BY_KANJI,{
     ]
   }
 });
+/* Lección 09: lecturas y radicales contrastados con Kanjipedia y Jitenon; variantes de 良い consultadas en NINJAL. Trazos KanjiVG © Ulrich Apel, CC BY-SA 3.0. Mnemotecnias y ejemplos originales. */
+Object.assign(KANJIVG_STROKES,{"見":{"paths":["M32.5,15.46c0.96,0.96,1.18,2.1,1.18,3.52c0,1.12,0.07,27.43-0.02,39.27c-0.02,3.12-0.02,5.21,0.02,5.5","M34.65,17.15c9.23-1.27,22.23-2.65,31.1-3.65c2.99-0.34,4.26,1.01,4.26,3.55c0,2.5-0.1,28.08-0.14,38.96c-0.01,2.91-0.02,4.75-0.02,4.79","M34.84,31.1c7.28-0.6,25.03-2.98,33.9-3.38","M34.86,44.63C43.38,44,59,42.12,68.6,41.51","M34.71,59.66C44.5,59,58.38,57.5,68.45,57.03","M41.99,66.75c0.26,1.5,0.01,2.99-0.41,4.04c-2.7,6.83-13.83,20.83-28.41,27.87","M54.49,61.37c1.07,1.07,1.33,2.59,1.38,4.43c0.2,8.19,0.04,6.2,0.04,18.2c0,10.12,1.23,11.53,18.54,11.53c18.81,0,19.81-1.53,19.81-10.12"],"sha":"e3bd2e0db35ece097ba8c62039e8a857ff1a408d","source":"kanji/0898b.svg"},"行":{"paths":["M32.49,12c-0.12,1-0.45,1.9-1.1,2.62C28.29,18.06,22.2,22.6,12.5,28","M36.5,31.75c0.07,0.73,0.08,2.28-0.39,3.18C32.12,42.5,23.83,52.5,11,62.75","M25.57,51.75c0.9,0.9,1.23,2.25,1.23,3.26c0,0.72,0.04,24.47-0.07,35.49c-0.02,2.19-0.04,3.87-0.07,4.75","M50.5,18.45c1.44,0.35,3.81,0.52,5.23,0.35c7.14-0.8,16.01-2.43,24.49-3.06c2.38-0.18,3.83-0.06,5.02,0.11","M43.13,41.42c1.5,0.38,4.27,0.58,5.76,0.38c12.86-1.67,28.86-4.05,41.85-5.38c2.49-0.26,4.01,0.18,5.26,0.37","M71.52,41.33c1.26,1.26,1.76,2.79,1.76,5.27c0,14.56-0.26,38.66-0.26,43.62c0,8.03-7.21-0.5-8.71-1.75"],"sha":"3bd16e3dce6f8ec2054900e46ebac44ad4e193ba","source":"kanji/0884c.svg"},"米":{"paths":["M26.64,25.46c4.03,2.47,10.1,9.45,11.11,13.29","M78.52,19.64c0.1,0.85-0.21,2.19-0.63,2.91C75.25,27,72.25,30.5,66.56,35.22","M18,49.25c2.25,0.62,4.8,0.83,8.24,0.5c19.67-1.88,38.77-4.5,52.75-5.25c3.46-0.19,6.13-0.12,8.51,0.5","M51.75,13.25C53.06,14.56,54,17,54,18.75c0,4.75,0.06,50.93-0.14,70.51c-0.04,3.54-0.07,5.54-0.11,6.49","M49.38,48.25c0,1.47-0.81,3.5-1.26,4.29C41,64.89,27.22,78.84,13.5,85.75","M55.75,48.25C60,53,75.38,68.74,83.7,76.96c2.8,2.77,5.74,5.16,9.43,6.79"],"sha":"325f0fee63d78567366ebda0f9bfccf128686ca0","source":"kanji/07c73.svg"},"来":{"paths":["M25.54,28.33c1.61,0.39,4.58,0.53,6.19,0.39c16.32-1.46,27.01-3.46,43.69-3.67c2.69-0.03,4.31,0.18,5.65,0.38","M30.12,37.62c2.85,2.07,7.16,7.91,7.88,11.12","M74.52,33c0.08,0.98-0.11,1.9-0.58,2.77c-1.33,3.04-4.7,7.77-9.06,10.86","M16.62,57c2.28,0.5,4.9,0.74,8.42,0.5c14.81-1,39.08-3.5,58.03-4.25c3.54-0.14,6.33,0.25,8.55,0.5","M51.67,10.75c1.33,1,2.18,2.75,2.18,4.5c0,0.9,0.06,58.96-0.17,78c-0.03,2.77-0.07,4.71-0.1,5.5","M49.75,56.5c0,1.5-0.44,2.48-0.82,3.11C42.37,70.49,29,83.75,15.75,90.5","M55,56.25c4.38,3.88,19.75,19,29.73,26.28c2.82,2.06,6.52,4.5,10.02,5.22"],"sha":"0fc19944fa9923243d625163bea8e515e387d107","source":"kanji/06765.svg"},"良":{"paths":["M51.34,9.75c0.89,0.89,1.28,2.5,1.28,3.78c0,1.99,0.06,7.1,0.06,10.09","M31.12,26.12c1.12,0.75,2.87,1.09,4.75,0.8c11.75-1.8,33.19-4.43,35.54-4.56c2.3-0.12,3.71,1.5,3.61,3.28c-0.25,4.37-1.94,14.62-3.6,22.76c-0.27,1.31-0.54,2.57-0.8,3.75","M35.19,39.95c10.56-1.58,29.98-3.58,37.32-4.04","M35.33,53.33c11.05-1.2,23.44-2.23,34.81-3.11","M32.51,27.24c1.12,1.12,1.61,2.71,1.61,3.88c0,4.63,0.1,54.75,0.1,59.57c0,2.54,1.03,4.81,3.62,2.95c4.96-3.57,8.91-6.64,14.91-11.39","M82.05,52.69c0.2,1.56-0.43,2.87-1.54,4.01c-1.75,1.8-8.5,7.92-14.87,12.49","M44.32,61.84c5.72,0,35.24,24.86,39.64,27.33c3.91,2.2,5.91,3.32,9.61,4.37"],"sha":"27f9f952cc70171f6d55fdbebbe348c06a210bfa","source":"kanji/0826f.svg"},"食":{"paths":["M52.75,10.5c0.11,0.98-0.19,2.67-0.97,3.93C45,25.34,31.75,41.19,14,51.5","M52.75,16.25c5.09,4.8,25.71,19.61,33.7,24.9c2.68,1.78,5.37,2.79,8.55,3.35","M52.25,29.25c1,1,1.5,2.25,1.5,3.5c0,2,0,3,0,5.5","M38,40c0.83,0.47,2.19,1,3.86,0.83c9.39-0.96,21.95-2.76,23.25-2.84c1.67-0.1,3.14,0.88,3.11,2.53C68.2,41.8,67,53.25,66.34,62.4c-0.07,0.94-0.13,1.36-0.13,1.99","M40.83,51.73C47.25,51.25,59.5,50,66,49.75","M40.69,63.9c7.04-0.52,16.55-1.62,24.6-2.04","M38.25,40.25c1.12,1.12,1.5,2.62,1.5,4c0,9.12,0,43.62,0,47.25c0,4,1,4.88,4.12,2.88c2.93-1.87,6.75-5.25,10.88-8.38","M74,64c0.25,1.25,0.09,2.57-0.75,3.5c-3.5,3.88-4.5,4.88-7.25,7.5","M51.5,71C55.75,71,77,90,81,92.75c2.49,1.71,4.62,2.62,7.5,3.5"],"sha":"29cca3922c11a374b39bc73501fc94b6763f00a4","source":"kanji/098df.svg"},"飲":{"paths":["M31.53,14.5c0.06,0.73,0.24,1.94-0.12,2.92c-2.96,8.1-11.79,20.97-21.04,27.95","M33.5,19.5c5.48,2.15,11.9,6.21,15,10.75","M32.79,32.26c0.85,0.85,1.28,2.38,1.28,3.32c0,3.54-0.08,5.92-0.08,8.2","M20.01,46.32c1.61,0.8,2.86,0.43,4.86,0.03c5.87-1.17,15.18-2.91,16.08-3.04c2.3-0.32,2.98,1.17,2.77,2.63c-0.71,4.9-2.07,13.76-2.78,18.54c-0.27,1.86-0.45,3.1-0.45,3.26","M22.71,57.53c4.17-0.91,13.42-2.41,18.53-3.16","M22.37,68.85c5.51-0.98,11.63-1.73,17.21-2.47","M20.37,47.01c0.69,0.69,1.03,1.8,1.03,2.74c0,5.75-0.29,36.68-0.33,38.97C21,92.75,21.5,93.75,26,90.5c2.1-1.52,7-5,12.5-8.25","M37.25,74.25c1.59,2.03,4.09,7.46,5,11.75","M61.5,14.25c0.25,1.12,0.42,2.14,0.18,3.31C60,25.75,55.82,40.12,49,49.5","M58.22,37.74c1.9,0.39,3.14,0.18,4.51-0.14c1.67-0.39,21.21-5.25,22.76-5.6c6.75-1.5,3.5,4.5-3,11.25","M64.85,47.5c0.78,1.5,0.86,2.88,0.62,4.52C63,68.62,57.25,84.5,42.25,95.75","M65.42,60.5c3.56,6.77,15.26,21.56,22.62,29.46c1.89,2.03,3.98,4.66,6.71,5.54"],"sha":"ec695c5afab06b9d993206c8878b204573af556e","source":"kanji/098f2.svg"},"会":{"paths":["M52.25,14c0.25,2.28-0.52,3.59-1.8,5.62c-5.76,9.14-17.9,27-39.2,39.88","M54.5,19.25c6.73,7.3,24.09,24.81,32.95,31.91c2.73,2.18,5.61,3.8,9.05,4.59","M37.36,50.16c1.64,0.34,4.04,0.36,4.98,0.25c6.79-0.79,14.29-1.91,19.66-2.4c1.56-0.14,3.25-0.39,4.66,0","M23,65.98c2.12,0.52,4.25,0.64,7.01,0.3c13.77-1.71,30.99-3.66,46.35-3.74c3.04-0.02,4.87,0.14,6.4,0.29","M47.16,66.38c0.62,1.65-0.03,2.93-0.92,4.28c-5.17,7.8-8.02,11.38-14.99,18.84c-2.11,2.25-1.5,4.18,2,3.75c7.35-0.91,28.19-5.83,40.16-7.95","M66.62,77.39c4.52,3.23,11,12.73,13.06,18.82"],"sha":"0cd629064645e13103aca1c964cab0b4ba80de78","source":"kanji/04f1a.svg"}});
+Object.assign(KANJI_DETAILS,{
+  "見": {
+    "parts": [
+      [
+        "目",
+        "Ojo"
+      ],
+      [
+        "儿",
+        "Piernas de una persona"
+      ]
+    ],
+    "primary": "み（る）",
+    "other": [
+      [
+        "み（える）",
+        "見える (みえる): verse, ser visible, poder ver espontáneamente"
+      ],
+      [
+        "み（せる）",
+        "見せる (みせる): mostrar"
+      ],
+      [
+        "けん",
+        "意見 (いけん), opinión; 見学 (けんがく), visita de aprendizaje"
+      ]
+    ],
+    "on": "けん",
+    "kun": "み（る）・み（える）・み（せる）",
+    "usage": "見る significa ver o mirar deliberadamente. 見える indica que algo es visible o que se alcanza a ver; 見せる es mostrar algo a alguien. Para la lectura del verbo se incluye る; el kanji aporta み. Es un verbo del grupo II: 見る → 見ます (みます), 見ない (みない), 見て (みて), 見た (みた). No confundas 見 con 目: el primero incluye piernas.",
+    "meaningMemo": "Imagina un ojo enorme que camina con dos piernas para acercarse a lo que quiere ver. Ya conoces 目 y 儿, así que solo tienes que reunirlos.",
+    "readingMemo": "Asocia el inicio de «mirar» con み. Imagina al ojo con piernas que mira a su alrededor y añade la terminación del verbo. Es una pista sonora, no una equivalencia exacta entre idiomas.",
+    "hint": "Recuerda el verbo español mirar y la terminación del verbo japonés.",
+    "examples": [
+      [
+        "見る",
+        "みる",
+        "Ver; mirar"
+      ],
+      [
+        "見て",
+        "みて",
+        "Mira; forma て"
+      ],
+      [
+        "見える",
+        "みえる",
+        "Ser visible; alcanzar a ver"
+      ],
+      [
+        "見せる",
+        "みせる",
+        "Mostrar"
+      ],
+      [
+        "花見",
+        "はなみ",
+        "Contemplación de los cerezos en flor"
+      ],
+      [
+        "意見",
+        "いけん",
+        "Opinión"
+      ],
+      [
+        "見学",
+        "けんがく",
+        "Visita de observación o estudio"
+      ]
+    ]
+  },
+  "行": {
+    "parts": [
+      [
+        "彳",
+        "Pasos; caminar"
+      ],
+      [
+        "",
+        "Parte derecha del carácter, continuación visual del camino"
+      ]
+    ],
+    "primary": "い（く）",
+    "other": [
+      [
+        "ゆ（く）",
+        "Otra lectura válida de 行く, menos habitual que いく en conversación básica"
+      ],
+      [
+        "こう",
+        "旅行 (りょこう), viaje; 銀行 (ぎんこう), banco"
+      ],
+      [
+        "ぎょう",
+        "行 (ぎょう), renglón; 行事 (ぎょうじ), evento"
+      ],
+      [
+        "おこな（う）",
+        "行う (おこなう), realizar o llevar a cabo"
+      ]
+    ],
+    "on": "こう・ぎょう・あん",
+    "kun": "い（く）・ゆ（く）・おこな（う）",
+    "usage": "行く (いく) es ir a otro lugar; ゆく también es válido. Aprende su excepción en la forma て: 行って (いって), no いいて. Formas: 行きます (いきます), 行かない (いかない), 行った (いった). Para llevar a cabo un evento se usa 行う (おこなう). Contrasta 行く, ir, con 来る, venir.",
+    "meaningMemo": "Imagina dos calles que se cruzan, con una persona que avanza por ellas. Las dos mitades de 行 recuerdan un camino por el que puedes ir. Es un carácter históricamente asociado con caminos.",
+    "readingMemo": "La palabra española «ir» comienza con i. Imagina que sales de casa y das dos pasos, い・く. Aprende la palabra como dos moras y asocia こう con 旅行.",
+    "hint": "Recuerda el inicio del verbo español ir y la terminación japonesa.",
+    "examples": [
+      [
+        "行く",
+        "いく／ゆく",
+        "Ir"
+      ],
+      [
+        "行きます",
+        "いきます",
+        "Ir, forma cortés"
+      ],
+      [
+        "行って",
+        "いって",
+        "Ir, forma て (irregular)"
+      ],
+      [
+        "行かない",
+        "いかない",
+        "No ir"
+      ],
+      [
+        "旅行",
+        "りょこう",
+        "Viaje"
+      ],
+      [
+        "行う",
+        "おこなう",
+        "Realizar"
+      ],
+      [
+        "一行",
+        "いちぎょう",
+        "Una línea de texto"
+      ]
+    ]
+  },
+  "米": {
+    "parts": [
+      [
+        "木",
+        "Silueta central semejante a un árbol"
+      ],
+      [
+        "",
+        "Dos pequeños trazos superiores que recuerdan granos"
+      ]
+    ],
+    "primary": "こめ",
+    "other": [
+      [
+        "まい",
+        "玄米 (げんまい), arroz integral; 白米 (はくまい), arroz blanco"
+      ],
+      [
+        "べい",
+        "米国 (べいこく), Estados Unidos; no significa arroz en ese compuesto"
+      ]
+    ],
+    "on": "べい・まい",
+    "kun": "こめ（よね, menos frecuente）",
+    "usage": "米 (こめ) es el arroz como grano, generalmente sin cocinar. ご飯 (ごはん) se usa para arroz cocido o una comida. お米 (おこめ) es una forma cortés de hablar del grano. まい aparece en 玄米; べい es frecuente en vocabulario de Estados Unidos como 米国. Este último sentido es secundario en la lección.",
+    "meaningMemo": "Visualiza una espiga con granos que se dispersan en varias direcciones. Reconoce la cruz central y los cuatro trazos oblicuos, como arroz cayendo de una mano.",
+    "readingMemo": "Recuerda «COmEr arroz»: CO y ME te acercan a こ・め. En una escena de cocina, imagina que compras arroz sin preparar y dices esas dos moras.",
+    "hint": "Recuerda el verbo español asociado al arroz y sus sonidos seleccionados.",
+    "examples": [
+      [
+        "米",
+        "こめ",
+        "Arroz en grano"
+      ],
+      [
+        "ご飯",
+        "ごはん",
+        "Arroz cocido; comida"
+      ],
+      [
+        "玄米",
+        "げんまい",
+        "Arroz integral"
+      ],
+      [
+        "白米",
+        "はくまい",
+        "Arroz blanco"
+      ],
+      [
+        "米国",
+        "べいこく",
+        "Estados Unidos (uso en compuestos)"
+      ],
+      [
+        "日米",
+        "にちべい",
+        "Japón y Estados Unidos"
+      ]
+    ]
+  },
+  "来": {
+    "parts": [
+      [
+        "木",
+        "Estructura de árbol, radical de clasificación"
+      ],
+      [
+        "",
+        "Dos pequeñas marcas interiores y horizontal superior adicional"
+      ]
+    ],
+    "primary": "く（る）",
+    "other": [
+      [
+        "らい",
+        "来週 (らいしゅう), próxima semana; 来月 (らいげつ), próximo mes; 来年 (らいねん), próximo año"
+      ],
+      [
+        "き",
+        "En 来ます (きます), 来て (きて), 来た (きた)"
+      ],
+      [
+        "こ",
+        "En 来ない (こない)"
+      ],
+      [
+        "きた（る）",
+        "来る (きたる), llegar; uso menos frecuente en registros formales"
+      ]
+    ],
+    "on": "らい",
+    "kun": "く（る）・きた（る）・きた（す）",
+    "usage": "来る (くる) es venir hacia el punto de referencia. Es irregular, del grupo III: 来ます (きます), 来ない (こない), 来て (きて), 来た (きた). No se dice くます ni くない. Para próximos periodos se usa らい: 来週, 来月, 来年. Repasa 先週 / 今週 / 来週 y 去年 / 今年 / 来年. La lectura del kanji cambia con la conjugación.",
+    "meaningMemo": "Imagina un campo de cereal visto desde lejos: alguien viene hacia ti llevando una espiga. Aprovecha que acabas de aprender 米 para recordar la horizontal extra de 来. Es una ayuda visual; el carácter antiguo se relaciona con el trigo.",
+    "readingMemo": "Imagina que alguien viene hacia ti haciendo rodar un objeto: el sonido «ku-ru» acompaña su movimiento. Repite las dos moras く・る y aprende las formas きます y こない por contraste. Para らい, recuerda las palabras de la próxima semana y año.",
+    "hint": "Recuerda el sonido de dos moras asociado a alguien que viene hacia ti.",
+    "examples": [
+      [
+        "来る",
+        "くる",
+        "Venir"
+      ],
+      [
+        "来ます",
+        "きます",
+        "Venir, forma cortés"
+      ],
+      [
+        "来ない",
+        "こない",
+        "No venir"
+      ],
+      [
+        "来て",
+        "きて",
+        "Ven; forma て"
+      ],
+      [
+        "来た",
+        "きた",
+        "Vino"
+      ],
+      [
+        "先週",
+        "せんしゅう",
+        "Semana pasada"
+      ],
+      [
+        "今週",
+        "こんしゅう",
+        "Esta semana"
+      ],
+      [
+        "来月",
+        "らいげつ",
+        "Próximo mes"
+      ],
+      [
+        "来年",
+        "らいねん",
+        "Próximo año"
+      ]
+    ]
+  },
+  "良": {
+    "parts": [
+      [
+        "丶",
+        "Punto superior"
+      ],
+      [
+        "艮",
+        "Forma inferior; radical de clasificación"
+      ]
+    ],
+    "primary": "よ（い）・いい",
+    "other": [
+      [
+        "いい",
+        "Variante habitual de よい; frecuentemente se escribe en hiragana"
+      ],
+      [
+        "りょう",
+        "良好 (りょうこう), favorable; 良心 (りょうしん), conciencia moral"
+      ]
+    ],
+    "on": "りょう",
+    "kun": "よ（い）",
+    "usage": "よい y いい expresan bueno. いい es muy frecuente en la conversación, pero las conjugaciones usan la base よ: よくない, よかった, よくなかった. En compuestos se usa りょう. 良い puede leerse よい o いい. No confundas 良 con 食: 食 tiene una cubierta superior y un trazo adicional dentro de su forma.",
+    "meaningMemo": "Imagina una pieza que pasó un control de calidad: una pequeña marca arriba indica que es buena. Reconoce 艮 en la estructura inferior y el punto que completa 良. La escena es una asociación gráfica, no una etimología.",
+    "readingMemo": "Imagina que dices «YO elijo lo bueno» y alargas la expresión a よ・い. En conversación escucharás mucho いい. Para りょう, asocia la palabra 良好 con un resultado favorable.",
+    "hint": "Recuerda el comienzo del pronombre yo y la variante conversacional que ya has estudiado.",
+    "examples": [
+      [
+        "いい",
+        "いい",
+        "Bueno (forma conversacional frecuente)"
+      ],
+      [
+        "良くない",
+        "よくない",
+        "No es bueno"
+      ],
+      [
+        "良かった",
+        "よかった",
+        "Fue bueno; qué bien"
+      ],
+      [
+        "良くなかった",
+        "よくなかった",
+        "No fue bueno"
+      ],
+      [
+        "良好",
+        "りょうこう",
+        "Favorable; en buen estado"
+      ],
+      [
+        "良心",
+        "りょうしん",
+        "Conciencia moral"
+      ]
+    ]
+  },
+  "食": {
+    "parts": [
+      [
+        "𠆢",
+        "Cubierta superior semejante a un techo"
+      ],
+      [
+        "",
+        "Forma inferior parecida a 良, con diferencias en los trazos"
+      ]
+    ],
+    "primary": "た（べる）",
+    "other": [
+      [
+        "しょく",
+        "食事 (しょくじ), comida; 食堂 (しょくどう), comedor"
+      ],
+      [
+        "く（う）",
+        "食う (くう), comer en un registro más informal o brusco"
+      ],
+      [
+        "じき",
+        "断食 (だんじき), ayuno; vocabulario complementario"
+      ]
+    ],
+    "on": "しょく・じき",
+    "kun": "た（べる）・く（う）・く（らう）",
+    "usage": "食べる es el verbo habitual y neutro para comer; 食う es más informal. 食べる es del grupo II: 食べます (たべます), 食べない (たべない), 食べて (たべて), 食べた (たべた). El kanji aporta た en 食べる; べる son okurigana. しょく aparece en 食事 y 食堂. No leas 食べる como しょくべる.",
+    "meaningMemo": "Imagina un plato de comida protegido por una tapa. La cubierta superior te señala que hay algo para comer. Compara el carácter con 良 y con 飲, que contiene la variante lateral de 食.",
+    "readingMemo": "Imagina una TAza y una BErengena en una mesa. Toma TA-BE y la terminación る para recordar たべる. Aprende el verbo como una unidad, no solo el sonido del carácter.",
+    "hint": "Recuerda las primeras sílabas de los alimentos de la escena y la terminación verbal.",
+    "examples": [
+      [
+        "食べる",
+        "たべる",
+        "Comer"
+      ],
+      [
+        "食べます",
+        "たべます",
+        "Comer, forma cortés"
+      ],
+      [
+        "食べて",
+        "たべて",
+        "Come; forma て"
+      ],
+      [
+        "食べない",
+        "たべない",
+        "No comer"
+      ],
+      [
+        "食事",
+        "しょくじ",
+        "Comida; acto de comer"
+      ],
+      [
+        "食堂",
+        "しょくどう",
+        "Comedor"
+      ],
+      [
+        "外食",
+        "がいしょく",
+        "Comer fuera de casa"
+      ]
+    ]
+  },
+  "飲": {
+    "parts": [
+      [
+        "飠",
+        "Variante lateral de 食; comida"
+      ],
+      [
+        "欠",
+        "Boca abierta / forma asociada a una persona que abre la boca"
+      ]
+    ],
+    "primary": "の（む）",
+    "other": [
+      [
+        "いん",
+        "飲食 (いんしょく), comer y beber; 飲料 (いんりょう), bebida"
+      ],
+      [
+        "の（み）",
+        "Forma usada en 飲み物 (のみもの), bebida"
+      ]
+    ],
+    "on": "いん",
+    "kun": "の（む）",
+    "usage": "飲む significa beber y también tomar medicamentos por vía oral. Es del grupo I: 飲みます (のみます), 飲まない (のまない), 飲んで (のんで), 飲んだ (のんだ). En 飲み物 se usa のみ; いん aparece en compuestos. Contrasta 飲む con 食べる.",
+    "meaningMemo": "Imagina a una persona abriendo la boca para beber algo que acompaña a su comida. Une la pieza de alimentación con la boca abierta de 欠. La escena permite recordar los dos componentes.",
+    "readingMemo": "Imagina que ante un vaso dices «NO MUcho, solo un sorbo». NO-MU te recuerda の・む. Vincula el sonido a la acción de beber.",
+    "hint": "Recuerda las primeras sílabas de la frase del pequeño sorbo.",
+    "examples": [
+      [
+        "飲む",
+        "のむ",
+        "Beber"
+      ],
+      [
+        "飲みます",
+        "のみます",
+        "Beber, forma cortés"
+      ],
+      [
+        "飲んで",
+        "のんで",
+        "Bebe; forma て"
+      ],
+      [
+        "飲まない",
+        "のまない",
+        "No beber"
+      ],
+      [
+        "水を飲む",
+        "みずをのむ",
+        "Beber agua"
+      ],
+      [
+        "薬を飲む",
+        "くすりをのむ",
+        "Tomar medicina"
+      ],
+      [
+        "飲食",
+        "いんしょく",
+        "Comer y beber"
+      ],
+      [
+        "飲料",
+        "いんりょう",
+        "Bebida"
+      ]
+    ]
+  },
+  "会": {
+    "parts": [
+      [
+        "𠆢",
+        "Variante superior de 人; personas"
+      ],
+      [
+        "云",
+        "Forma inferior, dos horizontales sobre 厶"
+      ]
+    ],
+    "primary": "あ（う）",
+    "other": [
+      [
+        "かい",
+        "会社 (かいしゃ), empresa; 会話 (かいわ), conversación; 会議 (かいぎ), reunión"
+      ],
+      [
+        "え",
+        "会釈 (えしゃく), saludo con inclinación; vocabulario complementario"
+      ]
+    ],
+    "on": "かい・え",
+    "kun": "あ（う）（あつまる・あつめる, menos frecuentes en esta grafía）",
+    "usage": "会う es encontrarse con alguien. Usa と para un encuentro mutuo o に para la persona a la que ves: 友だちに会う. Es del grupo I: 会います (あいます), 会わない (あわない), 会って (あって), 会った (あった). No lo confundas con 合う (あう, encajar o combinar) ni con 見る, ver. かい se usa en muchas palabras de reuniones o grupos.",
+    "meaningMemo": "Imagina a dos personas que se reúnen bajo un techo y conversan. Las dos partes te recuerdan un encuentro. La escena es una ayuda gráfica, no una explicación literal del origen de 会.",
+    "readingMemo": "Imagina que al encontrarte con una amistad dices «¡AÚ!», separando claramente las dos vocales あ・う. Para かい, relaciona el sonido con 会社, compañía.",
+    "hint": "Recuerda la exclamación del encuentro, con dos vocales separadas.",
+    "examples": [
+      [
+        "会う",
+        "あう",
+        "Encontrarse con alguien"
+      ],
+      [
+        "会います",
+        "あいます",
+        "Encontrarse, forma cortés"
+      ],
+      [
+        "会って",
+        "あって",
+        "Encontrarse, forma て"
+      ],
+      [
+        "会わない",
+        "あわない",
+        "No encontrarse"
+      ],
+      [
+        "会社員",
+        "かいしゃいん",
+        "Empleado de una empresa"
+      ],
+      [
+        "会話",
+        "かいわ",
+        "Conversación"
+      ],
+      [
+        "会議",
+        "かいぎ",
+        "Reunión"
+      ],
+      [
+        "友だちに会う",
+        "ともだちにあう",
+        "Encontrarse con un amigo"
+      ]
+    ]
+  }
+});
+Object.assign(DICTIONARY_RADICALS,{
+  "見": {
+    "n": 147,
+    "strokes": 7,
+    "name": "みる",
+    "roman": "miru",
+    "meaning": "Ver · visión",
+    "description": "La forma reúne visualmente un ojo y unas piernas. Sirve de radical de caracteres vinculados con ver, observar o conocer, aunque no todos tienen idéntico sentido.",
+    "examples": [
+      [
+        "見",
+        "ver"
+      ],
+      [
+        "観",
+        "observar"
+      ],
+      [
+        "親",
+        "progenitor; cercano"
+      ],
+      [
+        "覚",
+        "recordar; despertar"
+      ],
+      [
+        "視",
+        "mirar; observar"
+      ]
+    ]
+  },
+  "行": {
+    "n": 144,
+    "strokes": 6,
+    "name": "ぎょう・ゆきがまえ",
+    "roman": "gyou / yukigamae",
+    "meaning": "Camino · desplazarse",
+    "description": "Se asocia históricamente a caminos y cruces. El carácter completo forma el radical. No debe confundirse con 彳 (pasos), que es otro radical.",
+    "examples": [
+      [
+        "行",
+        "ir"
+      ],
+      [
+        "街",
+        "calle"
+      ],
+      [
+        "術",
+        "técnica"
+      ],
+      [
+        "衛",
+        "proteger"
+      ],
+      [
+        "衝",
+        "choque; punto estratégico"
+      ]
+    ]
+  },
+  "米": {
+    "n": 119,
+    "strokes": 6,
+    "name": "こめ・こめへん",
+    "roman": "kome / komehen",
+    "meaning": "Arroz · grano",
+    "description": "Se relaciona con granos y materiales finamente divididos. Cuando aparece a la izquierda recibe el nombre こめへん. No se clasifica bajo 木.",
+    "examples": [
+      [
+        "米",
+        "arroz"
+      ],
+      [
+        "粉",
+        "polvo; harina"
+      ],
+      [
+        "粒",
+        "grano; partícula"
+      ],
+      [
+        "精",
+        "refinado; esencia"
+      ],
+      [
+        "糖",
+        "azúcar"
+      ]
+    ]
+  },
+  "艮": {
+    "n": 138,
+    "strokes": 6,
+    "name": "うしとら・ごんづくり",
+    "roman": "ushitora / gonzukuri",
+    "meaning": "Detenerse · noreste (sentido clásico)",
+    "description": "Forma de seis trazos, utilizada como radical de un grupo pequeño de caracteres. 良 añade un punto. No se debe transferir el significado antiguo de 艮 a todos los kanji que se parecen a él.",
+    "examples": [
+      [
+        "艮",
+        "noreste (tradicional)"
+      ],
+      [
+        "良",
+        "bueno"
+      ]
+    ]
+  },
+  "食": {
+    "n": 184,
+    "strokes": 9,
+    "name": "しょく・しょくへん",
+    "roman": "shoku / shokuhen",
+    "meaning": "Comer · alimento",
+    "description": "La forma independiente 食 tiene nueve trazos. Su variante izquierda, 飠, suele tener ocho en la escritura japonesa de uso habitual. Se relaciona frecuentemente con comida, bebida y alimentación.",
+    "examples": [
+      [
+        "食",
+        "comer"
+      ],
+      [
+        "飲",
+        "beber"
+      ],
+      [
+        "飯",
+        "arroz cocido; comida"
+      ],
+      [
+        "館",
+        "edificio; establecimiento"
+      ],
+      [
+        "餅",
+        "pastel de arroz"
+      ]
+    ]
+  }
+});
+Object.assign(DICTIONARY_RADICAL_BY_KANJI,{
+  "見": {
+    "rad": "見",
+    "loc": "Todo el carácter es el radical n.º 147. 目 y 儿 son componentes gráficos; no son el radical de clasificación de 見.",
+    "source": "https://www.kanjipedia.jp/kanji/0001896200",
+    "components": [
+      [
+        "目",
+        "Ojo",
+        "Radical n.º 109 en otros kanji; aquí es un componente."
+      ],
+      [
+        "儿",
+        "Piernas de una persona",
+        "Radical n.º 10 en otros kanji; aquí es un componente."
+      ]
+    ]
+  },
+  "行": {
+    "rad": "行",
+    "loc": "El carácter entero es el radical n.º 144. Aunque incluye visualmente 彳, no se clasifica bajo ese radical.",
+    "source": "https://www.kanjipedia.jp/kanji/0002172500",
+    "components": [
+      [
+        "彳",
+        "Pasos; caminar",
+        "Radical n.º 60 en otros kanji; aquí es un componente."
+      ],
+      [
+        "",
+        "Parte derecha del carácter, continuación visual del camino",
+        "Componente visual de 行"
+      ]
+    ]
+  },
+  "米": {
+    "rad": "米",
+    "loc": "Todo el carácter es el radical n.º 119. La semejanza con 木 es una ayuda de reconocimiento, no su radical de diccionario.",
+    "source": "https://www.kanjipedia.jp/kanji/0006227400",
+    "components": [
+      [
+        "木",
+        "Silueta central semejante a un árbol",
+        "Componente visual de 米"
+      ],
+      [
+        "",
+        "Dos pequeños trazos superiores que recuerdan granos",
+        "Componente visual de 米"
+      ]
+    ]
+  },
+  "来": {
+    "rad": "木",
+    "loc": "El japonés moderno 来 se clasifica bajo 木. La antigua forma 來 puede indexarse bajo 人; en esta lección se estudia la grafía moderna de siete trazos.",
+    "source": "https://www.kanjipedia.jp/kanji/0007020500",
+    "components": [
+      [
+        "木",
+        "Estructura de árbol, radical de clasificación",
+        "Radical de diccionario de 来"
+      ],
+      [
+        "",
+        "Dos pequeñas marcas interiores y horizontal superior adicional",
+        "Componente visual de 来"
+      ]
+    ]
+  },
+  "良": {
+    "rad": "艮",
+    "loc": "La estructura de seis trazos bajo el punto superior corresponde a 艮, radical n.º 138. 良 es el carácter completo de siete trazos.",
+    "source": "https://www.kanjipedia.jp/kanji/0007155800",
+    "components": [
+      [
+        "丶",
+        "Punto superior",
+        "Componente visual de 良"
+      ],
+      [
+        "艮",
+        "Forma inferior; radical de clasificación",
+        "Radical de diccionario de 良"
+      ]
+    ]
+  },
+  "食": {
+    "rad": "食",
+    "loc": "Todo el carácter es el radical n.º 184. Cuando se encuentra a la izquierda, como en 飲, adopta una forma lateral llamada しょくへん.",
+    "source": "https://www.kanjipedia.jp/kanji/0003539700",
+    "components": [
+      [
+        "𠆢",
+        "Cubierta superior semejante a un techo",
+        "Componente visual de 食"
+      ],
+      [
+        "",
+        "Forma inferior parecida a 良, con diferencias en los trazos",
+        "Componente visual de 食"
+      ]
+    ]
+  },
+  "飲": {
+    "rad": "食",
+    "loc": "La forma lateral de 食 (飠, しょくへん) es el radical de clasificación. 欠 es un radical distinto de cuatro trazos en otros caracteres; aquí es el componente derecho.",
+    "source": "https://www.kanjipedia.jp/kanji/0000297300",
+    "components": [
+      [
+        "飠",
+        "Variante lateral de 食; comida",
+        "Radical de diccionario de 飲"
+      ],
+      [
+        "欠",
+        "Boca abierta / forma asociada a una persona que abre la boca",
+        "Radical n.º 76 en otros kanji; aquí es un componente."
+      ]
+    ]
+  },
+  "会": {
+    "rad": "人",
+    "loc": "La cubierta superior 𠆢 es la variante de 人 llamada ひとやね o ひとがしら. Es el radical de clasificación de 会, aunque la antigua forma 會 se clasifica de otro modo.",
+    "source": "https://www.kanjipedia.jp/kanji/0000756800",
+    "components": [
+      [
+        "𠆢",
+        "Variante superior de 人; personas",
+        "Radical de diccionario de 会"
+      ],
+      [
+        "云",
+        "Forma inferior, dos horizontales sobre 厶",
+        "Componente visual de 会"
+      ]
+    ]
+  }
+});
 function detailData(i){return KANJI_DETAILS[i.k]||{parts:[[i.k,i.parts]],primary:i.read.split(" / ")[0],on:"",kun:"",usage:"Aprende la lectura en palabras reales.",meaningMemo:i.memo,readingMemo:READING_CUES[i.id]?.[0]||"",hint:READING_CUES[i.id]?.[1]||"",examples:i.extra?[i.extra]:[]};}
 
 function strokeDiagram(paths, step, animated=false){
