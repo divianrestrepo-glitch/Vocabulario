@@ -35,17 +35,6 @@ const counters = {
 };
 
 const standaloneNotes = {
-  "5-9":"電 aporta la idea de electricidad y 車 la de vehículo. 電車 nombra el tren eléctrico en general.",
-  "5-10":"地 es tierra, 下 es abajo y 鉄 es hierro. Imagina las vías de metal debajo de la calle.",
-  "5-11":"新 significa «nuevo», 幹 alude al tronco o eje principal y 線 a una línea. Imagina la gran línea ferroviaria de Japón y el morro alargado del tren bala.",
-  "5-31":"年 significa «año». En una fecha, va después del número y se lee ねん.",
-  "5-33":"月 puede significar «luna» o «mes». Para nombrar meses se lee がつ. Abril, julio y septiembre se dicen しがつ、しちがつ、くがつ.",
-  "5-48":"日 representa «día». Muchas fechas llevan にち, pero el 1–10, 14, 20 y 24 tienen lecturas que se practican en tarjetas aparte.",
-  "5-55":"番 identifica el número y 線 significa «línea» o «vía». Imagina el letrero sobre el andén: ３番線（さんばんせん）.",
-  "5-56":"次 apunta a lo que viene después. Imagina el punto destacado junto a la posición actual en el mapa del tren.",
-  "5-57":"普通 significa «normal» u «ordinario». 通 también aparece en palabras de paso o circulación. En la estación, el local para en todos los puntos del dibujo. Se lee ふつう.",
-  "5-58":"急 significa «prisa» y 行 es «ir». El tren con prisa deja algunas paradas atrás. Recuerda las vocales largas de きゅうこう.",
-  "5-59":"特 significa «especial» y 急 evoca la prisa. Imagina el tren especial que pasa de largo por más estaciones. La っ pequeña de とっきゅう marca una pausa breve.",
   "11-27":"切 es «cortar» y 手 es «mano». Para memorizar 切手 imagina separar un sello perforado con la mano, antes de pegarlo en el sobre.",
   "12-8":"暖 aparece con el radical 日 y se usa para clima o ambiente cálido. 温 aparece con 氵, agua, y se usa para algo tibio al tacto, como una taza.",
   "16-3":"乗 es «subir a un vehículo» y 換 es «cambiar una cosa por otra». La escena muestra el cambio de una línea a otra.",
@@ -360,16 +349,120 @@ const minnaLessonFourKanjiNotes = {
   "4-51":"Imagina que tienes varios lugares numerados (番) enfrente y preguntas cuál (何) te corresponde."
 };
 
+const minnaLessonFiveDates = [1,2,3,4,5,6,7,8,9,10,14,20,24];
+const minnaLessonFiveRoutes = {"5-57":"local","5-58":"express","5-59":"limited"};
+
+const minnaLessonFiveDescriptions = [
+  "Una persona se aleja caminando hacia su destino.",
+  "Una persona se acerca a quien la espera.",
+  "Una persona regresa a la puerta de su casa.",
+  "Varios estudiantes llegan a un edificio escolar.",
+  "Entre los pasillos de una tienda hay cestas de frutas y verduras.",
+  "Unas puertas de acceso reciben a los viajeros antes del andén.",
+  "Una aeronave de pasajeros vuela entre las nubes.",
+  "Una embarcación de pasajeros cruza el agua.",
+  "Un tren de pasajeros lleva un pantógrafo conectado a los cables sobre las vías.",
+  "Un tren circula por un túnel bajo las calles.",
+  "Un tren blanco con franja azul y un morro puntiagudo circula por una vía elevada.",
+  "Un autobús azul espera junto a una parada.",
+  "Un automóvil con una luz en el techo espera en el borde de la calle.",
+  "Una bicicleta lila tiene dos ruedas, pedales y una cesta.",
+  "Dos zapatos avanzan a pie por la acera.",
+  "Una sola persona está de pie con los brazos a los lados.",
+  "Dos amigos con mochilas conversan y se ríen.",
+  "Un joven con suéter lila aparece de frente.",
+  "Una joven con chaqueta rosa aparece de frente.",
+  "Dos adultos y un niño se sientan juntos en el sofá.",
+  "Una persona con maleta espera sola en un banco.",
+  "Se resalta la fila anterior a la semana de referencia.",
+  "Se resalta la fila central del calendario de semanas.",
+  "Se resalta la fila que sigue a la semana de referencia.",
+  "Se resalta el mes anterior a la página central.",
+  "Se resalta el mes de la página central.",
+  "Se resalta el mes que sigue a la página central.",
+  "Se resalta el año anterior al que está en el centro.",
+  "Se resalta el año que está en el centro.",
+  "Se resalta el año que sigue al que está en el centro.",
+  "Una agenda anual muestra 2026 sobre sus cuadrículas.",
+  "Un signo de interrogación señala que falta elegir un año.",
+  "Un calendario marca el número del mes encima de las fechas.",
+  "Un signo de interrogación ocupa el lugar del número del mes.",
+  ...minnaLessonFiveDates.map(day => "Una hoja de calendario destaca el día " + day + "."),
+  "Una cuadrícula mensual muestra varios días sin marcar.",
+  "Un signo de interrogación señala una casilla del mes.",
+  "Dos personas intentan acordar un momento mirando un calendario y un reloj.",
+  "Hay velas encendidas sobre un pastel y varias personas celebran.",
+  "Una persona asiente mientras escucha a su compañero.",
+  "Una viajera agradece con una reverencia después de recibir ayuda.",
+  "Una persona responde con una sonrisa al agradecimiento de otra.",
+  "Sobre el andén cuelga un letrero con el número dos.",
+  "Una persona espera al tren que se acerca al andén.",
+  trainPictures.local[2],
+  trainPictures.express[2],
+  trainPictures.limited[2],
+  "Una persona con maleta espera bajo el letrero de la vía número tres."
+];
+
+const minnaLessonFiveKanjiNotes = {
+  "5-1":"Imagina un cruce (行) que recorres alejándote del punto desde el que se cuenta el viaje.",
+  "5-2":"Imagina que las líneas de 来 son un camino por el que alguien se acerca hasta donde tú estás.",
+  "5-3":"Fíjate en 帰 y en el cepillo 帚 de su lado derecho. Imagina que la entrada de tu casa acaba de barrerse para cuando regreses.",
+  "5-4":"Junta a quien aprende (学) con el lugar de estudio (校). Imagina a los estudiantes cruzando juntos la entrada del dibujo.",
+  "5-6":"Busca el caballo (馬) detrás de 駅. Imagina que en el cruce de caminos los viajeros descansan y cambian de transporte.",
+  "5-7":"Imagina una máquina (機) que se pone en marcha (行) y alza el vuelo (飛) sobre las nubes.",
+  "5-8":"Busca la barca (舟) en la parte izquierda de 船 e imagina el casco flotando sobre las olas.",
+  "5-9":"Imagina un vehículo (車) que se mueve gracias a la electricidad (電) que recibe del cable de arriba.",
+  "5-10":"Imagina unas vías de hierro (鉄) que atraviesan un túnel por debajo (下) de la tierra (地).",
+  "5-11":"Imagina que inauguras una línea (線) nueva (新) que funcionará como el tronco (幹) de la red ferroviaria.",
+  "5-14":"Imagina un vehículo (車) cuyas ruedas giran (転) cuando tú mismo (自) pedaleas.",
+  "5-15":"Busca dos formas escalonadas en 歩 e imagina los dos pies del dibujo avanzando uno tras otro.",
+  "5-16":"Imagina a alguien de pie con las dos piernas juntas arriba y separadas abajo. Esa silueta te ayuda a recordar los dos trazos de 人.",
+  "5-17":"Imagina que dos amigos (友) se encuentran por el camino (辶 en 達) y siguen juntos.",
+  "5-18":"En 彼, imagina que 彳 marca unos pasos. Al otro extremo del camino ves al joven del dibujo.",
+  "5-19":"Imagina que los pasos (彳 en 彼) te llevan hasta la mujer (女) del dibujo.",
+  "5-20":"Imagina que un grupo unido (族) se reúne bajo el techo de la misma casa (家).",
+  "5-21":"Imagina una (一) sola persona (人) ocupando el banco mientras los asientos de al lado quedan libres.",
+  "5-22":"Combina lo que va antes (先) con una vuelta del calendario de siete días (週). Imagina que subes una fila.",
+  "5-23":"Coloca el momento actual (今) dentro de la fila de siete días (週). Quédate en la franja del centro.",
+  "5-24":"Imagina que la siguiente vuelta de siete días (週) viene (来) desde la fila de abajo.",
+  "5-25":"Junta lo que va antes (先) con una página mensual (月). En el dibujo, muévete una página a la izquierda.",
+  "5-26":"Junta el momento actual (今) con la página del mes (月) que está en el centro.",
+  "5-27":"Imagina que la página del mes (月) viene (来) desde la derecha, lista para reemplazar la que tienes abierta.",
+  "5-28":"Imagina un año (年) que se marcha (去) y deja su agenda a la izquierda de la que estás usando.",
+  "5-30":"Imagina que la agenda del año (年) viene (来) desde la derecha, todavía por estrenar.",
+  "5-31":"Imagina que 年 se coloca después de las cifras grandes de la portada de tu agenda anual.",
+  "5-32":"Junta la pregunta (何) con la portada del año (年). Imagina que falta averiguar qué cifra ponerle.",
+  "5-33":"Imagina que la luna de 月 cambia de forma a lo largo de una página del calendario. El número de arriba te dice qué página es.",
+  "5-34":"Junta la pregunta (何) con una página mensual (月) e imagina que el número de arriba está tapado.",
+  "5-48":"Busca el sol de 日 en cada casilla del calendario. Aquí acompaña al número de la fecha. Algunas fechas tienen su propia lectura.",
+  "5-49":"Imagina que colocas la pregunta (何) sobre una casilla entre todos los días (日) del calendario.",
+  "5-51":"Imagina que, en el día (日) del nacimiento (誕), la vida (生) empieza con la primera vela del pastel.",
+  "5-55":"Imagina que a cada línea de rieles (線) le cuelga un número de identificación (番).",
+  "5-56":"Imagina la flecha que se desplaza una posición y se posa sobre lo que viene a continuación (次).",
+  "5-57":"Imagina que el servicio habitual (普) pasa (通) por todas las estaciones marcadas, una tras otra.",
+  "5-58":"Imagina un tren que va (行) con tanta prisa (急) que deja algunas estaciones atrás.",
+  "5-59":"Imagina un servicio especial (特) que va con prisa (急) y pasa de largo por más estaciones en el dibujo.",
+  "via":"Imagina el 3 colgado como número de identificación (番) justo encima de una línea de rieles (線)."
+};
+
 function describeStudyScene(id, meaning) {
-  const [lesson,index] = id.split("-");
+  // The extra platform card follows the numbered entries in the illustrated sheet.
+  const [lesson,index] = id === "via" ? ["5","60"] : id.split("-");
   const tile = Number(index) - 1;
-  const descriptions = {"2":minnaLessonTwoDescriptions,"3":minnaLessonThreeDescriptions,"4":minnaLessonFourDescriptions}[lesson];
+  const descriptions = {"2":minnaLessonTwoDescriptions,"3":minnaLessonThreeDescriptions,
+    "4":minnaLessonFourDescriptions,"5":minnaLessonFiveDescriptions}[lesson];
   const alt = descriptions?.[tile];
   if (alt) {
     if (id === "3-37") return {image:"minna-3-sumimasen.webp",alt};
     const sheet = "abcd"[Math.floor(tile / 16)];
-    const columns = sheet === "d" ? 2 : 4;
-    return {atlas:"minna-" + lesson + "-" + sheet + ".webp",tile:tile % 16,columns,alt};
+    const columns = lesson === "4" && sheet === "d" ? 2 : 4;
+    const scene = {atlas:"minna-" + lesson + "-" + sheet + ".webp",tile:tile % 16,columns,alt};
+    if (lesson === "5") {
+      scene.date = minnaLessonFiveDates[tile - 34];
+      const service = minnaLessonFiveRoutes[id];
+      if (service) scene.stops = trainPictures[service][1];
+    }
+    return scene;
   }
   const entry = minnaIllustrations[lesson]?.[Number(index)-1];
   if (!entry) return null;
@@ -386,8 +479,13 @@ function describeStudyScene(id, meaning) {
 }
 
 function studyKanjiNote(id,scene) {
-  const studyNote = minnaLessonTwoKanjiNotes[id] ?? minnaLessonThreeKanjiNotes[id] ?? minnaLessonFourKanjiNotes[id];
+  const studyNote = minnaLessonTwoKanjiNotes[id] ?? minnaLessonThreeKanjiNotes[id] ?? minnaLessonFourKanjiNotes[id]
+    ?? minnaLessonFiveKanjiNotes[id];
   if (studyNote) return studyNote;
+  if (scene?.date) {
+    return "Imagina que el sol de 日 cae sobre el número " + scene.date
+      + " del calendario. Une la cifra y el día al recordar su lectura especial.";
+  }
   if (standaloneNotes[id]) return standaloneNotes[id];
   if (scene?.note) return scene.note;
   if (scene?.kind?.match(/^date\d+$/)) {
@@ -465,13 +563,16 @@ function makeTrainPicture(kind) {
     picture.append(train);
     if (kind === "electric") picture.append(artElement("study-train-mark","⚡"));
   }
-  if (!stops.length) return picture;
+  if (stops.length) appendTrainRoute(picture,stops);
+  return picture;
+}
+
+function appendTrainRoute(picture,stops) {
   const route = artElement("study-route");
   for (const isStop of stops) route.append(artElement(isStop ? "study-stop" : "study-pass"));
   const legend = artElement("study-route-legend");
   legend.append(artElement("","● Parada"),artElement("","○ Pasa de largo"));
   picture.append(route,legend);
-  return picture;
 }
 
 function makePositionPicture(kind) {
@@ -540,6 +641,16 @@ function makeStudyArtwork(scene) {
     const step = 100 / (columns - 1);
     tile.style.backgroundSize = columns * 100 + "% " + columns * 100 + "%";
     tile.style.backgroundPosition = (scene.tile % columns) * step + "% " + Math.floor(scene.tile / columns) * step + "%";
+    if (scene.date) {
+      tile.classList.add("study-date-art");
+      tile.append(artElement("study-date-number",String(scene.date)));
+    }
+    if (scene.stops) {
+      const picture = artElement("study-train");
+      picture.append(tile);
+      appendTrainRoute(picture,scene.stops);
+      return picture;
+    }
     return tile;
   }
   if (scene.symbols) {

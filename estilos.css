@@ -994,3 +994,15 @@ main { padding-bottom: 4rem; }
   flex-basis: 3.8rem;
 }
 .study-keyboard [data-key="Backspace"] { background: var(--wine); color: var(--cream); }
+
+.mnemonic-tile.study-date-art {
+  display: grid;
+  place-items: center;
+}
+.study-date-number {
+  color: #652f43;
+  font-size: clamp(2.4rem, 10vw, 3.7rem);
+  font-weight: 750;
+  line-height: 1;
+  transform: translateY(.25em);
+}

@@ -11,8 +11,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&amp;family=DM+Sans:wght@400;500;700&amp;display=swap">
 <script src="tema.js"></script>
-<link rel="stylesheet" href="estilos.css?v=1.13.9">
-<script src="version.js?v=1.13.15" defer></script>
+<link rel="stylesheet" href="estilos.css?v=1.13.16">
+<script src="version.js?v=1.13.16" defer></script>
 <script src="meguru.js" defer></script>
 </head>
 <body class="study">
@@ -260,8 +260,8 @@
 <script src="celebracion.js?v=1.13.15"></script>
 <script src="mazos.js?v=1.13.6"></script>
 <script src="mnemotecnias.js?v=1.13.10"></script>
-<script src="datos-ilustraciones.js?v=1.13.11"></script>
-<script src="ilustraciones.js?v=1.13.11"></script>
+<script src="datos-ilustraciones.js?v=1.13.16"></script>
+<script src="ilustraciones.js?v=1.13.16"></script>
 <script src="origenes.js?v=1.13.8"></script>
 <script src="repaso.js?v=1.13.14"></script>
 <script src="teclado.js?v=1.13.12"></script>
@@ -379,7 +379,7 @@ const decks = Object.fromEntries(Array.from({length:lastMinnaLesson},(_,index) =
 }));
 decks["5"].splice(decks["5"].findIndex(card => card.id === "5-55")+1,0,{
   id:"via",term:"３番線",kana:"さんばんせん",japanesePrompt:true,meaning:"Vía o andén n.º 3",
-  scene:{kind:"platform3",alt:"Letrero de la vía número tres sobre el andén."},
+  scene:describeStudyScene("via","Vía o andén n.º 3"),
   allowed:["さんばんせん"],
   mnemonic:"３ es el número del andén. 番 marca el número y 線 significa «línea» o «vía». Separa la lectura: さん・ばん・せん."
 });
