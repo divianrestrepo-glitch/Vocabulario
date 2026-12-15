@@ -7506,6 +7506,890 @@ Object.assign(DICTIONARY_RADICAL_BY_KANJI,{
     ]
   }
 });
+/* Lección 11: lecturas y radicales contrastados con Kanjipedia (enlaces individuales); trazos KanjiVG © Ulrich Apel, CC BY-SA 3.0. Mnemotecnias y oraciones originales en español. */
+Object.assign(KANJIVG_STROKES,{"大":{"paths":["M19.38,48.25c1.49,0.51,5.03,0.89,7.6,0.49C41.12,46.5,63,43,77.19,42.44c2.7-0.11,4.87-0.06,7.31,0.33","M49.5,18c0.88,2.12,1.03,4.16,0.99,6.32C50,57,37.75,81.12,18,91.75","M49.5,46c9,10.5,28.5,36.25,37.49,43.28c3.06,2.39,5.62,3.75,7.01,3.97"],"sha":"e5eb5cd9e54d08d2f07f7dae4aeb19f463fcc2ee","source":"kanji/05927.svg"},"小":{"paths":["M54.71,18.37c1.4,1.4,2.26,3.13,2.26,5.77c0,14.56-0.26,54.91-0.26,59.87c0,11.25-7.21,1.5-8.71,0.25","M31.95,47.68c0.17,0.82,0.1,1.72-0.34,2.9C29.5,56.38,24.38,66.25,16.75,73","M80.96,47.12C86.62,52,95.25,64.62,97,72"],"sha":"d8fc75686c8084674f103472eb2592114e0a4770","source":"kanji/05c0f.svg"},"高":{"paths":["M52.47,11.75c1.08,1.08,1.48,2.25,1.48,4.22c0,1.53-0.12,4.28-0.12,5.45","M22.9,25.7c2.68,0.3,4.96,0.26,7.47-0.04c14.76-1.78,35.83-4.16,49.3-5.17c2.89-0.22,4.99-0.12,6.81,0.33","M36.25,34.75c1,0.63,1.5,1.5,1.78,2.89c0.72,3.59,1.36,7.37,2.05,11.85c0.2,1.3,0.17,1.82,0.44,3.01","M39.05,36.33c9.95-1.71,23.99-3.65,29.61-4.1c2.96-0.23,3.83,1.02,3.14,3.31c-0.88,2.93-2.17,7.01-3.32,10.2","M41.28,49.94c6.57-0.42,16.36-1.87,25.72-2.71c1.3-0.12,2.59-0.22,3.85-0.31","M21,60.25c1.31,1.31,1.9,2.76,2.21,5c0.79,5.62,2.21,18.19,3.16,26.99c0.15,1.39,0.28,2.67,0.38,3.76","M24.06,64c16.08-1.51,58.63-6.55,60.19-6.75c3.75-0.5,6,1.5,5.25,6.25c-1.49,9.45-2.62,19.62-5.25,28.25c-2.05,6.75-5.38,2.5-7.8,0","M41.5,71.68c0.66,0.66,1.16,1.63,1.31,2.47c0.89,2.82,1.58,7.24,2.39,11.81c0.21,1.16,0.4,1.78,0.56,2.79","M44.02,73.08c6.79-1.36,17.1-2.86,20.92-3.35c1.81-0.23,3.31,1.02,3.13,2.5c-0.35,2.92-1.96,8.31-3.12,11.75","M46.44,87.05c4.61-0.4,11.01-1.31,17.32-1.94c0.88-0.09,1.77-0.17,2.65-0.26"],"sha":"eea426a4c782feabb2b6510383c232347c49b372","source":"kanji/09ad8.svg"},"安":{"paths":["M53.06,13.73c0.92,0.92,1.63,2.6,1.6,3.75c-0.09,3.62-0.09,7.03-0.09,10.33","M26.67,28.85c0,3.6-3.32,13.5-4.83,15.9","M27.53,30.96c12.72-1.58,40.97-4.21,54.14-4.86c9.82-0.48,1.45,6.65-2.17,9.9","M49.87,36.87c0.51,1.45,0.52,3.55,0,5.32c-2.74,9.22-7.03,20.09-13.85,30.42c-1.43,2.17-0.76,2.95,1.26,3.14c8.23,0.75,21.61,4.5,33.74,11.77c4.36,2.61,8.24,5.98,10.24,9.48","M70,50c0.38,1.48,0.22,3.46-0.26,5.13c-3.88,13.52-17.45,34.6-43.24,42.49","M15.13,60.22c2.85,0.74,6.22,0.42,9.12,0.2c11.33-0.85,40.73-4.55,64.72-4.64c2.27-0.01,6.19,0.33,8.03,0.96"],"sha":"25a88029c8ca1fd1eb47608d0e8f34f0eca563ba","source":"kanji/05b89.svg"},"新":{"paths":["M33.72,12.76c0.88,0.88,1.53,2.49,1.53,4.35c0,2.63,0.01,1.9,0.02,9.04","M18.32,28.69c1.19,0.11,2.61,0.17,3.79,0.03c7.4-0.84,18.02-2.59,25.62-3.22c1.98-0.16,3.19-0.03,4.18,0.02","M23.62,34.38c3.39,4.82,4.03,8.08,4.34,11.36","M45.59,29.5c0.62,1.09,0.38,2.59-0.08,3.75c-1.65,4.12-4.74,10.59-5.88,12.61","M14.17,50.95c1.78,0.27,3.57,0.27,5.34,0.05c7.96-1.02,21.06-2.74,29.12-3.36c1.96-0.15,3.91-0.03,5.87,0.11","M16.76,63.42c0.83,0.22,3.05,0.44,5.23,0.18c8.88-1.09,17.01-2.34,26.08-3.01c2.2-0.16,2.76-0.23,4.13,0","M34.38,51c1.12,1.12,1.5,2.75,1.5,4.22c0,1.31-0.15,24.25-0.25,34.78c-0.02,2.8-0.05,4.69-0.06,5","M34.25,62.84c0,1.41-0.35,2.47-0.87,3.37c-4.25,7.45-12.94,17.12-19.63,21.04","M39.25,68.5c4.71,2.98,7.9,5.97,9.49,8.43","M82.74,17.44c-0.12,0.93-0.46,2.3-1.27,3.21C76.25,26.5,70.5,30.62,61.69,35.7","M59.2,35.14c0.83,0.83,1.53,2.28,1.53,3.96c0,29.15-2.36,38.52-8.98,48.4","M62.89,47.36c1.98-0.11,3.36-0.31,4.54-0.48c7.82-1.13,18.82-2.38,26.29-3.3c1.18-0.15,3.25-0.17,3.99,0","M80.32,48.54c0.95,0.95,1.59,2.21,1.59,3.8c0,0.93,0.24,27.72,0.16,40.16c-0.02,2.33-0.04,4.17-0.06,5.25"],"sha":"3d911a1a516584435960b48ca27d92b44b5616ba","source":"kanji/065b0.svg"},"古":{"paths":["M11.25,43.25c2.75,0.62,5.54,0.83,9.53,0.5c23.85-2,49.47-4.12,67.35-4.75c4.02-0.14,6.87,0,9.12,0.5","M52.41,12.5c1.42,1.42,2.13,3.25,2.13,5.06c0,17.05-0.14,39.31-0.14,48.94","M31,67.77c1.12,1.12,2,2.73,2.24,4.48c0.61,4.43,1.87,12.12,3.22,20.93c0.2,1.31,0.39,2.59,0.57,3.83","M33.77,69.3c11.97-1.17,36.4-3.39,42.99-3.81c3.74-0.24,5.11,1.39,4.26,4.71c-1.18,4.63-3.81,13.6-5.23,20.06","M37.88,94.42c7.81-0.36,23.99-1.88,35.14-2.65c1.87-0.13,3.61-0.24,5.18-0.32"],"sha":"121e5a4f7bee31c1e340298774d936d85d2c9c84","source":"kanji/053e4.svg"},"元":{"paths":["M28.59,21.36c1.78,0.33,5.04,0.48,6.82,0.33c10.84-0.94,21.52-2.57,32.08-3.03c2.96-0.13,4.75,0.16,6.23,0.32","M16.13,44.06c2.16,0.47,5.88,0.62,8.04,0.47c18.08-1.27,36.71-3.9,56.39-4.5c3.6-0.11,5.77,0.22,7.57,0.46","M41.29,46.69c0.59,1.18,0.74,2.97,0.36,4.44c-2.9,11.36-8.78,27.99-25.4,41.36","M56.7,44.12c1.53,1.53,2,3.11,2,5.66c0,9.59,0.01,19.49,0.01,27.97c0,14.38,1.03,15.62,18.28,15.62c14.88,0,16.14-1.12,16.14-12.69"],"sha":"b7e9a166e1e0b3a5a8eecc54472dc2313e4f8aac","source":"kanji/05143.svg"},"気":{"paths":["M37.75,9.25c0.25,1.62-0.25,2.75-1,4.25C35.63,15.74,28,25.25,24,29","M36.5,21.25c1.33-0.03,3.29-0.05,4.8-0.32c9.2-1.68,18.17-3.46,26.98-5.27c1.63-0.33,3.71-0.64,5.21-0.91","M31.25,32.75c1.5,0.38,3.3,0.26,4.96,0.08c7.67-0.83,19.54-2.58,29.14-4.39c1.94-0.37,3.64-0.41,4.91-0.45","M18.5,47c1.88,0.75,4,0.88,6.25,0.5c15.08-2.51,35-5.62,48.25-8c4.73-0.85,5.6,0.47,4.5,6.25c-4,21,0.71,40.32,11.5,50c7.25,6.5,6.5,0.75,6-5.25","M57,51.75c0.12,1.62-0.17,3.03-1,4.75C49.5,70,40.25,82.75,25.75,93.25","M30,63.75C41.5,68,54.5,78,62.25,90.5"],"sha":"7331bd2731c2c62886486c1e1a7da6622fb9379f","source":"kanji/06c17.svg"}});
+Object.assign(KANJI_DETAILS,{
+  "大": {
+    "parts": [
+      [
+        "大",
+        "Persona con brazos y piernas extendidos"
+      ]
+    ],
+    "primary": "おお（きい）",
+    "on": "だい・たい",
+    "kun": "おお・おお（きい）・おお（いに）",
+    "other": [
+      [
+        "だい",
+        "大学 (だいがく), universidad; 大好き (だいすき), gustar mucho"
+      ],
+      [
+        "たい",
+        "大切 (たいせつ), importante; 大変 (たいへん), difícil o muy"
+      ],
+      [
+        "おお",
+        "大雨 (おおあめ), lluvia intensa"
+      ],
+      [
+        "おとな",
+        "大人 (おとな), adulto: lectura de palabra completa"
+      ]
+    ],
+    "usage": "大きい significa grande y es un adjetivo en い: 大きくない (おおきくない), no grande; 大きかった (おおきかった), era grande; 大きくなかった (おおきくなかった), no era grande. 大きな también modifica sustantivos directamente: 大きな家. No se usa como predicado. だい y たい aparecen en compuestos; 大人 se aprende como palabra completa. No confundas 大 con 犬, que añade un punto.",
+    "meaningMemo": "Abre los brazos y las piernas todo lo posible para mostrar algo grande. Esa silueta es 大. Contrástala con los tres trazos compactos de 小.",
+    "readingMemo": "Imagina que exclamas «¡OOOh!» al ver algo enorme y que luego pronuncias KI-I. Recuerda las cuatro moras お・お・き・い, con dos o y una i final después de き. Es una asociación sonora original.",
+    "hint": "Recuerda la exclamación de sorpresa ante algo enorme y las vocales largas del adjetivo.",
+    "examples": [
+      [
+        "大きい",
+        "おおきい",
+        "Grande"
+      ],
+      [
+        "大きくない",
+        "おおきくない",
+        "No es grande"
+      ],
+      [
+        "大きかった",
+        "おおきかった",
+        "Era grande"
+      ],
+      [
+        "大きな家",
+        "おおきないえ",
+        "Una casa grande"
+      ],
+      [
+        "大学生",
+        "だいがくせい",
+        "Estudiante universitario"
+      ],
+      [
+        "大人",
+        "おとな",
+        "Adulto"
+      ],
+      [
+        "大好き",
+        "だいすき",
+        "Gustar mucho"
+      ],
+      [
+        "大切",
+        "たいせつ",
+        "Importante; valioso"
+      ],
+      [
+        "大丈夫",
+        "だいじょうぶ",
+        "Estar bien; no hay problema"
+      ]
+    ]
+  },
+  "小": {
+    "parts": [
+      [
+        "小",
+        "Tres pequeños trazos separados"
+      ]
+    ],
+    "primary": "ちい（さい）",
+    "on": "しょう",
+    "kun": "ちい（さい）・こ・お",
+    "other": [
+      [
+        "しょう",
+        "小学校 (しょうがっこう), primaria; 小学生 (しょうがくせい), alumno de primaria"
+      ],
+      [
+        "こ",
+        "小犬 (こいぬ), cachorro; 小雨 (こさめ), llovizna"
+      ],
+      [
+        "お",
+        "小川 (おがわ), arroyo; también apellido"
+      ]
+    ],
+    "usage": "小さい es pequeño. Se conjuga como adjetivo en い: 小さくない, 小さかった, 小さくなかった. 小さな modifica un sustantivo directamente: 小さな犬. しょう aparece en compuestos como 小学校, y こ u お funcionan como prefijos en otras palabras. No confundir 小 con 少 (poco), que tiene un trazo adicional.",
+    "meaningMemo": "Imagina tres gotas diminutas sobre una mesa: los tres trazos separados recuerdan algo pequeño. Contrástalo con la silueta abierta de 大.",
+    "readingMemo": "Usa «CHIquita» como pista para ちい y una imagen de algo tan pequeño que apenas se ve. Completa con さい. Practica ち・い・さ・い como cuatro moras, no ちさい.",
+    "hint": "Recuerda la palabra chiquita y la primera vocal larga del adjetivo.",
+    "examples": [
+      [
+        "小さい",
+        "ちいさい",
+        "Pequeño"
+      ],
+      [
+        "小さくない",
+        "ちいさくない",
+        "No es pequeño"
+      ],
+      [
+        "小さかった",
+        "ちいさかった",
+        "Era pequeño"
+      ],
+      [
+        "小さな犬",
+        "ちいさないぬ",
+        "Un perro pequeño"
+      ],
+      [
+        "小学生",
+        "しょうがくせい",
+        "Alumno de primaria"
+      ],
+      [
+        "小雨",
+        "こさめ",
+        "Llovizna"
+      ],
+      [
+        "小川",
+        "おがわ",
+        "Arroyo"
+      ],
+      [
+        "小説",
+        "しょうせつ",
+        "Novela"
+      ]
+    ]
+  },
+  "高": {
+    "parts": [
+      [
+        "亠",
+        "Forma superior que recuerda un tejado"
+      ],
+      [
+        "口",
+        "Abertura rectangular superior"
+      ],
+      [
+        "冂",
+        "Marco de la parte inferior"
+      ],
+      [
+        "口",
+        "Abertura dentro del marco"
+      ]
+    ],
+    "primary": "たか（い）",
+    "on": "こう",
+    "kun": "たか（い）・たか・たか（まる）・たか（める）",
+    "other": [
+      [
+        "こう",
+        "高校 (こうこう), bachillerato; 高校生 (こうこうせい), estudiante de bachillerato"
+      ],
+      [
+        "たか（まる）・たか（める）",
+        "高まる, elevarse o intensificarse; 高める, elevar o intensificar algo"
+      ]
+    ],
+    "usage": "高い significa alto para alturas, niveles y cantidades, y caro para precios. 背が高い (せがたかい) significa ser alto de estatura. 値段が高い (ねだんがたかい) significa que el precio es alto. En el primer sentido su opuesto es 低い (ひくい), bajo; en precios, 安い (やすい), barato. Se conjuga 高くない (たかくない), 高かった (たかかった), 高くなかった (たかくなかった).",
+    "meaningMemo": "Visualiza una torre alta con dos ventanas, una encima de otra. Si ves una etiqueta de precio en la torre, también está muy alto: así recuerdas tanto altura como precio elevado.",
+    "readingMemo": "Piensa en una TArjeta de precio CAro colocada muy alto. TA-CA te aproxima a たか; añade い. Recuerda que こう se repite en 高校.",
+    "hint": "Recuerda la tarjeta de precio elevado y las sílabas iniciales de las dos palabras.",
+    "examples": [
+      [
+        "高い",
+        "たかい",
+        "Alto; caro"
+      ],
+      [
+        "背が高い",
+        "せがたかい",
+        "Ser alto de estatura"
+      ],
+      [
+        "値段が高い",
+        "ねだんがたかい",
+        "Tener un precio alto"
+      ],
+      [
+        "高くない",
+        "たかくない",
+        "No es alto o caro"
+      ],
+      [
+        "高かった",
+        "たかかった",
+        "Era alto o caro"
+      ],
+      [
+        "高校生",
+        "こうこうせい",
+        "Estudiante de bachillerato"
+      ],
+      [
+        "最高",
+        "さいこう",
+        "Lo mejor; máximo"
+      ],
+      [
+        "高温",
+        "こうおん",
+        "Temperatura elevada"
+      ]
+    ]
+  },
+  "安": {
+    "parts": [
+      [
+        "宀",
+        "Techo; casa"
+      ],
+      [
+        "女",
+        "Mujer"
+      ]
+    ],
+    "primary": "やす（い）",
+    "on": "あん",
+    "kun": "やす（い）",
+    "other": [
+      [
+        "あん",
+        "安心 (あんしん), tranquilidad; 安全 (あんぜん), seguridad; 不安 (ふあん), inquietud"
+      ]
+    ],
+    "usage": "安い significa barato cuando hablamos de precios. Su opuesto es 高い, caro. 安 también expresa calma o seguridad en compuestos: 安心, 安全. No uses 安い como sustituto habitual de 安全な para decir que un lugar es seguro. Se conjuga 安くない (やすくない), 安かった (やすかった), 安くなかった (やすくなかった).",
+    "meaningMemo": "Imagina a una mujer bajo un techo, descansando tranquila después de conseguir una compra barata. El techo y 女 te permiten reconstruir 安. Es una historia visual, no una regla sobre el papel de las mujeres.",
+    "readingMemo": "Imagina que ves una oferta y dices «¡YA SUbe mi ánimo!». YA-SU recuerda やす; añade い. Para あん, relaciona el sonido con 安心 y 安全.",
+    "hint": "Recuerda la exclamación al encontrar una oferta y las primeras sílabas de la frase.",
+    "examples": [
+      [
+        "安い",
+        "やすい",
+        "Barato"
+      ],
+      [
+        "安くない",
+        "やすくない",
+        "No es barato"
+      ],
+      [
+        "安かった",
+        "やすかった",
+        "Era barato"
+      ],
+      [
+        "安くなかった",
+        "やすくなかった",
+        "No era barato"
+      ],
+      [
+        "安全",
+        "あんぜん",
+        "Seguridad; seguro"
+      ],
+      [
+        "安心する",
+        "あんしんする",
+        "Sentirse tranquilo"
+      ],
+      [
+        "不安",
+        "ふあん",
+        "Inquietud"
+      ],
+      [
+        "安売り",
+        "やすうり",
+        "Venta a precio reducido"
+      ]
+    ]
+  },
+  "新": {
+    "parts": [
+      [
+        "立",
+        "Forma superior izquierda parecida a 立"
+      ],
+      [
+        "木",
+        "Árbol en la parte inferior izquierda"
+      ],
+      [
+        "斤",
+        "Hacha; herramienta de corte"
+      ]
+    ],
+    "primary": "あたら（しい）",
+    "on": "しん",
+    "kun": "あたら（しい）・あら（た）・にい",
+    "other": [
+      [
+        "しん",
+        "新聞 (しんぶん), periódico; 新年 (しんねん), año nuevo; 新幹線 (しんかんせん), tren bala"
+      ],
+      [
+        "あら（た）",
+        "新たな (あらたな), nuevo o renovado"
+      ],
+      [
+        "にい",
+        "新潟 (にいがた), Niigata; prefijo en algunos nombres"
+      ]
+    ],
+    "usage": "新しい significa nuevo para objetos, ideas o situaciones. Su opuesto es 古い, viejo o antiguo. Se conjuga 新しくない (あたらしくない), 新しかった (あたらしかった), 新しくなかった (あたらしくなかった). しん aparece en compuestos; 新しい y 新聞 no comparten la misma lectura de 新. En 新たな se utiliza あらた.",
+    "meaningMemo": "Imagina un árbol recién cortado con un hacha: la madera es nueva. Reconstruye la izquierda como 立 sobre 木 y coloca el hacha a la derecha. Esta asociación aprovecha componentes conocidos; no identifica la izquierda como dos radicales independientes.",
+    "readingMemo": "Imagina que estrenas una prenda y la ATAs con una cinta; el sonido A-TA te recuerda el comienzo de あたらしい. Practica la secuencia あ・た・ら・し・い junto a una imagen de algo nuevo, no como sílabas aisladas. しん se refuerza con 新聞, que ya estudiaste.",
+    "hint": "Recuerda el paquete de estreno y las cinco moras del adjetivo.",
+    "examples": [
+      [
+        "新しい",
+        "あたらしい",
+        "Nuevo"
+      ],
+      [
+        "新しくない",
+        "あたらしくない",
+        "No es nuevo"
+      ],
+      [
+        "新しかった",
+        "あたらしかった",
+        "Era nuevo"
+      ],
+      [
+        "新年",
+        "しんねん",
+        "Año nuevo"
+      ],
+      [
+        "新幹線",
+        "しんかんせん",
+        "Tren bala"
+      ],
+      [
+        "新たな",
+        "あらたな",
+        "Nuevo; renovado"
+      ],
+      [
+        "新しい本",
+        "あたらしいほん",
+        "Un libro nuevo"
+      ]
+    ]
+  },
+  "古": {
+    "parts": [
+      [
+        "十",
+        "Diez"
+      ],
+      [
+        "口",
+        "Boca"
+      ]
+    ],
+    "primary": "ふる（い）",
+    "on": "こ",
+    "kun": "ふる（い）・ふる（す）",
+    "other": [
+      [
+        "こ",
+        "中古 (ちゅうこ), de segunda mano; 古代 (こだい), antigüedad"
+      ],
+      [
+        "ふる（す）",
+        "古す (ふるす), desgastar o hacer que algo se vuelva viejo por el uso"
+      ],
+      [
+        "いにしえ",
+        "Antigüedad; lectura literaria, menos prioritaria"
+      ]
+    ],
+    "usage": "古い significa antiguo o viejo para objetos, edificios, ideas y costumbres. Para hablar de una persona mayor, usa 年を取った人 o 年配の人, no 古い人 como traducción directa de anciano. Su opuesto es 新しい. Se conjuga 古くない (ふるくない), 古かった (ふるかった), 古くなかった (ふるくなかった). こ aparece en 中古 y 古代.",
+    "meaningMemo": "Imagina diez generaciones contando la misma historia de boca en boca. Una historia transmitida durante tanto tiempo se vuelve antigua. Usa 十 y 口 para reconstruir 古.",
+    "readingMemo": "Imagina un libro viejo cubierto de polvo que alguien sopla: «FU». El sonido continúa con RU y la terminación い. Practica ふ・る・い al mirar un objeto antiguo.",
+    "hint": "Recuerda el soplido para quitar polvo del libro y las tres moras del adjetivo.",
+    "examples": [
+      [
+        "古い",
+        "ふるい",
+        "Viejo; antiguo"
+      ],
+      [
+        "古くない",
+        "ふるくない",
+        "No es antiguo"
+      ],
+      [
+        "古かった",
+        "ふるかった",
+        "Era antiguo"
+      ],
+      [
+        "古い本",
+        "ふるいほん",
+        "Un libro viejo"
+      ],
+      [
+        "古本",
+        "ふるほん",
+        "Libro usado"
+      ],
+      [
+        "古代",
+        "こだい",
+        "Antigüedad"
+      ],
+      [
+        "考古学",
+        "こうこがく",
+        "Arqueología (vocabulario adicional)"
+      ]
+    ]
+  },
+  "元": {
+    "parts": [
+      [
+        "二",
+        "Dos horizontales superiores"
+      ],
+      [
+        "儿",
+        "Piernas; figura humana inferior"
+      ]
+    ],
+    "primary": "もと",
+    "on": "げん・がん",
+    "kun": "もと",
+    "other": [
+      [
+        "げん",
+        "元気 (げんき), estar bien; 元素 (げんそ), elemento"
+      ],
+      [
+        "がん",
+        "元日 (がんじつ), primer día del año; 元年 (がんねん), primer año de una era"
+      ]
+    ],
+    "usage": "元 (もと) significa origen, base o estado anterior, como 元に戻る (もとにもどる), volver al estado original. げん aparece en 元気, palabra esencial para hablar de bienestar. がん se usa en 元日 y 元年. 本 (もと) también puede expresar origen o base; aprende las grafías en sus expresiones reales.",
+    "meaningMemo": "Imagina una persona en la línea de partida de una carrera, con dos líneas encima que señalan el comienzo. Desde ese punto nace el recorrido. Compáralo con 先: ambos terminan en 儿.",
+    "readingMemo": "Imagina el MOTOR de una máquina como el origen de su movimiento. Las dos primeras sílabas MO-TO te recuerdan もと. Para げん, aprende 元気 como una palabra completa.",
+    "hint": "Recuerda la pieza que origina el movimiento de una máquina.",
+    "examples": [
+      [
+        "元",
+        "もと",
+        "Origen; base"
+      ],
+      [
+        "元に戻る",
+        "もとにもどる",
+        "Volver al estado original"
+      ],
+      [
+        "元気な人",
+        "げんきなひと",
+        "Persona enérgica"
+      ],
+      [
+        "元日",
+        "がんじつ",
+        "Primer día del año"
+      ],
+      [
+        "元年",
+        "がんねん",
+        "Primer año de una era"
+      ],
+      [
+        "元々",
+        "もともと",
+        "Originalmente"
+      ],
+      [
+        "元気じゃない",
+        "げんきじゃない",
+        "No estar bien / no tener energía"
+      ]
+    ]
+  },
+  "気": {
+    "parts": [
+      [
+        "气",
+        "Vapor; aire, radical clásico"
+      ],
+      [
+        "㐅",
+        "Dos trazos cruzados en el interior"
+      ]
+    ],
+    "primary": "き",
+    "on": "き・け",
+    "kun": "いき（lectura no habitual）",
+    "other": [
+      [
+        "け",
+        "気配 (けはい), indicio o presencia; 湿気 (しっけ), humedad"
+      ],
+      [
+        "ぎ",
+        "Variante sonora en algunas palabras, como 悪気 (わるぎ), mala intención"
+      ]
+    ],
+    "usage": "気 (き) expresa ánimo, disposición, atención o fenómenos relacionados con aire y energía. En vez de asignarle una sola traducción, aprende 元気 (げんき), estar bien; 天気 (てんき), tiempo atmosférico; 電気 (でんき), electricidad; 病気 (びょうき), enfermedad. 気をつけて (きをつけて) significa ten cuidado. 元気 es un adjetivo en な cuando modifica sustantivos; 元気です, 元気じゃないです, 元気でした. No se conjuga como 高い.",
+    "meaningMemo": "Imagina el vapor que sale de una taza y se curva alrededor de dos pequeñas corrientes cruzadas. El aire que no ves también te recuerda cómo te sientes. La forma antigua 氣 tenía 米 dentro; la grafía japonesa moderna simplifica ese interior.",
+    "readingMemo": "Imagina una batería de energía KI que se recarga al respirar. Recuerda la mora き y úsala para enlazar 元気, 天気 y 電気. El sonido alternativo け se aprende con sus compuestos.",
+    "hint": "Recuerda la lectura breve de una mora que comparten bienestar, tiempo atmosférico y electricidad.",
+    "examples": [
+      [
+        "気",
+        "き",
+        "Ánimo; intención"
+      ],
+      [
+        "元気",
+        "げんき",
+        "Estar bien; energía"
+      ],
+      [
+        "電気",
+        "でんき",
+        "Electricidad; luz eléctrica"
+      ],
+      [
+        "病気",
+        "びょうき",
+        "Enfermedad"
+      ],
+      [
+        "気分",
+        "きぶん",
+        "Estado de ánimo; cómo se siente alguien"
+      ],
+      [
+        "気をつけて",
+        "きをつけて",
+        "Ten cuidado"
+      ],
+      [
+        "人気",
+        "にんき",
+        "Popularidad"
+      ],
+      [
+        "空気",
+        "くうき",
+        "Aire; ambiente"
+      ],
+      [
+        "気配",
+        "けはい",
+        "Indicio; presencia"
+      ]
+    ]
+  }
+});
+Object.assign(DICTIONARY_RADICALS,{
+  "大": {
+    "n": 37,
+    "strokes": 3,
+    "name": "だい・おおがしら・だいかんむり",
+    "roman": "dai / oogashira / daikanmuri",
+    "meaning": "Grande",
+    "description": "Figura de una persona que extiende brazos y piernas. En otros caracteres funciona como componente o índice; la familia no se limita a ideas de tamaño.",
+    "examples": [
+      [
+        "大",
+        "grande"
+      ],
+      [
+        "天",
+        "cielo"
+      ],
+      [
+        "太",
+        "grueso"
+      ],
+      [
+        "夫",
+        "esposo"
+      ],
+      [
+        "央",
+        "centro"
+      ]
+    ]
+  },
+  "小": {
+    "n": 42,
+    "strokes": 3,
+    "name": "しょう・ちいさい",
+    "roman": "shou / chiisai",
+    "meaning": "Pequeño · poco",
+    "description": "Tres marcas pequeñas que recuerdan gotas o partículas. No es el mismo carácter que 少, aunque pertenecen a la misma familia de clasificación.",
+    "examples": [
+      [
+        "小",
+        "pequeño"
+      ],
+      [
+        "少",
+        "poco"
+      ],
+      [
+        "尖",
+        "puntiagudo"
+      ]
+    ]
+  },
+  "高": {
+    "n": 189,
+    "strokes": 10,
+    "name": "たかい",
+    "roman": "takai",
+    "meaning": "Alto",
+    "description": "Silueta de una construcción elevada. Se usa como radical de un grupo reducido de caracteres; puede aparecer como componente sin ser el radical de clasificación.",
+    "examples": [
+      [
+        "高",
+        "alto; caro"
+      ],
+      [
+        "髙",
+        "variante de 高"
+      ]
+    ]
+  },
+  "宀": {
+    "n": 40,
+    "strokes": 3,
+    "name": "うかんむり",
+    "roman": "ukanmuri",
+    "meaning": "Techo · casa",
+    "description": "Cubierta que aparece sobre otros componentes. Se relaciona con casas, espacios interiores y edificios. No confundir con 冖, que tiene dos trazos.",
+    "examples": [
+      [
+        "安",
+        "barato; tranquilo"
+      ],
+      [
+        "家",
+        "casa"
+      ],
+      [
+        "室",
+        "habitación"
+      ],
+      [
+        "字",
+        "carácter"
+      ],
+      [
+        "宿",
+        "alojamiento"
+      ]
+    ]
+  },
+  "斤": {
+    "n": 69,
+    "strokes": 4,
+    "name": "おの・おのづくり",
+    "roman": "ono / onozukuri",
+    "meaning": "Hacha · corte",
+    "description": "Representación de una herramienta de corte. Se usa como índice de caracteres y puede tener distintas funciones gráficas y semánticas.",
+    "examples": [
+      [
+        "斤",
+        "hacha; unidad de peso"
+      ],
+      [
+        "新",
+        "nuevo"
+      ],
+      [
+        "斧",
+        "hacha"
+      ],
+      [
+        "断",
+        "cortar; interrumpir"
+      ],
+      [
+        "斥",
+        "rechazar"
+      ]
+    ]
+  },
+  "气": {
+    "n": 84,
+    "strokes": 4,
+    "name": "きがまえ",
+    "roman": "kigamae",
+    "meaning": "Aire · vapor",
+    "description": "Trazos que evocan una corriente de aire o vapor. En japonés moderno, 気 es el integrante más habitual de esta familia. La forma 氣 contiene 米 y conserva más trazos.",
+    "examples": [
+      [
+        "气",
+        "vapor (forma clásica)"
+      ],
+      [
+        "気",
+        "aire; ánimo"
+      ],
+      [
+        "氣",
+        "forma antigua de 気"
+      ]
+    ]
+  }
+});
+Object.assign(DICTIONARY_RADICAL_BY_KANJI,{
+  "大": {
+    "rad": "大",
+    "loc": "El carácter entero es su propio radical de tres trazos.",
+    "source": "https://www.kanjipedia.jp/kanji/0004474400",
+    "components": [
+      [
+        "大",
+        "Persona con brazos y piernas extendidos",
+        "Radical de diccionario de 大"
+      ]
+    ]
+  },
+  "小": {
+    "rad": "小",
+    "loc": "Todo el carácter es el radical. No se clasifica bajo 丨; 少 pertenece también a esta familia.",
+    "source": "https://www.kanjipedia.jp/kanji/0003331300",
+    "components": [
+      [
+        "小",
+        "Tres pequeños trazos separados",
+        "Radical de diccionario de 小"
+      ]
+    ]
+  },
+  "高": {
+    "rad": "高",
+    "loc": "Todo el carácter es el radical n.º 189. Las piezas que se parecen a 口, 冂 y 亠 sirven para reconocer su forma, pero no son el radical principal.",
+    "source": "https://www.kanjipedia.jp/kanji/0002250300",
+    "components": [
+      [
+        "亠",
+        "Forma superior que recuerda un tejado",
+        "Componente visual de 高"
+      ],
+      [
+        "口",
+        "Abertura rectangular superior",
+        "Componente visual de 高"
+      ],
+      [
+        "冂",
+        "Marco de la parte inferior",
+        "Componente visual de 高"
+      ],
+      [
+        "口",
+        "Abertura dentro del marco",
+        "Componente visual de 高"
+      ]
+    ]
+  },
+  "安": {
+    "rad": "宀",
+    "loc": "宀 es el radical de clasificación, situado encima de 女. 女 es otro radical cuando clasifica otros caracteres.",
+    "source": "https://www.kanjipedia.jp/kanji/0000097800",
+    "components": [
+      [
+        "宀",
+        "Techo; casa",
+        "Radical de diccionario de 安"
+      ],
+      [
+        "女",
+        "Mujer",
+        "Radical n.º 38 en otros caracteres; aquí es un componente."
+      ]
+    ]
+  },
+  "新": {
+    "rad": "斤",
+    "loc": "斤, el hacha de cuatro trazos situada a la derecha, es el radical de diccionario. La parte izquierda constituye una unidad gráfica y fonética; 立 y 木 son ayudas de reconocimiento.",
+    "source": "https://www.kanjipedia.jp/kanji/0003650300",
+    "components": [
+      [
+        "立",
+        "Forma superior izquierda parecida a 立",
+        "Referencia visual a 立; no es el radical de 新."
+      ],
+      [
+        "木",
+        "Árbol en la parte inferior izquierda",
+        "Referencia visual a 木; no es el radical de 新."
+      ],
+      [
+        "斤",
+        "Hacha; herramienta de corte",
+        "Radical de diccionario de 新"
+      ]
+    ]
+  },
+  "古": {
+    "rad": "口",
+    "loc": "El radical 口 se encuentra debajo de 十. 十 es el componente superior; no es el radical principal.",
+    "source": "https://www.kanjipedia.jp/kanji/0002024400",
+    "components": [
+      [
+        "十",
+        "Diez",
+        "Radical n.º 24 en otros caracteres; aquí es un componente."
+      ],
+      [
+        "口",
+        "Boca",
+        "Radical de diccionario de 古"
+      ]
+    ]
+  },
+  "元": {
+    "rad": "儿",
+    "loc": "儿, las piernas inferiores, es el radical de clasificación; 二 es una referencia gráfica a las horizontales superiores.",
+    "source": "https://www.kanjipedia.jp/kanji/0001982700",
+    "components": [
+      [
+        "二",
+        "Dos horizontales superiores",
+        "Componente visual de 元"
+      ],
+      [
+        "儿",
+        "Piernas; figura humana inferior",
+        "Radical de diccionario de 元"
+      ]
+    ]
+  },
+  "気": {
+    "rad": "气",
+    "loc": "El radical clásico 气, de cuatro trazos, forma la estructura superior y lateral. Los dos trazos interiores simplifican la forma antigua 氣; no constituyen el radical.",
+    "source": "https://www.kanjipedia.jp/kanji/0001184900",
+    "components": [
+      [
+        "气",
+        "Vapor; aire, radical clásico",
+        "Radical de diccionario de 気"
+      ],
+      [
+        "㐅",
+        "Dos trazos cruzados en el interior",
+        "Componente visual de 気"
+      ]
+    ]
+  }
+});
 function detailData(i){return KANJI_DETAILS[i.k]||{parts:[[i.k,i.parts]],primary:i.read.split(" / ")[0],on:"",kun:"",usage:"Aprende la lectura en palabras reales.",meaningMemo:i.memo,readingMemo:READING_CUES[i.id]?.[0]||"",hint:READING_CUES[i.id]?.[1]||"",examples:i.extra?[i.extra]:[]};}
 
 function strokeDiagram(paths, step, animated=false){
