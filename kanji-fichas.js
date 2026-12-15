@@ -1985,6 +1985,836 @@ Object.assign(DICTIONARY_RADICAL_BY_KANJI,{
     ]
   }
 });
+/* Lección 04: lecturas y radicales consultados en Kanjipedia; KanjiVG © Ulrich Apel, CC BY-SA 3.0. Asociaciones mnemotécnicas y oraciones propias. */
+Object.assign(KANJIVG_STROKES,{"上":{"paths":["M52.31,15.88c1.15,1.15,2.01,3.12,2.01,5.12c0,0.82-0.22,63.62-0.25,64.63","M58,44.75c7-0.62,14.25-2.5,17.75-3c1.38-0.2,3.5-0.38,4.75,0","M13.38,88.28c3.6,1.15,7.45,0.62,11.13,0.34c16.23-1.23,41.16-2.66,60.24-2.92c3.65-0.05,7.47-0.32,11,0.82"],"sha":"8362069bc382c3f919b66efdcb96911b76ac0525","source":"kanji/04e0a.svg"},"下":{"paths":["M13.25,22.5c0.94,0.23,5.18,0.96,7.74,0.75c17.87-1.5,46.54-4.75,66.38-4.75c2.92,0,6.42,0.75,7.88,1.25","M52.97,23.25c0.93,1.07,1.56,2.75,1.56,5.3c0,8.65-0.2,39.42-0.27,57.2c-0.02,3.86-0.02,5.89-0.02,8.25","M67.83,37.17C72.75,39.5,79.88,47.62,82,52.12"],"sha":"0993d3fa6a76a7e7dca52df11aa367057d4d4cd2","source":"kanji/04e0b.svg"},"中":{"paths":["M19.89,36.87c1,1,1.74,2.25,2.01,3.65c1.13,5.71,2.58,13.06,4.17,22.97c0.27,1.68,0.55,4.43,0.83,6.26","M23.33,39.51C37.12,37.62,70.88,34,84,33.24c4.38-0.25,6,1.14,5.12,4.42c-1.53,5.7-5.61,20.18-6.12,22.09","M27.74,64.84C40.12,63.62,61.86,62.2,79,60.77c2.36-0.2,5.75-0.27,7.25-0.27","M52.5,11.5c1.44,1.44,2.25,3.5,2.25,5.06c0,0.9,0.06,56.6-0.15,76.69c-0.03,3.3-0.07,5.6-0.1,6.5"],"sha":"de3e025fd40a4252a84ea7f8ace8f04195af41ce","source":"kanji/04e2d.svg"},"外":{"paths":["M35.44,15.75c0.53,1.77,0.62,3.56,0.13,5.33C33.25,29.5,26.75,44.75,16.5,55","M36.72,28.81c1.47,0.25,3.12,0.16,4.56-0.14c3.52-0.72,5.83-1.04,9.45-2.2c3.61-1.17,4.39,1.7,3.77,3.54c-5.46,16.06-22.18,50.32-39.75,58.5","M27.5,47c3.71,1.68,9.57,6.89,10.5,9.5","M65.56,12.13c1.09,1.09,1.76,2.87,1.76,5.25c0,0.78-0.07,54.62-0.19,73.62c-0.02,3.16-0.04,5.33-0.06,6.13","M71.5,42.5c7.85,3.75,20.29,15.42,22.25,21.25"],"sha":"3b0f2ab23fea6ef6c78c97c2725e725159beb710","source":"kanji/05916.svg"},"右":{"paths":["M53.5,21.5c0.62,1.12,0.69,2.23,0.25,4C49.62,42,39.5,61,25.25,74.25","M13,42.15c1.9,0.56,5.9,0.52,7.79,0.34c23.41-2.24,49.76-5.74,67.67-6.3c3.24-0.1,6.45,0.31,9.17,0.81","M41.75,66.5c0.75,0.75,1.35,1.93,1.54,2.95c0.94,5,2.38,16.66,3.07,22.76c0.24,2.15,0.39,2.8,0.39,3.54","M43.25,68c5.25-0.5,29.75-3.25,37-3.75c1.75-0.12,3.24,1.52,3,2.75c-1,5.12-3.38,18-4.5,23.25","M47,93.25c5.79-0.2,19.51-1.58,28.25-2.23c2.21-0.17,4.18-0.27,5.75-0.27"],"sha":"318314933a8a6f092f2656edfe28b347af6af221","source":"kanji/053f3.svg"},"工":{"paths":["M28.25,31.97c2.28,0.53,4.93,0.8,7.34,0.53c12.41-1.38,27.81-4,41.59-4.54c2.4-0.09,4.58,0.1,6.56,0.54","M52.87,32.75c1.25,1.25,1.77,3.03,1.77,5.3c0,7.2-0.07,32.83-0.07,41.45","M15.5,83.05c2.26,0.33,5.6,0.75,8.84,0.51c17.03-1.3,43.16-4.3,60.65-5.03c3.84-0.16,8.46,0.53,10.38,1.03"],"sha":"6c31b073d5d3296d5928bfec93fef15a810ae89f","source":"kanji/05de5.svg"},"左":{"paths":["M20.75,40.17c2.95,0.49,5.68,0.29,8.64-0.05c14.5-1.68,29.75-4.47,47.22-5.96c2.83-0.24,5.87-0.58,8.64,0.26","M55.48,12.5c0.27,1.57,0.21,4.18-0.29,5.93C46.59,48.64,32.07,74.14,11.25,91","M43.25,64.59c1.25,0.29,2.38,0.29,3.86,0.17c4.86-0.37,17.91-2.17,26.92-3.77c1.88-0.33,3.97-0.5,5.97-0.11","M58.54,66.75c1.04,1.04,1.91,2.62,1.91,4.03c0,6.84,0.04,13.22,0.04,18.72","M28.5,92.25c2.76,0.84,5.92,0.51,8.75,0.34c14.54-0.9,32.08-2.65,48.13-3.26c3.25-0.12,6.38-0.17,9.49,0.93"],"sha":"f86bd4c21c16182dfb89dc778c683ccbec829d47","source":"kanji/05de6.svg"},"前":{"paths":["M33.5,14.5c3.34,2.07,8.64,8.5,9.48,11.72","M72.67,12c0.26,1.14,0.07,2.23-0.52,3.19c-2.12,3.41-6.02,8.65-8.6,11.31","M13.38,33.24c2.63,0.72,7.46,0.94,10.08,0.72c21.67-1.83,39.8-3.58,62.68-4.61c4.37-0.2,7.01,0.34,9.2,0.7","M24.65,45.46c1.1,1.29,1.63,2.92,1.63,4.17c0,3.05,0.1,28.65,0.08,40.62c0,3.23-0.03,5.46-0.1,6","M27.01,46.8c2.3-0.41,13.37-2.3,17.2-2.9c2.2-0.34,3.51,1.1,3.51,3.24c0,1.02-0.16,30.82-0.16,44.63c0,5.48-3.79,2.98-5.93,0.53","M27.65,60.01c5.72-0.76,13.63-1.81,18.59-2.32","M27.57,73.47c4.41-0.51,13.3-1.54,18.4-1.89","M62.27,47.58c1.2,1.2,1.76,2.67,1.76,4.58c0,8.93-0.01,15.1-0.09,18.59c-0.04,1.49-0.09,2.76-0.16,4.05","M78.85,39.25c1.26,1.26,2.01,2.88,2.01,5.02c0,14.56-0.01,42.91-0.01,47.87c0,8.62-5.96,1-7.46-0.25"],"sha":"d97359754f3d5ceae4202d7b4fa24c23d55c27c4","source":"kanji/0524d.svg"},"後":{"paths":["M34.25,18.38c0,1.3-0.24,2.26-0.93,3.05c-3.57,4.07-8.94,8.7-15.91,13.39","M38.75,36.62c0.14,1.32-0.42,2.67-1.13,3.79c-3.45,5.4-11.43,14.17-22.37,22.71","M28.4,54.36c0.81,0.81,1.38,2.02,1.38,3.28c0,0.68,0.03,25.57-0.07,35.86c-0.02,1.74-0.04,3.05-0.05,3.75","M61.16,12.62c0.29,1.07,0.21,2.43-0.39,3.54c-2.52,4.6-6.1,9.01-9.88,12.93c-1.01,1.05-1.26,2.17,0,2.68c2.96,1.19,6.3,3.11,8.88,5.07","M76.35,20.12c0.27,1.25-0.3,2.56-1,3.31c-7.6,8.19-16.6,16.57-26.61,25.32c-1.25,1.1-0.74,1.76,0.74,1.41C55.72,48.69,74.5,44.4,82.5,43","M77.88,36.25c3.66,2.21,9.46,9.07,10.38,12.5","M57.75,53c0.09,1.13,0.02,2.27-0.4,3.33c-2.2,5.51-7.08,13.22-15.6,20.92","M59.31,59.82c1.17,0.13,2.31,0.02,3.29-0.09c2.65-0.29,9.84-1.39,13.62-2.29c2.59-0.62,3.24,0.68,2.67,2.4C75.25,70.75,59.25,88.88,43.02,96.5","M54.75,67.5c2.52,0,19.5,15.75,31.17,24.23c2.31,1.68,4.74,3.38,7.58,4.01"],"sha":"17969c5d02ad4b49d93d5eb188e81c7f01116fc8","source":"kanji/05f8c.svg"}});
+Object.assign(KANJI_DETAILS,{
+  "上": {
+    "parts": [
+      [
+        "一",
+        "Línea horizontal de referencia"
+      ],
+      [
+        "丨",
+        "Trazo vertical hacia arriba"
+      ],
+      [
+        "一",
+        "Marca corta por encima"
+      ]
+    ],
+    "primary": "うえ",
+    "other": [
+      [
+        "じょう",
+        "Compuestos como 上手 (じょうず), hábil"
+      ],
+      [
+        "あ（がる）・あ（げる）",
+        "上がる = subir; 上げる = elevar algo"
+      ],
+      [
+        "のぼ（る）",
+        "上る = subir o ascender"
+      ]
+    ],
+    "on": "じょう・しょう",
+    "kun": "うえ・うわ・かみ・あ（げる）・あ（がる）・のぼ（る）",
+    "usage": "Para la posición física, usa うえ: つくえの上 = encima del escritorio. じょう se usa en compuestos, como 上手 (じょうず). 上がる es subir y 上げる es elevar algo. Aprende cada verbo con su terminación; じょう no sustituye a うえ en una expresión de posición.",
+    "meaningMemo": "Imagina una mesa vista de lado: la horizontal larga es su superficie y la marca pequeña queda por encima. Si la marca está arriba, es 上; si queda debajo, es 下.",
+    "readingMemo": "Imagina un ascensor que sube y alguien que exclama «¡u, eh!» al llegar arriba. Une las dos vocales う・え, sin añadir consonantes.",
+    "hint": "Recuerda las dos vocales de la exclamación del ascensor.",
+    "examples": [
+      [
+        "上",
+        "うえ",
+        "Arriba; encima"
+      ],
+      [
+        "上の階",
+        "うえのかい",
+        "Piso de arriba"
+      ],
+      [
+        "上がる",
+        "あがる",
+        "Subir"
+      ],
+      [
+        "上げる",
+        "あげる",
+        "Elevar algo"
+      ],
+      [
+        "上着",
+        "うわぎ",
+        "Chaqueta; prenda exterior"
+      ],
+      [
+        "以上",
+        "いじょう",
+        "Como mínimo; o más"
+      ]
+    ]
+  },
+  "下": {
+    "parts": [
+      [
+        "一",
+        "Línea horizontal superior"
+      ],
+      [
+        "丨",
+        "Trazo vertical hacia abajo"
+      ],
+      [
+        "",
+        "Marca corta debajo de la línea"
+      ]
+    ],
+    "primary": "した",
+    "other": [
+      [
+        "か",
+        "地下 (ちか), subterráneo"
+      ],
+      [
+        "げ",
+        "上下 (じょうげ), arriba y abajo"
+      ],
+      [
+        "さ（がる）・さ（げる）",
+        "下がる = bajar; 下げる = bajar algo"
+      ],
+      [
+        "へた",
+        "Lectura de la palabra completa 下手, poco hábil"
+      ]
+    ],
+    "on": "か・げ",
+    "kun": "した・しも・もと・さ（げる）・さ（がる）・くだ（る）・くだ（す）・くだ（さる）・お（ろす）・お（りる）",
+    "usage": "した se usa para ubicar algo debajo: いすの下. En 地下 se lee か y en 上下, げ. 下手 (へた) es una lectura propia de la palabra completa. En 下さい (ください) y 下がる (さがる), aprende la lectura con la terminación correspondiente.",
+    "meaningMemo": "Imagina un techo del que cuelga una pequeña lámpara. La lámpara está debajo de la línea superior. Es la imagen inversa de 上.",
+    "readingMemo": "Imagina una SHIlla que baja hacia el sóTAno. Toma SHI y TA como pistas de sonido para した; son una aproximación, no una regla de pronunciación.",
+    "hint": "Recuerda la silla que baja al sótano y las sílabas elegidas.",
+    "examples": [
+      [
+        "下",
+        "した",
+        "Abajo; debajo"
+      ],
+      [
+        "下の階",
+        "したのかい",
+        "Piso de abajo"
+      ],
+      [
+        "地下",
+        "ちか",
+        "Subsuelo; subterráneo"
+      ],
+      [
+        "地下鉄",
+        "ちかてつ",
+        "Metro"
+      ],
+      [
+        "上下",
+        "じょうげ",
+        "Arriba y abajo"
+      ],
+      [
+        "下がる",
+        "さがる",
+        "Bajar"
+      ],
+      [
+        "下さい",
+        "ください",
+        "Por favor, deme"
+      ]
+    ]
+  },
+  "中": {
+    "parts": [
+      [
+        "口",
+        "Cuadro que delimita un espacio"
+      ],
+      [
+        "丨",
+        "Línea vertical que atraviesa su centro"
+      ]
+    ],
+    "primary": "なか",
+    "other": [
+      [
+        "ちゅう",
+        "中国 (ちゅうごく), China; 勉強中 (べんきょうちゅう), estudiando"
+      ],
+      [
+        "じゅう",
+        "一日中 (いちにちじゅう), durante todo el día"
+      ]
+    ],
+    "on": "ちゅう・じゅう",
+    "kun": "なか",
+    "usage": "なか significa dentro o centro. ちゅう aparece en 中国 y en actividades en curso, como 勉強中. じゅう expresa que algo abarca todo un periodo o espacio, como 一日中 o 世界中. No uses estas lecturas de compuesto como sustituto de なか cuando indica una posición.",
+    "meaningMemo": "Dibuja una caja y atraviesa exactamente su centro con una varilla. La varilla señala dónde está el medio o interior.",
+    "readingMemo": "Imagina una caja llena: «NAda CAbe» fuera de ella. Las sílabas NA y CA recuerdan なか.",
+    "hint": "Recuerda las primeras sílabas de la frase sobre la caja llena.",
+    "examples": [
+      [
+        "中",
+        "なか",
+        "Dentro; centro"
+      ],
+      [
+        "箱の中",
+        "はこのなか",
+        "Dentro de la caja"
+      ],
+      [
+        "中学校",
+        "ちゅうがっこう",
+        "Escuela secundaria"
+      ],
+      [
+        "中国人",
+        "ちゅうごくじん",
+        "Persona china"
+      ],
+      [
+        "勉強中",
+        "べんきょうちゅう",
+        "Estudiando; en proceso de estudiar"
+      ],
+      [
+        "一日中",
+        "いちにちじゅう",
+        "Todo el día"
+      ]
+    ]
+  },
+  "外": {
+    "parts": [
+      [
+        "夕",
+        "Atardecer"
+      ],
+      [
+        "卜",
+        "Forma de adivinación"
+      ]
+    ],
+    "primary": "そと",
+    "other": [
+      [
+        "がい",
+        "外国 (がいこく), país extranjero"
+      ],
+      [
+        "ほか",
+        "Otros; fuera de un conjunto"
+      ],
+      [
+        "はず（す）・はず（れる）",
+        "Quitar algo; salirse o desprenderse"
+      ]
+    ],
+    "on": "がい・げ",
+    "kun": "そと・ほか・はず（す）・はず（れる）",
+    "usage": "そと es la lectura de fuera como lugar. がい aparece en 外国, 外国人 y 海外. ほか expresa otros o aparte; はずす es quitar o retirar algo. La lectura げ es menos prioritaria para esta etapa.",
+    "meaningMemo": "Imagina que al caer la tarde sales de casa. El componente 夕 recuerda el atardecer; la pequeña marca a la derecha parece señalar hacia fuera.",
+    "readingMemo": "Al salir, el SOl TOca tu cara. Toma SO y TO para recordar そと.",
+    "hint": "Recuerda las primeras sílabas de las dos palabras de la escena con el sol.",
+    "examples": [
+      [
+        "外",
+        "そと",
+        "Fuera"
+      ],
+      [
+        "外に出る",
+        "そとにでる",
+        "Salir afuera"
+      ],
+      [
+        "外国",
+        "がいこく",
+        "País extranjero"
+      ],
+      [
+        "海外",
+        "かいがい",
+        "Extranjero; ultramar"
+      ],
+      [
+        "外す",
+        "はずす",
+        "Quitar; retirar"
+      ]
+    ]
+  },
+  "右": {
+    "parts": [
+      [
+        "𠂇",
+        "Forma superior parecida a una mano"
+      ],
+      [
+        "口",
+        "Boca"
+      ]
+    ],
+    "primary": "みぎ",
+    "other": [
+      [
+        "う",
+        "右折 (うせつ), giro a la derecha; vocabulario adicional"
+      ],
+      [
+        "ゆう",
+        "左右 (さゆう), izquierda y derecha"
+      ]
+    ],
+    "on": "う・ゆう",
+    "kun": "みぎ",
+    "usage": "みぎ es la lectura que más necesitas para direcciones: 右にまがる (girar a la derecha). En compuestos como 左右 se usa ゆう, y en 右折, う. En la escritura de 右, el primer trazo es el inclinado y el segundo la horizontal; compáralo con 左.",
+    "meaningMemo": "Imagina que con la mano derecha acercas un alimento a tu boca. La boca 口 es la pieza que distingue 右 de 左, que tiene 工 debajo.",
+    "readingMemo": "Imagina que sostienes MI GItarra con la mano derecha. MI y GI recuerdan みぎ.",
+    "hint": "Recuerda el posesivo y el inicio del instrumento musical.",
+    "examples": [
+      [
+        "右",
+        "みぎ",
+        "Derecha"
+      ],
+      [
+        "右に曲がる",
+        "みぎにまがる",
+        "Girar a la derecha"
+      ],
+      [
+        "右側",
+        "みぎがわ",
+        "Lado derecho"
+      ],
+      [
+        "右折",
+        "うせつ",
+        "Giro a la derecha (señalización)"
+      ],
+      [
+        "左右",
+        "さゆう",
+        "Izquierda y derecha"
+      ]
+    ]
+  },
+  "工": {
+    "parts": [
+      [
+        "工",
+        "Herramienta con dos horizontales unidas por una vertical"
+      ]
+    ],
+    "primary": "こう",
+    "other": [
+      [
+        "く",
+        "大工 (だいく), carpintero"
+      ],
+      [
+        "たくみ",
+        "Artesano; lectura poco habitual del kanji aislado"
+      ]
+    ],
+    "on": "こう・く",
+    "kun": "たくみ（poco frecuente）",
+    "usage": "工 se aprende sobre todo como radical y elemento de palabras compuestas. こう aparece en 工場 y 工事; く en 大工. No es una forma habitual de decir trabajo por sí sola: para trabajo cotidiano se usa 仕事 (しごと). El vocabulario industrial es complementario, no una prioridad específica oficial de N5.",
+    "meaningMemo": "Visualiza una herramienta de carpintería o una viga de taller. Su forma sencilla te recuerda el trabajo de fabricar cosas. Es también la pieza inferior de 左.",
+    "readingMemo": "Imagina una COOperativa de trabajadores. El inicio de cooperativa ayuda a recordar こう, que lleva vocal larga.",
+    "hint": "Recuerda el inicio de la palabra cooperativa y la vocal larga.",
+    "examples": [
+      [
+        "工事",
+        "こうじ",
+        "Obras; construcción"
+      ],
+      [
+        "工作",
+        "こうさく",
+        "Manualidades; fabricación"
+      ],
+      [
+        "工業",
+        "こうぎょう",
+        "Industria"
+      ],
+      [
+        "大工",
+        "だいく",
+        "Carpintero"
+      ],
+      [
+        "人工",
+        "じんこう",
+        "Artificial"
+      ]
+    ]
+  },
+  "左": {
+    "parts": [
+      [
+        "𠂇",
+        "Forma superior parecida a una mano"
+      ],
+      [
+        "工",
+        "Herramienta; trabajo"
+      ]
+    ],
+    "primary": "ひだり",
+    "other": [
+      [
+        "さ",
+        "左折 (させつ), giro a la izquierda; 左右 (さゆう), izquierda y derecha"
+      ]
+    ],
+    "on": "さ",
+    "kun": "ひだり",
+    "usage": "ひだり es la lectura cotidiana para direcciones: 左にまがる (girar a la izquierda). さ aparece en compuestos. Izquierda y derecha se distinguen también al escribir: 左 comienza con la horizontal y luego el trazo inclinado, mientras 右 empieza con el inclinado.",
+    "meaningMemo": "Imagina que sujetas una herramienta 工 con la mano izquierda, mientras con la derecha llevas la comida a la boca 口. Así separas 左 y 右 por sus componentes inferiores.",
+    "readingMemo": "Imagina tres objetos a la izquierda: un HIlo, un DAdo y una RIsa dibujada. Usa las sílabas HI-DA-RI como pista aproximada y practica el sonido japonés ひ.",
+    "hint": "Recuerda los tres objetos de la escena y sus sílabas iniciales.",
+    "examples": [
+      [
+        "左",
+        "ひだり",
+        "Izquierda"
+      ],
+      [
+        "左に曲がる",
+        "ひだりにまがる",
+        "Girar a la izquierda"
+      ],
+      [
+        "左側",
+        "ひだりがわ",
+        "Lado izquierdo"
+      ],
+      [
+        "左折",
+        "させつ",
+        "Giro a la izquierda (señalización)"
+      ],
+      [
+        "左右",
+        "さゆう",
+        "Izquierda y derecha"
+      ]
+    ]
+  },
+  "前": {
+    "parts": [
+      [
+        "",
+        "Dos marcas superiores y una horizontal"
+      ],
+      [
+        "月",
+        "Componente inferior izquierdo parecido a 月"
+      ],
+      [
+        "刂",
+        "Variante lateral de 刀"
+      ]
+    ],
+    "primary": "まえ",
+    "other": [
+      [
+        "ぜん",
+        "午前 (ごぜん), antes del mediodía; 前半 (ぜんはん), primera mitad"
+      ]
+    ],
+    "on": "ぜん（せん, menos frecuente）",
+    "kun": "まえ",
+    "usage": "まえ indica delante de un lugar y antes de una acción o momento: 駅の前, 寝る前. Con una cantidad de tiempo, 三年前 significa hace tres años. ぜん aparece en 午前, antes del mediodía. Distingue 前 de 後.",
+    "meaningMemo": "Imagina una fila de personas: la cuchilla lateral marca el punto de partida de quien va delante. Piensa en una línea temporal: delante de un momento está lo que ocurrió antes. La imagen es una ayuda visual, no una etimología.",
+    "readingMemo": "Imagina un MApa colocado Enfrente de ti. MA y E te recuerdan まえ.",
+    "hint": "Recuerda el mapa situado enfrente y las dos sílabas seleccionadas.",
+    "examples": [
+      [
+        "前",
+        "まえ",
+        "Delante; antes"
+      ],
+      [
+        "駅の前",
+        "えきのまえ",
+        "Delante de la estación"
+      ],
+      [
+        "名前",
+        "なまえ",
+        "Nombre"
+      ],
+      [
+        "寝る前",
+        "ねるまえ",
+        "Antes de dormir"
+      ],
+      [
+        "三年前",
+        "さんねんまえ",
+        "Hace tres años"
+      ],
+      [
+        "前半",
+        "ぜんはん",
+        "Primera mitad"
+      ]
+    ]
+  },
+  "後": {
+    "parts": [
+      [
+        "彳",
+        "Pasos; caminar"
+      ],
+      [
+        "幺",
+        "Hilo pequeño"
+      ],
+      [
+        "夂",
+        "Forma asociada a un pie que desciende"
+      ]
+    ],
+    "primary": "あと",
+    "other": [
+      [
+        "うしろ",
+        "Detrás: 後ろ (うしろ)"
+      ],
+      [
+        "ご",
+        "午後 (ごご), después del mediodía; 最後 (さいご), final"
+      ],
+      [
+        "のち",
+        "Después o más tarde, a menudo en un registro más formal"
+      ],
+      [
+        "おく（れる）",
+        "後れる = quedarse atrás"
+      ]
+    ],
+    "on": "ご・こう",
+    "kun": "あと・うし（ろ）・のち・おく（れる）",
+    "usage": "あと indica después, tiempo restante o lo que queda: ごはんの後, あと五分. 後ろ (うしろ) indica detrás en el espacio. ご aparece en 午後; こう en compuestos como 後半 (こうはん). 後 de tiempo se evalúa como あと y la forma 後ろ se aprende como palabra independiente.",
+    "meaningMemo": "Imagina que caminas y un hilo te enreda los pies. Los demás siguen andando y tú quedas detrás. Si llegas más tarde, llegas después.",
+    "readingMemo": "«A TOmar el postre después de comer». A y TO recuerdan あと. Para la posición física, aprende la palabra completa 後ろ (うしろ).",
+    "hint": "Recuerda el comienzo de la frase sobre el postre.",
+    "examples": [
+      [
+        "後",
+        "あと",
+        "Después; lo que queda"
+      ],
+      [
+        "後ろ",
+        "うしろ",
+        "Detrás"
+      ],
+      [
+        "ごはんの後",
+        "ごはんのあと",
+        "Después de comer"
+      ],
+      [
+        "あと五分",
+        "あとごふん",
+        "Cinco minutos más; faltan cinco minutos"
+      ],
+      [
+        "最後",
+        "さいご",
+        "Último; final"
+      ],
+      [
+        "後半",
+        "こうはん",
+        "Segunda mitad"
+      ]
+    ]
+  }
+});
+Object.assign(DICTIONARY_RADICALS,{
+  "丨": {
+    "n": 2,
+    "strokes": 1,
+    "name": "ぼう・たてぼう",
+    "roman": "bou / tatebou",
+    "meaning": "Línea vertical",
+    "description": "Un único trazo vertical que puede atravesar otras formas. Es un radical de clasificación, no necesariamente un elemento de significado.",
+    "examples": [
+      [
+        "中",
+        "centro"
+      ],
+      [
+        "串",
+        "brocheta"
+      ]
+    ]
+  },
+  "夕": {
+    "n": 36,
+    "strokes": 3,
+    "name": "ゆうべ・た",
+    "roman": "yuube / ta",
+    "meaning": "Atardecer · noche",
+    "description": "Forma asociada al comienzo de la noche. Se emplea como componente o criterio de clasificación, aunque no siempre indica una hora del día.",
+    "examples": [
+      [
+        "夕",
+        "atardecer"
+      ],
+      [
+        "外",
+        "exterior"
+      ],
+      [
+        "多",
+        "muchos"
+      ]
+    ]
+  },
+  "工": {
+    "n": 48,
+    "strokes": 3,
+    "name": "たくみ・たくみへん・こう",
+    "roman": "takumi / takumihen / kou",
+    "meaning": "Trabajo · herramienta",
+    "description": "Representa una herramienta o forma de trabajo. Aparece entero en 工 y como parte inferior de 左.",
+    "examples": [
+      [
+        "工",
+        "fabricación"
+      ],
+      [
+        "左",
+        "izquierda"
+      ],
+      [
+        "巨",
+        "enorme"
+      ],
+      [
+        "差",
+        "diferencia"
+      ]
+    ]
+  },
+  "彳": {
+    "n": 60,
+    "strokes": 3,
+    "name": "ぎょうにんべん",
+    "roman": "gyouninben",
+    "meaning": "Pasos · caminar",
+    "description": "Variante lateral asociada a pasos, movimiento o desplazamiento. Tiene tres trazos; se distingue de 亻 (にんべん), que tiene dos.",
+    "examples": [
+      [
+        "後",
+        "después; detrás"
+      ],
+      [
+        "待",
+        "esperar"
+      ],
+      [
+        "彼",
+        "él"
+      ],
+      [
+        "得",
+        "obtener"
+      ]
+    ]
+  }
+});
+Object.assign(DICTIONARY_RADICAL_BY_KANJI,{
+  "上": {
+    "rad": "一",
+    "loc": "La línea horizontal larga inferior es el radical de clasificación; la marca se sitúa por encima de ella.",
+    "source": "https://www.kanjipedia.jp/kanji/0003478400",
+    "components": [
+      [
+        "一",
+        "Línea horizontal de referencia",
+        "Radical de diccionario de 上"
+      ],
+      [
+        "丨",
+        "Trazo vertical hacia arriba",
+        "Componente visual de 上"
+      ],
+      [
+        "一",
+        "Marca corta por encima",
+        "Componente visual de 上"
+      ]
+    ]
+  },
+  "下": {
+    "rad": "一",
+    "loc": "La horizontal larga superior es el radical de clasificación. La marca aparece por debajo, a diferencia de 上.",
+    "source": "https://www.kanjipedia.jp/kanji/0000609800/",
+    "components": [
+      [
+        "一",
+        "Línea horizontal superior",
+        "Radical de diccionario de 下"
+      ],
+      [
+        "丨",
+        "Trazo vertical hacia abajo",
+        "Componente visual de 下"
+      ],
+      [
+        "",
+        "Marca corta debajo de la línea",
+        "Componente visual de 下"
+      ]
+    ]
+  },
+  "中": {
+    "rad": "丨",
+    "loc": "El radical de clasificación es la línea vertical 丨 que atraviesa el centro del rectángulo. 口 es otro componente.",
+    "source": "https://www.kanjipedia.jp/kanji/0004721700",
+    "components": [
+      [
+        "口",
+        "Cuadro que delimita un espacio",
+        "Componente visual de 中"
+      ],
+      [
+        "丨",
+        "Línea vertical que atraviesa su centro",
+        "Radical de diccionario de 中"
+      ]
+    ]
+  },
+  "外": {
+    "rad": "夕",
+    "loc": "夕, el atardecer, es el radical de clasificación a la izquierda. 卜 es el componente derecho.",
+    "source": "https://www.kanjipedia.jp/kanji/0000841200",
+    "components": [
+      [
+        "夕",
+        "Atardecer",
+        "Radical de diccionario de 外"
+      ],
+      [
+        "卜",
+        "Forma de adivinación",
+        "Radical n.º 25 en otros kanji; aquí es un componente."
+      ]
+    ]
+  },
+  "右": {
+    "rad": "口",
+    "loc": "口 es el radical inferior. La forma superior es una referencia a una mano; no es el radical de clasificación.",
+    "source": "https://www.kanjipedia.jp/kanji/0000308000",
+    "components": [
+      [
+        "𠂇",
+        "Forma superior parecida a una mano",
+        "Componente gráfico relacionado con una mano."
+      ],
+      [
+        "口",
+        "Boca",
+        "Radical de diccionario de 右"
+      ]
+    ]
+  },
+  "工": {
+    "rad": "工",
+    "loc": "Todo el carácter es el radical de clasificación.",
+    "source": "https://www.kanjipedia.jp/kanji/0002125500",
+    "components": [
+      [
+        "工",
+        "Herramienta con dos horizontales unidas por una vertical",
+        "Radical de diccionario de 工"
+      ]
+    ]
+  },
+  "左": {
+    "rad": "工",
+    "loc": "工 es el radical inferior de 左. Compáralo con 右, que se clasifica bajo 口.",
+    "source": "https://www.kanjipedia.jp/kanji/0002452500",
+    "components": [
+      [
+        "𠂇",
+        "Forma superior parecida a una mano",
+        "Componente gráfico relacionado con una mano."
+      ],
+      [
+        "工",
+        "Herramienta; trabajo",
+        "Radical de diccionario de 左"
+      ]
+    ]
+  },
+  "前": {
+    "rad": "刀",
+    "loc": "刂, la variante lateral del radical 刀, está a la derecha. La parte inferior izquierda se parece a 月, pero no es el radical principal.",
+    "source": "https://www.kanjipedia.jp/kanji/0004135400/",
+    "components": [
+      [
+        "",
+        "Dos marcas superiores y una horizontal",
+        "Componente visual de 前"
+      ],
+      [
+        "月",
+        "Componente inferior izquierdo parecido a 月",
+        "Componente visual de 前"
+      ],
+      [
+        "刂",
+        "Variante lateral de 刀",
+        "Radical de diccionario de 前"
+      ]
+    ]
+  },
+  "後": {
+    "rad": "彳",
+    "loc": "彳, la variante de pasos o caminar, se encuentra a la izquierda. 幺 y 夂 completan el lado derecho.",
+    "source": "https://www.kanjipedia.jp/kanji/0002095500",
+    "components": [
+      [
+        "彳",
+        "Pasos; caminar",
+        "Radical de diccionario de 後"
+      ],
+      [
+        "幺",
+        "Hilo pequeño",
+        "Radical n.º 52 en otros kanji; aquí es un componente."
+      ],
+      [
+        "夂",
+        "Forma asociada a un pie que desciende",
+        "Componente visual de 後"
+      ]
+    ]
+  }
+});
 function detailData(i){return KANJI_DETAILS[i.k]||{parts:[[i.k,i.parts]],primary:i.read.split(" / ")[0],on:"",kun:"",usage:"Aprende la lectura en palabras reales.",meaningMemo:i.memo,readingMemo:READING_CUES[i.id]?.[0]||"",hint:READING_CUES[i.id]?.[1]||"",examples:i.extra?[i.extra]:[]};}
 
 function strokeDiagram(paths, step, animated=false){
