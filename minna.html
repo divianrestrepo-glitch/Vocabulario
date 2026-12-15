@@ -11,8 +11,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&amp;family=DM+Sans:wght@400;500;700&amp;display=swap">
 <script src="tema.js"></script>
-<link rel="stylesheet" href="estilos.css?v=1.13.16">
-<script src="version.js?v=1.13.16" defer></script>
+<link rel="stylesheet" href="estilos.css?v=1.13.17">
+<script src="version.js?v=1.13.17" defer></script>
 <script src="meguru.js" defer></script>
 </head>
 <body class="study">
@@ -45,7 +45,13 @@
     </button>
   </div>
   <section id="lesson-directory" aria-label="Lecciones de Minna no Nihongo I">
-    <a class="back-lessons" href="minna.html?modo=progreso">Importar o exportar progreso</a>
+    <div class="directory-tools">
+      <a class="back-lessons" href="minna.html?modo=progreso">Importar o exportar progreso</a>
+      <button id="notebook-open" type="button" class="notebook-tab" aria-haspopup="dialog" aria-controls="notebook-dialog">
+        <span class="notebook-cover" aria-hidden="true"><span></span></span>
+        <span><strong>Mi cuaderno</strong><small id="notebook-total"></small></span>
+      </button>
+    </div>
     <div class="cumulative-entry">
       <a class="cumulative-link" href="minna.html?modo=acumulativo">
         <span class="cumulative-icon" aria-hidden="true">↻</span>
@@ -243,6 +249,33 @@
   </details>
 </main>
 <footer class="site-version" aria-label="Versión del sitio"><span data-version></span></footer>
+<dialog id="notebook-dialog" class="notebook-dialog" aria-labelledby="notebook-title">
+  <div class="notebook-layout">
+    <header class="notebook-header">
+      <h2 id="notebook-title">Mi cuaderno</h2>
+      <form method="dialog"><button class="light" type="submit" autofocus>Cerrar</button></form>
+    </header>
+    <p id="notebook-empty" class="notebook-empty" hidden>Las palabras que domines en Aprender se anotarán aquí, por lección.</p>
+    <div id="notebook-body" class="notebook-body" hidden>
+      <div class="notebook-picker">
+        <label for="notebook-lesson">Ir a la lección</label>
+        <select id="notebook-lesson"></select>
+      </div>
+      <div id="notebook-scroll" class="notebook-scroll">
+        <article id="notebook-sheet" class="notebook-sheet" aria-labelledby="notebook-sheet-title">
+          <h3 id="notebook-sheet-title"></h3>
+          <ul id="notebook-words" class="notebook-words"></ul>
+        </article>
+      </div>
+      <nav id="notebook-navigation" class="notebook-navigation" aria-label="Páginas del cuaderno">
+        <button id="notebook-previous" type="button" class="light"><span aria-hidden="true">← </span>Anterior</button>
+        <span id="notebook-position" role="status"></span>
+        <button id="notebook-next" type="button" class="light">Siguiente<span aria-hidden="true"> →</span></button>
+      </nav>
+    </div>
+  </div>
+  <audio id="notebook-sound" src="pasar-pagina.wav" preload="auto"></audio>
+</dialog>
 <dialog id="lesson-celebration" class="lesson-celebration" aria-labelledby="celebration-title">
   <div class="lesson-dancer" aria-hidden="true"></div>
   <div class="confetti" aria-hidden="true"></div>
@@ -269,6 +302,7 @@
 <script src="rondas.js?v=1.13.6"></script>
 <script src="respuestas.js?v=1.13.13"></script>
 <script src="progreso.js"></script>
+<script src="cuaderno.js?v=1.13.17"></script>
 <script>
 const byId = id => document.getElementById(id);
 const fields = Object.fromEntries("exercise stage round focus-label prompt word usage-hint scene visual mnemonic-back mnemonic-term mnemonic-note mnemonic-use mnemonic-parts mnemonic-controls flip form answer-label answer check reveal feedback result reading meaning usage-detail continue next done done-title done-description difficult-words advance advance-lesson retry-note count bar round-progress round-count round-bar save-note lesson help confetti round-fanfare".split(" ").map(id => [id,byId(id)]));
@@ -851,6 +885,12 @@ if (requestedMode === "progreso" && !lesson) {
   }
 } else {
   renderDirectory();
+  const learnedLessons = minnaTopics.flatMap((_,index) => {
+    const number = index + 1;
+    const cards = decks[number].filter(card => stageOf(card) === 3);
+    return cards.length ? [{title:minnaLessonTitle(number),cards}] : [];
+  });
+  initLearnedNotebook(learnedLessons);
   window.addEventListener("pageshow",event => {
     if (event.persisted) location.reload();
   });
