@@ -441,6 +441,261 @@ const KANJI_DETAILS={
   }
 };
 let lessonTab='parts';
+/* Diccionario de radicales clásicos: clasificación contrastada con Kanjipedia (日本漢字能力検定協会). Explicaciones propias. */
+const DICTIONARY_RADICALS={
+  "一": {
+    "n": 1,
+    "strokes": 1,
+    "name": "いち",
+    "roman": "ichi",
+    "meaning": "Uno · línea horizontal",
+    "description": "Como radical, sirve para clasificar caracteres por su forma horizontal. No implica necesariamente que todos signifiquen uno.",
+    "examples": [
+      [
+        "三",
+        "tres"
+      ],
+      [
+        "七",
+        "siete"
+      ],
+      [
+        "上",
+        "arriba"
+      ],
+      [
+        "下",
+        "abajo"
+      ]
+    ]
+  },
+  "二": {
+    "n": 7,
+    "strokes": 2,
+    "name": "に",
+    "roman": "ni",
+    "meaning": "Dos · dos líneas horizontales",
+    "description": "Se reconoce por dos líneas horizontales. En algunos kanji se usa como criterio de clasificación aunque el significado no tenga relación con el número dos.",
+    "examples": [
+      [
+        "五",
+        "cinco"
+      ],
+      [
+        "井",
+        "pozo"
+      ]
+    ]
+  },
+  "囗": {
+    "n": 31,
+    "strokes": 3,
+    "name": "くにがまえ",
+    "roman": "kunigamae",
+    "meaning": "Recinto · cerco exterior",
+    "description": "Rodea otros componentes por los cuatro lados. No lo confundas con 口 (くち), el radical de boca: 囗 funciona como marco exterior.",
+    "examples": [
+      [
+        "四",
+        "cuatro"
+      ],
+      [
+        "国",
+        "país"
+      ],
+      [
+        "回",
+        "vez; vuelta"
+      ],
+      [
+        "図",
+        "diagrama"
+      ]
+    ]
+  },
+  "八": {
+    "n": 12,
+    "strokes": 2,
+    "name": "はち・は",
+    "roman": "hachi / ha",
+    "meaning": "Ocho · separación",
+    "description": "Dos trazos se abren hacia lados opuestos. La forma puede cambiar ligeramente al integrarse en otro carácter; no siempre aporta el significado de ocho.",
+    "examples": [
+      [
+        "六",
+        "seis"
+      ],
+      [
+        "公",
+        "público"
+      ],
+      [
+        "共",
+        "junto; común"
+      ],
+      [
+        "兵",
+        "soldado"
+      ]
+    ]
+  },
+  "乙": {
+    "n": 5,
+    "strokes": 1,
+    "name": "おつ",
+    "roman": "otsu",
+    "meaning": "Segundo · trazo curvo",
+    "description": "Se usa para clasificar formas curvas o dobladas. Entre sus variantes gráficas se encuentra 乚; el parecido con el radical no siempre es una coincidencia exacta de trazos.",
+    "examples": [
+      [
+        "九",
+        "nueve"
+      ],
+      [
+        "也",
+        "también (uso clásico)"
+      ],
+      [
+        "乳",
+        "leche"
+      ]
+    ]
+  },
+  "十": {
+    "n": 24,
+    "strokes": 2,
+    "name": "じゅう",
+    "roman": "jū",
+    "meaning": "Diez · cruz",
+    "description": "Su forma básica es una cruz de un trazo horizontal y uno vertical. Se conserva como criterio de clasificación incluso en caracteres cuyo significado es distinto de diez.",
+    "examples": [
+      [
+        "千",
+        "mil"
+      ],
+      [
+        "午",
+        "mediodía"
+      ],
+      [
+        "半",
+        "mitad"
+      ]
+    ]
+  }
+};
+const DICTIONARY_RADICAL_BY_KANJI={
+  "一": {
+    "rad": "一",
+    "loc": "Todo el kanji es el radical: una sola línea horizontal."
+  },
+  "二": {
+    "rad": "二",
+    "loc": "El kanji completo es el radical: dos líneas horizontales."
+  },
+  "三": {
+    "rad": "一",
+    "loc": "Se clasifica por el radical 一, reconocible en sus líneas horizontales; las otras líneas forman el número tres."
+  },
+  "四": {
+    "rad": "囗",
+    "loc": "El marco que encierra los dos trazos interiores es el radical de diccionario.",
+    "components": [
+      [
+        "囗",
+        "Recinto exterior",
+        "Radical de este kanji"
+      ],
+      [
+        "儿",
+        "Piernas · ひとあし / にんにょう",
+        "También es el radical n.º 10 en otros kanji, como 先 y 兄. Aquí es un componente interior."
+      ]
+    ]
+  },
+  "五": {
+    "rad": "二",
+    "loc": "Las horizontales superior e inferior recuerdan 二. Aunque hay trazos entre ellas, 五 se busca en la sección de ese radical.",
+    "components": [
+      [
+        "二",
+        "Dos horizontales que enmarcan la figura",
+        "Radical de este kanji"
+      ],
+      [
+        "",
+        "Recorrido angular interior",
+        "Componente visual; no es un radical independiente."
+      ]
+    ]
+  },
+  "六": {
+    "rad": "八",
+    "loc": "Los dos trazos abiertos de la parte inferior corresponden a 八; la tapa superior no es el radical de clasificación.",
+    "components": [
+      [
+        "亠",
+        "Tapa · なべぶた",
+        "Radical n.º 8 en otros caracteres, como 京 y 交. Aquí es un componente superior."
+      ],
+      [
+        "八",
+        "Dos trazos abiertos",
+        "Radical de este kanji"
+      ]
+    ]
+  },
+  "七": {
+    "rad": "一",
+    "loc": "Se busca por 一, la línea que atraviesa el carácter. El trazo curvado es parte de su forma."
+  },
+  "八": {
+    "rad": "八",
+    "loc": "Todo el carácter corresponde al radical de dos trazos abiertos."
+  },
+  "九": {
+    "rad": "乙",
+    "loc": "Se clasifica bajo 乙 por su forma curva con gancho; 九 no contiene un 乙 completo escrito de manera independiente.",
+    "components": [
+      [
+        "丿",
+        "Trazo descendente a la izquierda",
+        "Radical n.º 4 en otros caracteres; aquí es un componente visual."
+      ],
+      [
+        "乚",
+        "Forma curva con gancho (referencia visual)",
+        "Variante de 乙; recuerda la terminación curva de 九."
+      ]
+    ]
+  },
+  "十": {
+    "rad": "十",
+    "loc": "El radical es el carácter completo, no solamente uno de sus trazos.",
+    "components": [
+      [
+        "一",
+        "Horizontal",
+        "Puede ser radical en otros kanji."
+      ],
+      [
+        "丨",
+        "Vertical · ぼう",
+        "Radical n.º 2 en otros caracteres, como 中. Aquí forma parte de 十."
+      ]
+    ]
+  }
+};
+function dictionaryRadical(i){
+ const entry=DICTIONARY_RADICAL_BY_KANJI[i.k],rad=entry&&DICTIONARY_RADICALS[entry.rad];
+ if(!rad)return '<section class="dictionary-radical"><h3>Radical de diccionario · 部首</h3><p>Clasificación por verificar para este kanji.</p></section>';
+ const link='https://www.kanjipedia.jp/sakuin/bushu/detail/'+rad.strokes+'/'+rad.n;
+ return '<section class="dictionary-radical"><div class="eyebrow">Radical de diccionario · 部首 (ぶしゅ)</div><div class="radical-main"><div class="radical-glyph jp" lang="ja">'+esc(entry.rad)+'</div><div><h3>'+esc(rad.meaning)+'</h3><div class="radical-name"><b lang="ja">'+esc(rad.name)+'</b> · '+esc(rad.roman)+'</div><p class="small">Radical n.º '+rad.n+' de 214 · '+rad.strokes+' '+(rad.strokes===1?'trazo':'trazos')+'</p></div></div><p>'+esc(rad.description)+'</p><p class="radical-location"><b>En '+esc(i.k)+':</b> '+esc(entry.loc)+'</p><div class="small">Otros kanji de la misma familia</div><div class="radical-family">'+rad.examples.filter(([k])=>k!==i.k).map(([k,meaning])=>'<span><b lang="ja" class="jp">'+esc(k)+'</b> '+esc(meaning)+'</span>').join('')+'</div><a class="small" target="_blank" rel="noopener noreferrer" href="'+link+'">Consultar índice de Kanjipedia ↗</a></section>';
+}
+function visualComponents(i,d){
+ const entry=DICTIONARY_RADICAL_BY_KANJI[i.k],components=entry?.components||(d.parts||[]).map(([symbol,label])=>[symbol,label,symbol===entry?.rad?'Coincide con la forma del radical':'Componente visual']);
+ return components.map(([symbol,label,note])=>'<div class="component-tile">'+(symbol?'<span class="jp" lang="ja">'+esc(symbol)+'</span>':'<span class="component-placeholder" aria-hidden="true">↳</span>')+'<strong>'+esc(label)+'</strong><span class="component-note">'+esc(note||'Componente visual')+'</span></div>').join('');
+}
 function detailData(i){return KANJI_DETAILS[i.k]||{parts:[[i.k,i.parts]],primary:i.read.split(" / ")[0],on:"",kun:"",usage:"Aprende la lectura en palabras reales.",meaningMemo:i.memo,readingMemo:READING_CUES[i.id]?.[0]||"",hint:READING_CUES[i.id]?.[1]||"",examples:i.extra?[i.extra]:[]};}
 
 function strokeDiagram(paths, step, animated=false){
@@ -461,11 +716,11 @@ function strokePanel(i){
 function renderKanjiDetail(l,i,s){
  const d=detailData(i),tabs=[["parts","Componentes"],["meaning","Significado"],["reading","Lecturas"],["examples","Ejemplos"],["strokes","Trazos"]];
  const idx=tabs.findIndex(t=>t[0]===lessonTab),next=tabs[idx+1];
- const parts=(d.parts||[]).map(([symbol,label])=>'<div class="component-tile"><span class="jp" lang="ja">'+esc(symbol)+'</span><span>'+esc(label)+'</span></div>').join("");
+ const parts=visualComponents(i,d);
  const other=(d.other||[]).map(([reading,use])=>'<div class="readbox"><div class="small">Otra lectura útil</div><div class="jp" lang="ja">'+esc(reading)+'</div><p>'+esc(use)+'</p></div>').join("");
  const words=[[i.word,i.wordRead,i.wordMeaning,"Se evalúa"],...(d.examples||[]).map(x=>[...x,"Ejemplo de contexto"])];
  let content="";
- if(lessonTab==="parts")content='<div class="detail-split"><div><div class="eyebrow">Forma y componentes</div><h2>Reconoce la estructura</h2><p class="muted">'+esc(i.parts)+'</p><div class="component-row">'+parts+'</div><p class="small">Los componentes aquí son ayudas visuales; no siempre equivalen a radicales de diccionario.</p></div><div class="hintbox"><h3>En qué fijarte</h3><p>'+esc(i.hint)+'</p></div></div>';
+ if(lessonTab==="parts")content='<div class="eyebrow">Forma y componentes</div><h2>Reconoce la estructura</h2><p class="muted">Un kanji puede contener varias piezas, pero se clasifica bajo un radical principal en el índice clásico. Este radical no siempre explica su significado.</p>'+dictionaryRadical(i)+'<div class="detail-split"><div><h3>Otros componentes y forma</h3><p class="muted">'+esc(i.parts)+'</p><div class="component-row">'+parts+'</div><p class="small">Los componentes visuales pueden coincidir con otros radicales, sin ser el radical de clasificación de este carácter.</p></div><div class="hintbox"><h3>En qué fijarte</h3><p>'+esc(i.hint)+'</p></div></div>';
  if(lessonTab==="meaning")content='<div class="detail-split"><div><div class="eyebrow">Significado principal</div><h2>'+esc(i.meaning.charAt(0).toUpperCase()+i.meaning.slice(1))+'</h2><p class="muted">Respuestas admitidas: '+esc(i.mean.join(', '))+'</p></div><div class="hintbox"><h3>✧ Mnemotecnia de significado</h3><p>'+esc(d.meaningMemo)+'</p><p class="small" style="margin-top:8px">Visualiza la escena; es una asociación de memoria, no una explicación histórica.</p></div></div>';
  if(lessonTab==="reading")content='<div class="eyebrow">Lecturas de uso inicial · N5</div><div class="reading-grid"><div class="readbox primary-reading"><div class="small">Prioridad para recordar</div><div class="jp" lang="ja">'+esc(d.primary)+'</div><small>Lectura general del carácter</small></div>'+other+'<div class="readbox"><div class="small">Contador tradicional</div><div class="jp" lang="ja">'+esc(i.wordRead)+'</div><p>'+esc(i.wordMeaning)+'</p></div></div><p class="reading-context">'+esc(d.usage)+'</p><div class="reading-types"><span>On’yomi 音読み: <b lang="ja">'+esc(d.on||'—')+'</b></span><span>Kun’yomi 訓読み: <b lang="ja">'+esc(d.kun||'—')+'</b></span></div><div class="hintbox"><h3>✧ Mnemotecnia de lectura</h3><p>'+esc(d.readingMemo)+'</p></div><p class="small">En la pregunta de lectura aislada se admite cualquier alternativa enseñada que sea válida para ese significado; en una palabra concreta se requiere su lectura contextual.</p>';
  if(lessonTab==="examples")content='<div class="eyebrow">Vocabulario en contexto</div><h2>Lee el kanji en palabras reales</h2><div class="context-words">'+words.map(([word,reading,meaning,label])=>'<div class="wordrow"><span lang="ja" class="jp">'+esc(word)+' <small class="jp">'+esc(reading)+'</small></span><span><strong>'+esc(meaning)+'</strong><br><small>'+esc(label)+'</small></span></div>').join("")+'</div><div class="notice"><span class="jp" lang="ja">'+esc(i.sentence)+'</span><br>'+esc(i.sentenceEs)+'</div>';
