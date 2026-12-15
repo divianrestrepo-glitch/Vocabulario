@@ -1445,11 +1445,11 @@ Object.assign(KANJI_DETAILS,{
         "Templo budista"
       ]
     ],
-    "primary": "じ",
+    "primary": "とき",
     "other": [
       [
-        "とき",
-        "Momento u ocasión: lectura de 時 aislado que se evalúa"
+        "じ",
+        "Lectura en horas y en palabras como 時間"
       ],
       [
         "とけい",
