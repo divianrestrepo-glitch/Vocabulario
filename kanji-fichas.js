@@ -13377,6 +13377,828 @@ Object.assign(DICTIONARY_RADICAL_BY_KANJI,{
     ]
   }
 });
+/* Lección 18: lecturas, significados y radicales contrastados con Kanjipedia y Jitenon; 足/脚: https://www.kanjicafe.jp/detail/9740.html ; 今夜: https://kotobank.jp/word/%E4%BB%8A%E5%A4%9C-506777 ; inspiración metodológica (componentes y asociación): https://www.wanikani.com/kanji/%E6%99%A9 y https://www.wanikani.com/kanji/%E9%81%93 . Mnemotecnias y ejemplos propios. Trazos KanjiVG © Ulrich Apel, CC BY-SA 3.0. */
+Object.assign(KANJIVG_STROKES,{"晩":{"paths":["M14.27,24.74c0.69,0.69,1.02,1.72,1.02,3.21c0,1.17-0.05,27.59-0.03,39.55c0.01,3.25,0.02,5.43,0.03,5.75","M16.22,26.52c2.01-0.32,10.55-2.23,14.65-3.04c3.31-0.66,3.86,0.28,3.8,3.4c-0.11,6.35,0.04,26.17-0.01,37.37c-0.02,4.63-0.03,7.85-0.03,8.14","M16.23,46.66c3.64-0.41,14.14-2.04,17.54-2.11","M16.39,68.39c4.07-0.38,11.48-1.52,17.12-1.98","M57.89,14.65c0.04,0.5,0.16,1.3-0.08,1.99C56.25,21.12,52,28.38,44.44,35.47","M56.6,21.75c2.05,0,15.79-2.59,17.94-2.83c1.85-0.2,2.8,2.19,2.03,3.21c-3.25,4.27-8.05,9.13-13.19,15.97","M46.76,40.6c0.76,0.76,1.12,1.65,1.4,3.17c0.79,4.23,1.58,7.61,2.24,12.95c0.16,1.27,0.31,2.61,0.46,4.02","M48.65,41.96c8.56-1.78,26.47-4.7,33.25-5.7c2.41-0.36,4.77,0.6,4.23,3.62c-0.91,5.09-1.5,7.38-3.4,13.87c-0.27,0.94-0.69,1.93-1.1,3.03","M63.88,41c0.87,0.87,1.4,2,1.4,3.25c0,4.75,0,9,0,11","M51.38,58.25c3.8-0.5,25.55-3.25,29.74-3.5","M56.64,61.75c0.08,0.79,0.32,2.1-0.16,3.18C53.25,72.25,45.5,84.5,28.67,94.17","M69.19,59.37c0.97,0.97,1.26,2.29,1.26,3.91c0,6.84-0.14,14.22-0.14,19.57c0,9.03,1.07,10.44,13.22,10.44c12.6,0,13.36-2.28,13.36-8.31"],"sha":"97a66e796d4317ede964ef6b5176c7ccd114c538","source":"kanji/06669.svg"},"夜":{"paths":["M52.27,10.5c1.24,1.24,1.92,2.75,1.92,4.26c0,4.29-0.12,5.13-0.12,8.81","M20,27.47c2.58,0.33,5.52,0.3,9.16-0.04c17.5-1.67,34.28-3.92,51.31-4.98c3.54-0.22,5.63-0.21,8.28,0.33","M34.26,36c0.31,2-0.06,3.89-0.76,5.34c-4.44,9.2-10.07,17.85-20.25,29.05","M27.73,55.9c0.77,1.1,1.26,2.51,1.26,3.84c0,8.77,0.17,23.89,0.04,32.77C29,94.78,28.97,96.68,28.97,98","M60.5,32c0.13,1.12,0.18,2.04-0.15,2.89C57.86,41.41,52.87,50.32,45,57","M62.21,39.36c1.04,0.14,2.54,0.26,3.52,0.12c4.52-0.61,8.27-1.61,11.9-3.12c3-1.25,4.38,0.75,3.47,3.02C74.75,55.25,61,78.88,38.25,90","M56.75,49.12c2.73,1.25,7.04,5.14,7.73,7.08","M45,62.75c7.38,0.75,28.23,18.89,38.64,25.59c3.13,2.01,6.66,4,10.36,4.66"],"sha":"42e3990091c8165e65f44a3f9c929edada0b81c9","source":"kanji/0591c.svg"},"心":{"paths":["M16.88,52.75c0,6.32-1.46,17.69-3.75,23","M31.25,49.25c9,22.75,27,35.5,53.25,32.25c7.75-0.96,7.25-4.75,3-9.5","M50.25,26c2,5.12,7.5,13.75,8.75,7.75","M85.5,30c4,2.75,7.62,7,10.5,14"],"sha":"d54280f27469ccfd3f9ae084d874e9a7a63344ef","source":"kanji/05fc3.svg"},"手":{"paths":["M61.48,11.5c0.02,1-0.61,1.88-1.67,2.9c-3.27,3.15-13.69,8.23-28.57,11.85","M26.38,42.92c1.8,0.46,3.61,0.67,5.68,0.38C46,41.38,58.4,39,71.37,37.75c1.92-0.19,4.62-0.38,7.25,0.04","M13.27,62.87c2.71,0.63,4.86,0.6,7.22,0.38c22.63-2.12,46.13-5.62,67.7-7c2.01-0.13,4.83,0,7.46,0.37","M48.88,23.55C60.38,31,62.73,63.66,57.83,89.87c-2.08,11.13-8.64,2.34-9.89,1.17"],"sha":"05fc175f16faa9e7eb0a38435bd1ccaf5638d6af","source":"kanji/0624b.svg"},"足":{"paths":["M29.75,18.99c0.82,0.82,1.43,1.68,1.66,2.33c1.15,3.39,3.44,13.48,4.61,18.68c0.34,1.51,0.59,2.61,0.68,3","M31.56,19.63c12.09-1.87,34.1-5.01,40.27-5.14c2.89-0.06,3.98,2.41,3.7,3.88c-0.73,3.84-3.94,15.23-4.51,17.27","M37.25,40.74c7.07-0.43,20.75-2.48,31.53-3.73c1.71-0.2,3.34-0.14,4.86-0.32","M52.75,41c0.81,0.81,1.4,1.75,1.4,3.62c0,5.11,0.37,32.49,0.35,33.88","M55.75,59.25C56.94,59.25,66.25,57.75,73.54,56.53C75.08,56.27,76.53,56.25,77.75,56.25","M36.49,55c0.13,1.5,0.14,3.05-0.2,4.35c-2.04,7.78-10.16,24.15-17.79,30.9","M33.25,70.75C41.75,72.12,67,87.38,82,92.5c2.94,1,6.85,1.68,9.75,2"],"sha":"a35805aba7d0a49603f0a48a8242736bb9c2d551","source":"kanji/08db3.svg"},"体":{"paths":["M31.75,16.25c0.23,2.15-0.05,3.95-0.8,5.78C26.88,32,21,45.88,9.12,60","M23.78,42.75c1.11,1.11,1.23,2.89,1.31,4.49c0.46,10.12-0.23,30.08-0.5,41.01c-0.06,2.38-0.09,4.36-0.09,5.75","M37.28,36.89c0.95,0.24,3.21,0.59,5.72,0.36c11.97-1.12,30.25-4,42.78-4.7c2.52-0.14,4.42,0.01,6,0.25","M61.88,12c1.06,1.06,1.6,2.75,1.6,4.38c0,0.85,0.05,55.5-0.12,74.13c-0.03,2.9-0.05,4.93-0.08,5.74","M61.88,36.37c0,1.38-0.51,2.64-0.94,3.49C55.07,51.39,42.61,66.29,32.5,72.5","M64.38,36.75c3.77,7.25,17.11,24.4,23.75,30.78c1.71,1.64,3.85,3.76,6.13,4.47","M46.54,74.65c1.23,0.29,3.48,0.39,4.71,0.29c10.8-0.93,17.26-2.18,24.7-2.46c2.05-0.08,3.28,0.14,4.3,0.28"],"sha":"250238fc14ff96150e9044f377f3b6e96f7f220f","source":"kanji/04f53.svg"},"首":{"paths":["M35.25,17.5c2.93,1.85,7.58,7.59,8.31,10.47","M69.97,13.68c0.53,0.82,0.4,2.07-0.14,3.35c-1.42,3.32-4.2,8.22-7.83,12.22","M15.63,36.23c2.06,0.54,5,0.65,7.88,0.29c19.56-2.42,45.12-5.14,62.68-6.23c3.42-0.21,5.48,0.01,7.19,0.28","M52.77,35.67c0.23,0.83,0.12,2.01-0.05,2.45c-1.22,3.12-2.97,7.1-6.42,10.77","M35.56,49.74c0.85,0.85,1.23,2.02,1.23,3.38c0,1.11-0.03,27.21-0.04,37.26c0,2.25,0,3.69,0,3.88","M37.77,51.46c8.43-1.02,29.5-3.93,32.01-4.09c2.59-0.17,4.41,1.13,4.41,3.45c0,1.62-0.51,22.71-0.5,37.61c0,1.53,0.05,3.07,0.05,4.72","M37.99,64.27c7.76-0.64,27.51-2.64,34.59-2.9","M38.27,77.93c10.11-1.05,24.61-2.8,34.16-3.28","M38.34,91.88c8.28-0.5,25.03-2,33.85-2.52"],"sha":"97cca6adde812f726f782ff840cd351ffb8a0caa","source":"kanji/09996.svg"},"道":{"paths":["M49.38,14.88c2.61,1.78,6.73,7.3,7.38,10.06","M77.25,12.5c0.06,0.84-0.03,1.66-0.37,2.42c-1.38,3.08-3.38,6.7-6.63,10.2","M42.06,32.6c1.75,0.45,4.97,0.38,6.7,0.2c9.99-1.05,25.86-2.93,36.82-3.2c2.91-0.07,4.8,0.15,6.12,0.44","M64.26,33.62c0.25,0.1-0.23,1.75-0.39,2.04c-1.03,1.93-2.08,4.55-4.5,7.09","M51.06,43.52c0.77,0.77,1.13,1.71,1.13,2.82c0,0.9-0.1,22.98-0.06,31.9c0.01,2.08,0.03,3.45,0.06,3.66","M53.01,45.09c6.24-0.71,22.66-2.75,24.6-2.88c1.96-0.14,3.35,0.55,3.35,2.81c0,1.08-0.57,23.4-0.8,32.24c-0.05,2-0.09,3.28-0.12,3.43","M52.9,55.9c6.1-0.4,20.85-2.15,26.64-2.34","M53.11,67.65c6.85-0.47,19.47-1.75,26.13-1.75","M53.36,79.25c5.14,0,18.66-1.07,25.31-1.07","M19.75,20c3.38,1.75,8,6.12,9.5,8.75","M13,51.53c2.25,0.86,3.75,0.43,4.75,0.22s9-3.47,10.5-3.9c2.96-0.85,4.22,0.21,2.44,3.03c-6.56,10.38-6.81,8.5-0.11,14.4c2.39,2.1,2.15,3.52-0.57,5.48C25.5,74,21.75,76.25,17.5,79.04","M12.5,81.71c3.11-0.47,9.22-0.87,13.97-0.71c7.15,0.25,31.13,8.25,35.71,9.46C74.61,93.76,81.62,95.5,91,96.05"],"sha":"86f029e1896647f65981448c2ad34f2ca4c1839d","source":"kanji/09053.svg"}});
+Object.assign(KANJI_DETAILS,{
+  "晩": {
+    "parts": [
+      [
+        "日",
+        "Sol; día"
+      ],
+      [
+        "免",
+        "Forma derecha relacionada con 免, componente fonético histórico"
+      ]
+    ],
+    "primary": "ばん",
+    "on": "ばん",
+    "kun": "くれ・おそ（い）（fuera de las lecturas habituales）",
+    "other": [
+      [
+        "ばん",
+        "今晩 (こんばん), esta noche; 毎晩 (まいばん), todas las noches; 晩秋 (ばんしゅう), finales de otoño"
+      ]
+    ],
+    "usage": "晩 (ばん) expresa la tarde-noche o noche, especialmente en expresiones de rutina: 毎晩, todas las noches; 晩ご飯, cena. 夕方 destaca el final de la tarde y 夜 la noche en general. No hay una frontera horaria universal entre 晩 y 夜. 今晩 (こんばん) e 今夜 (こんや) significan esta noche; こんばんは es el saludo buenas noches (se escribe con は final), distinto de おやすみなさい, que se dice al ir a dormir o despedirse de noche. 晩 también expresa una etapa tardía, como 晩秋, final del otoño. No es una forma habitual de escribir el adjetivo 遅い.",
+    "meaningMemo": "Imagina que al sol 日 le conceden permiso para terminar su jornada y marcharse a descansar. La pieza derecha te recuerda a 免, que también reconociste en 勉. Cuando desaparece el sol comienza la tarde-noche. Es una asociación gráfica original, inspirada en el método de vincular componentes y escenas concretas; no una explicación etimológica literal.",
+    "readingMemo": "Imagina que los últimos rayos del sol se VAN al terminar el día. En español la v y la b suelen sonar igual; el sonido de «van» aproxima ばん. Recupera ese sonido en 毎晩 y 晩ご飯, palabras que comparten la misma lectura.",
+    "hint": "Recuerda lo que hacen los últimos rayos del sol cuando se marchan; la palabra japonesa termina en nasal.",
+    "examples": [
+      [
+        "晩",
+        "ばん",
+        "Tarde-noche; noche"
+      ],
+      [
+        "毎晩",
+        "まいばん",
+        "Todas las noches"
+      ],
+      [
+        "晩ご飯",
+        "ばんごはん",
+        "Cena"
+      ],
+      [
+        "昨晩",
+        "さくばん",
+        "Anoche"
+      ],
+      [
+        "朝晩",
+        "あさばん",
+        "Por la mañana y por la noche"
+      ],
+      [
+        "こんばんは",
+        "こんばんは",
+        "Buenas noches (saludo)"
+      ],
+      [
+        "晩秋",
+        "ばんしゅう",
+        "Final del otoño"
+      ],
+      [
+        "夕方",
+        "ゆうがた",
+        "Final de la tarde (contraste)"
+      ]
+    ]
+  },
+  "夜": {
+    "parts": [
+      [
+        "亠",
+        "Cubierta superior, referencia visual"
+      ],
+      [
+        "亻",
+        "Persona, forma izquierda"
+      ],
+      [
+        "",
+        "Forma derecha que incluye una variante gráfica de 夕"
+      ]
+    ],
+    "primary": "よる",
+    "on": "や",
+    "kun": "よ・よる",
+    "other": [
+      [
+        "よ",
+        "夜中 (よなか), en plena noche; 夜明け (よあけ), amanecer"
+      ],
+      [
+        "や",
+        "今夜 (こんや), esta noche; 深夜 (しんや), noche avanzada; 夜景 (やけい), paisaje nocturno"
+      ]
+    ],
+    "usage": "夜 (よる) es noche como periodo del día, en oposición a 昼 (ひる). 夜に勉強する y 夜、勉強する pueden indicar estudiar por la noche; 毎晩勉強する, estudiar todas las noches. 今夜 (こんや) y 今晩 (こんばん) son expresiones equivalentes en muchos contextos; 今宵 (こよい) es otra palabra, más literaria. Para decir anoche son habituales 昨日の夜 (きのうのよる), 昨夜 (さくや／ゆうべ) y 昨晩 (さくばん). 夜中 significa en plena noche, mientras 深夜 suele referirse a horas avanzadas. No uses la lectura よる dentro de todos los compuestos: depende de la palabra.",
+    "meaningMemo": "Imagina a una persona que llega a casa cuando ya está oscuro. Bajo el techo reconoce una silueta parecida a la media luna de 夕. Los componentes de la grafía moderna te ayudan a recordar la noche; históricamente 夕 y otros elementos cambiaron de forma.",
+    "readingMemo": "Imagina que de noche dices «YO voy RUmbo a casa». Las sílabas destacadas de YO y RUmbo aproximan よ・る. Para や recupera la palabra 今夜 y para よ la palabra 夜中.",
+    "hint": "Recuerda las sílabas iniciales de la frase sobre regresar a casa de noche.",
+    "examples": [
+      [
+        "夜",
+        "よる",
+        "Noche"
+      ],
+      [
+        "夜中",
+        "よなか",
+        "En plena noche"
+      ],
+      [
+        "夜明け",
+        "よあけ",
+        "Amanecer"
+      ],
+      [
+        "夜ご飯",
+        "よるごはん",
+        "Cena (uso cotidiano)"
+      ],
+      [
+        "深夜",
+        "しんや",
+        "Noche avanzada"
+      ],
+      [
+        "夜景",
+        "やけい",
+        "Paisaje nocturno"
+      ],
+      [
+        "昨夜",
+        "さくや／ゆうべ",
+        "Anoche"
+      ],
+      [
+        "昼夜",
+        "ちゅうや",
+        "Día y noche"
+      ]
+    ]
+  },
+  "心": {
+    "parts": [
+      [
+        "心",
+        "Forma estilizada del corazón; radical completo"
+      ]
+    ],
+    "primary": "こころ",
+    "on": "しん",
+    "kun": "こころ",
+    "other": [
+      [
+        "しん",
+        "安心 (あんしん), tranquilidad; 心配 (しんぱい), preocupación; 心臓 (しんぞう), corazón como órgano"
+      ],
+      [
+        "うら",
+        "Lectura fuera de las habituales, no prioritaria"
+      ]
+    ],
+    "usage": "心 (こころ) expresa corazón en sentido emocional, mente, intención o sentimientos. Para el órgano físico se usa normalmente 心臓 (しんぞう). 安心する significa sentirse tranquilo o aliviado; 心配する (しんぱいする), preocuparse. 心配しないでください significa por favor, no se preocupe. 心 también es un radical frecuente en caracteres de pensamiento y emociones: 忄 a la izquierda, como en 怖, y 心 abajo, como en 思. No confundas 心 con 気: sus sentidos se solapan en algunos contextos, pero no son intercambiables.",
+    "meaningMemo": "Imagina un corazón latiendo y tres pequeñas ondas de emoción a su alrededor. La curva y las marcas te ayudan a distinguir sus cuatro trazos. El carácter antiguo representa el corazón; en japonés moderno también expresa la vida emocional y mental.",
+    "readingMemo": "Imagina un COCO ROjo que guarda tus sentimientos. Sus sonidos aproximan こ・こ・ろ: tres moras, con las dos primeras iguales. Para しん recupera 安心, que aprendiste junto con 安.",
+    "hint": "Recuerda el objeto redondo de color rojo que guarda tus emociones y sus dos primeras sílabas repetidas.",
+    "examples": [
+      [
+        "心",
+        "こころ",
+        "Corazón; mente"
+      ],
+      [
+        "安心",
+        "あんしん",
+        "Tranquilidad; alivio"
+      ],
+      [
+        "安心する",
+        "あんしんする",
+        "Sentirse aliviado"
+      ],
+      [
+        "心配する",
+        "しんぱいする",
+        "Preocuparse"
+      ],
+      [
+        "心臓",
+        "しんぞう",
+        "Corazón (órgano)"
+      ],
+      [
+        "中心",
+        "ちゅうしん",
+        "Centro"
+      ],
+      [
+        "心理",
+        "しんり",
+        "Psicología; estado mental"
+      ],
+      [
+        "心から",
+        "こころから",
+        "De corazón; sinceramente"
+      ]
+    ]
+  },
+  "手": {
+    "parts": [
+      [
+        "手",
+        "Silueta estilizada de una mano abierta"
+      ]
+    ],
+    "primary": "て",
+    "on": "しゅ（ず en algunas palabras）",
+    "kun": "て・た",
+    "other": [
+      [
+        "しゅ",
+        "選手 (せんしゅ), deportista o jugador; 握手 (あくしゅ), apretón de manos"
+      ],
+      [
+        "た",
+        "手綱 (たづな), riendas; lectura nativa en ciertos compuestos"
+      ],
+      [
+        "じょうず・へた",
+        "上手 (じょうず), hábil; 下手 (へた), poco hábil: aprender como palabras completas"
+      ]
+    ],
+    "usage": "手 (て) es mano y, según el contexto, puede referirse al brazo o a una técnica. 手を洗う significa lavarse las manos; 手を上げる, levantar la mano. 手紙 significa carta de correspondencia; no se interpreta literalmente como papel de la mano. 上手 (じょうず) y 下手 (へた) son adjetivos en な que expresan habilidad o falta de habilidad: 日本語が上手です, habla bien japonés; 絵が下手です, se le da mal dibujar. 得意 (とくい) es una forma frecuente de hablar de aquello que a uno se le da bien. 手伝う (てつだう) significa ayudar.",
+    "meaningMemo": "Mira tu mano abierta: imagina los dedos extendidos y el trazo que une la palma con la muñeca. La figura de cuatro trazos se relaciona históricamente con una mano. Cuando se comprime a la izquierda se convierte en 扌, que ya estudiaste con 持.",
+    "readingMemo": "Imagina que sostienes una taza de TÉ con una mano. La palabra té aproxima la única mora て. Usa la escena de escribir una carta a mano para recuperar la misma lectura en 手紙. Para しゅ, practica 選手.",
+    "hint": "Recuerda la bebida caliente que sostienes en una mano; es una sola mora.",
+    "examples": [
+      [
+        "手",
+        "て",
+        "Mano"
+      ],
+      [
+        "手を洗う",
+        "てをあらう",
+        "Lavarse las manos"
+      ],
+      [
+        "手伝う",
+        "てつだう",
+        "Ayudar"
+      ],
+      [
+        "手首",
+        "てくび",
+        "Muñeca"
+      ],
+      [
+        "上手",
+        "じょうず",
+        "Hábil; bueno en algo"
+      ],
+      [
+        "下手",
+        "へた",
+        "Poco hábil"
+      ],
+      [
+        "選手",
+        "せんしゅ",
+        "Deportista; jugador"
+      ],
+      [
+        "握手",
+        "あくしゅ",
+        "Apretón de manos"
+      ],
+      [
+        "手袋",
+        "てぶくろ",
+        "Guantes"
+      ]
+    ]
+  },
+  "足": {
+    "parts": [
+      [
+        "口",
+        "Figura rectangular superior, referencia visual a una articulación"
+      ],
+      [
+        "",
+        "Trazos inferiores semejantes a un pie apoyado"
+      ]
+    ],
+    "primary": "あし",
+    "on": "そく",
+    "kun": "あし・た（りる）・た（る）・た（す）",
+    "other": [
+      [
+        "た（りる）・た（る）",
+        "足りる (たりる), bastar o ser suficiente; 足る (たる), ser suficiente (registro menos cotidiano)"
+      ],
+      [
+        "た（す）",
+        "足す (たす), añadir o sumar"
+      ],
+      [
+        "そく",
+        "遠足 (えんそく), excursión; 不足 (ふそく), falta; 一足 (いっそく), un par de zapatos o calcetines"
+      ]
+    ],
+    "usage": "足 (あし) significa pie, pierna o pata según el contexto. 脚 (también あし) suele emplearse cuando se destaca la pierna completa, las patas de animales o los soportes de un objeto. En el uso cotidiano 足 es muy general y las grafías se solapan. 足りる es ser suficiente, del grupo II: 足ります (たります), 足りない (たりない), 足りて (たりて). お金が足りない significa que no alcanza el dinero. 足す es añadir o sumar, del grupo I: 足します (たします), 足さない (たさない), 足して (たして). そく aparece también al contar pares de calzado o calcetines: 一足 (いっそく), 二足 (にそく).",
+    "meaningMemo": "Imagina una rodilla y una pierna que termina en un pie apoyado en el suelo. La caja de arriba te recuerda la articulación; la parte inferior, el pie. Compáralo con 走: el carácter de correr tiene arriba una forma semejante a 土, no una caja.",
+    "readingMemo": "Imagina que A un SHIba, el perro japonés, le limpias una pata. Las dos pistas son A y el comienzo de Shiba: あ・し. Para los sentidos de suficiencia y suma, aprende 足りる y 足す como palabras diferentes.",
+    "hint": "Recuerda la escena de limpiar la pata del perro japonés y sus dos sonidos iniciales.",
+    "examples": [
+      [
+        "足",
+        "あし",
+        "Pie; pierna; pata"
+      ],
+      [
+        "足が痛い",
+        "あしがいたい",
+        "Me duele el pie o la pierna"
+      ],
+      [
+        "足首",
+        "あしくび",
+        "Tobillo"
+      ],
+      [
+        "足りない",
+        "たりない",
+        "No ser suficiente; faltar"
+      ],
+      [
+        "足す",
+        "たす",
+        "Añadir; sumar"
+      ],
+      [
+        "一足",
+        "いっそく",
+        "Un par de calzado o calcetines"
+      ],
+      [
+        "遠足",
+        "えんそく",
+        "Excursión"
+      ],
+      [
+        "不足",
+        "ふそく",
+        "Falta; insuficiencia"
+      ],
+      [
+        "満足",
+        "まんぞく",
+        "Satisfacción"
+      ]
+    ]
+  },
+  "体": {
+    "parts": [
+      [
+        "亻",
+        "Persona, variante de 人"
+      ],
+      [
+        "本",
+        "Libro; base; componente derecho de la forma moderna"
+      ]
+    ],
+    "primary": "からだ",
+    "on": "たい・てい",
+    "kun": "からだ",
+    "other": [
+      [
+        "たい",
+        "体力 (たいりょく), fuerza o resistencia física; 体育 (たいいく), educación física; 体調 (たいちょう), condición física"
+      ],
+      [
+        "てい",
+        "体裁 (ていさい), apariencia o presentación; vocabulario complementario"
+      ]
+    ],
+    "usage": "体 (からだ) es cuerpo. 体が大きい indica que alguien tiene un cuerpo grande; 体を動かす significa mover el cuerpo. 体調 (たいちょう) es el estado físico o cómo te encuentras; 体調が悪い, no encontrarse bien. 体力 (たいりょく) es fuerza física o resistencia, y 体育 (たいいく), educación física. 身体 puede leerse しんたい o からだ según el uso; para el sustantivo cotidiano se prioriza 体. La forma tradicional 體 se clasifica bajo 骨, pero la forma moderna 体 se clasifica bajo 人.",
+    "meaningMemo": "Imagina una persona con un libro de anatomía que le muestra la estructura básica de su cuerpo. Persona más 本 te ayuda a recordar la forma actual. Es una asociación visual, no la etimología: la grafía tradicional 體 contiene 骨, hueso, y tiene otra estructura.",
+    "readingMemo": "Imagina la frase «la CARA DA pistas de cómo se encuentra el cuerpo». Las sílabas de CARA DA aproximan か・ら・だ. Vincula la lectura con una imagen del cuerpo entero, no solo de la cara.",
+    "hint": "Recuerda las primeras palabras de la frase sobre lo que revela el rostro.",
+    "examples": [
+      [
+        "体",
+        "からだ",
+        "Cuerpo"
+      ],
+      [
+        "体を動かす",
+        "からだをうごかす",
+        "Mover el cuerpo"
+      ],
+      [
+        "体調",
+        "たいちょう",
+        "Estado físico; cómo te encuentras"
+      ],
+      [
+        "体育",
+        "たいいく",
+        "Educación física"
+      ],
+      [
+        "身体",
+        "しんたい／からだ",
+        "Cuerpo"
+      ],
+      [
+        "人体",
+        "じんたい",
+        "Cuerpo humano"
+      ],
+      [
+        "全体",
+        "ぜんたい",
+        "Totalidad"
+      ],
+      [
+        "体験",
+        "たいけん",
+        "Experiencia directa"
+      ]
+    ]
+  },
+  "首": {
+    "parts": [
+      [
+        "丷",
+        "Dos marcas superiores; referencia visual"
+      ],
+      [
+        "一",
+        "Horizontal"
+      ],
+      [
+        "自",
+        "Forma inferior semejante a 自"
+      ]
+    ],
+    "primary": "くび",
+    "on": "しゅ",
+    "kun": "くび",
+    "other": [
+      [
+        "しゅ",
+        "首都 (しゅと), capital; 首相 (しゅしょう), primer ministro; 部首 (ぶしゅ), radical de diccionario"
+      ],
+      [
+        "こうべ・かしら",
+        "Cabeza o jefe: lecturas literarias o menos habituales de 首"
+      ]
+    ],
+    "usage": "首 (くび) significa cuello en el uso cotidiano. 手首 (てくび) es muñeca; 足首 (あしくび), tobillo. 首輪 (くびわ) significa collar de un animal. しゅ aparece en 首都 (capital), 首相 (primer ministro) y 部首 (radical de diccionario), palabra que resulta útil para estudiar kanji. 首 también representa la cabeza, el comienzo o la persona que dirige un grupo en ciertos compuestos. No confundas 首 (cuello) con 頭 (あたま, cabeza) en el vocabulario cotidiano.",
+    "meaningMemo": "Imagina la cabeza de una persona con dos mechones de pelo encima y la parte del cuello que sostiene la cabeza. La forma antigua representaba la cabeza humana; la escena sirve para recordar la grafía moderna. No confundas su parte inferior con 目 sin el trazo adicional de arriba.",
+    "readingMemo": "Imagina que CU-bres tu cuello con una bufanda BI-color. CU-BI aproxima く・び. Practica 手首 y 足首 para reutilizar la lectura sin inventar una palabra nueva.",
+    "hint": "Recuerda las sílabas iniciales de cubrir y bicolor, en la escena de la bufanda.",
+    "examples": [
+      [
+        "首",
+        "くび",
+        "Cuello"
+      ],
+      [
+        "手首",
+        "てくび",
+        "Muñeca"
+      ],
+      [
+        "足首",
+        "あしくび",
+        "Tobillo"
+      ],
+      [
+        "首輪",
+        "くびわ",
+        "Collar de un animal"
+      ],
+      [
+        "首をかしげる",
+        "くびをかしげる",
+        "Inclinar la cabeza (perplejidad)"
+      ],
+      [
+        "部首",
+        "ぶしゅ",
+        "Radical de diccionario"
+      ],
+      [
+        "首相",
+        "しゅしょう",
+        "Primer ministro"
+      ],
+      [
+        "頭",
+        "あたま",
+        "Cabeza (contraste)"
+      ]
+    ]
+  },
+  "道": {
+    "parts": [
+      [
+        "辶",
+        "Variante de 辵; recorrido o movimiento"
+      ],
+      [
+        "首",
+        "Cuello; cabeza; componente fonético histórico"
+      ]
+    ],
+    "primary": "みち",
+    "on": "どう・とう",
+    "kun": "みち",
+    "other": [
+      [
+        "どう",
+        "道路 (どうろ), carretera; 道具 (どうぐ), herramienta; 書道 (しょどう), caligrafía; 弓道 (きゅうどう), arquería tradicional"
+      ],
+      [
+        "とう",
+        "Lectura china menos frecuente: 神道 (しんとう), sintoísmo (también しんどう)"
+      ],
+      [
+        "い（う）",
+        "Decir o expresar, lectura fuera de las habituales"
+      ]
+    ],
+    "usage": "道 (みち) significa camino, calle o vía. 道を歩く (みちをあるく), caminar por el camino; この道をまっすぐ行く, seguir recto por esta calle. 道路 (どうろ) es carretera o vía. 道具 (どうぐ) es herramienta o utensilio; 書道, 弓道 y 柔道 utilizan 道 en el sentido de disciplina o camino de aprendizaje. En 北海道 (ほっかいどう), Hokkaidō, también se lee どう. La lectura とう se encuentra en 神道 (しんとう). Para hablar de indicaciones, combina 道 con 右, 左, 前, 後 y 駅, que ya estudiaste.",
+    "meaningMemo": "Imagina una persona que dirige la mirada hacia delante y sigue un camino. Su cabeza 首 te orienta, y 辶 dibuja el recorrido. Reutiliza el radical de movimiento de 週 y el carácter anterior 首. Esta escena de orientación es una ayuda de memoria; la formación histórica es más compleja.",
+    "readingMemo": "Imagina que alguien te dice «MI CHIca conoce el camino de regreso». Las dos sílabas destacadas aproximan み・ち. Para どう, recupera el sonido final de 弓道 y 書道, dos disciplinas que ya conoces.",
+    "hint": "Recuerda las dos primeras palabras de la escena de una persona que te guía y el sonido compartido de las disciplinas.",
+    "examples": [
+      [
+        "道",
+        "みち",
+        "Camino; calle"
+      ],
+      [
+        "この道",
+        "このみち",
+        "Este camino"
+      ],
+      [
+        "道を歩く",
+        "みちをあるく",
+        "Caminar por el camino"
+      ],
+      [
+        "道路",
+        "どうろ",
+        "Carretera; vía"
+      ],
+      [
+        "書道",
+        "しょどう",
+        "Caligrafía japonesa"
+      ],
+      [
+        "弓道",
+        "きゅうどう",
+        "Arquería tradicional japonesa"
+      ],
+      [
+        "柔道",
+        "じゅうどう",
+        "Judo"
+      ],
+      [
+        "北海道",
+        "ほっかいどう",
+        "Hokkaidō"
+      ],
+      [
+        "神道",
+        "しんとう",
+        "Sintoísmo"
+      ],
+      [
+        "道を聞く",
+        "みちをきく",
+        "Preguntar cómo llegar"
+      ]
+    ]
+  }
+});
+Object.assign(DICTIONARY_RADICALS,{
+  "心": {
+    "n": 61,
+    "strokes": 4,
+    "name": "こころ・りっしんべん・したごころ",
+    "roman": "kokoro / risshinben / shitagokoro",
+    "meaning": "Corazón · mente · sentimientos",
+    "description": "Representación estilizada del corazón. La variante izquierda 忄 tiene tres trazos; también aparece abajo como 心 o ⺗. Frecuente en caracteres de pensamientos, emociones y actitudes.",
+    "examples": [
+      [
+        "心",
+        "corazón; mente"
+      ],
+      [
+        "思",
+        "pensar"
+      ],
+      [
+        "忘",
+        "olvidar"
+      ],
+      [
+        "想",
+        "imaginar"
+      ],
+      [
+        "怖",
+        "miedo"
+      ],
+      [
+        "情",
+        "emoción"
+      ]
+    ]
+  },
+  "足": {
+    "n": 157,
+    "strokes": 7,
+    "name": "あし・あしへん",
+    "roman": "ashi / ashihen",
+    "meaning": "Pie · pierna · desplazamiento",
+    "description": "Forma relacionada con la extremidad inferior. La variante izquierda ⻊ se comprime para acompañar a otros componentes. Frecuente en caracteres de movimiento, pasos y caminos.",
+    "examples": [
+      [
+        "足",
+        "pie; pierna"
+      ],
+      [
+        "路",
+        "camino"
+      ],
+      [
+        "跳",
+        "saltar"
+      ],
+      [
+        "踏",
+        "pisar"
+      ],
+      [
+        "距",
+        "distancia"
+      ]
+    ]
+  },
+  "首": {
+    "n": 185,
+    "strokes": 9,
+    "name": "くび",
+    "roman": "kubi",
+    "meaning": "Cuello · cabeza",
+    "description": "Representación antigua de la cabeza humana. Como radical clasifica pocos caracteres; aparece como componente de 道, cuyo radical es 辵. No confundir el índice completo con 自.",
+    "examples": [
+      [
+        "首",
+        "cuello; cabeza"
+      ],
+      [
+        "馘",
+        "carácter antiguo relacionado con cortar una oreja (no prioritario)"
+      ]
+    ]
+  }
+});
+Object.assign(DICTIONARY_RADICAL_BY_KANJI,{
+  "晩": {
+    "rad": "日",
+    "loc": "日 (n.º 72) es el radical a la izquierda. La pieza derecha de ocho trazos es una forma de 免; el carácter moderno tiene doce trazos. La variante antigua 晚 tiene once.",
+    "source": "https://www.kanjipedia.jp/kanji/0005777400",
+    "components": [
+      [
+        "日",
+        "Sol; día",
+        "Radical de diccionario de 晩."
+      ],
+      [
+        "免",
+        "Forma derecha relacionada con 免, componente fonético histórico",
+        "Referencia gráfica al componente fonético histórico."
+      ]
+    ]
+  },
+  "夜": {
+    "rad": "夕",
+    "loc": "夕 (n.º 36, tres trazos) es el radical de diccionario, integrado en una forma modificada a la derecha. 亠 y 亻 son ayudas de reconocimiento visual, no el índice de 夜.",
+    "source": "https://www.kanjipedia.jp/kanji/0006776700",
+    "components": [
+      [
+        "亠",
+        "Cubierta superior, referencia visual",
+        "Componente visual de 夜."
+      ],
+      [
+        "亻",
+        "Persona, forma izquierda",
+        "Componente visual de 夜."
+      ],
+      [
+        "",
+        "Forma derecha que incluye una variante gráfica de 夕",
+        "Contiene la forma modificada del radical 夕."
+      ]
+    ]
+  },
+  "心": {
+    "rad": "心",
+    "loc": "El carácter entero es el radical n.º 61, de cuatro trazos. 忄 (りっしんべん) es una variante izquierda de tres trazos; también existe la forma inferior ⺗. Son variantes de la misma familia.",
+    "source": "https://www.kanjipedia.jp/kanji/0003574900",
+    "components": [
+      [
+        "心",
+        "Forma estilizada del corazón; radical completo",
+        "Radical de diccionario de 心."
+      ]
+    ]
+  },
+  "手": {
+    "rad": "手",
+    "loc": "Todo el carácter es el radical n.º 64, de cuatro trazos. Su variante izquierda 扌 tiene tres trazos y se llama てへん; es la que viste en 持.",
+    "source": "https://www.kanjipedia.jp/kanji/0003028800",
+    "components": [
+      [
+        "手",
+        "Silueta estilizada de una mano abierta",
+        "Radical de diccionario de 手."
+      ]
+    ]
+  },
+  "足": {
+    "rad": "足",
+    "loc": "El carácter completo es el radical n.º 157, de siete trazos. Su variante comprimida izquierda ⻊ aparece en 路 y 跳. La forma de arriba parecida a 口 no es su radical principal.",
+    "source": "https://www.kanjipedia.jp/kanji/0004335700/",
+    "components": [
+      [
+        "口",
+        "Figura rectangular superior, referencia visual a una articulación",
+        "Componente visual de 足."
+      ],
+      [
+        "",
+        "Trazos inferiores semejantes a un pie apoyado",
+        "Componente visual de 足."
+      ]
+    ]
+  },
+  "体": {
+    "rad": "人",
+    "loc": "亻 es la variante izquierda de 人 (n.º 9), de dos trazos, llamada にんべん. 本 no es el radical de 体. La forma antigua 體 pertenece a la familia 骨.",
+    "source": "https://www.kanjipedia.jp/kanji/0004428700",
+    "components": [
+      [
+        "亻",
+        "Persona, variante de 人",
+        "Radical de diccionario de 体 (variante gráfica)."
+      ],
+      [
+        "本",
+        "Libro; base; componente derecho de la forma moderna",
+        "Componente visual de 体."
+      ]
+    ]
+  },
+  "首": {
+    "rad": "首",
+    "loc": "Todo el carácter es el radical n.º 185, de nueve trazos. La pieza inferior se parece a 自, pero el índice es 首. En 道 es un componente gráfico e históricamente fonético.",
+    "source": "https://www.kanjipedia.jp/kanji/0003057200",
+    "components": [
+      [
+        "丷",
+        "Dos marcas superiores; referencia visual",
+        "Componente visual de 首."
+      ],
+      [
+        "一",
+        "Horizontal",
+        "Componente visual de 首."
+      ],
+      [
+        "自",
+        "Forma inferior semejante a 自",
+        "Componente visual de 首."
+      ]
+    ]
+  },
+  "道": {
+    "rad": "辵",
+    "loc": "辵 (n.º 162, siete trazos en su forma clásica) aparece como 辶, de tres trazos, y se llama しんにょう. 首 es el componente superior e histórico fonético, pero no el radical principal.",
+    "source": "https://www.kanjipedia.jp/kanji/0005273900",
+    "components": [
+      [
+        "辶",
+        "Variante de 辵; recorrido o movimiento",
+        "Radical de diccionario de 道 (variante gráfica)."
+      ],
+      [
+        "首",
+        "Cuello; cabeza; componente fonético histórico",
+        "Componente fonético histórico; no es el radical de 道."
+      ]
+    ]
+  }
+});
 function detailData(i){return KANJI_DETAILS[i.k]||{parts:[[i.k,i.parts]],primary:i.read.split(" / ")[0],on:"",kun:"",usage:"Aprende la lectura en palabras reales.",meaningMemo:i.memo,readingMemo:READING_CUES[i.id]?.[0]||"",hint:READING_CUES[i.id]?.[1]||"",examples:i.extra?[i.extra]:[]};}
 
 function strokeDiagram(paths, step, animated=false){
