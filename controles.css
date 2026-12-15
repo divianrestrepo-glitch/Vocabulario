@@ -1,0 +1,62 @@
+/* Feedback compartido entre Inicio, Minna y Práctica Kanji. */
+:root {
+  --control-shadow: 0 2px 4px rgb(74 32 56 / 14%);
+  --control-shadow-hover: 0 4px 8px rgb(74 32 56 / 22%);
+  --control-shadow-pressed: 0 1px 2px rgb(74 32 56 / 16%);
+  --control-art-shadow: rgb(74 32 56 / 22%);
+}
+
+[data-theme="dark"] {
+  --control-shadow: 0 2px 5px rgb(0 0 0 / 25%);
+  --control-shadow-hover: 0 4px 9px rgb(0 0 0 / 38%);
+  --control-shadow-pressed: 0 1px 3px rgb(0 0 0 / 32%);
+  --control-art-shadow: rgb(0 0 0 / 38%);
+}
+
+:is(
+  button,
+  input[type="button"],
+  input[type="submit"],
+  input[type="reset"],
+  input[type="checkbox"],
+  input[type="radio"],
+  summary,
+  [role="button"],
+  a[href]:is(.module-link, .progress-transfer-link, .home-link, .site-home, .back-lessons, .cumulative-link, .lesson-card, .brand, .site-brand)
+):where(:not(:disabled, [aria-disabled="true"])) {
+  --active-control-shadow: var(--control-shadow);
+  --control-art-offset: 2px;
+  --control-art-blur: 3px;
+  transition: translate 130ms ease-out, box-shadow 130ms ease-out, filter 130ms ease-out;
+
+  &:not(.meguru, a.brand, a.site-brand) {
+    box-shadow: var(--active-control-shadow);
+  }
+
+  &:is(.meguru, a.brand, a.site-brand) {
+    filter: drop-shadow(0 var(--control-art-offset) var(--control-art-blur) var(--control-art-shadow));
+  }
+
+  @media (hover: hover) and (pointer: fine) {
+    &:hover {
+      translate: 0 -1px;
+      --active-control-shadow: var(--control-shadow-hover);
+      --control-art-offset: 4px;
+      --control-art-blur: 5px;
+    }
+  }
+
+  &:active {
+    translate: 0 1px;
+    --active-control-shadow: var(--control-shadow-pressed);
+    --control-art-offset: 1px;
+    --control-art-blur: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    &, &:hover, &:active {
+      translate: none;
+      transition: none;
+    }
+  }
+}
