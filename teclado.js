@@ -39,7 +39,8 @@ function keyboardReading(source, commit) {
     } else if (first === "n" && second === "'") {
       kana = "ん";
       consumed = 2;
-    } else if (first === "n" && second === "n" && !/^[aiueoy]$/.test(third)) {
+    } else if (first === "n" && second === "n" && !/^[aiueo]$/.test(third)) {
+      // Keep a y-syllable separate. Vowels can still start na, ni, nu, ne or no.
       kana = "ん";
       consumed = 2;
     } else if (first === "n" && (second && !/^[aiueoy]$/.test(second) || !second && commit)) {
