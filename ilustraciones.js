@@ -35,9 +35,6 @@ const counters = {
 };
 
 const standaloneNotes = {
-  "4-13":"時 marca la hora del reloj. Imagina un dial apuntando a las tres: ３時（さんじ）. Para duración se añade 間.",
-  "4-14":"分 señala los minutos. La lectura cambia: １分（いっぷん）, ２分（にふん）, ３分（さんぷん）.",
-  "4-15":"半 es «mitad». En un reloj, ３時半（さんじはん） indica las 3:30.",
   "5-9":"電 aporta la idea de electricidad y 車 la de vehículo. 電車 nombra el tren eléctrico en general.",
   "5-10":"地 es tierra, 下 es abajo y 鉄 es hierro. Imagina las vías de metal debajo de la calle.",
   "5-11":"新 significa «nuevo», 幹 alude al tronco o eje principal y 線 a una línea. Imagina la gran línea ferroviaria de Japón y el morro alargado del tren bala.",
@@ -264,15 +261,115 @@ const minnaLessonThreeUsage = {
   "3-42":"Úsalo para pedir el artículo que ya escogiste."
 };
 
+const minnaLessonFourDescriptions = [
+  "Una persona en pijama se sienta en el borde de la cama al amanecer.",
+  "Una persona duerme de lado bajo una manta lila.",
+  "Una persona usa un computador en la oficina.",
+  "Una persona se relaja en una silla del parque.",
+  "Una estudiante toma apuntes con un libro abierto.",
+  "Una persona cierra el cuaderno junto a una lista con todas las casillas marcadas.",
+  "Varias plantas de una tienda muestran ropa y artículos para el hogar.",
+  "Un edificio tiene ventanillas de atención y un emblema con una moneda.",
+  "Hay un buzón rojo junto a la entrada y paquetes detrás de una ventanilla.",
+  "Estanterías de libros rodean unas mesas de lectura.",
+  "Una persona observa varios cuadros colgados en una galería.",
+  "Una persona mira su reloj de pulsera.",
+  "Un reloj digital marca las siete en punto.",
+  "Un reloj digital marca las siete y quince.",
+  "Un reloj marca las siete y treinta junto a un semicírculo.",
+  "Una persona mira el reloj junto a un signo de interrogación.",
+  "Un temporizador de cocina muestra un signo de interrogación.",
+  "Un reloj marca las ocho junto a un desayuno iluminado por el sol.",
+  "Un reloj marca las tres junto al té de la tarde.",
+  "Una persona abre las cortinas y deja entrar la luz del amanecer.",
+  "El sol está alto sobre una comida al aire libre.",
+  "Las ventanas de la ciudad empiezan a iluminarse bajo un cielo violeta.",
+  "En el calendario se retroceden dos casillas desde la fecha actual.",
+  "En el calendario se retrocede una casilla desde la fecha actual.",
+  "La fecha actual está resaltada en el centro del calendario.",
+  "En el calendario se avanza una casilla desde la fecha actual.",
+  "En el calendario se avanzan dos casillas desde la fecha actual.",
+  "La fecha actual aparece junto a una taza de desayuno y la luz del amanecer.",
+  "La fecha actual aparece junto a una ventana con luna y luces nocturnas.",
+  "Un día marcado en el calendario acompaña una taza de té y un libro.",
+  "Una persona come de su lonchera en una terraza durante una pausa.",
+  "Varias personas contestan una prueba en pupitres separados.",
+  "Un grupo de trabajo conversa alrededor de una mesa.",
+  "Varias personas ven una proyección en una sala de cine.",
+  "Tres escenas sucesivas muestran la misma taza al amanecer.",
+  "Tres escenas sucesivas muestran la misma lámpara encendida de noche.",
+  "Las siete casillas de una semana están marcadas.",
+  "Una luna creciente acompaña la primera casilla de la semana.",
+  "Una fogata acompaña la segunda casilla de la semana.",
+  "Una gota de agua acompaña la tercera casilla de la semana.",
+  "Un árbol acompaña la cuarta casilla de la semana.",
+  "Unas monedas de oro acompañan la quinta casilla de la semana.",
+  "Una planta recién brotada acompaña la sexta casilla de la semana.",
+  "Un sol acompaña la séptima casilla de la semana.",
+  "Una persona mira un calendario semanal con un signo de interrogación.",
+  "Una línea de tiempo resalta el punto del que parte la flecha.",
+  "Una línea de tiempo resalta el punto donde se detiene la flecha.",
+  "Un cuaderno y un lápiz aparecen unidos por un signo de suma.",
+  "Una persona escucha con empatía a un compañero agotado.",
+  "La placa de una puerta muestra el número doce.",
+  "Una persona mira varios casilleros numerados junto a un signo de interrogación.",
+  "Una persona indica el lugar que queda del lado de su interlocutor."
+];
+
+const minnaLessonFourKanjiNotes = {
+  "4-1":"Imagina que tus pies tocan el piso y te pones en marcha (走). Esa es la pista visual que puedes buscar dentro de 起.",
+  "4-2":"Busca el techo 宀 en 寝. Imagina que, debajo de él, alguien se acurruca bajo la manta cuando apaga la lámpara.",
+  "4-3":"Imagina que una persona (亻) se pone en movimiento (動) para ponerse al día con sus tareas.",
+  "4-4":"Imagina a una persona (亻) que se recuesta un momento junto a un árbol (木).",
+  "4-5":"Imagina que haces un esfuerzo (勉) con el libro abierto y, a medida que practicas, lo que sabes se vuelve más firme (強).",
+  "4-6":"Imagina un hilo (糸) que se acaba al cerrar el cuaderno. Busca esa forma a la izquierda de 終.",
+  "4-8":"Imagina monedas de plata (銀) que llegan y salen por los caminos (行) hacia las ventanillas del dibujo.",
+  "4-9":"Imagina que una carta (郵) viaja con un envío (便) y llega a una oficina (局) con un buzón rojo en la entrada.",
+  "4-10":"Imagina un edificio (館) que guarda planos e ilustraciones (図) junto con páginas escritas (書).",
+  "4-11":"Imagina un edificio (館) en el que lo bello (美) toma forma gracias a la técnica (術) de cada artista.",
+  "4-12":"Piensa en 今 como una señal que cae justo sobre el instante en que miras el reloj.",
+  "4-13":"Busca el sol (日) a la izquierda de 時. Imagina que su sombra, como una manecilla, te marca cada vuelta importante del reloj.",
+  "4-14":"Busca la cuchilla 刀 debajo de 八. Imagina que divide la vuelta del reloj en pedacitos.",
+  "4-15":"Imagina que la barra de 半 divide el reloj en dos partes y la manecilla alcanza justo esa línea.",
+  "4-16":"Imagina que señalas el reloj (時) y levantas la vista para preguntar qué (何) señala la manecilla corta.",
+  "4-17":"Imagina que cubres la cifra de los trocitos (分) del reloj y preguntas cuántos (何) han pasado.",
+  "4-18":"Sitúa el mediodía (午) como una raya. Delante de ella (前), imagina la taza del desayuno.",
+  "4-19":"Usa la misma raya del mediodía (午). Detrás (後) queda la taza de la tarde.",
+  "4-20":"Busca 日 y 月 juntos en 朝. Imagina que sale el primer sol mientras la luna aún se alcanza a ver.",
+  "4-21":"Busca el sol (日) en la parte de abajo de 昼 e imagina que en el dibujo ya está tan alto que casi no deja sombra.",
+  "4-22":"En 晩, imagina el sol (日) que se va y deja que las ventanas se enciendan. En 夜, piensa en una figura que camina bajo el cielo oscuro.",
+  "4-29":"Junta el instante actual (今) con el cielo que oscurece (晩). Imagina que esa noche cae sobre la fecha marcada en tu calendario.",
+  "4-30":"Imagina que una persona (亻) apunta en el calendario un día para sentarse bajo un árbol (木).",
+  "4-31":"Junta el sol alto (昼) con una pausa (休). Imagina que cierras el computador y abres la lonchera.",
+  "4-32":"Imagina que la prueba (試) tiene una respuesta en cada pupitre y que alguien las comprueba (験) después.",
+  "4-33":"Imagina que las personas se juntan (会) alrededor de una mesa y empiezan a deliberar (議).",
+  "4-34":"Imagina una imagen dibujada (画) que se proyecta (映) en una pantalla oscura.",
+  "4-35":"Imagina que el amanecer (朝) repite la misma escena del desayuno en cada casilla (毎).",
+  "4-36":"Imagina que se enciende la misma lámpara al anochecer (晩), una vez por cada casilla (毎).",
+  "4-37":"Imagina un sol (日) idéntico en cada casilla (毎) del calendario.",
+  "4-38":"Imagina que la luna (月) pone su sello en una casilla del calendario semanal (曜日).",
+  "4-39":"Busca llamas en 火 e imagina que una fogata deja su marca en la casilla que lleva 曜日.",
+  "4-40":"Imagina que una gota (水) cae y deja una marca redonda sobre la casilla de 曜日.",
+  "4-41":"Imagina que las ramas de un árbol (木) dan sombra a una casilla del calendario semanal (曜日).",
+  "4-42":"Imagina que dejas una moneda de metal (金) encima de una casilla marcada con 曜日.",
+  "4-43":"Imagina que de la tierra (土) brota una plantita justo encima de una casilla de 曜日.",
+  "4-44":"Imagina el sol (日) iluminando de lleno una casilla del calendario semanal (曜日).",
+  "4-45":"Imagina que hay siete casillas en la semana (曜日), y que señalas el tablero para preguntar cuál (何) toca.",
+  "4-49":"Imagina un cambio (変) que se hace tan grande (大) que una persona necesita sentarse a contárselo a otra.",
+  "4-50":"Imagina que una posición en la fila (番) deja su marca (号) en una placa atornillada a la puerta.",
+  "4-51":"Imagina que tienes varios lugares numerados (番) enfrente y preguntas cuál (何) te corresponde."
+};
+
 function describeStudyScene(id, meaning) {
   const [lesson,index] = id.split("-");
   const tile = Number(index) - 1;
-  const descriptions = {"2":minnaLessonTwoDescriptions,"3":minnaLessonThreeDescriptions}[lesson];
+  const descriptions = {"2":minnaLessonTwoDescriptions,"3":minnaLessonThreeDescriptions,"4":minnaLessonFourDescriptions}[lesson];
   const alt = descriptions?.[tile];
   if (alt) {
     if (id === "3-37") return {image:"minna-3-sumimasen.webp",alt};
-    const sheet = "abc"[Math.floor(tile / 16)];
-    return {atlas:"minna-" + lesson + "-" + sheet + ".webp",tile:tile % 16,alt};
+    const sheet = "abcd"[Math.floor(tile / 16)];
+    const columns = sheet === "d" ? 2 : 4;
+    return {atlas:"minna-" + lesson + "-" + sheet + ".webp",tile:tile % 16,columns,alt};
   }
   const entry = minnaIllustrations[lesson]?.[Number(index)-1];
   if (!entry) return null;
@@ -289,7 +386,7 @@ function describeStudyScene(id, meaning) {
 }
 
 function studyKanjiNote(id,scene) {
-  const studyNote = minnaLessonTwoKanjiNotes[id] ?? minnaLessonThreeKanjiNotes[id];
+  const studyNote = minnaLessonTwoKanjiNotes[id] ?? minnaLessonThreeKanjiNotes[id] ?? minnaLessonFourKanjiNotes[id];
   if (studyNote) return studyNote;
   if (standaloneNotes[id]) return standaloneNotes[id];
   if (scene?.note) return scene.note;
@@ -313,7 +410,8 @@ function renderKanjiParts(area,card) {
     glyph.lang = "ja";
     glyph.textContent = char;
     const detail = document.createElement("span");
-    detail.textContent = "Radical " + radical + " · " + meaning;
+    const gloss = card.id === "4-9" && char === "便" ? "envío, servicio postal" : meaning;
+    detail.textContent = "Radical " + radical + " · " + gloss;
     item.append(glyph,detail);
     return item;
   }));
@@ -438,7 +536,10 @@ function makeStudyArtwork(scene) {
     const tile = artElement("mnemonic-tile");
     const atlas = scene.atlas ?? "minna-1-" + scene.sheet + ".webp";
     tile.style.backgroundImage = 'url("' + atlas + '")';
-    tile.style.backgroundPosition = (scene.tile%4)*100/3+"% "+Math.floor(scene.tile/4)*100/3+"%";
+    const columns = scene.columns ?? 4;
+    const step = 100 / (columns - 1);
+    tile.style.backgroundSize = columns * 100 + "% " + columns * 100 + "%";
+    tile.style.backgroundPosition = (scene.tile % columns) * step + "% " + Math.floor(scene.tile / columns) * step + "%";
     return tile;
   }
   if (scene.symbols) {
