@@ -1,4 +1,4 @@
-const siteVersion = "1.14.14";
+const siteVersion = "1.14.15";
 
 document.querySelectorAll("[data-version]").forEach(label => {
   label.textContent = "Versión " + siteVersion;

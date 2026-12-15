@@ -5211,6 +5211,661 @@ Object.assign(DICTIONARY_RADICAL_BY_KANJI,{
     ]
   }
 });
+/* Lección 08: lecturas y radicales contrastados con Kanjipedia y clasificación Kangxi. KanjiVG © Ulrich Apel, CC BY-SA 3.0. Asociaciones mnemotécnicas originales, no etimologías. */
+Object.assign(KANJIVG_STROKES,{"父":{"paths":["M38.49,18.25c0.39,1.38,0.07,2.89-0.59,4.16C32,33.91,26.32,39.13,18.75,45.62","M69.38,19.5c7.25,4,14.29,9.68,18.88,15.5","M67.7,39.68c0.55,1.57,0.31,3.8-0.42,5.92C60.63,64.87,48,80.25,23,90.25","M34.25,47c4.83,0,29,25.38,45.99,37.02c3.54,2.43,7.39,4.55,11.51,5.77"],"sha":"5542194c08a75028469a902deadf74963a955905","source":"kanji/07236.svg"},"母":{"paths":["M34.82,19.37c1.14,1.02,1.72,3.42,1.41,6.09c-1.46,12.62-8.22,32.3-13.04,44.1c-1.47,3.6-0.44,5.27,3.63,5.2c11.37-0.18,27.52,2.13,40.68,7.24c4.98,1.93,9.54,4.26,13.25,7.01","M37.32,22.07c4.81,0.56,13.81-1.32,39.18-6.07c4-0.75,5.92,0.77,5.5,4.25c-2.25,18.62-7,49-16.06,69.18c-3.36,7.49-9.86,1.68-11.42,0","M49,28.5c3.88,1.98,10.03,8.16,11,11.25","M45.25,57.62c3.79,1.96,9.8,8.07,10.75,11.12","M9.88,51.45c2.21,0.63,6.26,0.87,8.46,0.63C46.77,49,67.12,47,90.65,46.07c3.68-0.15,5.89,0.3,7.72,0.61"],"sha":"48e00ed9812f0d7332c7798df9dea1ec88ee6c75","source":"kanji/06bcd.svg"},"年":{"paths":["M40.01,11.89c0.24,1.61-0.01,2.86-0.84,4.46c-2.53,4.84-6.91,11.4-15.86,19.62","M39.13,23.62c2.25,0.38,4.4,0.18,5.79,0.03c11.7-1.27,21.33-2.9,33.22-4.07c2.3-0.23,4.2,0,5.35,0.26","M30.13,43.59c1.36,0.33,3.87,0.46,5.21,0.33c10.91-1.05,28.53-3.42,40.78-4.26c2.26-0.15,3.63,0.16,4.76,0.32","M33.75,44.5c1,1.25,1,1.97,1.01,3.5C34.8,52.33,35,65.29,35,66.25","M13.88,67.74c1.97,0.47,5.61,0.66,7.57,0.47c20.21-2.03,36.35-4.62,66.65-5.31c3.29-0.08,5.26,0.22,6.91,0.46","M56.56,25.46c1.12,1.12,1.79,3.54,1.79,4.94c0,0.89-0.05,44.26-0.13,61.6c-0.01,3.12-0.03,5.39-0.05,6.38"],"sha":"89537bde332ff6ef5d1eeff78a99170d024db3c2","source":"kanji/05e74.svg"},"去":{"paths":["M28.38,39c2.81,0.63,6.48,0.28,9.3,0c10.67-1.09,23.05-3.73,35.61-4.63c2.53-0.18,4.97-0.35,7.46,0.17","M52.65,13.75c1.36,1.36,1.81,3.09,1.81,5.04c0,11.96,0.14,33.68,0.14,36.86","M12.13,60.35c4.02,0.9,8.1,0.74,12.11,0.19c19.26-2.66,43.18-5.3,60.26-6.23c3.91-0.21,8.63-0.3,11.88,0.3","M50.6,61c0.28,1.25-0.31,3.07-0.85,3.75c-7.25,9.12-12.12,14.42-21.5,22.75c-2.82,2.5-2.39,5.11,2.1,4.19c11.9-2.44,29.15-6.19,46.4-9.94","M66.75,70.88c6.99,4.43,17,17.5,19.81,25.09"],"sha":"9186d85b7b96e7b6effbe1dfd6e4af8ac4105cd3","source":"kanji/053bb.svg"},"毎":{"paths":["M44.13,10.62c0.11,1.39-0.04,2.48-0.54,3.78c-2.23,5.81-9.37,16.73-16.84,22.34","M43.77,23.04c1.73,0.08,3.68,0.03,4.73-0.04c6.88-0.46,19.87-3.02,27.66-4.42c2.11-0.38,3.74-0.39,5.84-0.14","M41.55,34.87c1.1,0.91,1.96,3.97,1.36,6.3C40.25,51.5,33.25,67,29.45,72.74c-1.98,2.99-0.52,4.58,1.57,4.62c11.98,0.26,25.1,1.88,37.95,5.72c5.92,1.77,11.28,4.6,15.77,7.92","M44.26,37.32c9.17-1.07,22.11-2.57,28.58-3.32c3.9-0.45,6.36,2.01,6.1,5.12c-1.44,17.51-4.81,42.51-11.32,56.07c-2.99,6.22-6.5-1.15-7.52-2.27","M58.71,39.5c0.51,1,0.75,2.74,0.53,4c-1.53,8.5-7.11,27-9.92,35","M10.88,58.99c2.46,0.56,6.98,0.49,9.45,0.31c21.05-1.54,44.8-3.42,69.3-3.88c4.11-0.08,6.57,0.26,8.62,0.54"],"sha":"25ff5c65b9672c2f3ca90650764d3f45ce34c92a","source":"kanji/06bce.svg"},"王":{"paths":["M29.5,21.22c2.7,0.62,5.55,0.08,8.24-0.28c10.59-1.42,22.63-2.81,33.26-3.79c3.01-0.27,6.3-0.55,9.25,0.35","M52.4,22c1.92,2.4,1.92,3.83,1.92,5.75c0,12.13-0.02,57.7-0.02,59.75","M29.25,55c2.62,0.49,5.24,0.3,7.87,0.08c10.32-0.87,22.57-2.65,34.75-3.65c2.95-0.24,5.81-0.27,8.76,0.07","M13.75,90.99c4.12,0.7,8.14,0.15,12.25-0.29c17.42-1.86,39.2-3.8,59.5-4.61c3.47-0.14,6.86-0.25,10.25,0.65"],"sha":"0c66e2f9cd7c5304c3ccfc049de23a84488212f7","source":"kanji/0738b.svg"},"国":{"paths":["M19,16.82c1.09,1.09,1.61,2.51,1.61,4.41c0,14.65-0.22,44.9-0.22,71.53c0,1.95-0.06,3.86-0.09,5.75","M21.52,18.67C41.38,16.75,74.03,13.5,85,13.5c3.38,0,5,1.85,5,5.25c0,15.36-0.04,47.89-0.08,70.62c0,1.68,0,3.31,0,4.88","M35.12,33.88c1.32,0.28,4.2,0.44,5.51,0.28c10.47-1.29,20.62-2.54,28.62-3.13c2.02-0.15,3.88-0.19,5.56,0.04","M52.8,34.89c0.96,0.97,1.47,2.48,1.47,3.81c0,3.99-0.13,24.74-0.09,33.55","M37.58,52.16c1.79,0.22,3.41,0.14,5.36-0.08c7.56-0.83,17.56-1.99,25.38-2.8c1.25-0.13,4.02-0.15,5.89,0.17","M31.08,75.14c1.54,0.36,3.85,0.28,5.19,0.16c9.98-0.92,25.85-2.67,37.03-3.54c2.15-0.17,5.04-0.18,6.12,0.13","M67.75,56.62c3,1.75,6.12,5.12,8,8.38","M21.5,93.01c14.25-0.51,48.38-1.89,67-2.51"],"sha":"5414c62fee4f74386c1873d20487a0c828430f30","source":"kanji/056fd.svg"}});
+Object.assign(KANJI_DETAILS,{
+  "父": {
+    "parts": [
+      [
+        "父",
+        "Dos trazos cortos encima de dos trazos cruzados"
+      ]
+    ],
+    "primary": "ちち",
+    "other": [
+      [
+        "とう",
+        "En la palabra お父さん (おとうさん), papá o padre de otra persona"
+      ],
+      [
+        "ふ",
+        "父母 (ふぼ), padre y madre; 祖父 (そふ), abuelo"
+      ]
+    ],
+    "on": "ふ",
+    "kun": "ちち",
+    "usage": "Al hablar de tu propio padre ante otras personas es habitual 父 (ちち). Al dirigirte a él, o hablar cortésmente del padre de otra persona, se usa お父さん (おとうさん). 父さん (とうさん) es otra forma familiar. ふ aparece en compuestos, como 祖父. No leas お父さん como おちちさん.",
+    "meaningMemo": "Imagina a un padre que cruza los brazos y sonríe: dos pequeñas marcas arriba y los brazos cruzados abajo. Usa esta imagen para reconocer 父, no como explicación histórica.",
+    "readingMemo": "Imagina a tu padre diciendo «¡chi, chi!» dos veces para llamarte. Repite las dos moras iguales ち・ち. Asocia お父さん con la palabra completa, no con esta lectura aislada.",
+    "hint": "Recuerda que la lectura de padre propio repite la misma mora dos veces.",
+    "examples": [
+      [
+        "父",
+        "ちち",
+        "Mi padre (al hablar con otras personas)"
+      ],
+      [
+        "父親",
+        "ちちおや",
+        "Padre"
+      ],
+      [
+        "父さん",
+        "とうさん",
+        "Papá"
+      ],
+      [
+        "祖父",
+        "そふ",
+        "Mi abuelo"
+      ],
+      [
+        "父母",
+        "ふぼ",
+        "Padre y madre; progenitores"
+      ]
+    ]
+  },
+  "母": {
+    "parts": [
+      [
+        "母",
+        "Contorno cruzado con dos pequeñas marcas interiores"
+      ]
+    ],
+    "primary": "はは",
+    "other": [
+      [
+        "かあ",
+        "En お母さん (おかあさん), mamá o madre de otra persona"
+      ],
+      [
+        "ぼ",
+        "祖母 (そぼ), abuela; 母国 (ぼこく), país natal"
+      ]
+    ],
+    "on": "ぼ（も・ぼう, poco frecuentes）",
+    "kun": "はは",
+    "usage": "母 (はは) es habitual al hablar de tu propia madre con otras personas. お母さん (おかあさん) se usa para dirigirte a ella o hablar cortésmente de la madre de otra persona. 母さん (かあさん) es una forma familiar. En compuestos se usa a menudo ぼ: 祖母 y 母国.",
+    "meaningMemo": "Imagina a una madre abrazando a su bebé. Las dos pequeñas marcas te ayudan a distinguir 母 de 毎, que lleva dos trazos adicionales arriba y una forma inferior modificada. Esta asociación es una pista gráfica.",
+    "readingMemo": "Imagina a tu madre riéndose «ha, ha». El sonido de esa risa te recuerda は・は. Para お母さん memoriza la palabra completa con かあ.",
+    "hint": "Recuerda una risa de dos sonidos iguales.",
+    "examples": [
+      [
+        "母",
+        "はは",
+        "Mi madre (al hablar con otras personas)"
+      ],
+      [
+        "母親",
+        "ははおや",
+        "Madre"
+      ],
+      [
+        "母さん",
+        "かあさん",
+        "Mamá"
+      ],
+      [
+        "祖母",
+        "そぼ",
+        "Mi abuela"
+      ],
+      [
+        "母国",
+        "ぼこく",
+        "País natal"
+      ],
+      [
+        "母語",
+        "ぼご",
+        "Lengua materna"
+      ]
+    ]
+  },
+  "年": {
+    "parts": [
+      [
+        "干",
+        "Estructura de horizontales y vertical, referencia al radical"
+      ],
+      [
+        "",
+        "Trazos adicionales en la parte superior y central"
+      ]
+    ],
+    "primary": "ねん",
+    "other": [
+      [
+        "とし",
+        "Año como sustantivo: 年を取る (としをとる), envejecer"
+      ],
+      [
+        "ねん",
+        "Contador: 一年 (いちねん), un año; 三年 (さんねん), tres años"
+      ],
+      [
+        "ことし",
+        "今年 (ことし), este año: lectura de palabra completa"
+      ]
+    ],
+    "on": "ねん",
+    "kun": "とし（とせ, menos frecuente）",
+    "usage": "ねん se usa al contar años o indicar un año del calendario: 一年, 三年間, 二〇二六年. とし aparece como sustantivo y en expresiones como 年を取る. Aprende por separado 去年 (きょねん), 今年 (ことし) y 来年 (らいねん). Para decir la edad en años se usa 歳／才 (さい): 二十歳 (はたち) es una excepción frecuente.",
+    "meaningMemo": "Imagina las líneas de un calendario y una espiga que se levanta sobre ellas. Cada cosecha marca un año. Usa el calendario como asociación visual para reconstruir 年.",
+    "readingMemo": "Para ねん, imagina una cuenta de años y repite la terminación de 一年 y 二年: ねん. Para とし, recuerda 年を取る (としをとる), envejecer. El contraste de palabras reales es más útil que una historia fonética forzada.",
+    "hint": "Recuerda la lectura del contador de años o la lectura nativa del sustantivo año.",
+    "examples": [
+      [
+        "年",
+        "とし",
+        "Año; edad"
+      ],
+      [
+        "去年",
+        "きょねん",
+        "El año pasado"
+      ],
+      [
+        "今年",
+        "ことし",
+        "Este año"
+      ],
+      [
+        "来年",
+        "らいねん",
+        "El próximo año"
+      ],
+      [
+        "三年間",
+        "さんねんかん",
+        "Durante tres años"
+      ],
+      [
+        "半年",
+        "はんとし",
+        "Medio año"
+      ],
+      [
+        "毎年",
+        "まいとし／まいねん",
+        "Cada año"
+      ],
+      [
+        "何年",
+        "なんねん",
+        "Cuántos años; qué año (según contexto)"
+      ],
+      [
+        "二〇二六年",
+        "にせんにじゅうろくねん",
+        "Año 2026"
+      ]
+    ]
+  },
+  "去": {
+    "parts": [
+      [
+        "土",
+        "Forma superior parecida a tierra"
+      ],
+      [
+        "厶",
+        "Forma angular inferior"
+      ]
+    ],
+    "primary": "きょ",
+    "other": [
+      [
+        "こ",
+        "過去 (かこ), pasado"
+      ],
+      [
+        "さ（る）",
+        "去る (さる), marcharse; alejarse"
+      ]
+    ],
+    "on": "きょ・こ",
+    "kun": "さ（る）",
+    "usage": "La lectura más útil aquí es きょ en 去年 (きょねん), el año pasado. こ aparece en 過去 (かこ). 去る (さる) significa marcharse o alejarse y puede aparecer en un registro más formal. Para decir simplemente ir a un lugar se usa 行く (いく). Este carácter está en tu libro aunque parte de su vocabulario es posterior al nivel inicial.",
+    "meaningMemo": "Imagina una persona que abandona un lugar: queda la tierra 土 y una pequeña huella angular 厶 debajo. Relaciona esa escena con marcharse y con lo que ya quedó en el pasado.",
+    "readingMemo": "Recuerda que el año pasado se fue: memoriza きょ・ねん como un bloque y reconoce el primer sonido きょ, con ょ pequeña. Para さる, recuerda el verbo 去る completo.",
+    "hint": "Recuerda el comienzo de la expresión para el año pasado: lleva una ょ pequeña.",
+    "examples": [
+      [
+        "去る",
+        "さる",
+        "Marcharse; irse"
+      ],
+      [
+        "過去",
+        "かこ",
+        "Pasado"
+      ],
+      [
+        "立ち去る",
+        "たちさる",
+        "Marcharse de un lugar"
+      ],
+      [
+        "消去",
+        "しょうきょ",
+        "Borrado; eliminación"
+      ]
+    ]
+  },
+  "毎": {
+    "parts": [
+      [
+        "",
+        "Dos trazos superiores como una pequeña cubierta"
+      ],
+      [
+        "母",
+        "Forma inferior semejante a madre, con trazos modificados"
+      ]
+    ],
+    "primary": "まい",
+    "other": [
+      [
+        "ごと",
+        "Cada; en el sufijo ごとに, normalmente escrito en kana"
+      ],
+      [
+        "つね",
+        "Habitualmente; lectura poco frecuente en esta grafía"
+      ]
+    ],
+    "on": "まい（ばい, poco frecuente）",
+    "kun": "ごと（に）・つね（menos frecuentes）",
+    "usage": "まい se antepone a unidades de tiempo: 毎日 (まいにち), 毎週 (まいしゅう), 毎月 (まいつき／まいげつ), 毎年 (まいとし／まいねん), 毎朝 (まいあさ), 毎晩 (まいばん). Observa que en 毎月 y 毎年 existen dos lecturas habituales. El sufijo ごとに también expresa cada, por ejemplo 一時間ごとに, cada hora.",
+    "meaningMemo": "Imagina a una madre que pone una marca en un calendario cada día. Su figura recuerda 母 y las dos marcas superiores te recuerdan que se trata de 毎. No es necesario que la escena sea histórica: sirve para distinguir los caracteres.",
+    "readingMemo": "Imagina que repites tu rutina diaria mientras escuchas «mai» como estribillo. La palabra inglesa my suena de forma aproximada a まい; pronuncia dos moras, ま・い. Asocia el sonido con 毎日.",
+    "hint": "Recuerda la marca diaria y las dos moras de la lectura.",
+    "examples": [
+      [
+        "毎週",
+        "まいしゅう",
+        "Cada semana"
+      ],
+      [
+        "毎月",
+        "まいつき／まいげつ",
+        "Cada mes"
+      ],
+      [
+        "毎年",
+        "まいとし／まいねん",
+        "Cada año"
+      ],
+      [
+        "毎朝",
+        "まいあさ",
+        "Cada mañana"
+      ],
+      [
+        "毎晩",
+        "まいばん",
+        "Cada noche"
+      ],
+      [
+        "毎回",
+        "まいかい",
+        "Cada vez"
+      ],
+      [
+        "毎時",
+        "まいじ",
+        "Cada hora"
+      ]
+    ]
+  },
+  "王": {
+    "parts": [
+      [
+        "王",
+        "Tres horizontales unidas por una vertical"
+      ]
+    ],
+    "primary": "おう",
+    "other": [
+      [
+        "きみ",
+        "Soberano; lectura literaria, no prioritaria para esta unidad"
+      ]
+    ],
+    "on": "おう",
+    "kun": "きみ（poco frecuente）",
+    "usage": "おう es la lectura habitual. 王様 (おうさま) es una forma común en cuentos para decir rey; 国王 (こくおう) es el rey de un país y 女王 (じょおう) es reina. 王 pertenece al radical clásico n.º 96, junto con 玉 y su variante izquierda 王. El vocabulario de monarquía es complementario, no una lista oficial de N5.",
+    "meaningMemo": "Imagina tres niveles de una corona atravesados por una columna central: el rey los une. La corona es una asociación visual; el carácter histórico se interpreta de otras maneras.",
+    "readingMemo": "Imagina a todos exclamando «¡oh!» al ver al rey. Alarga la vocal o y recuerda que en kana se escribe おう, no おお.",
+    "hint": "Recuerda una exclamación con o larga que se escribe con う final.",
+    "examples": [
+      [
+        "王",
+        "おう",
+        "Rey"
+      ],
+      [
+        "女王",
+        "じょおう",
+        "Reina"
+      ],
+      [
+        "国王",
+        "こくおう",
+        "Rey de un país"
+      ],
+      [
+        "王国",
+        "おうこく",
+        "Reino"
+      ],
+      [
+        "王子",
+        "おうじ",
+        "Príncipe"
+      ]
+    ]
+  },
+  "国": {
+    "parts": [
+      [
+        "囗",
+        "Recinto; frontera exterior"
+      ],
+      [
+        "玉",
+        "Joya; piedra preciosa"
+      ]
+    ],
+    "primary": "くに",
+    "other": [
+      [
+        "こく",
+        "Compuestos como 外国 (がいこく), país extranjero; 国王 (こくおう), rey."
+      ],
+      [
+        "ごく",
+        "Variante sonora en 中国 (ちゅうごく)"
+      ]
+    ],
+    "on": "こく",
+    "kun": "くに",
+    "usage": "くに significa país cuando aparece solo: お国はどちらですか, ¿de qué país es usted? こく aparece en compuestos como 外国 y 母国; en 中国 se sonoriza a ごく. Recuerda que 日本 (にほん／にっぽん) es Japón y 日本人 una persona japonesa. 国 contiene 玉, no 王: comprueba el punto interior.",
+    "meaningMemo": "Imagina las fronteras de un país protegiendo una joya en su interior. El marco 囗 y la joya 玉 forman visualmente 国. Esta escena ayuda a memorizar la grafía moderna; no es la explicación del origen del carácter antiguo 國.",
+    "readingMemo": "Imagina un país cuyo lema es «CUida tu NIdo». CU-NI recuerda く・に. Para こく, repasa 中国 y 外国, que ya conoces.",
+    "hint": "Recuerda el inicio de la frase sobre cuidar un nido.",
+    "examples": [
+      [
+        "国",
+        "くに",
+        "País"
+      ],
+      [
+        "お国",
+        "おくに",
+        "País (forma cortés)"
+      ],
+      [
+        "中国",
+        "ちゅうごく",
+        "China"
+      ],
+      [
+        "外国人",
+        "がいこくじん",
+        "Persona extranjera"
+      ],
+      [
+        "母国",
+        "ぼこく",
+        "País natal"
+      ],
+      [
+        "国王",
+        "こくおう",
+        "Rey"
+      ],
+      [
+        "王国",
+        "おうこく",
+        "Reino"
+      ],
+      [
+        "国際",
+        "こくさい",
+        "Internacional"
+      ]
+    ]
+  }
+});
+Object.assign(DICTIONARY_RADICALS,{
+  "父": {
+    "n": 88,
+    "strokes": 4,
+    "name": "ちち",
+    "roman": "chichi",
+    "meaning": "Padre",
+    "description": "Cuatro trazos, con dos diagonales cruzadas abajo. Se emplea como radical de un grupo pequeño de caracteres. La clasificación no determina automáticamente el significado.",
+    "examples": [
+      [
+        "父",
+        "padre"
+      ],
+      [
+        "爺",
+        "anciano; abuelo"
+      ]
+    ]
+  },
+  "毋": {
+    "n": 80,
+    "strokes": 4,
+    "name": "なかれ・はは",
+    "roman": "nakare / haha",
+    "meaning": "Prohibición · familia de 母",
+    "description": "El radical clásico es 毋, de cuatro trazos, y 母 es una variante gráfica de cinco trazos usada en la clasificación. El carácter independiente 毋 indica prohibición; 母 significa madre. No confundas el índice con el significado de sus integrantes.",
+    "examples": [
+      [
+        "母",
+        "madre"
+      ],
+      [
+        "毎",
+        "cada"
+      ],
+      [
+        "毒",
+        "veneno"
+      ]
+    ]
+  },
+  "干": {
+    "n": 51,
+    "strokes": 3,
+    "name": "ほす・かん",
+    "roman": "hosu / kan",
+    "meaning": "Secar · interferir",
+    "description": "Dos horizontales y una vertical. En algunos caracteres se integra en una figura mayor. Funciona como radical de índice, incluso cuando el sentido no tiene relación con secar.",
+    "examples": [
+      [
+        "干",
+        "secar"
+      ],
+      [
+        "平",
+        "plano; tranquilo"
+      ],
+      [
+        "年",
+        "año"
+      ],
+      [
+        "幹",
+        "tronco; estructura principal"
+      ]
+    ]
+  },
+  "厶": {
+    "n": 28,
+    "strokes": 2,
+    "name": "む",
+    "roman": "mu",
+    "meaning": "Privado · forma angular",
+    "description": "Dos trazos que forman una figura angular. Se usa como índice de caracteres y aparece en otras posiciones como componente visual. No se debe atribuir el sentido de privado a todos los kanji que lo incluyen.",
+    "examples": [
+      [
+        "厶",
+        "privado"
+      ],
+      [
+        "去",
+        "irse"
+      ],
+      [
+        "参",
+        "participar; visitar"
+      ]
+    ]
+  },
+  "玉": {
+    "n": 96,
+    "strokes": 5,
+    "name": "たま・たまへん・おうへん",
+    "roman": "tama / tamahen / ouhen",
+    "meaning": "Jade · joya",
+    "description": "La forma clásica 玉 tiene cinco trazos; la variante 王 tiene cuatro y se usa frecuentemente a la izquierda de otros kanji. Aunque 王 independiente significa rey, muchos caracteres de la familia evocan piedras preciosas u objetos redondos.",
+    "examples": [
+      [
+        "玉",
+        "joya; bola"
+      ],
+      [
+        "王",
+        "rey"
+      ],
+      [
+        "球",
+        "esfera"
+      ],
+      [
+        "珠",
+        "perla"
+      ],
+      [
+        "珍",
+        "raro"
+      ]
+    ]
+  }
+});
+Object.assign(DICTIONARY_RADICAL_BY_KANJI,{
+  "父": {
+    "rad": "父",
+    "loc": "El carácter entero corresponde al radical 父. La figura no se clasifica bajo 八 ni 乂; esas formas son referencias visuales.",
+    "source": "https://www.kanjipedia.jp/kanji/0006017800",
+    "components": [
+      [
+        "父",
+        "Dos trazos cortos encima de dos trazos cruzados",
+        "Radical de clasificación o su variante gráfica."
+      ]
+    ]
+  },
+  "母": {
+    "rad": "毋",
+    "loc": "Se clasifica en el radical n.º 80, 毋. 母 es una variante de cinco trazos en esta familia de índice. 母 y 毋 son caracteres distintos; el radical de clasificación no cambia el significado de madre.",
+    "source": "https://www.kanjipedia.jp/kanji/0006317900",
+    "components": [
+      [
+        "母",
+        "Contorno cruzado con dos pequeñas marcas interiores",
+        "Radical de clasificación o su variante gráfica."
+      ]
+    ]
+  },
+  "年": {
+    "rad": "干",
+    "loc": "年 se clasifica bajo 干 (radical n.º 51), aunque sus horizontales y verticales se integran en una figura más compleja. No contiene un 干 separado; la clasificación no explica literalmente su significado.",
+    "source": "https://www.kanjipedia.jp/kanji/0005481100",
+    "components": [
+      [
+        "干",
+        "Estructura de horizontales y vertical, referencia al radical",
+        "Radical de clasificación o su variante gráfica."
+      ],
+      [
+        "",
+        "Trazos adicionales en la parte superior y central",
+        "Componente visual de 年"
+      ]
+    ]
+  },
+  "去": {
+    "rad": "厶",
+    "loc": "厶 es el radical de clasificación de dos trazos, situado abajo. La forma superior se parece a 土, pero no es el radical principal.",
+    "source": "https://www.kanjipedia.jp/kanji/0001421000",
+    "components": [
+      [
+        "土",
+        "Forma superior parecida a tierra",
+        "Radical n.º 32 en otros caracteres; aquí es un componente."
+      ],
+      [
+        "厶",
+        "Forma angular inferior",
+        "Radical de clasificación o su variante gráfica."
+      ]
+    ]
+  },
+  "毎": {
+    "rad": "毋",
+    "loc": "Pertenece al mismo radical de diccionario que 母, n.º 80. La parte de abajo se parece a 母, aunque sus trazos interiores están modificados; arriba se añaden dos trazos.",
+    "source": "https://www.kanjipedia.jp/kanji/0006531100",
+    "components": [
+      [
+        "",
+        "Dos trazos superiores como una pequeña cubierta",
+        "Componente visual de 毎"
+      ],
+      [
+        "母",
+        "Forma inferior semejante a madre, con trazos modificados",
+        "Radical de clasificación o su variante gráfica."
+      ]
+    ]
+  },
+  "王": {
+    "rad": "玉",
+    "loc": "Se clasifica bajo 玉 (radical n.º 96); 王 es su forma de cuatro trazos en el índice. Como carácter independiente significa rey, mientras 玉 significa joya o bola. La forma lateral 王 en 理 o 球 corresponde al radical de jade.",
+    "source": "https://www.kanjipedia.jp/kanji/0000504100",
+    "components": [
+      [
+        "王",
+        "Tres horizontales unidas por una vertical",
+        "Radical de clasificación o su variante gráfica."
+      ]
+    ]
+  },
+  "国": {
+    "rad": "囗",
+    "loc": "囗 es el radical exterior de tres trazos. En el interior hay 玉, con su punto. No confundas el recinto 囗 con la boca 口.",
+    "source": "https://www.kanjipedia.jp/kanji/0002372600",
+    "components": [
+      [
+        "囗",
+        "Recinto; frontera exterior",
+        "Radical de clasificación o su variante gráfica."
+      ],
+      [
+        "玉",
+        "Joya; piedra preciosa",
+        "Radical n.º 96 en otros kanji; en 国 es el componente interior."
+      ]
+    ]
+  }
+});
 function detailData(i){return KANJI_DETAILS[i.k]||{parts:[[i.k,i.parts]],primary:i.read.split(" / ")[0],on:"",kun:"",usage:"Aprende la lectura en palabras reales.",meaningMemo:i.memo,readingMemo:READING_CUES[i.id]?.[0]||"",hint:READING_CUES[i.id]?.[1]||"",examples:i.extra?[i.extra]:[]};}
 
 function strokeDiagram(paths, step, animated=false){
