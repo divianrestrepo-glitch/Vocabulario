@@ -270,6 +270,7 @@ function describeStudyScene(id, meaning) {
   const descriptions = {"2":minnaLessonTwoDescriptions,"3":minnaLessonThreeDescriptions}[lesson];
   const alt = descriptions?.[tile];
   if (alt) {
+    if (id === "3-37") return {image:"minna-3-sumimasen.webp",alt};
     const sheet = "abc"[Math.floor(tile / 16)];
     return {atlas:"minna-" + lesson + "-" + sheet + ".webp",tile:tile % 16,alt};
   }
@@ -426,6 +427,13 @@ function makeStudyArtwork(scene) {
     flag.src = scene.flag;
     return flag;
   }
+  if (scene.image) {
+    const image = document.createElement("img");
+    image.className = "mnemonic-tile";
+    image.alt = "";
+    image.src = scene.image;
+    return image;
+  }
   if (scene.sheet || scene.atlas) {
     const tile = artElement("mnemonic-tile");
     const atlas = scene.atlas ?? "minna-1-" + scene.sheet + ".webp";
@@ -474,7 +482,7 @@ function putStudyArtwork(container,scene) {
   const artwork = makeStudyArtwork(scene);
   artwork.setAttribute("aria-hidden","true");
   container.classList.add("illustrated");
-  container.classList.toggle("study-illustration",!scene.sheet && !scene.atlas && !scene.flag);
+  container.classList.toggle("study-illustration",!scene.image && !scene.sheet && !scene.atlas && !scene.flag);
   container.setAttribute("aria-label",scene.alt);
   container.replaceChildren(artwork);
 }

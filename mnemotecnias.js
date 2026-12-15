@@ -44,6 +44,7 @@ const minnaLessonOneMnemonics = [
   {
     "sheet": "a",
     "tile": 6,
+    "image": "minna-1-sensei.webp",
     "word": "",
     "alt": "Una estudiante levanta la mano para dirigirse al profesor.",
     "note": "先 significa «antes» o «adelante» y 生 se asocia con «nacer». Imagina que quien enseña recorrió el camino antes que tú."
