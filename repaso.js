@@ -18,7 +18,7 @@ function flashcardBatch(cards, schedule, now) {
 
 function startFlashcardReview(cards) {
   const byFlashId = id => document.getElementById("flash-" + id);
-  const ui = Object.fromEntries("session word prompt reveal back reading meaning art note parts rating again remembered count meter done title message more storage".split(" ").map(id => [id,byFlashId(id)]));
+  const ui = Object.fromEntries("session word prompt reveal back reading meaning art note rating again remembered count meter done title message more storage".split(" ").map(id => [id,byFlashId(id)]));
   let schedule = {};
   let queue = [];
   let current;
@@ -107,9 +107,8 @@ function startFlashcardReview(cards) {
     ui.meaning.textContent = current.meaning;
     ui.art.hidden = !current.scene;
     if (current.scene) putStudyArtwork(ui.art,current.scene);
-    ui.note.textContent = [current.mnemonic,current.usage].filter(Boolean).join("\n");
+    ui.note.textContent = flashcardOrigin(current.term);
     ui.note.hidden = !ui.note.textContent;
-    renderKanjiParts(ui.parts,current);
     ui.back.hidden = false;
     ui.rating.hidden = false;
     ui.reveal.hidden = true;

@@ -105,9 +105,9 @@ function startCumulativeReview() {
     ui.meter.value = remembered;
     ui.word.textContent = card.term;
     ui.word.classList.toggle("compound",card.term.length > 7);
-    ui.label.textContent = card.asksMeaning ? "Escribe el significado en español" : "Escribe la lectura en kana";
+    ui.label.textContent = card.asksMeaning ? "Escribe el significado en español" : "Escribe la lectura en hiragana";
     ui.help.textContent = card.asksMeaning ? "Puedes usar una traducción equivalente."
-      : "También se acepta rōmaji.";
+      : "Puedes omitir los corchetes.";
     ui.form.reset();
     ui.answer.disabled = false;
     ui.answer.removeAttribute("aria-invalid");
@@ -131,7 +131,8 @@ function startCumulativeReview() {
     const answer = practiceAnswer(card,ui.answer.value);
     if (!skipped && !answer) {
       ui.answer.setAttribute("aria-invalid","true");
-      ui.help.textContent = "Escribe una respuesta o pulsa «Pasar».";
+      ui.help.textContent = card.asksMeaning ? "Escribe una respuesta o pulsa «Pasar»."
+        : "Escribe la lectura en hiragana o pulsa «Pasar».";
       ui.answer.focus();
       return;
     }
@@ -141,7 +142,7 @@ function startCumulativeReview() {
     else queue.push(current);
     awaitingNext = true;
     ui.result.textContent = correct ? "¡Respuesta correcta!" : skipped ? "Lectura y significado" : "Revisa la respuesta";
-    ui.reading.textContent = card.kana;
+    ui.reading.textContent = card.asksMeaning ? card.kana : toHiragana(card.kana);
     ui.meaning.textContent = card.meaning;
     ui.detail.textContent = correct ? "Queda programado su próximo repaso." : "Esta palabra volverá al final de la ronda.";
     ui.feedback.classList.toggle("good",correct);

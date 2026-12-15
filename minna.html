@@ -12,7 +12,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&amp;family=DM+Sans:wght@400;500;700&amp;display=swap">
 <script src="tema.js"></script>
 <link rel="stylesheet" href="estilos.css?v=1.13.4">
-<script src="version.js?v=1.13.7" defer></script>
+<script src="version.js?v=1.13.8" defer></script>
 <script src="meguru.js" defer></script>
 </head>
 <body class="study">
@@ -147,7 +147,6 @@
         <p id="flash-meaning"></p>
         <div id="flash-art" class="visual illustrated flash-art" role="img" hidden></div>
         <p id="flash-note" hidden></p>
-        <ul id="flash-parts" class="kanji-parts" hidden></ul>
       </div>
       <div id="flash-rating" class="flash-rating" hidden>
         <button id="flash-again" class="light" type="button">No la recordé</button>
@@ -194,8 +193,8 @@
             </figcaption>
           </figure>
           <form id="form" novalidate>
-            <label id="answer-label" for="answer">Lectura en kana</label>
-            <p id="help" class="note">Escribe en kana o rōmaji. Puedes omitir los corchetes.</p>
+            <label id="answer-label" for="answer">Lectura en hiragana</label>
+            <p id="help" class="note">Escribe la lectura en hiragana. Puedes omitir los corchetes.</p>
             <input id="answer" type="text" autocomplete="off" autocapitalize="none" spellcheck="false" aria-describedby="help usage-hint">
             <div class="actions">
               <button id="check" type="submit">Comprobar</button>
@@ -259,8 +258,9 @@
 <script src="mnemotecnias.js"></script>
 <script src="datos-ilustraciones.js?v=1.13.7"></script>
 <script src="ilustraciones.js?v=1.13.7"></script>
-<script src="repaso.js?v=1.13.2"></script>
-<script src="acumulativo.js"></script>
+<script src="origenes.js?v=1.13.8"></script>
+<script src="repaso.js?v=1.13.8"></script>
+<script src="acumulativo.js?v=1.13.8"></script>
 <script src="rondas.js?v=1.13.6"></script>
 <script src="respuestas.js?v=1.13.7"></script>
 <script src="progreso.js"></script>
@@ -308,13 +308,15 @@ function spoken(text) {
   return readDigits(text).replace(/[A-Z]{2,}/g, letters => [...letters].map(letter => alphabet[letter]).join(""));
 }
 
-function normalize(text) {
-  return text.normalize("NFKC").toLowerCase()
-    .replace(/[ァ-ヶ]/g, letter => String.fromCharCode(letter.charCodeAt(0) - 0x60))
-    .replace(/[\s~〜、。・,.;:！!?？…「」"'\[\]［］()（）\/\-－]/g, "");
+function toHiragana(text) {
+  return text.replace(/[ァ-ヶ]/g, letter => String.fromCharCode(letter.charCodeAt(0) - 0x60));
 }
 
-function variants(text, phonetic = false) {
+function stripReadingPunctuation(text) {
+  return text.normalize("NFKC").replace(/[\s~〜、。・,.;:！!?？…「」"'\[\]()\/\-]/g, "");
+}
+
+function readingVariants(text) {
   const output = [];
   for (const value of text.normalize("NFKC").split("/")) {
     let prefixes = [""];
@@ -330,9 +332,9 @@ function variants(text, phonetic = false) {
       last = match.index + match[0].length;
     }
     const end = value.slice(last);
-    output.push(...prefixes.map(prefix => phonetic ? spoken(prefix + end) : prefix + end));
+    output.push(...prefixes.map(prefix => toHiragana(spoken(prefix + end))));
   }
-  return [...new Set(output.map(normalize).filter(Boolean))];
+  return [...new Set(output.map(stripReadingPunctuation).filter(Boolean))];
 }
 
 function unaccent(text) {
@@ -348,10 +350,8 @@ const themes = [
   ["accion","N5 extra · Acciones y expresiones",/./],
 ];
 
-const extraReadingAnswers = {"3-40":["omisete kudasai"],"5-57":["hutuu","hutū"]};
-
 function makeCard(row) {
-  const [id,term,kana,romaji,meaning] = row;
+  const [id,term,kana,,meaning] = row;
   const scene = id.startsWith("1-") ? minnaLessonOneMnemonics[Number(id.slice(2))-1] : describeStudyScene(id,meaning);
   const reading = spoken(kana).replace(/\s+/g,"");
   const written = (id === "2-22" ? reading : scene?.word || term).replace(/\s+/g,"");
@@ -362,16 +362,9 @@ function makeCard(row) {
   let contextIndex = 0;
   const termText = asksMeaning ? written.replace(/［[^］]*[～〜][^］]*］/g, segment =>
     (context[contextIndex++] || segment).replace(/\s+/g,"")) : written;
-  const latin = variants(romaji);
-  const expanded = latin.flatMap(value => {
-    const standard = value.replace(/ā/g,"aa").replace(/ī/g,"ii").replace(/ū/g,"uu").replace(/ē/g,"ee");
-    const asOu = standard.replace(/ō/g,"ou");
-    const asOo = standard.replace(/ō/g,"oo");
-    return [asOu, asOo, unaccent(value)];
-  });
   return {id, term:termText, kana:reading.replace(/[\[\]［］]/g,""), japanesePrompt, asksMeaning, meaning, scene,usage:minnaLessonTwoUsage[id] ?? minnaLessonThreeUsage[id] ?? "",
     meanings:asksMeaning ? meaningAnswers(id,meaning) : null,
-    allowed:[...variants(kana,true),...latin,...expanded,...(extraReadingAnswers[id] || []).map(normalize)], mnemonic:scene?.note || studyKanjiNote(id,scene)};
+    allowed:readingVariants(kana), mnemonic:scene?.note || studyKanjiNote(id,scene)};
 }
 
 const decks = Object.fromEntries(Array.from({length:lastMinnaLesson},(_,index) => {
@@ -381,7 +374,7 @@ const decks = Object.fromEntries(Array.from({length:lastMinnaLesson},(_,index) =
 decks["5"].splice(decks["5"].findIndex(card => card.id === "5-55")+1,0,{
   id:"via",term:"３番線",kana:"さんばんせん",japanesePrompt:true,meaning:"Vía o andén n.º 3",
   scene:{kind:"platform3",alt:"Letrero de la vía número tres sobre el andén."},
-  allowed:["さんばんせん","sanbansen","sambansen"],
+  allowed:["さんばんせん"],
   mnemonic:"３ es el número del andén. 番 marca el número y 線 significa «línea» o «vía». Separa la lectura: さん・ばん・せん."
 });
 for (const [key] of themes) decks[key] = [];
@@ -611,7 +604,7 @@ function renderLearning(moveFocus = false) {
   fields["focus-label"].hidden = !session.focus;
   fields.stage.textContent = "Ronda " + learningRound(session) + " de " + learningRoundCount
     + (supported ? " · Con apoyo" : " · Sin apoyo");
-  fields.prompt.textContent = current.asksMeaning ? "Escribe el significado en español" : "Escribe la lectura en kana";
+  fields.prompt.textContent = current.asksMeaning ? "Escribe el significado en español" : "Escribe la lectura en hiragana";
   fields.word.textContent = current.term;
   fields.word.hidden = false;
   fields.word.classList.toggle("compound",current.term.length > 7);
@@ -626,9 +619,9 @@ function renderLearning(moveFocus = false) {
   fields.scene.hidden = true;
   fields.feedback.hidden = true;
   fields.continue.hidden = true;
-  fields["answer-label"].textContent = current.asksMeaning ? "Significado" : "Lectura en kana";
+  fields["answer-label"].textContent = current.asksMeaning ? "Significado" : "Lectura en hiragana";
   fields.help.textContent = current.asksMeaning ? "Puedes usar una traducción equivalente."
-    : "Escribe en kana o rōmaji. Puedes omitir los corchetes.";
+    : "Escribe la lectura en hiragana. Puedes omitir los corchetes.";
   if (pictured) showPicture();
   if (session.work.feedback) renderLearningFeedback(moveFocus);
   else if (moveFocus) fields.answer.focus();
@@ -722,7 +715,9 @@ function scatterCelebrationConfetti(container) {
 }
 
 function practiceAnswer(card,value) {
-  return card.asksMeaning ? normalizeMeaning(value) : normalize(value);
+  if (card.asksMeaning) return normalizeMeaning(value);
+  const reading = stripReadingPunctuation(value);
+  return /^[\p{Script=Hiragana}ー]+$/u.test(reading) ? reading : "";
 }
 
 function matchesPracticeAnswer(card,answer) {
@@ -734,7 +729,7 @@ function finish(revealed) {
   const answer = practiceAnswer(current,fields.answer.value);
   if (!revealed && !answer) {
     fields.answer.setAttribute("aria-invalid","true");
-    fields.help.textContent = current.asksMeaning ? "Escribe el significado o usa «Ver respuesta»." : "Escribe la lectura o usa «Ver respuesta».";
+    fields.help.textContent = current.asksMeaning ? "Escribe el significado o usa «Ver respuesta»." : "Escribe la lectura en hiragana o usa «Ver respuesta».";
     fields.answer.focus();
     return;
   }
@@ -749,7 +744,7 @@ function renderLearningFeedback(moveFocus) {
   fields.result.textContent = correct ? "¡Respuesta correcta!" : revealed
     ? "Lectura y significado"
     : current.asksMeaning ? "Revisa el significado" : "Revisa la lectura";
-  fields.reading.textContent = current.kana;
+  fields.reading.textContent = current.asksMeaning ? current.kana : toHiragana(current.kana);
   fields.meaning.textContent = " · " + current.meaning;
   fields["usage-detail"].textContent = !learningHasSupport(session) ? current.usage || "" : "";
   fields["usage-detail"].hidden = !fields["usage-detail"].textContent;
