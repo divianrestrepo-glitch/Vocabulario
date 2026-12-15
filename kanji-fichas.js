@@ -690,7 +690,7 @@ function dictionaryRadical(i){
  const entry=DICTIONARY_RADICAL_BY_KANJI[i.k],rad=entry&&DICTIONARY_RADICALS[entry.rad];
  if(!rad)return '<section class="dictionary-radical"><h3>Radical de diccionario · 部首</h3><p>Clasificación por verificar para este kanji.</p></section>';
  const link=entry.source||'https://www.kanjipedia.jp/sakuin/bushu/detail/'+rad.strokes+'/'+rad.n;
- return '<section class="dictionary-radical"><div class="eyebrow">Radical de diccionario · 部首 (ぶしゅ)</div><div class="radical-main"><div class="radical-glyph jp" lang="ja">'+esc(entry.rad)+'</div><div><h3>'+esc(rad.meaning)+'</h3><div class="radical-name"><b lang="ja">'+esc(rad.name)+'</b> · '+esc(rad.roman)+'</div><p class="small">Radical n.º '+rad.n+' de 214 · '+rad.strokes+' '+(rad.strokes===1?'trazo':'trazos')+'</p></div></div><p>'+esc(rad.description)+'</p><p class="radical-location"><b>En '+esc(i.k)+':</b> '+esc(entry.loc)+'</p><div class="small">Otros kanji de la misma familia</div><div class="radical-family">'+rad.examples.filter(([k])=>k!==i.k).map(([k,meaning])=>'<span><b lang="ja" class="jp">'+esc(k)+'</b> '+esc(meaning)+'</span>').join('')+'</div><a class="small" target="_blank" rel="noopener noreferrer" href="'+link+'">Consultar Kanjipedia ↗</a></section>';
+ return '<section class="dictionary-radical"><div class="eyebrow">Radical de diccionario · 部首 (ぶしゅ)</div><div class="radical-main"><div class="radical-glyph jp" lang="ja">'+esc(entry.rad)+'</div><div><h3>'+esc(rad.meaning)+'</h3><div class="radical-name"><b lang="ja">'+esc(rad.name)+'</b> · '+esc(rad.roman)+'</div><p class="small">Radical n.º '+rad.n+' de 214 · '+rad.strokes+' '+(rad.strokes===1?'trazo':'trazos')+'</p></div></div><p>'+esc(rad.description)+'</p><p class="radical-location"><b>En '+esc(i.k)+':</b> '+esc(entry.loc)+'</p><div class="small">Otros kanji de la misma familia</div><div class="radical-family">'+rad.examples.filter(([k])=>k!==i.k).map(([k,meaning])=>'<span><b lang="ja" class="jp">'+esc(k)+'</b> '+esc(meaning)+'</span>').join('')+'</div><a class="small" target="_blank" rel="noopener noreferrer" href="'+link+'">'+(entry.source&&entry.source.includes('j-nihongo.com')?'Consultar J-nihongo':'Consultar Kanjipedia')+' ↗</a></section>';
 }
 function visualComponents(i,d){
  const entry=DICTIONARY_RADICAL_BY_KANJI[i.k],components=entry?.components||(d.parts||[]).map(([symbol,label])=>[symbol,label,symbol===entry?.rad?'Coincide con la forma del radical':'Componente visual']);
@@ -4307,6 +4307,906 @@ Object.assign(DICTIONARY_RADICAL_BY_KANJI,{
         "隹",
         "Ave de cola corta",
         "Radical n.º 172 en otros caracteres; aquí forma parte de 翟."
+      ]
+    ]
+  }
+});
+/* Lección 07: lecturas y radicales consultados en Kanjipedia, EDRDG y J-nihongo; trazos KanjiVG © Ulrich Apel, CC BY-SA 3.0. Asociaciones mnemotécnicas y oraciones propias. */
+Object.assign(KANJIVG_STROKES,{"田":{"paths":["M18.25,27.48c1.2,1.2,2.11,2.68,2.28,3.95C22,42.25,23.52,62.11,24.81,80c0.17,2.4,0.34,3.75,0.49,6","M20.85,29.29c8.52-0.54,50.04-3.17,61.58-4.05c4.84-0.37,7.32,2.01,7.04,5.63c-0.69,8.8-2.83,30.69-3.99,46.64c-0.18,2.44-0.34,4.75-0.47,6.86","M53.25,29c0.88,0.88,1.19,2.12,1.19,3.5c0,9.52,0.31,46.37,0.31,47.25","M24,55.5c5.75-0.5,55.12-3.25,62.5-3.5","M25.98,83.07c14.77-0.82,39.39-2.07,58.18-2.83"],"sha":"be0fce162ac593f6c22bb415f540449f15dc7ced","source":"kanji/07530.svg"},"力":{"paths":["M21.5,38.25c2.71,1.16,5.48,1.13,8.27,0.71c14.44-2.14,39.36-6.21,53.23-8.21c4.48-0.65,6.25,1.38,5.5,5.75c-2.81,16.37-9,38.75-20,53.25c-6.14,8.09-9.5,3-12.5-0.75","M56.88,13.68c0.62,2.57,0.56,4.63,0,7.19c-4.11,18.97-16.53,49.27-43.49,68.79"],"sha":"4d2a198c352226d09b67835322567a434c04ad9e","source":"kanji/0529b.svg"},"男":{"paths":["M26.5,14.25c0.88,0.88,1.56,1.99,1.73,2.98c0.84,4.77,2.47,16.75,3.34,26.04c0.18,1.95,0.37,2.37,0.55,4.23","M29,15.95c11.38-1.45,41.21-4.57,49.56-4.71c3.9-0.07,5.44,1.51,4.91,5.29c-0.45,3.21-3.15,15.19-4.94,22.23c-0.41,1.62-0.79,2.99-1.4,4.19","M54,15.97c0.77,0.77,1,1.91,1,2.79c0.02,6.32,0.2,22,0.2,22.75","M30.98,30.82C45,29.12,57.12,28,80.53,26.34","M32.87,44.74c11.38-1.24,28.38-2.99,44.14-3.7","M19.98,60.98c2.15,0.67,4.58,0.78,6.77,0.53c13.46-1.53,42.24-5.66,51.88-6.86c5.26-0.66,6.86,1.04,5.72,6.27c-1.92,8.83-9,27.39-15.66,33.19c-5.11,4.45-7.44,2.14-9.69-0.86","M53.22,46.43c0.28,1.32,0.29,3.04-0.2,4.57C49.12,63.12,38,81.25,17.14,92.06"],"sha":"a84819e41cced5769414ecaa6e6d61aeb4921f2e","source":"kanji/07537.svg"},"女":{"paths":["M53.21,18.37c0.54,2.13,0.26,3.41-0.25,5.25C50.38,33,42.62,52.75,35.75,64c-1.39,2.27-1,3.5,1,3.5c11.63,0,28.46,7.48,38.83,16.41c2.56,2.21,4.68,4.51,6.17,6.84","M69.62,42.18c0.5,1.7,0.63,3.57-0.01,5.93C65.93,61.8,54.61,81.6,27,91.75","M13.88,50.43c3.48,1.39,7.26,0.85,10.88,0.53c19.52-1.7,42.04-4.08,60.61-4.63c3.66-0.11,7.21-0.1,10.62,1.42"],"sha":"07b39ef000893f896d9d467facb0084f9a4bd1fd","source":"kanji/05973.svg"},"子":{"paths":["M33.28,19.04c1.84,0.71,3.7,0.86,5.4,0.63c4.95-0.67,27.95-4.58,29.86-4.92c3.46-0.62,4.06,1.36,2.11,3.58c-1.95,2.22-11.41,13.17-16.35,17.19","M52.48,37.74c6.42,2.97,11.75,30.73,5.24,52.57c-2.8,9.38-8.09,2.96-10.47,0.99","M12.25,51.48c3.75,1.14,8.79,1.03,12.48,0.49c16.77-2.47,42.86-5.84,58.53-6.75c4.26-0.25,9.11-0.34,13.11,0.57"],"sha":"cc0da9ab0d70b32c7b7876adf9554fb6e4595e3e","source":"kanji/05b50.svg"},"学":{"paths":["M29.5,17.25c3.5,3,6.5,7.25,7.75,9.75","M49,12c1.25,2,4.75,8.25,5.25,11.5","M75,11c0.25,1.75-0.12,2.75-0.75,4.25c-1.29,3.1-4.25,7.38-6.5,9.75","M21.25,33.75c-0.12,4.75-2,12.5-3.75,16.25","M23.5,36.5c17-1.62,42.38-5.5,60-5.75c9.5-0.13,4.12,5.12,0,9","M37.25,46.5c1,0.25,3.75,0.25,5.5-0.25s18.25-4,20-4s2.75,0.75,1,2.25S54.5,53.5,53,54.75","M50.75,55.75c4,8.75,7.18,24.67,1.75,38c-2.75,6.75-7.75,1.25-9.75-2","M15.75,67.75c1.75,1,4.64,1.36,7.5,1c15.88-2,44.43-6.25,61.37-5.5c2.5,0.11,4.72,0.25,6.39,1"],"sha":"bd1c212ad8e836c3cec5e43a5676a13243df17c5","source":"kanji/05b66.svg"},"生":{"paths":["M31.26,25.89c0.36,1.36,0.35,2.65-0.05,3.79c-2.34,6.69-7.24,17.22-14.96,24.19","M31.13,40.67c2.37,0.33,4.03,0.07,5.64-0.12c9.5-1.1,25.15-4.12,35.35-5.83c2.51-0.42,4.86-0.73,7.38-0.33","M52.31,12.63c1.28,1.28,2.01,3.12,2.01,5.23c0,4.01,0,65.14,0,69.77","M29.38,64.03c2.64,0.67,5.38,0.31,8.04-0.02C49.45,62.51,62.16,61,72.5,59.86c2.38-0.26,4.99-0.76,7.38-0.23","M15.75,90.25c3.04,0.75,6.21,0.94,8.4,0.8C40.62,90,68.12,86.5,83.3,85.75c3.63-0.18,7.68,0,10.07,0.73"],"sha":"9cd9cfad875f7aeafad02edc9433c248f6891f9b","source":"kanji/0751f.svg"},"先":{"paths":["M37.51,21c0.07,0.62,0.15,1.61-0.14,2.49C35.25,29.88,31.62,37.38,24.5,45","M38.13,32.04c1.5,0.09,3.95-0.16,4.64-0.22c6.48-0.57,20.36-1.82,27.82-2.94c1.65-0.25,3.66-0.13,5.16,0.27","M52.81,12.38c1.28,1.28,2.01,3.12,2.01,4.75c0,0.75-0.05,31.92-0.07,32.87","M15.88,53.26c3.42,0.98,7.15,0.5,10.62,0.22c15.99-1.3,38.99-3.55,59-4.4c2.94-0.13,5.84-0.03,8.75,0.47","M45.18,55.68c0.32,1.45,0.15,2.48-0.15,3.85C43.24,67.65,35,86.62,20,96.38","M60.49,53.62c1.07,1.07,1.38,2.71,1.38,4.98c0,7.78-0.22,14.88-0.22,21.89c0,15.14,1.1,16.04,15.85,16.04c14.62,0,15.64-1.78,15.64-11.29"],"sha":"f65ea3d9f80fd22d2d00312b910536a9aad24fba","source":"kanji/05148.svg"},"何":{"paths":["M32.5,13.75c0.23,2.1-0.19,3.81-0.8,5.66c-3.95,11.84-9.67,23.37-20.45,37.34","M26.76,36.5c1.24,1.5,1.54,3.04,1.54,5.5c0,9.46-0.13,30.79-0.17,44.62c-0.01,2.6-0.01,4.94-0.01,6.88","M38.88,26.64c1.74,0.5,4.68,0.67,6.41,0.5c13.21-1.27,33.84-4.77,46.26-5.86c2.88-0.25,4.63,0.24,6.08,0.49","M40.87,44c0.75,0.75,1.26,1.62,1.36,2.21c0.67,4.06,1.44,10.16,2.25,16.3c0.27,2.04,0.26,2.01,0.47,3.75","M43.27,45.6c6.28-1.17,15.14-2.97,19.73-3.72c3.13-0.51,4.4,0.31,3.68,3.51c-0.86,3.86-2.49,10.33-3.28,14.14","M45.59,63.17c3.71-0.39,9.45-1.24,14.45-1.85c1.89-0.23,3.82-0.47,5.75-0.69","M83.25,24.75c1,1,1.74,2.18,1.81,4.99c0.33,13.52-0.21,56.44-0.21,61.04c0,10.71-6.35,2.71-9.18-0.77"],"sha":"c0dad1c1c4f8a3ba08d5dba6dfa2b078c1fc74d1","source":"kanji/04f55.svg"}});
+Object.assign(KANJI_DETAILS,{
+  "田": {
+    "parts": [
+      [
+        "囗",
+        "Contorno del terreno"
+      ],
+      [
+        "十",
+        "Divisiones entre parcelas"
+      ]
+    ],
+    "primary": "た",
+    "other": [
+      [
+        "でん",
+        "Compuestos como 水田 (すいでん), arrozal inundado"
+      ],
+      [
+        "だ",
+        "Variante sonora en apellidos como 山田 (やまだ)"
+      ]
+    ],
+    "on": "でん",
+    "kun": "た",
+    "usage": "田 aislado se lee た; significa especialmente un campo de arroz. 田んぼ (たんぼ) es una forma muy habitual de hablar de un arrozal. En apellidos puede aparecer た o だ: 田中 (たなか), 山田 (やまだ). 田舎 (いなか), campo o zona rural, se aprende como palabra completa. No equivale a cualquier terreno: 畑 (はたけ) suele ser un campo de cultivo no inundado.",
+    "meaningMemo": "Mira un arrozal desde arriba: los caminos lo dividen en cuatro parcelas cuadradas. El dibujo del terreno es 田. Compáralo con 日, que no tiene la división vertical.",
+    "readingMemo": "Imagina una TAbla de cuatro parcelas en el mapa de un arrozal. El comienzo de «tabla» ayuda a recordar た. Para でん, relaciona el sonido con los compuestos que hablan de terrenos.",
+    "hint": "Recuerda la primera sílaba de la palabra que describe el dibujo de las cuatro parcelas.",
+    "examples": [
+      [
+        "田",
+        "た",
+        "Arrozal"
+      ],
+      [
+        "田中",
+        "たなか",
+        "Tanaka (apellido)"
+      ],
+      [
+        "山田",
+        "やまだ",
+        "Yamada (apellido)"
+      ],
+      [
+        "水田",
+        "すいでん",
+        "Arrozal inundado"
+      ],
+      [
+        "田舎",
+        "いなか",
+        "Campo; zona rural"
+      ]
+    ]
+  },
+  "力": {
+    "parts": [
+      [
+        "力",
+        "Silueta de una herramienta o de un brazo haciendo fuerza"
+      ]
+    ],
+    "primary": "ちから",
+    "other": [
+      [
+        "りょく",
+        "体力 (たいりょく), resistencia física; 努力 (どりょく), esfuerzo"
+      ],
+      [
+        "りき",
+        "力士 (りきし), luchador de sumo"
+      ]
+    ],
+    "on": "りょく・りき",
+    "kun": "ちから",
+    "usage": "ちから significa fuerza o capacidad cuando aparece solo. りょく es frecuente en compuestos que hablan de capacidades, como 体力 y 能力. りき aparece en otras palabras. La forma se distingue de 刀 por el inicio del trazo inclinado y su relación con la horizontal. Aprende cada compuesto como vocabulario.",
+    "meaningMemo": "Imagina un brazo flexionado que levanta una bolsa pesada. El gancho y el trazo inclinado recuerdan ese esfuerzo. Es una asociación visual; históricamente también se ha interpretado como un instrumento de labranza.",
+    "readingMemo": "Imagina a alguien levantando algo pesado y diciendo «CHI-CA-RA» mientras hace fuerza. La secuencia del esfuerzo te permite recordar ち・か・ら. Como apoyo adicional, «chica» + inicio de «rápida» se aproxima al sonido.",
+    "hint": "Recuerda las tres moras de la exclamación del esfuerzo.",
+    "examples": [
+      [
+        "力",
+        "ちから",
+        "Fuerza"
+      ],
+      [
+        "力持ち",
+        "ちからもち",
+        "Persona fuerte"
+      ],
+      [
+        "努力",
+        "どりょく",
+        "Esfuerzo"
+      ],
+      [
+        "能力",
+        "のうりょく",
+        "Capacidad"
+      ],
+      [
+        "力士",
+        "りきし",
+        "Luchador de sumo"
+      ]
+    ]
+  },
+  "男": {
+    "parts": [
+      [
+        "田",
+        "Arrozal"
+      ],
+      [
+        "力",
+        "Fuerza"
+      ]
+    ],
+    "primary": "おとこ",
+    "other": [
+      [
+        "だん",
+        "男性 (だんせい), hombre o sexo masculino; 男子 (だんし), varones"
+      ],
+      [
+        "なん",
+        "長男 (ちょうなん), hijo mayor"
+      ]
+    ],
+    "on": "だん・なん",
+    "kun": "おとこ",
+    "usage": "おとこ significa hombre. En conversación, 男の人 (おとこのひと) es una forma habitual y más neutral para referirse a un hombre. 男の子 (おとこのこ) significa niño. だん y なん aparecen en compuestos, como 男性 y 長男.",
+    "meaningMemo": "Imagina a un hombre en una escena de trabajo agrícola antigua: ves el arrozal y la herramienta que utiliza. Une 田 y 力 para reconstruir 男. Es una imagen para memorizar una grafía, no una afirmación de que el trabajo o la fuerza pertenezcan a un género.",
+    "readingMemo": "Imagina a un hombre con un cartel que dice O-TO-KO. Asocia las tres moras con la frase «O TOca COsechar» en la escena del campo.",
+    "hint": "Recuerda la frase de la cosecha, en tres fragmentos sonoros.",
+    "examples": [
+      [
+        "男",
+        "おとこ",
+        "Hombre"
+      ],
+      [
+        "男の子",
+        "おとこのこ",
+        "Niño"
+      ],
+      [
+        "男性",
+        "だんせい",
+        "Hombre; masculino"
+      ],
+      [
+        "男子",
+        "だんし",
+        "Varón; chico"
+      ],
+      [
+        "長男",
+        "ちょうなん",
+        "Hijo mayor"
+      ]
+    ]
+  },
+  "女": {
+    "parts": [
+      [
+        "女",
+        "Figura humana estilizada con trazos cruzados"
+      ]
+    ],
+    "primary": "おんな",
+    "other": [
+      [
+        "じょ",
+        "女性 (じょせい), mujer o femenino; 女子 (じょし), chicas"
+      ],
+      [
+        "にょ・にょう",
+        "Lecturas menos frecuentes en compuestos; no son prioritarias"
+      ],
+      [
+        "め",
+        "Lectura de ciertos compuestos; no es la lectura habitual de mujer aislada"
+      ]
+    ],
+    "on": "じょ・にょ・にょう",
+    "kun": "おんな・め",
+    "usage": "おんな es la lectura independiente. 女の人 (おんなのひと) es una expresión cotidiana y neutral para mujer; 女の子 (おんなのこ) significa niña. じょ aparece en 女性 y 女子. Recuerda que おんな tiene tres moras, no おな.",
+    "meaningMemo": "Imagina una figura humana sentada con los brazos cruzados. Sus tres líneas dibujan 女. Fíjate en el cruce de los trazos; la imagen es una ayuda para la forma, no una descripción de cómo deben comportarse las mujeres.",
+    "readingMemo": "Imagina que una mujer se presenta con un cartel ON-NA. La nasal ん antes de な es importante: pronuncia お・ん・な, tres moras. La palabra «donna» en italiano puede servir como pista aproximada sin su d inicial.",
+    "hint": "Recuerda el sonido de «donna» sin la d inicial y conserva la nasal.",
+    "examples": [
+      [
+        "女",
+        "おんな",
+        "Mujer"
+      ],
+      [
+        "女の子",
+        "おんなのこ",
+        "Niña"
+      ],
+      [
+        "女性",
+        "じょせい",
+        "Mujer; femenino"
+      ],
+      [
+        "女子",
+        "じょし",
+        "Chica; femenino"
+      ],
+      [
+        "長女",
+        "ちょうじょ",
+        "Hija mayor"
+      ]
+    ]
+  },
+  "子": {
+    "parts": [
+      [
+        "子",
+        "Silueta de un niño pequeño"
+      ]
+    ],
+    "primary": "こ",
+    "other": [
+      [
+        "し",
+        "帽子 (ぼうし), sombrero; 女子 (じょし), chicas"
+      ],
+      [
+        "す",
+        "椅子 (いす), silla"
+      ]
+    ],
+    "on": "し・す",
+    "kun": "こ",
+    "usage": "こ significa niño, hijo o hija. 子ども／子供 (こども) se usa habitualmente para niños. En 男の子 y 女の子 se mantiene こ. し y す aparecen en compuestos que no necesariamente significan niño, como 帽子 o 椅子.",
+    "meaningMemo": "Imagina un bebé envuelto en una manta: la parte superior es la cabeza y la horizontal recuerda sus brazos abiertos. En 学 y 字 puedes reconocer este mismo componente.",
+    "readingMemo": "Imagina a un niño abrazando un COjín. La primera sílaba de cojín recuerda こ, una sola mora.",
+    "hint": "Recuerda el objeto blando que abraza el niño y su primera sílaba.",
+    "examples": [
+      [
+        "子",
+        "こ",
+        "Niño; hijo"
+      ],
+      [
+        "男の子",
+        "おとこのこ",
+        "Niño"
+      ],
+      [
+        "女の子",
+        "おんなのこ",
+        "Niña"
+      ],
+      [
+        "息子",
+        "むすこ",
+        "Hijo"
+      ],
+      [
+        "帽子",
+        "ぼうし",
+        "Sombrero"
+      ],
+      [
+        "椅子",
+        "いす",
+        "Silla"
+      ]
+    ]
+  },
+  "学": {
+    "parts": [
+      [
+        "⺍",
+        "Tres trazos superiores"
+      ],
+      [
+        "冖",
+        "Cubierta o techo"
+      ],
+      [
+        "子",
+        "Niño; hijo"
+      ]
+    ],
+    "primary": "がく",
+    "other": [
+      [
+        "がっ",
+        "Contracción en 学校 (がっこう) y 学期 (がっき)"
+      ],
+      [
+        "まな（ぶ）",
+        "学ぶ (まなぶ), aprender o estudiar"
+      ]
+    ],
+    "on": "がく",
+    "kun": "まな（ぶ）",
+    "usage": "がく es prioritario en 学生 (がくせい) y 大学 (だいがく). En 学校 (がっこう) el sonido se contrae y aparece una っ pequeña. 学ぶ (まなぶ) es un verbo que significa aprender. No se escribe がくぶ para leer 学ぶ. La palabra 勉強 (べんきょう) y el verbo 勉強する se usan muy habitualmente para estudiar.",
+    "meaningMemo": "Imagina a un niño 子 bajo el techo de una escuela. Encima del tejado hay tres pequeñas marcas, como ideas que acaba de aprender. Así recuerdas el carácter moderno 学.",
+    "readingMemo": "Imagina a un estudiante diciendo «GA-KU» en voz alta mientras repasa. Como pista aproximada, asocia el inicio de «gaceta» y «curso» con が・く. En 学校 se contrae a がっ antes de こう.",
+    "hint": "Recuerda las primeras sílabas de gaceta y curso, con sonido g inicial.",
+    "examples": [
+      [
+        "学生",
+        "がくせい",
+        "Estudiante"
+      ],
+      [
+        "大学",
+        "だいがく",
+        "Universidad"
+      ],
+      [
+        "大学生",
+        "だいがくせい",
+        "Estudiante universitario"
+      ],
+      [
+        "中学校",
+        "ちゅうがっこう",
+        "Escuela secundaria"
+      ],
+      [
+        "学ぶ",
+        "まなぶ",
+        "Aprender"
+      ],
+      [
+        "学期",
+        "がっき",
+        "Periodo académico"
+      ]
+    ]
+  },
+  "生": {
+    "parts": [
+      [
+        "",
+        "Brotes que sobresalen de la línea del suelo"
+      ],
+      [
+        "",
+        "Vertical y horizontales de la base"
+      ]
+    ],
+    "primary": "せい",
+    "other": [
+      [
+        "しょう",
+        "一生 (いっしょう), toda la vida"
+      ],
+      [
+        "い（きる）",
+        "生きる (いきる), vivir"
+      ],
+      [
+        "う（まれる）・う（む）",
+        "生まれる (うまれる), nacer; 生む (うむ), dar a luz"
+      ],
+      [
+        "なま",
+        "生 (なま), crudo o sin cocinar"
+      ],
+      [
+        "は（える）",
+        "生える (はえる), brotar o crecer (pelo, plantas)"
+      ]
+    ],
+    "on": "せい・しょう",
+    "kun": "い（きる）・い（かす）・い（ける）・う（まれる）・う（む）・お（う）・は（える）・は（やす）・き・なま",
+    "usage": "せい es especialmente útil al principio: 学生 (がくせい), 先生 (せんせい), 生活 (せいかつ). しょう aparece en 誕生 (たんじょう) con sonorización y 一生. 生きる, 生まれる y 生える tienen lecturas nativas distintas: aprende la palabra con su terminación. なま significa crudo, fresco o sin procesar en varios contextos. No hay una lectura única para todos estos sentidos.",
+    "meaningMemo": "Imagina una planta que emerge del suelo: la horizontal inferior es la tierra y las líneas de arriba son nuevos brotes. Relaciona esa imagen con nacer, crecer y estar vivo.",
+    "readingMemo": "Imagina a un estudiante que SE INicia en sus estudios. Une SE con I para recordar せい; en habla natural えい suele sonar parecido a una e larga, pero se escribe せい. En 生きる y 生まれる recuerda los verbos completos.",
+    "hint": "Recuerda el comienzo de la frase sobre iniciar los estudios; escribe la vocal final tal como se estudia.",
+    "examples": [
+      [
+        "先生",
+        "せんせい",
+        "Profesor; maestro"
+      ],
+      [
+        "生活",
+        "せいかつ",
+        "Vida cotidiana"
+      ],
+      [
+        "生きる",
+        "いきる",
+        "Vivir"
+      ],
+      [
+        "生まれる",
+        "うまれる",
+        "Nacer"
+      ],
+      [
+        "生む",
+        "うむ",
+        "Dar a luz; producir"
+      ],
+      [
+        "誕生日",
+        "たんじょうび",
+        "Cumpleaños"
+      ],
+      [
+        "生",
+        "なま",
+        "Crudo; sin cocinar"
+      ],
+      [
+        "一生",
+        "いっしょう",
+        "Toda la vida"
+      ],
+      [
+        "生える",
+        "はえる",
+        "Brotar; crecer"
+      ]
+    ]
+  },
+  "先": {
+    "parts": [
+      [
+        "",
+        "Forma superior que recuerda una huella o dirección"
+      ],
+      [
+        "儿",
+        "Piernas; parte inferior de una persona"
+      ]
+    ],
+    "primary": "さき",
+    "other": [
+      [
+        "せん",
+        "先週 (せんしゅう), semana pasada; 先月 (せんげつ), mes pasado; 先生 (せんせい), profesor"
+      ]
+    ],
+    "on": "せん",
+    "kun": "さき",
+    "usage": "さき puede indicar una punta, lo que está más adelante o lo anterior, según el contexto. 先に (さきに) significa primero o antes. せん aparece en 先週, 先月 y 先生. No confundir 先週 (semana pasada) con 来週 (semana próxima); 先 puede referirse al futuro en otras expresiones, como この先.",
+    "meaningMemo": "Imagina a una persona que camina delante de ti. Sus piernas 儿 están abajo y arriba hay una marca que señala el camino. La idea es adelantarse o haber llegado antes.",
+    "readingMemo": "Imagina que quien va delante lleva un SAco de KIwis. SA-KI recuerda さき. Para せん, asocia el sonido con 先週 y 先生.",
+    "hint": "Recuerda las primeras sílabas del saco y la fruta que lleva quien va delante.",
+    "examples": [
+      [
+        "先",
+        "さき",
+        "Punta; lo que está por delante"
+      ],
+      [
+        "先に",
+        "さきに",
+        "Primero; antes"
+      ],
+      [
+        "先週",
+        "せんしゅう",
+        "La semana pasada"
+      ],
+      [
+        "先月",
+        "せんげつ",
+        "El mes pasado"
+      ],
+      [
+        "先輩",
+        "せんぱい",
+        "Compañero de mayor experiencia o antigüedad"
+      ],
+      [
+        "この先",
+        "このさき",
+        "Más adelante; a partir de aquí"
+      ]
+    ]
+  },
+  "何": {
+    "parts": [
+      [
+        "亻",
+        "Persona, variante izquierda de 人"
+      ],
+      [
+        "可",
+        "Componente derecho; contiene 口"
+      ]
+    ],
+    "primary": "なに・なん",
+    "other": [
+      [
+        "なに",
+        "何をたべますか (なにを…), ¿qué comes?; 何か (なにか), algo"
+      ],
+      [
+        "なん",
+        "何ですか (なんですか), ¿qué es?; 何時 (なんじ), qué hora; 何人 (なんにん), cuántas personas"
+      ],
+      [
+        "か",
+        "Lectura china en vocabulario avanzado como 幾何学 (きかがく), geometría; no prioritaria"
+      ]
+    ],
+    "on": "か",
+    "kun": "なに・なん",
+    "usage": "Las dos lecturas なに y なん son correctas, pero su uso depende de la palabra y del contexto. Usa なに antes de を, が y normalmente か en 何か; usa なん en 何ですか, 何の y delante de muchos contadores: 何時, 何分, 何人. Aprende las expresiones completas; 何人 (なんにん) pregunta cuántas personas, mientras 何人 (なにじん) pregunta la nacionalidad. 何曜日 es なんようび y 何月 es なんがつ.",
+    "meaningMemo": "Imagina a una persona que abre la boca para hacer una pregunta. La persona 亻 y la boca dentro de 可 te ayudan a reconstruir la figura de 何. No confundas esta asociación visual con su etimología.",
+    "readingMemo": "Imagina a alguien que pregunta «¿NAda NI una pista?». NA-NI recuerda なに. Para なん, contrae mentalmente la segunda mora a una nasal final y practica en preguntas como las de hora y cantidades.",
+    "hint": "Recuerda la frase interrogativa y las dos formas nativas enseñadas.",
+    "examples": [
+      [
+        "何",
+        "なに／なん",
+        "Qué (según el contexto)"
+      ],
+      [
+        "何を",
+        "なにを",
+        "Qué, como objeto de un verbo"
+      ],
+      [
+        "何ですか",
+        "なんですか",
+        "¿Qué es?"
+      ],
+      [
+        "何人",
+        "なんにん",
+        "Cuántas personas"
+      ],
+      [
+        "何人",
+        "なにじん",
+        "De qué nacionalidad"
+      ],
+      [
+        "何分",
+        "なんぷん",
+        "Cuántos minutos"
+      ],
+      [
+        "何曜日",
+        "なんようび",
+        "Qué día de la semana"
+      ],
+      [
+        "何月",
+        "なんがつ",
+        "Qué mes"
+      ],
+      [
+        "何か",
+        "なにか",
+        "Algo"
+      ],
+      [
+        "何も",
+        "なにも",
+        "Nada, con verbo negativo"
+      ],
+      [
+        "何でも",
+        "なんでも",
+        "Cualquier cosa"
+      ]
+    ]
+  }
+});
+Object.assign(DICTIONARY_RADICALS,{
+  "田": {
+    "n": 102,
+    "strokes": 5,
+    "name": "た・たへん",
+    "roman": "ta / tahen",
+    "meaning": "Arrozal · parcelas",
+    "description": "Forma de terreno cultivado dividido en parcelas. En otros kanji funciona como componente o criterio de clasificación, sin exigir que todos signifiquen arrozal.",
+    "examples": [
+      [
+        "田",
+        "arrozal"
+      ],
+      [
+        "男",
+        "hombre"
+      ],
+      [
+        "町",
+        "pueblo; barrio"
+      ],
+      [
+        "畑",
+        "campo de cultivo"
+      ],
+      [
+        "畔",
+        "borde del campo"
+      ]
+    ]
+  },
+  "力": {
+    "n": 19,
+    "strokes": 2,
+    "name": "ちから",
+    "roman": "chikara",
+    "meaning": "Fuerza · esfuerzo",
+    "description": "Dos trazos que se asocian visualmente con una herramienta o un esfuerzo. Históricamente se ha interpretado como una herramienta de labranza. Aparece en palabras de acción o fuerza; en 男 es un componente, no el radical de índice.",
+    "examples": [
+      [
+        "力",
+        "fuerza"
+      ],
+      [
+        "助",
+        "ayudar"
+      ],
+      [
+        "勉",
+        "esforzarse"
+      ],
+      [
+        "動",
+        "mover"
+      ],
+      [
+        "努",
+        "esforzarse"
+      ]
+    ]
+  },
+  "女": {
+    "n": 38,
+    "strokes": 3,
+    "name": "おんな・おんなへん",
+    "roman": "onna / onnahen",
+    "meaning": "Mujer",
+    "description": "Figura humana estilizada. Como radical izquierdo se denomina おんなへん. Se emplea en varios kanji relacionados con parentesco o personas, aunque la clasificación no determina por sí sola el significado.",
+    "examples": [
+      [
+        "女",
+        "mujer"
+      ],
+      [
+        "姉",
+        "hermana mayor"
+      ],
+      [
+        "妹",
+        "hermana menor"
+      ],
+      [
+        "好",
+        "gustar"
+      ],
+      [
+        "妻",
+        "esposa"
+      ]
+    ]
+  },
+  "子": {
+    "n": 39,
+    "strokes": 3,
+    "name": "こ・こへん",
+    "roman": "ko / kohen",
+    "meaning": "Niño · hijo",
+    "description": "Figura estilizada de un niño. Puede aparecer a la izquierda o debajo de otros componentes. Es el radical de diccionario de 学 y 字; no siempre aporta literalmente el significado niño.",
+    "examples": [
+      [
+        "子",
+        "niño"
+      ],
+      [
+        "学",
+        "aprender"
+      ],
+      [
+        "字",
+        "carácter"
+      ],
+      [
+        "孫",
+        "nieto"
+      ],
+      [
+        "季",
+        "estación del año"
+      ]
+    ]
+  },
+  "生": {
+    "n": 100,
+    "strokes": 5,
+    "name": "うまれる・いきる",
+    "roman": "umareru / ikiru",
+    "meaning": "Vida · brotar",
+    "description": "Forma que evoca un brote que crece desde el suelo. Se usa como índice de un grupo pequeño de caracteres. No todas las palabras con 生 tienen el mismo sentido ni la misma lectura.",
+    "examples": [
+      [
+        "生",
+        "vida"
+      ],
+      [
+        "産",
+        "producir; dar a luz"
+      ],
+      [
+        "甥",
+        "sobrino"
+      ]
+    ]
+  },
+  "儿": {
+    "n": 10,
+    "strokes": 2,
+    "name": "ひとあし・にんにょう",
+    "roman": "hitoashi / ninnyou",
+    "meaning": "Piernas humanas",
+    "description": "Dos trazos abiertos que recuerdan las piernas de una persona. Suele aparecer abajo. Distingue su forma de 八 y de 人.",
+    "examples": [
+      [
+        "先",
+        "antes; adelante"
+      ],
+      [
+        "元",
+        "origen"
+      ],
+      [
+        "兄",
+        "hermano mayor"
+      ],
+      [
+        "光",
+        "luz"
+      ],
+      [
+        "充",
+        "llenar"
+      ]
+    ]
+  }
+});
+Object.assign(DICTIONARY_RADICAL_BY_KANJI,{
+  "田": {
+    "rad": "田",
+    "loc": "El carácter entero es el radical. Las formas visuales 囗 y 十 ayudan a reconocer sus cuatro parcelas, pero no son su radical de clasificación.",
+    "source": "https://www.kanjipedia.jp/kanji/0005083100",
+    "components": [
+      [
+        "囗",
+        "Contorno del terreno",
+        "Componente visual de 田"
+      ],
+      [
+        "十",
+        "Divisiones entre parcelas",
+        "Componente visual de 田"
+      ]
+    ]
+  },
+  "力": {
+    "rad": "力",
+    "loc": "El carácter entero es su propio radical. En 男, 力 es un componente, no el radical de clasificación.",
+    "source": "https://www.kanjipedia.jp/kanji/0007192800",
+    "components": [
+      [
+        "力",
+        "Silueta de una herramienta o de un brazo haciendo fuerza",
+        "Radical de diccionario de 力"
+      ]
+    ]
+  },
+  "男": {
+    "rad": "田",
+    "loc": "田 es el radical de clasificación, situado arriba. 力 está debajo como componente y es el radical n.º 19 en otros caracteres.",
+    "source": "https://www.kanjipedia.jp/kanji/0004638500",
+    "components": [
+      [
+        "田",
+        "Arrozal",
+        "Radical de diccionario de 男"
+      ],
+      [
+        "力",
+        "Fuerza",
+        "Radical n.º 19 en otros caracteres; aquí es un componente."
+      ]
+    ]
+  },
+  "女": {
+    "rad": "女",
+    "loc": "Todo el carácter es el radical. Cuando ocupa el lado izquierdo se llama おんなへん.",
+    "source": "https://www.kanjipedia.jp/kanji/0003308600",
+    "components": [
+      [
+        "女",
+        "Figura humana estilizada con trazos cruzados",
+        "Radical de diccionario de 女"
+      ]
+    ]
+  },
+  "子": {
+    "rad": "子",
+    "loc": "El carácter entero es su propio radical. También es el radical que se encuentra abajo en 学.",
+    "source": "https://www.kanjipedia.jp/kanji/0002696200",
+    "components": [
+      [
+        "子",
+        "Silueta de un niño pequeño",
+        "Radical de diccionario de 子"
+      ]
+    ]
+  },
+  "学": {
+    "rad": "子",
+    "loc": "子 es el radical de clasificación en la parte inferior. 冖 y los tres trazos superiores son componentes gráficos.",
+    "source": "https://www.kanjipedia.jp/kanji/0000923700",
+    "components": [
+      [
+        "⺍",
+        "Tres trazos superiores",
+        "Componente visual de 学"
+      ],
+      [
+        "冖",
+        "Cubierta o techo",
+        "Radical n.º 14 en otros caracteres; aquí es un componente."
+      ],
+      [
+        "子",
+        "Niño; hijo",
+        "Radical de diccionario de 学"
+      ]
+    ]
+  },
+  "生": {
+    "rad": "生",
+    "loc": "El kanji entero es su propio radical. La asociación con un brote es una ayuda visual; la figura no se clasifica bajo 土.",
+    "source": "https://www.kanjipedia.jp/kanji/0003833400",
+    "components": [
+      [
+        "",
+        "Brotes que sobresalen de la línea del suelo",
+        "Componente visual de 生"
+      ],
+      [
+        "",
+        "Vertical y horizontales de la base",
+        "Componente visual de 生"
+      ]
+    ]
+  },
+  "先": {
+    "rad": "儿",
+    "loc": "儿 son las piernas inferiores y el radical de clasificación. La parte superior completa la forma.",
+    "source": "https://www.kanjipedia.jp/kanji/0004040100",
+    "components": [
+      [
+        "",
+        "Forma superior que recuerda una huella o dirección",
+        "Componente visual de 先"
+      ],
+      [
+        "儿",
+        "Piernas; parte inferior de una persona",
+        "Radical de diccionario de 先"
+      ]
+    ]
+  },
+  "何": {
+    "rad": "人",
+    "loc": "亻 es la variante izquierda del radical 人, llamada にんべん. 可 es un componente distinto; 口 dentro de 可 no es el radical principal.",
+    "source": "https://j-nihongo.com/en/kanji/%E4%BD%95/",
+    "components": [
+      [
+        "亻",
+        "Persona, variante izquierda de 人",
+        "Radical de diccionario de 何"
+      ],
+      [
+        "可",
+        "Componente derecho; contiene 口",
+        "Componente visual de 何"
       ]
     ]
   }
