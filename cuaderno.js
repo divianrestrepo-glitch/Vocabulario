@@ -22,7 +22,7 @@ function initLearnedNotebook(lessons) {
   label.textContent = total === 1 ? "1 palabra dominada" : total + " palabras dominadas";
   body.hidden = !lessons.length;
   empty.hidden = Boolean(lessons.length);
-  picker.replaceChildren(...lessons.map((lesson,index) => new Option(lesson.title,String(index))));
+  picker.replaceChildren(...lessons.map((lesson,index) => new Option(lesson.label,String(index))));
 
   function render() {
     const {title:lessonTitle,cards} = lessons[page];

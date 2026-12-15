@@ -11,8 +11,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&amp;family=DM+Sans:wght@400;500;700&amp;display=swap">
 <script src="tema.js"></script>
-<link rel="stylesheet" href="estilos.css?v=1.13.17">
-<script src="version.js?v=1.13.18" defer></script>
+<link rel="stylesheet" href="estilos.css?v=1.13.19">
+<script src="version.js?v=1.13.19" defer></script>
 <script src="meguru.js" defer></script>
 </head>
 <body class="study">
@@ -261,7 +261,7 @@
         <label for="notebook-lesson">Ir a la lección</label>
         <select id="notebook-lesson"></select>
       </div>
-      <div id="notebook-scroll" class="notebook-scroll">
+      <div id="notebook-scroll" class="notebook-scroll" tabindex="0" role="region" aria-labelledby="notebook-sheet-title">
         <article id="notebook-sheet" class="notebook-sheet" aria-labelledby="notebook-sheet-title">
           <h3 id="notebook-sheet-title"></h3>
           <ul id="notebook-words" class="notebook-words"></ul>
@@ -302,7 +302,7 @@
 <script src="rondas.js?v=1.13.6"></script>
 <script src="respuestas.js?v=1.13.13"></script>
 <script src="progreso.js"></script>
-<script src="cuaderno.js?v=1.13.17"></script>
+<script src="cuaderno.js?v=1.13.19"></script>
 <script>
 const byId = id => document.getElementById(id);
 const fields = Object.fromEntries("exercise stage round focus-label prompt word usage-hint scene visual mnemonic-back mnemonic-term mnemonic-note mnemonic-use mnemonic-parts mnemonic-controls flip form answer-label answer check reveal feedback result reading meaning usage-detail continue next done done-title done-description difficult-words advance advance-lesson retry-note count bar round-progress round-count round-bar save-note lesson help confetti round-fanfare".split(" ").map(id => [id,byId(id)]));
@@ -888,7 +888,7 @@ if (requestedMode === "progreso" && !lesson) {
   const learnedLessons = minnaTopics.flatMap((_,index) => {
     const number = index + 1;
     const cards = decks[number].filter(card => stageOf(card) === 3);
-    return cards.length ? [{title:minnaLessonTitle(number),cards}] : [];
+    return cards.length ? [{label:"Lección " + number,title:minnaLessonTitle(number),cards}] : [];
   });
   initLearnedNotebook(learnedLessons);
   window.addEventListener("pageshow",event => {
