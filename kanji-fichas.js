@@ -14199,6 +14199,721 @@ Object.assign(DICTIONARY_RADICAL_BY_KANJI,{
     ]
   }
 });
+/* Lección 19: trazos de KanjiVG (CC BY-SA 3.0); referencias de lectura y radicales en Kanjipedia y en la lista de kanji de uso común de la Agencia de Asuntos Culturales de Japón. Mnemotecnias propias. */
+Object.assign(KANJIVG_STROKES,{"山":{"paths":["M52.49,15.5c1.38,1.38,2.26,3.5,2.26,5.75c0,0.75-0.22,58.3-0.25,59.25","M21.49,54.5c0.88,0.88,1.39,2.25,1.26,3.75c-0.58,6.99-1,16-2.5,23c-0.7,3.26,0.11,4,2,3.75c17-2.25,47.12-5.12,65.5-6","M89.24,49c0.94,0.94,1.64,2.38,1.51,4.25c-0.25,3.68-1.83,20.3-2.55,28.77c-0.22,2.64-0.39,4.51-0.45,4.98"],"sha":"b96bdc8f90ba236d5fa43b6e6bfa5ab23bb47c13","source":"kanji/05c71.svg"},"川":{"paths":["M27.22,25.68c0.91,1.57,1.18,3.45,1.19,5.37C28.5,43.5,28.5,69,17.39,84.15","M53.75,23.63c0.94,0.94,1.41,2.37,1.41,3.9c0,0.58-0.01,28.48-0.08,41.71c-0.02,3.31-0.04,5.74-0.06,6.63","M85.56,15.63c1.09,1.09,1.76,2.62,1.76,4.25c0,0.74,0.23,46.86,0.09,66.12c-0.03,4.31-0.06,7.61-0.09,8.63"],"sha":"7ca55b3beda3b3c43ffcde8d006b506a29707875","source":"kanji/05ddd.svg"},"林":{"paths":["M11,40.75c0.75,0.25,3.01,0.42,5,0.25c5.88-0.5,15.5-1.38,24-2.5c1.98-0.26,3.25-0.25,4.5,0","M30.75,15.75c1.12,1.12,1.75,2.75,1.75,4.75c0,5,0.07,45.73-0.12,65.5c-0.04,4.18-0.08,7.16-0.13,8.25","M31.25,40.5c0,1.62-0.55,3.41-1.05,4.59C26.09,54.68,18.62,67,11.25,73.5","M35.25,48.75c3.5,2,7.25,6,9.25,9.5","M50.62,37.39c0.94,0.34,2.96,0.59,5.44,0.34c8.2-0.84,18.68-2.6,27.97-3.04c2.49-0.12,4.65-0.34,6.21,0","M67,13.5c1.25,1.25,1.75,3,1.75,4.5c0,0.85,0.07,47.55-0.12,67.75c-0.04,4.32-0.08,7.4-0.13,8.5","M68,38.25c0,1-0.64,2.87-1.39,4.58C61.25,55,55.38,66.38,45.5,77","M69.5,37.75c6.62,12.62,15.94,25.68,22.32,32.52c1.78,1.91,4.12,4.6,6.68,5.48"],"sha":"fe000bcd841959a8117dbaa108ec72c570121794","source":"kanji/06797.svg"},"森":{"paths":["M30.12,23.67c0.87,0.24,4.4,0.62,6.7,0.33c11.37-1.4,20.02-2,36.05-3.21c2.32-0.18,2.92-0.24,4.37,0","M52.75,10C53.5,10.75,54,11.75,54,13.16c0,4.34,0.06,22-0.15,31.6c-0.03,1.48-0.07,2.69-0.1,3.5","M51.5,22.9c0,1.1-0.27,1.78-0.81,2.41C43,34.25,31.34,41.69,20.5,45.5","M56,24.4c5.25,4.35,22.25,15.35,29.03,17.6c1.77,0.59,3.07,1.25,4.72,1.5","M12.46,61.06c0.77,0.22,3.1,0.42,5.14,0.25c6.65-0.56,15.15-1.69,23.13-2.49c2.04-0.21,3.85-0.42,5.13-0.2","M32.61,46.29c0.86,0.86,1.42,1.96,1.42,3.16c0,0.79,0.06,31.46-0.14,44.06c-0.03,2.17-0.07,3.78-0.1,4.6","M33.07,60.68c0,1.2-0.44,2.02-1.04,3.12C28,71.12,19.75,83,13.5,88","M37.61,67.19c2.08,1.43,4.69,4.07,6.51,6.31","M52.28,59.98c1.72,0.14,2.82,0.09,4.54-0.08c8.93-0.91,17.81-1.66,26.47-2.43c2.01-0.18,3.77-0.22,5.04,0","M68.12,42.75c1.07,1.06,1.42,2.62,1.42,3.91c0,0.8,0.06,35.28-0.15,48.09c-0.03,2.01-0.06,3.49-0.1,4.25","M67.84,59.75c0,1-0.19,1.62-0.81,2.87c-4.52,9.22-14.61,21.74-21.78,26.14","M69.77,58.93c7.05,10.52,18.34,24.02,24.07,28.17c1.63,1.18,2.55,2,3.92,2.4"],"sha":"f3a7a897cd9609b9b96cdecd118b9d876052af42","source":"kanji/068ee.svg"},"空":{"paths":["M52.29,12c0.96,0.75,1.7,2,1.7,3.64c0,3.36-0.08,7.61-0.08,10.67","M27.07,27.75c0,3.34-1.57,8.5-4.63,15.25","M27.65,30c18.85-2.75,40.6-5.12,52.95-5.75c9.9-0.5,4.15,5-0.6,8.75","M41.51,39c0.24,1.5-0.01,2.38-0.67,3.76C38.17,48.4,33.38,55.88,25,61.25","M59.76,32.97c0.94,1.02,1.43,2.47,1.49,4.03c0.12,3.47,0.06,6.75,0.06,9.48c0,5.77,1.69,7.33,11.45,7.33c5.5,0,10.54-1.04,12.25-1.56","M32.29,68.97c2.46,1.03,5.63,0.46,7.97,0.22c7.7-0.76,18.13-2.01,27.36-2.76c2.53-0.21,5.16-0.53,7.62,0.32","M53.08,70.45c0.67,0.8,0.96,2.05,0.96,3.5c0,5.56-0.1,14.66-0.1,16.3","M19.5,92.55c3.17,1.27,6.19,1,9.52,0.7c13.57-1.2,37.71-3.53,54.11-4.35c3.19-0.16,6.33-0.28,9.37,0.9"],"sha":"fac7070ec2a0691d09d1672c81dba429277d63fb","source":"kanji/07a7a.svg"},"海":{"paths":["M20.38,14.75c3.31,1.47,8.54,6.05,9.37,8.34","M14.75,39.5c3.79,1.15,9.8,4.72,10.75,6.5","M13.75,89.21C16,90,17.06,89.57,18,87.95c2.75-4.7,5.5-10.45,8-16.45","M53,11c0.12,1.68-0.19,3.03-0.83,4.57C49.7,21.44,43.05,31.26,37.75,37","M51.13,24.03c0.94,0.29,3.67,0.41,4.6,0.29c7.65-0.94,18.52-3.07,26.02-4.84c1.51-0.36,3.5-0.36,4.29-0.21","M48.96,36.12C50,37,50.5,38.25,49.75,42.25C47.86,52.35,42.98,67.88,40,73c-1.75,3-0.5,4.43,1.5,4.5c14.75,0.5,31.22,2.68,44.24,10c2.04,1.15,3.97,2.39,5.76,3.75","M50.78,37.57c6.97-0.07,24.47-2.7,30.7-3.57c2.51-0.35,3.96,0.99,3.79,3.12C84,52.75,77.33,84.33,73.95,92.43c-2.95,7.07-6.12,0.35-7.12-0.77","M64.75,39.75c0.88,0.88,1.22,2.74,1,4c-1.5,8.5-5.5,25.75-8.25,33.75","M30.63,58.98c1.85,0.45,5.24,0.61,7.09,0.45c16.91-1.43,37.36-3.68,55.69-4.15c3.08-0.08,4.93,0.21,6.47,0.44"],"sha":"0de19edb9a777046eaa8cba9e8f1a346e7ffdfc7","source":"kanji/06d77.svg"},"化":{"paths":["M37.25,20.25c0.24,1.93-0.07,4.46-0.83,6.12c-4.89,10.56-11.58,20.95-22.79,33.79","M29.03,44.25c0.97,1.38,1.26,2.98,1.26,4.25c0,12.12,0.1,28.67-0.17,40C30.05,91.52,30,94.11,30,96","M89.25,29.25c0,1.66-0.79,2.93-2.25,4.5c-4.62,4.98-15.38,12.5-25.5,15.98","M56.75,15.25c1.25,1,1.75,2.65,1.75,4.21c0,3.66,0.07,36.46,0.07,54.49c0,19.3,1.18,19.87,18.93,19.87c16.25,0,17.75-1.7,17.75-11.57"],"sha":"776478c0d649cc06d43c580e5b3cee3764009023","source":"kanji/05316.svg"},"花":{"paths":["M17,29.77c3,0.73,6.35,0.54,9.37,0.29c16.22-1.35,36.31-4.64,56.76-4.79c2.4-0.02,4.77,0.04,7.12,0.51","M32.25,16c1.25,0.5,2.25,1.62,2.5,2.75c1.33,5.97,4.86,19.92,5,20.75","M71.25,12.5c0.42,1.18,0.47,3.05,0,4.5c-2.19,6.77-6.14,19.12-6.75,20.75","M38.25,48.25c0.25,1.75-0.37,3.31-0.98,4.44C33.25,60,24.8,69.67,19.5,74.5","M30.75,65.5c0.75,1,1.12,1.97,1.12,3c0,6.64-0.08,16.47-0.11,24c-0.01,1.96-0.01,3.82-0.01,5.5","M84.25,50.25c-0.12,1.62-0.84,2.87-2,3.75c-4.62,3.5-11,6.75-19,9.75","M58.25,43.75c1.06,1.06,1.5,2.5,1.5,4.75c0,2.96-0.22,20.59-0.22,31.25C59.53,93,63,94.15,77,94.15c16.25,0,18-2.65,18-11.15"],"sha":"9008ab72ccb80d7a267ddf1e0a246274c710790a","source":"kanji/082b1.svg"}});
+Object.assign(KANJI_DETAILS,{
+  "山": {
+    "parts": [
+      [
+        "山",
+        "Tres cumbres sobre una base"
+      ]
+    ],
+    "primary": "やま",
+    "on": "さん",
+    "kun": "やま",
+    "other": [
+      [
+        "さん",
+        "富士山, monte Fuji. 登山, ascenso de montaña."
+      ]
+    ],
+    "usage": "山 (やま) se usa como sustantivo. En nombres de montañas la lectura depende del nombre completo. 富士山 se lee ふじさん y 浅間山 se lee あさまやま.",
+    "meaningMemo": "Mira la silueta como tres cumbres. La línea del centro forma el pico más alto.",
+    "readingMemo": "Imagina a una persona en la cima que exclama «¡YA llegué, MAmá!». La exclamación y el comienzo de mamá te dan dos moras.",
+    "hint": "Recuerda la exclamación y a quién llama la persona al coronar la cima.",
+    "examples": [
+      [
+        "山道",
+        "やまみち",
+        "sendero de montaña"
+      ],
+      [
+        "山登り",
+        "やまのぼり",
+        "excursión de montaña"
+      ],
+      [
+        "登山",
+        "とざん",
+        "ascenso de montaña"
+      ],
+      [
+        "火山",
+        "かざん",
+        "volcán"
+      ],
+      [
+        "山頂",
+        "さんちょう",
+        "cima"
+      ],
+      [
+        "山の上",
+        "やまのうえ",
+        "parte alta de la montaña"
+      ]
+    ]
+  },
+  "川": {
+    "parts": [
+      [
+        "川",
+        "Tres trazos que siguen la corriente"
+      ]
+    ],
+    "primary": "かわ",
+    "on": "せん",
+    "kun": "かわ",
+    "other": [
+      [
+        "せん",
+        "河川, ríos o cursos fluviales."
+      ],
+      [
+        "がわ",
+        "Aparece como variante sonora en 小川 y algunos nombres de ríos."
+      ]
+    ],
+    "usage": "川 (かわ) es la palabra habitual para río. En compuestos como 小川 (おがわ) y 川岸 (かわぎし) conviene aprender el sonido de la palabra entera. 川岸 conserva かわ al principio.",
+    "meaningMemo": "Imagina tres líneas de agua que fluyen en paralelo. El primer trazo se abre a la izquierda.",
+    "readingMemo": "Imagina a una persona en CAsa que mira el río y dice «¡WAu!». Los sonidos marcados te dan dos moras.",
+    "hint": "Recupera el lugar desde donde mira el agua y la exclamación que usa.",
+    "examples": [
+      [
+        "川岸",
+        "かわぎし",
+        "orilla del río"
+      ],
+      [
+        "川辺",
+        "かわべ",
+        "ribera"
+      ],
+      [
+        "川下",
+        "かわしも",
+        "río abajo"
+      ],
+      [
+        "川上",
+        "かわかみ",
+        "río arriba"
+      ],
+      [
+        "河川",
+        "かせん",
+        "ríos o cursos fluviales"
+      ],
+      [
+        "川の水",
+        "かわのみず",
+        "agua del río"
+      ]
+    ]
+  },
+  "林": {
+    "parts": [
+      [
+        "木",
+        "Árbol del lado izquierdo"
+      ],
+      [
+        "木",
+        "Árbol del lado derecho"
+      ]
+    ],
+    "primary": "はやし",
+    "on": "りん",
+    "kun": "はやし",
+    "other": [
+      [
+        "りん",
+        "林業, actividad forestal. 森林, bosque o masa forestal."
+      ]
+    ],
+    "usage": "林 (はやし) designa una arboleda o un terreno con árboles. 森 (もり) suele evocar una extensión más frondosa. La diferencia sirve como imagen de estudio y el uso depende del contexto.",
+    "meaningMemo": "Coloca dos árboles lado a lado. Compáralos con los tres que verás en 森.",
+    "readingMemo": "Al ver dos árboles, imagina que dices «HAy YA dos; ¡SHH!». Toma el inicio de las dos primeras palabras, pronuncia la h de la primera y aproxima el último sonido a shi.",
+    "hint": "Recuerda las dos palabras del inicio de la escena y el gesto de pedir silencio. Son tres moras.",
+    "examples": [
+      [
+        "林",
+        "はやし",
+        "arboleda"
+      ],
+      [
+        "森林",
+        "しんりん",
+        "bosque o masa forestal"
+      ],
+      [
+        "山林",
+        "さんりん",
+        "bosque o terreno forestal de montaña"
+      ],
+      [
+        "竹林",
+        "ちくりん",
+        "bosque de bambú"
+      ],
+      [
+        "密林",
+        "みつりん",
+        "bosque denso"
+      ],
+      [
+        "林の中",
+        "はやしのなか",
+        "dentro de la arboleda"
+      ]
+    ]
+  },
+  "森": {
+    "parts": [
+      [
+        "木",
+        "Árbol superior"
+      ],
+      [
+        "木",
+        "Árbol inferior izquierdo"
+      ],
+      [
+        "木",
+        "Árbol inferior derecho"
+      ]
+    ],
+    "primary": "もり",
+    "on": "しん",
+    "kun": "もり",
+    "other": [
+      [
+        "しん",
+        "森林, bosque o masa forestal."
+      ]
+    ],
+    "usage": "森 (もり) es habitual al hablar de un bosque. 森林 (しんりん) es frecuente en descripciones del entorno y en vocabulario forestal.",
+    "meaningMemo": "Los tres árboles parecen ocupar toda la tarjeta. Usa la imagen de un bosque frondoso para distinguirlo de 林.",
+    "readingMemo": "Imagina que encuentras MOras entre los árboles y RIes al verlas. Toma el comienzo de ambas palabras para recordar las dos moras.",
+    "hint": "Recuerda el fruto que aparece en la escena y lo que haces al encontrarlo.",
+    "examples": [
+      [
+        "森",
+        "もり",
+        "bosque"
+      ],
+      [
+        "森の中",
+        "もりのなか",
+        "dentro del bosque"
+      ],
+      [
+        "森へ行く",
+        "もりへいく",
+        "ir al bosque"
+      ],
+      [
+        "森林公園",
+        "しんりんこうえん",
+        "parque forestal"
+      ],
+      [
+        "森林火災",
+        "しんりんかさい",
+        "incendio forestal"
+      ],
+      [
+        "深い森",
+        "ふかいもり",
+        "bosque profundo"
+      ]
+    ]
+  },
+  "空": {
+    "parts": [
+      [
+        "穴",
+        "Cavidad o abertura arriba"
+      ],
+      [
+        "工",
+        "Forma de 工 en la base"
+      ]
+    ],
+    "primary": "そら",
+    "on": "くう",
+    "kun": "そら・から・あ（く）・あ（ける）・す（く）",
+    "other": [
+      [
+        "くう",
+        "空気, aire. 空港, aeropuerto."
+      ],
+      [
+        "から",
+        "空の箱, caja vacía."
+      ],
+      [
+        "あ（く）・あ（ける）・す（く）",
+        "席が空く (あく), quedar libre un asiento. 電車が空く (すく), ir quedando menos lleno el tren."
+      ]
+    ],
+    "usage": "空 (そら) es el cielo. 空 (から) expresa que algo está vacío, como en 空の箱. 空く puede leerse あく para un hueco que queda libre o すく cuando disminuye la ocupación; aprende esas lecturas en frases.",
+    "meaningMemo": "Imagina abrir un hueco sobre un taller para ver el espacio abierto. La imagen une la idea de cielo y de espacio vacío.",
+    "readingMemo": "Imagina que miras un cielo con SOL y RAYOS. Toma el comienzo de ambas palabras, sin sus consonantes finales.",
+    "hint": "Recuerda de dónde viene la luz en la escena y qué se dibuja alrededor.",
+    "examples": [
+      [
+        "空港",
+        "くうこう",
+        "aeropuerto"
+      ],
+      [
+        "青空",
+        "あおぞら",
+        "cielo azul"
+      ],
+      [
+        "夜空",
+        "よぞら",
+        "cielo nocturno"
+      ],
+      [
+        "空の箱",
+        "からのはこ",
+        "caja vacía"
+      ],
+      [
+        "空っぽ",
+        "からっぽ",
+        "completamente vacío"
+      ],
+      [
+        "席が空く",
+        "せきがあく",
+        "quedar libre un asiento"
+      ]
+    ]
+  },
+  "海": {
+    "parts": [
+      [
+        "氵",
+        "Agua a la izquierda"
+      ],
+      [
+        "毎",
+        "Forma de 毎 a la derecha"
+      ]
+    ],
+    "primary": "うみ",
+    "on": "かい",
+    "kun": "うみ",
+    "other": [
+      [
+        "かい",
+        "海外, el extranjero. 海岸, costa. 海水, agua de mar."
+      ]
+    ],
+    "usage": "海 (うみ) se usa al hablar del mar. En palabras como 海岸 y 海外 se lee かい. 海外 se emplea para hablar del extranjero desde la perspectiva del país de referencia.",
+    "meaningMemo": "Con las tres gotas de 氵 junto a 毎, imagina que todos los días miras la misma gran extensión de agua.",
+    "readingMemo": "Imagina que al ver las olas dices «¡UH, MIra!». La interjección y el inicio del verbo aproximan las dos moras.",
+    "hint": "Recuerda qué exclamas al ver las olas y cómo pides a otra persona que mire.",
+    "examples": [
+      [
+        "海",
+        "うみ",
+        "mar"
+      ],
+      [
+        "海岸",
+        "かいがん",
+        "costa"
+      ],
+      [
+        "海水",
+        "かいすい",
+        "agua de mar"
+      ],
+      [
+        "北海道",
+        "ほっかいどう",
+        "Hokkaidō"
+      ],
+      [
+        "海の中",
+        "うみのなか",
+        "en el mar o bajo el agua"
+      ],
+      [
+        "海へ行く",
+        "うみへいく",
+        "ir al mar"
+      ]
+    ]
+  },
+  "化": {
+    "parts": [
+      [
+        "亻",
+        "Persona a la izquierda"
+      ],
+      [
+        "匕",
+        "Forma semejante a 匕 a la derecha"
+      ]
+    ],
+    "primary": "か",
+    "on": "か・け",
+    "kun": "ば（ける）・ば（かす）",
+    "other": [
+      [
+        "け",
+        "化粧, maquillaje."
+      ],
+      [
+        "ば（ける）・ば（かす）",
+        "化ける, transformarse o tomar otra apariencia. 化かす, engañar o embaucar."
+      ]
+    ],
+    "usage": "化 aparece en palabras que expresan cambio, como 変化 y 進化. Como sufijo, ～化 indica transformación o un proceso, como デジタル化. En 化ける, el kanji se lee ば y el verbo completo significa transformarse o tomar otra apariencia.",
+    "meaningMemo": "Imagina a una persona que entra al camerino y sale con otra apariencia. Las dos siluetas te recuerdan el cambio.",
+    "readingMemo": "Imagina que todo CAMBIA en el CAMERINO. El inicio de la primera palabra te da una sola mora.",
+    "hint": "Recuerda el verbo de lo que le ocurre a la persona al entrar al camerino.",
+    "examples": [
+      [
+        "変化",
+        "へんか",
+        "cambio"
+      ],
+      [
+        "進化",
+        "しんか",
+        "evolución"
+      ],
+      [
+        "化学",
+        "かがく",
+        "química"
+      ],
+      [
+        "化ける",
+        "ばける",
+        "transformarse"
+      ],
+      [
+        "お化け",
+        "おばけ",
+        "fantasma o aparición"
+      ],
+      [
+        "化粧",
+        "けしょう",
+        "maquillaje"
+      ],
+      [
+        "デジタル化",
+        "でじたるか",
+        "digitalización"
+      ]
+    ]
+  },
+  "花": {
+    "parts": [
+      [
+        "艹",
+        "Hierba o vegetación en la parte superior"
+      ],
+      [
+        "化",
+        "Componente que orienta la lectura on"
+      ]
+    ],
+    "primary": "はな",
+    "on": "か",
+    "kun": "はな",
+    "other": [
+      [
+        "か",
+        "花壇, parterre. 花瓶, florero."
+      ],
+      [
+        "ばな",
+        "Variante sonora en 草花 y 生け花."
+      ]
+    ],
+    "usage": "花 (はな) significa flor. En 花見 se conserva はな; en 草花 la consonante inicial se vuelve sonora (ばな). 花火 se aprende como palabra completa y significa fuegos artificiales.",
+    "meaningMemo": "Imagina que entre la hierba aparece un brote que cambia y se abre. 艹 te sitúa entre plantas y 化 te recuerda el cambio de la escena.",
+    "readingMemo": "Imagina que ANA se acerca a oler un ramo. El nombre aproxima las dos moras; añade el soplo inicial de h en japonés.",
+    "hint": "Recuerda quién huele el ramo y añade un soplo al principio de su nombre.",
+    "examples": [
+      [
+        "花",
+        "はな",
+        "flor"
+      ],
+      [
+        "花火",
+        "はなび",
+        "fuegos artificiales"
+      ],
+      [
+        "花瓶",
+        "かびん",
+        "florero"
+      ],
+      [
+        "花壇",
+        "かだん",
+        "parterre"
+      ],
+      [
+        "草花",
+        "くさばな",
+        "hierbas y flores"
+      ],
+      [
+        "生け花",
+        "いけばな",
+        "arte japonés del arreglo floral"
+      ],
+      [
+        "桜の花",
+        "さくらのはな",
+        "flor de cerezo"
+      ]
+    ]
+  }
+});
+Object.assign(DICTIONARY_RADICALS,{
+  "山": {
+    "n": 46,
+    "strokes": 3,
+    "name": "やま・やまへん",
+    "roman": "yama / yamahen",
+    "meaning": "Montaña",
+    "description": "La forma independiente recuerda varios picos. Aparece en distintas posiciones dentro de otros caracteres.",
+    "examples": [
+      [
+        "岩",
+        "roca"
+      ],
+      [
+        "峰",
+        "pico"
+      ],
+      [
+        "岸",
+        "orilla"
+      ],
+      [
+        "島",
+        "isla"
+      ]
+    ]
+  },
+  "巛": {
+    "n": 47,
+    "strokes": 3,
+    "name": "まがりがわ・かわ",
+    "roman": "magarigawa / kawa",
+    "meaning": "Río · corriente",
+    "description": "La forma curva 巛 y la forma 川 pertenecen al mismo radical.",
+    "examples": [
+      [
+        "川",
+        "río"
+      ],
+      [
+        "州",
+        "estado o provincia"
+      ]
+    ]
+  },
+  "穴": {
+    "n": 116,
+    "strokes": 5,
+    "name": "あな・あなかんむり",
+    "roman": "ana / anakanmuri",
+    "meaning": "Hueco · cavidad",
+    "description": "Suele ocupar la parte superior. Se asocia a menudo con cavidades, aberturas o espacios.",
+    "examples": [
+      [
+        "穴",
+        "agujero"
+      ],
+      [
+        "窓",
+        "ventana"
+      ],
+      [
+        "窟",
+        "cueva"
+      ],
+      [
+        "突",
+        "empujar o irrumpir"
+      ]
+    ]
+  },
+  "艸": {
+    "n": 140,
+    "strokes": 6,
+    "name": "くさ・くさかんむり",
+    "roman": "kusa / kusakanmuri",
+    "meaning": "Hierba · vegetación",
+    "description": "La forma completa tiene seis trazos. Su variante habitual arriba, 艹, se escribe con tres trazos en 花.",
+    "examples": [
+      [
+        "草",
+        "hierba"
+      ],
+      [
+        "茶",
+        "té"
+      ],
+      [
+        "葉",
+        "hoja"
+      ],
+      [
+        "薬",
+        "medicina"
+      ]
+    ]
+  }
+});
+Object.assign(DICTIONARY_RADICAL_BY_KANJI,{
+  "山": {
+    "rad": "山",
+    "loc": "El carácter completo constituye el radical.",
+    "components": [
+      [
+        "山",
+        "Tres cumbres sobre una base",
+        "Aquí se encuentra el radical de diccionario."
+      ]
+    ]
+  },
+  "川": {
+    "rad": "巛",
+    "loc": "川 es una de las formas del radical 巛. El carácter completo se clasifica con ese radical.",
+    "source": "https://www.kanjipedia.jp/kanji/0004033800",
+    "components": [
+      [
+        "川",
+        "Tres trazos que siguen la corriente",
+        "Aquí se encuentra el radical de diccionario."
+      ]
+    ]
+  },
+  "林": {
+    "rad": "木",
+    "loc": "El radical es el 木 izquierdo. El segundo 木 completa el carácter.",
+    "source": "https://www.kanjipedia.jp/kanji/0007198600",
+    "components": [
+      [
+        "木",
+        "Árbol del lado izquierdo",
+        "Aquí se encuentra el radical de diccionario."
+      ],
+      [
+        "木",
+        "Árbol del lado derecho",
+        "Componente visual."
+      ]
+    ]
+  },
+  "森": {
+    "rad": "木",
+    "loc": "El radical es 木. En el dibujo, un árbol queda arriba y dos abajo.",
+    "source": "https://www.kanjipedia.jp/kanji/0003641700",
+    "components": [
+      [
+        "木",
+        "Árbol superior",
+        "Aquí se encuentra el radical de diccionario."
+      ],
+      [
+        "木",
+        "Árbol inferior izquierdo",
+        "Componente visual."
+      ],
+      [
+        "木",
+        "Árbol inferior derecho",
+        "Componente visual."
+      ]
+    ]
+  },
+  "空": {
+    "rad": "穴",
+    "loc": "穴 es el radical superior. 工 ocupa la parte inferior.",
+    "source": "https://www.kanjipedia.jp/kanji/0001680900",
+    "components": [
+      [
+        "穴",
+        "Cavidad o abertura arriba",
+        "Aquí se encuentra el radical de diccionario."
+      ],
+      [
+        "工",
+        "Forma de 工 en la base",
+        "Componente visual."
+      ]
+    ]
+  },
+  "海": {
+    "rad": "水",
+    "loc": "El radical 水 aparece a la izquierda como 氵, de tres trazos. La parte derecha se escribe como en 毎.",
+    "source": "https://www.kanjipedia.jp/kanji/0000784700",
+    "components": [
+      [
+        "氵",
+        "Agua a la izquierda",
+        "Aquí se encuentra el radical de diccionario."
+      ],
+      [
+        "毎",
+        "Forma de 毎 a la derecha",
+        "Componente visual."
+      ]
+    ]
+  },
+  "化": {
+    "rad": "人",
+    "loc": "El radical es 人, escrito 亻 en el lado izquierdo. 匕 representa la forma visual de la derecha.",
+    "components": [
+      [
+        "亻",
+        "Persona a la izquierda",
+        "Aquí se encuentra el radical de diccionario."
+      ],
+      [
+        "匕",
+        "Forma semejante a 匕 a la derecha",
+        "Componente visual."
+      ]
+    ]
+  },
+  "花": {
+    "rad": "艸",
+    "loc": "El radical 艸 se escribe como 艹 en la parte de arriba. 化 queda debajo.",
+    "components": [
+      [
+        "艹",
+        "Hierba o vegetación en la parte superior",
+        "Aquí se encuentra el radical de diccionario."
+      ],
+      [
+        "化",
+        "Componente que orienta la lectura on",
+        "Componente visual."
+      ]
+    ]
+  }
+});
+
 function detailData(i){return KANJI_DETAILS[i.k]||{parts:[[i.k,i.parts]],primary:i.read.split(" / ")[0],on:"",kun:"",usage:"Aprende la lectura en palabras reales.",meaningMemo:i.memo,readingMemo:READING_CUES[i.id]?.[0]||"",hint:READING_CUES[i.id]?.[1]||"",examples:i.extra?[i.extra]:[]};}
 
 function strokeDiagram(paths, step, animated=false){
