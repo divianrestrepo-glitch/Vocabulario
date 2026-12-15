@@ -16483,6 +16483,689 @@ Object.assign(DICTIONARY_RADICAL_BY_KANJI,{
   }
 });
 
+/* Lección 22: trazos de KanjiVG (CC BY-SA 3.0); referencias de lectura y radicales en Kanjipedia. Mnemotecnias originales. */
+Object.assign(KANJIVG_STROKES,{"茶":{"paths":["M18.5,27.02c2.2,0.53,4.76,0.73,6.96,0.53C41.88,26,68,23.62,82.68,23.01c3.66-0.15,5.87,0.25,7.7,0.51","M36.75,15.5c1.05,1.18,1.51,1.78,1.76,3.44c1.05,6.91,1.94,13.8,2.24,16.31","M67.75,12.25c0.41,1.59,0.43,2.77,0.06,4.37c-1.62,7.05-2.18,9.88-4.06,18.13","M51.5,34.75c0.35,1.84-0.35,3.08-1.28,4.64c-4.89,8.2-14.99,21.54-32.97,31.11","M52.5,38.25c5.9,4.37,23.65,17.47,32.05,23.16c3.11,2.1,5.98,3.44,9.7,4.09","M34.53,68.21c1.1,0.15,4.05,0.54,6.95,0.19c7.4-0.9,18.9-2.4,28.02-3.17c2.9-0.24,3.66-0.15,5.48,0","M52.32,53.94c1.18,1.31,1.81,3.06,1.81,6.15c0,0.46,0,19.56-0.06,30.66c-0.02,3.5-0.05,6.13-0.08,7","M38.52,79.14c0.11,1-0.1,1.94-0.64,2.8c-1.7,3.35-6.13,7.94-12.38,12.31","M68.5,78.75c4.79,2.51,12.36,10.32,13.56,14.22"],"sha":"96b1bc1b2460dd3f65d897c00dc7e0e001d53fd1","source":"kanji/08336.svg"},"予":{"paths":["M28.48,15.91c1.77,0.71,3.56,0.98,5.28,0.71c3.39-0.53,32.66-4.34,36.24-4.87c3.58-0.53,4.81,2.25,2.67,4c-3.67,3-17.35,13.82-19.61,15.95","M43.38,26.38c3.35,1.46,12.01,7.06,13.59,10.88","M13.92,42.58c1.58,0.79,4.83,1.17,7.92,0.92c6.02-0.49,59.83-6.04,64.5-6.67c4.52-0.6,5.93,1.27,3.18,4.36c-3.38,3.81-8.32,8.47-10.76,10.89","M52.67,43.92C53.94,45.19,55,47,55,48.5c0,2,0.08,38.67,0.08,42.33c0,12.67-7.46,2.54-9.67,0"],"sha":"e9217a676d9bf6d5e8fa773f8d41544422bcef87","source":"kanji/04e88.svg"},"野":{"paths":["M12.5,18.54c1.25,0.96,1.45,2.21,1.62,3.18c0.98,5.66,2.66,16.78,3.4,25.76c0.08,1,0.15,1.98,0.21,2.93","M15.03,20.17c10.69-1.68,25.59-3.93,31.58-4.62c2.5-0.29,3.63,1.82,3.4,3.34c-0.89,5.98-2.33,16.31-3.89,25.13c-0.23,1.31-0.45,2.06-0.65,3.21","M16.74,34.44c2.97-0.38,29.08-3.9,31.53-3.98","M17.7,48.43c6.57-0.22,18.7-2.92,27.77-3.37","M30.97,19.87c0.78,1.13,1.06,1.76,1.08,3.13c0.21,12.86,0.06,50.65,0.06,55.01","M15.75,62.75c1.72,0.5,3.79,0.44,4.95,0.25c7.75-1.25,14.9-3.05,23.1-4.25c1.7-0.25,3.83-0.25,5.45,0","M12.25,82.31c1.38,1.19,3.39,1.61,6.09,0.69c5.53-1.87,21.25-7.06,30.16-10","M57.51,16.84c2.11,0.66,4.23,0.51,6.25,0.19c7.36-1.16,19.6-3.31,21.94-3.78c2.6-0.52,3.74,1.71,2.19,3.42c-2.66,2.94-12.79,14.29-14.43,16.39","M63.88,28.5c2.86,1.21,10.28,5.85,11.62,9","M54.42,43.13c1.71,0.62,3.32,0.59,5.58,0.12c4.83-0.99,24.38-4.62,28.75-5.5c10.94-2.19,3.5,5.25-0.75,10.5","M73.51,48c1.12,1.12,1.57,2.38,1.57,4.41c0,2.04-0.31,35.1-0.31,38.84c0,10.75-7.08,1.18-9.5-0.52"],"sha":"fb60eed4a7aed6c22aa5296f7a29417fea01d28f","source":"kanji/091ce.svg"},"菜":{"paths":["M20,23.77c3,0.73,5.69,0.73,8.38,0.39c13.24-1.66,36.13-4.18,49.74-4.78c2.96-0.13,5.97-0.32,8.87,0.4","M37,12.75c0.88,0.88,1.84,2.11,2,3C40.12,22,41.25,27.5,41.75,30.5","M68.75,9c0.42,1.18,0.8,2.51,0.5,4C68.5,16.75,67,21.75,65,27.5","M58.62,28.5c0,0.6-0.33,1.49-0.77,1.93c-2.09,2.07-11.28,6.33-26.11,9.16","M30.77,45.83c2.13,1.51,6.01,6.71,6.54,9.06","M48.71,41.78c1.98,1.43,5.1,5.89,5.59,8.12","M75.35,35.75c0.05,0.43-0.06,1.14-0.35,1.74c-1.62,3.29-5.43,7.94-11.62,12.44","M22.75,65.43c1.35,0.3,4.65,0.64,8.22,0.3c11.66-1.11,33.16-3.73,45.68-4.47c3.57-0.21,5.99,0,8.23,0.3","M52.75,53.75c0.94,0.94,1.75,2.5,1.75,4c0,2.04,0.08,24.26,0.02,36.38c-0.01,2.75-0.02,4.99-0.02,6.37","M51.25,64.25c0,1.25-0.52,2.39-1.46,3.51C42.36,76.75,28.89,87.27,17.25,92","M55.5,65c4.13,3.01,20.22,15.6,28.09,21.35c2.58,1.89,4.91,3.27,8.29,4.27"],"sha":"856f3a7e009568f31947d3bbd75656a9e0a2137e","source":"kanji/083dc.svg"},"切":{"paths":["M11.5,43.98c1.05,0.3,2.98,0.42,4.01,0.3c7.74-0.91,15.49-3.54,22.67-5.54c1.66-0.46,3.45-0.65,4.32-0.5","M26.75,18.25c1,1,1.67,2.53,1.73,4.5c0.2,7.02-0.48,34.49-0.48,40C28,69.5,29,71,37.75,71c5.5,0,8.75-0.88,11.75-2","M52.75,29.75c2.39,1.02,5.02,0.94,7.48,0.57C70.75,28.75,83.75,26.5,91.5,25c4.45-0.86,6.62,0.88,6.25,5.5C96.68,43.74,92,73,85.5,86c-5.2,10.4-9.88,2.5-12.25,0","M68.25,36.62c0.45,1.33,0.35,3.15,0.11,4.91c-2.15,15.67-10,32.82-25.11,45.97"],"sha":"dfbce1a64d805d2aea2d70148b8328fc9d356daf","source":"kanji/05207.svg"},"作":{"paths":["M35.5,14c0.23,2.23-0.06,4.15-0.8,6.06C30,32.24,24.03,43.68,13.25,58.5","M27.66,40.75c1.09,1.12,1.78,3.48,1.78,4.73c0,12.54-0.16,30.2-0.31,42.02c-0.03,2.58-0.05,4.87-0.05,6.75","M60.75,12c0.37,1.5,0.19,3.75-0.37,5.27C57.25,25.75,52.29,38.23,44.31,47","M56.86,32.42c2.21,0.08,4.42,0.04,5.97-0.13c8.04-0.91,15.67-2.29,25.6-4.09c2.81-0.51,5.28-0.45,7.4-0.08","M68.35,34.21c1.1,1.1,1.62,2.73,1.62,4.09c0,6.33-0.17,37.69-0.22,53.95c-0.01,2.99-0.02,5.41-0.02,7","M72.75,52.78c5.12-0.59,10.5-1.4,15.75-2.29c1.61-0.27,3.4-0.12,4.22,0.02","M73.04,72.51c6.55-0.75,11.75-1.42,18.9-2.27c1.87-0.22,3.07-0.12,4.03,0.02"],"sha":"da9dea95a599d930c7da0111fd4d545f8fe1bdfe","source":"kanji/04f5c.svg"},"未":{"paths":["M30.13,30.77c2.62,0.48,5.01,0.34,7.25,0.03c10.24-1.4,24.97-3.2,34.89-4.19c2.11-0.21,4.61-0.24,6.45-0.01","M16.69,51.25c3.17,0.89,6.12,0.81,9.34,0.39c13.85-1.77,40.22-4.64,56.98-5.88c3.16-0.23,6.05-0.29,9.18,0.24","M52.66,11c1.17,1.17,1.92,2.62,1.92,4.25c0,5.16-0.03,55.71-0.04,77c0,3.47,0,6.16,0,7.75","M51.5,49.25c0,1.12-0.66,2.62-1.5,3.88C41.92,65.24,25.89,81.18,12.75,87.5","M56.12,49.75c5.62,6.25,20.25,20.5,30.33,28.93c2.53,2.11,5.04,3.82,8.42,5.07"],"sha":"7f62494de5342a8c268282b0e4afd6263dfa4605","source":"kanji/0672a.svg"},"味":{"paths":["M10.46,35.58c0.79,0.79,1.25,2.27,1.43,3.67c0.57,4.36,1.33,11.99,2.07,18.99c0.17,1.56,0.33,3.09,0.49,4.54","M12.64,37.37c4.54-0.72,13.77-2.2,18.75-2.73c3.08-0.32,4.74,1.14,4.01,4.27c-1.06,4.55-2.56,11.44-3.57,17.68","M14.17,58.88c3.12,0,10.34-0.95,15.96-1.42c1.54-0.13,2.95-0.22,4.13-0.25","M45.31,32.77c1.8,0.63,4.34,0.76,6.2,0.59c7.33-0.64,16.7-2.27,24.62-3.07c1.82-0.18,4.04-0.33,5.84,0.05","M40.13,51.5c2.36,0.73,5.09,0.73,7.5,0.38c8.62-1.26,23.37-3.03,36.12-4.3c2.47-0.25,5.16-0.29,7.63,0.17","M61.68,11.5c1.41,1.41,1.93,3.25,1.93,4.75c0,0.88-0.01,54.18-0.02,75.5c0,3.68,0,6.41,0,7.75","M61,51.12c0,1.97-0.91,3.63-1.98,5.21c-7.06,10.48-19.73,23.07-30.64,28.54","M64.65,50.62c3.78,5.82,16.49,19.94,23.74,26.88c2.02,1.93,3.61,3.5,6.36,4.75"],"sha":"db5c13dc07245b07dcf90732c73572d79da1f65d","source":"kanji/05473.svg"}});
+Object.assign(KANJI_DETAILS,{
+  "茶": {
+    "parts": [
+      [
+        "艹",
+        "Hierba en la parte superior"
+      ],
+      [
+        "𠆢",
+        "Dos trazos inclinados en el centro"
+      ],
+      [
+        "",
+        "Forma inferior parecida a 木"
+      ]
+    ],
+    "primary": "ちゃ",
+    "on": "ちゃ・さ",
+    "kun": "",
+    "other": [
+      [
+        "さ",
+        "茶道 (さどう), ceremonia o arte del té. 喫茶店 (きっさてん), cafetería tradicional."
+      ]
+    ],
+    "usage": "お茶 es la palabra habitual para pedir o hablar del té. En nombres como 緑茶 y 紅茶, 茶 se lee ちゃ. En 茶道 se suele encontrar さどう y también ちゃどう.",
+    "meaningMemo": "Imagina a una persona bajo las hojas, preparando una bebida caliente en un puesto de madera.",
+    "readingMemo": "Imagina que la taza hace un leve CHAsquido al tocar el plato. El inicio de chasquido te recuerda la única mora.",
+    "hint": "Recuerda el ruido que hizo la taza contra el plato. La lectura tiene una mora.",
+    "examples": [
+      [
+        "お茶",
+        "おちゃ",
+        "té"
+      ],
+      [
+        "紅茶",
+        "こうちゃ",
+        "té negro"
+      ],
+      [
+        "抹茶",
+        "まっちゃ",
+        "té verde matcha en polvo"
+      ],
+      [
+        "麦茶",
+        "むぎちゃ",
+        "infusión de cebada tostada"
+      ],
+      [
+        "茶色",
+        "ちゃいろ",
+        "marrón o café"
+      ],
+      [
+        "喫茶店",
+        "きっさてん",
+        "cafetería tradicional"
+      ],
+      [
+        "茶道",
+        "さどう／ちゃどう",
+        "ceremonia o arte del té"
+      ]
+    ]
+  },
+  "予": {
+    "parts": [
+      [
+        "",
+        "Tres trazos superiores"
+      ],
+      [
+        "亅",
+        "Trazo final vertical con gancho"
+      ]
+    ],
+    "primary": "よ",
+    "on": "よ",
+    "kun": "",
+    "other": [
+      [
+        "あらかじ（め）",
+        "予め (あらかじめ), de antemano. También se escribe en hiragana."
+      ]
+    ],
+    "usage": "予 añade una idea de anticipación en 予定, 予約, 予習 y 予報. Para decir «de antemano» en una frase se usa あらかじめ, que también puede escribirse 予め.",
+    "meaningMemo": "Imagina que el gancho sostiene el papel donde apuntaste lo que vas a hacer antes de que llegue el día.",
+    "readingMemo": "Imagina que ves la hoja y dices «YO ya lo apunté». La primera palabra te recuerda la única mora.",
+    "hint": "Recuerda el pronombre con el que empieza la frase de la agenda.",
+    "examples": [
+      [
+        "予約",
+        "よやく",
+        "reserva"
+      ],
+      [
+        "予約する",
+        "よやくする",
+        "reservar"
+      ],
+      [
+        "予習",
+        "よしゅう",
+        "estudio previo a una clase"
+      ],
+      [
+        "予報",
+        "よほう",
+        "pronóstico"
+      ],
+      [
+        "予想",
+        "よそう",
+        "previsión o expectativa"
+      ],
+      [
+        "予告",
+        "よこく",
+        "aviso anticipado o avance"
+      ]
+    ]
+  },
+  "野": {
+    "parts": [
+      [
+        "里",
+        "Asentamiento o zona habitada"
+      ],
+      [
+        "予",
+        "Carácter de la ficha anterior"
+      ]
+    ],
+    "primary": "や",
+    "on": "や",
+    "kun": "の",
+    "other": [
+      [
+        "の",
+        "野原 (のはら), terreno abierto o pradera. 野花 (のばな), flor silvestre."
+      ]
+    ],
+    "usage": "野 puede referirse al campo abierto o a lo silvestre. En 野菜, 野球 y 野鳥 se lee や. En 野原 se lee の. En palabras como 分野, el sentido de campo es figurado.",
+    "meaningMemo": "Imagina que sales de un poblado, 里, con un paseo anotado de antemano, 予. En cuanto dejas atrás las casas, se abre el campo.",
+    "readingMemo": "Al llegar al terreno abierto dices «¡YA salimos del pueblo!». El inicio de esa frase aproxima la única mora.",
+    "hint": "Recuerda el adverbio de la frase que dices justo al salir del pueblo.",
+    "examples": [
+      [
+        "野菜",
+        "やさい",
+        "verduras"
+      ],
+      [
+        "野鳥",
+        "やちょう",
+        "ave silvestre"
+      ],
+      [
+        "野原",
+        "のはら",
+        "pradera o terreno abierto"
+      ],
+      [
+        "野花",
+        "のばな",
+        "flor silvestre"
+      ],
+      [
+        "分野",
+        "ぶんや",
+        "campo o área de especialidad"
+      ],
+      [
+        "視野",
+        "しや",
+        "campo visual o perspectiva"
+      ]
+    ]
+  },
+  "菜": {
+    "parts": [
+      [
+        "艹",
+        "Hierba o vegetación"
+      ],
+      [
+        "采",
+        "Componente de la parte inferior"
+      ]
+    ],
+    "primary": "さい",
+    "on": "さい",
+    "kun": "な",
+    "other": [
+      [
+        "な",
+        "菜の花 (なのはな), flores de colza. 青菜 (あおな), verdura de hoja verde."
+      ]
+    ],
+    "usage": "菜 alude a verduras o plantas comestibles. 野菜 es la palabra corriente para verduras, y 白菜 se refiere a la col china. En 菜の花 se lee な.",
+    "meaningMemo": "Imagina una mano recogiendo hojas comestibles para ponerlas en la canasta de la cocina.",
+    "readingMemo": "Imagina que dices «¡SAL de AHÍ!» a una oruga de la huerta. Toma el inicio de sal y la última vocal de ahí para recordar dos moras.",
+    "hint": "Recupera la orden que le das a la oruga. Toma el inicio de la primera palabra y la vocal final de la última.",
+    "examples": [
+      [
+        "白菜",
+        "はくさい",
+        "col china"
+      ],
+      [
+        "青菜",
+        "あおな",
+        "verdura de hoja verde"
+      ],
+      [
+        "菜の花",
+        "なのはな",
+        "flores de colza"
+      ],
+      [
+        "山菜",
+        "さんさい",
+        "plantas silvestres comestibles"
+      ],
+      [
+        "前菜",
+        "ぜんさい",
+        "entrada o aperitivo"
+      ],
+      [
+        "野菜ジュース",
+        "やさいじゅーす",
+        "jugo de verduras"
+      ]
+    ]
+  },
+  "切": {
+    "parts": [
+      [
+        "七",
+        "Componente a la izquierda"
+      ],
+      [
+        "刀",
+        "Cuchillo o espada"
+      ]
+    ],
+    "primary": "きる",
+    "on": "せつ・さい",
+    "kun": "き（る）・き（れる）",
+    "other": [
+      [
+        "せつ",
+        "大切, importante. 親切, amable. 切手, lectura con っ."
+      ],
+      [
+        "さい",
+        "一切, todo por completo; con una negación, en absoluto."
+      ],
+      [
+        "き（れる）",
+        "切れる, cortarse, romperse o agotarse, según el contexto."
+      ]
+    ],
+    "usage": "切る se usa para cortar algo, entre otros sentidos. 切れる puede significar cortarse, romperse o agotarse, según el sujeto. En 大切 se lee せつ, y en 一切, さい.",
+    "meaningMemo": "Imagina que el cuchillo de la derecha separa una tira en siete pedazos. Usa el número para recordar la silueta izquierda.",
+    "readingMemo": "Imagina que cortas un KIwi junto a un manojo de RÚcula. Los inicios de esas palabras aproximan las dos moras de 切る.",
+    "hint": "Recuerda la fruta y la hoja de la escena. Incluye la terminación del verbo que ves en la tarjeta.",
+    "examples": [
+      [
+        "切る",
+        "きる",
+        "cortar"
+      ],
+      [
+        "切れる",
+        "きれる",
+        "cortarse o agotarse"
+      ],
+      [
+        "野菜を切る",
+        "やさいをきる",
+        "cortar verduras"
+      ],
+      [
+        "大切",
+        "たいせつ",
+        "importante o valioso"
+      ],
+      [
+        "親切",
+        "しんせつ",
+        "amable"
+      ],
+      [
+        "一切",
+        "いっさい",
+        "por completo o en absoluto, según el contexto"
+      ]
+    ]
+  },
+  "作": {
+    "parts": [
+      [
+        "亻",
+        "Persona"
+      ],
+      [
+        "乍",
+        "Componente a la derecha"
+      ]
+    ],
+    "primary": "つくる",
+    "on": "さく・さ",
+    "kun": "つく（る）",
+    "other": [
+      [
+        "さく",
+        "作文, composición escrita. 作品, obra."
+      ],
+      [
+        "さ",
+        "作業, tarea o trabajo. 作法, modales o reglas de una práctica."
+      ]
+    ],
+    "usage": "作る sirve para hacer o preparar cosas como una comida o un objeto. En 作文 y 作品 encontrarás さく. En 作業 y 作法 encontrarás さ.",
+    "meaningMemo": "Imagina a una persona siguiendo las líneas de un plano mientras fabrica algo con sus manos.",
+    "readingMemo": "Imagina que viajas a TSUKUba para hacer una pieza en el taller. Toma las dos primeras moras del nombre y añade la terminación del verbo que aparece en la tarjeta.",
+    "hint": "Recuerda la ciudad de la escena. La lectura empieza con sus dos primeras moras y termina con la sílaba visible.",
+    "examples": [
+      [
+        "作る",
+        "つくる",
+        "hacer, preparar o fabricar"
+      ],
+      [
+        "ご飯を作る",
+        "ごはんをつくる",
+        "preparar la comida"
+      ],
+      [
+        "作品",
+        "さくひん",
+        "obra"
+      ],
+      [
+        "作家",
+        "さっか",
+        "escritor o escritora"
+      ],
+      [
+        "作業",
+        "さぎょう",
+        "tarea o trabajo"
+      ],
+      [
+        "作法",
+        "さほう",
+        "modales o protocolo"
+      ]
+    ]
+  },
+  "未": {
+    "parts": [
+      [
+        "木",
+        "Forma de árbol"
+      ],
+      [
+        "",
+        "Línea horizontal superior corta"
+      ]
+    ],
+    "primary": "み",
+    "on": "み",
+    "kun": "",
+    "other": [
+      [
+        "いま（だ）",
+        "未だ, todavía. Se usa mucho escrito en hiragana como いまだ."
+      ]
+    ],
+    "usage": "未 suele indicar que algo todavía no ocurre o no está listo. 未定 significa por definir y 未完成, sin terminar. No confundas su horizontal corta arriba con 末, que tiene arriba la más larga.",
+    "meaningMemo": "Imagina una rama de arriba que todavía está creciendo y aún no alcanza la longitud de la de abajo.",
+    "readingMemo": "Imagina que señalas la rama corta y dices «MI árbol todavía está creciendo». El posesivo te orienta hacia la única mora.",
+    "hint": "Recuerda el posesivo que usaste al hablar del árbol de la ficha.",
+    "examples": [
+      [
+        "未定",
+        "みてい",
+        "por definir"
+      ],
+      [
+        "未完成",
+        "みかんせい",
+        "inacabado"
+      ],
+      [
+        "未成年",
+        "みせいねん",
+        "menor de edad"
+      ],
+      [
+        "未使用",
+        "みしよう",
+        "sin usar"
+      ],
+      [
+        "未知",
+        "みち",
+        "desconocido"
+      ],
+      [
+        "未読",
+        "みどく",
+        "sin leer"
+      ]
+    ]
+  },
+  "味": {
+    "parts": [
+      [
+        "口",
+        "Boca"
+      ],
+      [
+        "未",
+        "Kanji de la tarjeta anterior"
+      ]
+    ],
+    "primary": "あじ",
+    "on": "み",
+    "kun": "あじ・あじ（わう）",
+    "other": [
+      [
+        "み",
+        "味噌, miso. 意味, significado. 趣味, afición."
+      ],
+      [
+        "あじ（わう）",
+        "味わう, saborear o apreciar algo al experimentarlo."
+      ]
+    ],
+    "usage": "味 (あじ) es el sabor. 味わう es saborear o experimentar algo. También verás 味 en palabras figuradas, como 意味, significado, y 趣味, afición.",
+    "meaningMemo": "Imagina la boca a la izquierda, lista para probar lo que aún le falta a la receta del lado derecho.",
+    "readingMemo": "Imagina una gota de ají sobre la lengua. Las dos sílabas de ají aproximan la lectura japonesa si suavizas la jota a un sonido parecido a «dj».",
+    "hint": "Recuerda qué condimento aparece en la mnemotecnia. La segunda consonante suena más suave que la jota del español.",
+    "examples": [
+      [
+        "味わう",
+        "あじわう",
+        "saborear"
+      ],
+      [
+        "味噌汁",
+        "みそしる",
+        "sopa de miso"
+      ],
+      [
+        "意味",
+        "いみ",
+        "significado"
+      ],
+      [
+        "趣味",
+        "しゅみ",
+        "afición o pasatiempo"
+      ],
+      [
+        "味見",
+        "あじみ",
+        "probar la sazón o degustar"
+      ],
+      [
+        "調味料",
+        "ちょうみりょう",
+        "condimento"
+      ]
+    ]
+  }
+});
+Object.assign(DICTIONARY_RADICALS,{
+  "亅": {
+    "n": 6,
+    "strokes": 1,
+    "name": "はねぼう・かぎ",
+    "roman": "hanebō / kagi",
+    "meaning": "Gancho vertical",
+    "description": "Trazo vertical rematado con un gancho. Sirve para clasificar caracteres como 予, aunque no determina su significado.",
+    "examples": [
+      [
+        "了",
+        "terminar"
+      ],
+      [
+        "予",
+        "anticipación"
+      ],
+      [
+        "事",
+        "asunto"
+      ],
+      [
+        "争",
+        "disputar"
+      ]
+    ]
+  },
+  "里": {
+    "n": 166,
+    "strokes": 7,
+    "name": "さと・さとへん",
+    "roman": "sato / satohen",
+    "meaning": "Poblado · zona rural",
+    "description": "La forma completa tiene siete trazos. En 野 se comprime para ocupar el lado izquierdo.",
+    "examples": [
+      [
+        "里",
+        "poblado"
+      ],
+      [
+        "野",
+        "campo"
+      ],
+      [
+        "量",
+        "cantidad"
+      ],
+      [
+        "重",
+        "pesado"
+      ]
+    ]
+  }
+});
+Object.assign(DICTIONARY_RADICAL_BY_KANJI,{
+  "茶": {
+    "rad": "艸",
+    "loc": "El radical 艸 se escribe 艹 en la parte superior de 茶.",
+    "source": "https://www.kanjipedia.jp/kanji/0004711300",
+    "components": [
+      [
+        "艹",
+        "Hierba en la parte superior",
+        "Forma de tres trazos del radical 艸."
+      ],
+      [
+        "𠆢",
+        "Dos trazos inclinados en el centro",
+        "Pueden recordar a una persona que protege el recipiente."
+      ],
+      [
+        "",
+        "Forma inferior parecida a 木",
+        "Úsala como referencia gráfica para fijar los últimos trazos."
+      ]
+    ]
+  },
+  "予": {
+    "rad": "亅",
+    "loc": "亅 es el radical. Se reconoce en el último trazo que baja y termina en gancho.",
+    "source": "https://www.kanjipedia.jp/kanji/0006906300",
+    "components": [
+      [
+        "",
+        "Tres trazos superiores",
+        "Forman la sección que queda sobre el eje."
+      ],
+      [
+        "亅",
+        "Trazo final vertical con gancho",
+        "Es el radical de diccionario."
+      ]
+    ]
+  },
+  "野": {
+    "rad": "里",
+    "loc": "里 es el radical. 予 ocupa el otro lado del carácter.",
+    "source": "https://www.kanjipedia.jp/kanji/0006783100",
+    "components": [
+      [
+        "里",
+        "Asentamiento o zona habitada",
+        "Radical de diccionario a la izquierda."
+      ],
+      [
+        "予",
+        "Carácter de la ficha anterior",
+        "Pieza que puedes reconocer visualmente a la derecha."
+      ]
+    ]
+  },
+  "菜": {
+    "rad": "艸",
+    "loc": "El radical 艸 se escribe 艹 en la parte de arriba. 采 queda debajo.",
+    "source": "https://www.kanjipedia.jp/kanji/0002519000",
+    "components": [
+      [
+        "艹",
+        "Hierba o vegetación",
+        "Variante superior del radical 艸."
+      ],
+      [
+        "采",
+        "Componente de la parte inferior",
+        "Relaciona su silueta con la escena de recoger plantas."
+      ]
+    ]
+  },
+  "切": {
+    "rad": "刀",
+    "loc": "El radical es 刀, en el lado derecho. 七 se dibuja a la izquierda.",
+    "source": "https://www.kanjipedia.jp/kanji/0003984200",
+    "components": [
+      [
+        "七",
+        "Componente a la izquierda",
+        "Se parece al kanji de siete."
+      ],
+      [
+        "刀",
+        "Cuchillo o espada",
+        "Radical de diccionario a la derecha."
+      ]
+    ]
+  },
+  "作": {
+    "rad": "人",
+    "loc": "El radical 人 se escribe 亻 en el lado izquierdo. 乍 queda a la derecha.",
+    "source": "https://www.kanjipedia.jp/search?k=%E4%BD%9C&kt=1&sk=leftHand",
+    "components": [
+      [
+        "亻",
+        "Persona",
+        "Forma lateral del radical 人."
+      ],
+      [
+        "乍",
+        "Componente a la derecha",
+        "Observa el trazo largo y las líneas horizontales que salen de él."
+      ]
+    ]
+  },
+  "未": {
+    "rad": "木",
+    "loc": "未 se clasifica bajo 木 en el sistema tradicional. La horizontal superior es más corta que la que está debajo.",
+    "source": "https://www.kanjipedia.jp/kanji/0006595900",
+    "components": [
+      [
+        "木",
+        "Forma de árbol",
+        "Es el radical en la clasificación tradicional."
+      ],
+      [
+        "",
+        "Línea horizontal superior corta",
+        "La línea de abajo es más larga. En 末 sucede al revés."
+      ]
+    ]
+  },
+  "味": {
+    "rad": "口",
+    "loc": "口 es el radical. 未 queda a la derecha, con la horizontal de arriba más corta.",
+    "source": "https://www.kanjipedia.jp/kanji/0006599900",
+    "components": [
+      [
+        "口",
+        "Boca",
+        "Radical de diccionario a la izquierda."
+      ],
+      [
+        "未",
+        "Kanji de la tarjeta anterior",
+        "Sirve como referencia gráfica y comparte la lectura on み."
+      ]
+    ]
+  }
+});
+
 function detailData(i){return KANJI_DETAILS[i.k]||{parts:[[i.k,i.parts]],primary:i.read.split(" / ")[0],on:"",kun:"",usage:"Aprende la lectura en palabras reales.",meaningMemo:i.memo,readingMemo:READING_CUES[i.id]?.[0]||"",hint:READING_CUES[i.id]?.[1]||"",examples:i.extra?[i.extra]:[]};}
 
 function strokeDiagram(paths, step, animated=false){
