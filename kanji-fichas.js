@@ -11718,6 +11718,825 @@ Object.assign(DICTIONARY_RADICAL_BY_KANJI,{
     ]
   }
 });
+/* Lección 16: lecturas y radicales verificados en las fichas enlazadas de Kanjipedia; clasificación alternativa de 帰 contrastada con Jitenon y Kanji Bunka. Trazos KanjiVG © Ulrich Apel, CC BY-SA 3.0. Mnemotecnias y ejemplos propios. */
+Object.assign(KANJIVG_STROKES,{"帰":{"paths":["M16.46,35.12c0.71,0.71,1.26,1.65,1.26,2.99c0,5.61-0.08,13.76-0.12,19.77c-0.01,1.77-0.02,3.35-0.02,4.63","M26.46,17.62c0.84,0.84,1.23,2.1,1.26,3.74c0.66,43.52-0.21,51.27-10.21,62.89","M45.75,15.5c1.01,0.24,2.51,0.63,4.18,0.43C57.5,15,71.38,13.38,78,12.25c1.52-0.26,3.42,0.75,3.05,2.44c-1.03,4.73-2.29,13.19-3.06,18.34c-0.22,1.49-0.41,2.74-0.54,3.62","M44.89,26.32c1.47,0.38,3.01,0.52,4.49,0.38c10.59-1,21.15-1.96,29.47-2.4","M43.68,37.85c1.65,0.5,3.41,0.49,5.08,0.27c8.74-1.13,19.84-2.66,27.98-3.19","M40.88,48.75c-0.09,3.63-2.32,9.83-3.12,12","M41.49,51.15c11.51-1.9,35.42-5.38,45.63-5.93C96,44.75,89.25,51,85.65,53.7","M45.88,60.25c0.87,1,1.31,2.45,1.4,2.97c0.07,0.4,0,8.27-0.08,13.8c-0.02,1.64-0.04,2.48-0.06,3.22","M48.28,61.54c7.47-0.86,27.74-3.55,29.36-3.64c2.31-0.13,3.73,0.48,3.73,2.72c0,6.76-0.37,12.13-0.81,17.47c-0.51,6.28-4.2,0.04-5.08-0.87","M61.84,50.88c0.91,1.12,1.15,2.12,1.15,3.47c0,0.44-0.01,27.54-0.08,38.66c-0.01,2.19-0.03,3.72-0.04,4.25"],"sha":"46bf70105821265dcbc9c2d7574c5d41fad3651a","source":"kanji/05e30.svg"},"勉":{"paths":["M32.13,12.15c0.04,0.5,0.17,1.32-0.09,2.01c-1.91,5.09-8.41,14.09-16.91,20.51","M30.25,20.52c1.12,0.48,2.12,0.31,3.27,0.13c4.78-0.74,12.56-2.58,14.14-2.77c1.77-0.21,2.69,1.77,1.95,2.81c-3.11,4.41-6.51,8.14-11.43,15.2","M20.37,38.22c0.71,0.87,1.11,1.86,1.2,2.98c0.73,3.46,1.23,8.04,1.76,13.27c0.13,1.28,0.26,2.61,0.4,3.96","M22.68,39.46c8.09-1.82,24.84-3.85,29.05-4.07c2.77-0.14,3.44,2.26,3.22,3.58c-0.7,4.25-1.57,7.44-2.77,11.5c-0.34,1.15-0.7,2.36-1.1,3.7","M36.75,38.56c0.79,0.79,1.14,1.93,1.14,3.09c0,1.16-0.08,9.25-0.08,11.11","M24.38,55.04c3.27-0.46,22.66-2.52,26.26-2.75","M30.68,58.17c0.04,0.77,0.09,1.99-0.09,3.1C29.51,67.81,22.75,82.75,12.25,90","M39.91,56.12c0.92,0.92,1.68,2.75,1.68,4.54c0,8.4-0.24,16.83-0.24,22.54c0,10.8,2.77,12.58,24.54,12.58c25.61,0,26.5-3.28,26.5-9.36","M62.3,45.98c2.32,0.65,4.04,0.46,5.7,0.15c6.41-1.19,16.11-3.58,20.75-4.34c3.27-0.54,4.42,0.55,4.44,3.76c0.05,7.95-8.84,28.87-12.67,32.88c-3,3.14-3.59,1.4-6.4-1.05","M77.26,22.75c0.74,1.38,0.78,2.97,0.52,5c-1.9,15.4-8.49,38.66-23.43,53.45"],"sha":"93b6f66a735c8f504ae5ff4c8849f304d0504e7d","source":"kanji/052c9.svg"},"弓":{"paths":["M30.12,17.68c1.75,0.69,4.14,0.87,6.22,0.72c8.65-0.65,32.36-3.67,36.51-4.41c4.15-0.73,5.27,1.01,4.3,3.71c-0.85,2.37-3.43,9.69-4.31,13.31","M32.88,35c1.72,0.49,3.26,0.61,5,0.46c8.37-0.71,26.62-2.59,31.16-3.21c1.84-0.25,4.09-0.5,5.96,0","M33.68,35.3c0.57,0.57,0.93,2.32,0.24,3.93c-1.18,2.77-5.39,11.18-7.37,14.46c-1.55,2.57-0.22,3.83,3.07,3.18c14-2.74,37.8-6.15,47.25-7.66c5.26-0.84,5.5,2.16,4.54,6.67c-2.29,10.75-10.27,29.08-15.74,36.67C61.75,98,55.64,92.39,53.75,90.5"],"sha":"fcbe314ce63f07ad77f721d2c9c2bf731083b32d","source":"kanji/05f13.svg"},"虫":{"paths":["M23.64,36.26c0.8,0.8,1.49,1.74,1.7,2.54c1.23,4.63,2.06,10.62,3.38,18.66c0.25,1.52,0.51,3.11,0.78,4.78","M25.76,38.04c14.91-1.35,45.03-4.16,53.74-4.54c3.84-0.17,4.01,1.78,3.63,4.25c-0.68,4.46-2.51,12.12-4.07,17.32","M30,60c9.65-0.99,29.67-2.45,44.76-3.49c2.03-0.14,3.98-0.27,5.79-0.4","M52.51,16.12c1,1,1.67,2.84,1.67,3.99c0,5.39,0.08,62.61,0.04,63.63","M22.75,89.75c1.31,1.31,3,1.5,4.25,1.25s47-10.5,54.75-12.5","M74.96,69.87c5.12,3.62,12.42,14.38,14.5,20.5"],"sha":"ce0e533b9ee9cddfa55bf6b571cafd3ad0b2602d","source":"kanji/0866b.svg"},"強":{"paths":["M17.5,19.84c1,0.66,3.5,0.95,4.69,0.79c5.81-0.76,13.69-2.51,18.27-3.79c2.42-0.67,4.29,0.78,3.24,3.39c-0.61,1.53-3.39,9.93-4.37,13.78","M18.38,37.25c0.75,0.25,2.03,0.43,3.26,0.32c5.34-0.49,14.24-2.32,15.87-2.32c2,0,2.75-0.25,4,0","M18.88,37.43c0.84,0.84,0.71,2.31,0.36,3.83C18.83,43,16.35,50.03,16,50.94c-1,2.56-0.53,3.75,2.75,3.06c3-0.62,12.25-2.3,16.46-2.69c2.04-0.19,3.29,1.56,3.04,4.19c-0.85,8.9-5.22,29.45-9,35.75c-3.75,6.25-6.36-0.31-7.19-2.17","M67.75,12.75c0.38,1.75-0.25,4-1.25,5.25c-5.49,6.86-7.25,8.5-13.32,15.09C51.39,35.05,52,36.63,55,36c9.5-2,21.25-4.25,32.85-6.25","M79.88,20.5c4.46,2.6,11.51,10.7,12.62,14.75","M48.25,51.62c0.5,0.19,1.67,1.53,1.8,2.1c0.75,3.36,1.54,7.11,2.52,12.81c0.23,1.32,0.47,2.72,0.72,4.2","M50.99,52.97c11.63-2.34,27.88-4.72,36.57-5.39c2.74-0.21,4.5,2.38,4.18,3.67c-0.91,3.67-2.48,7.26-3.53,11.24","M53.62,69c6.93-1.31,21.4-3.19,32.15-4.76c1.29-0.19,2.53-0.37,3.7-0.55","M66.97,37c1.28,1,2.07,2.5,2.07,4.26c0,3.99,0.05,32.54-0.08,45.24","M45.98,91.04c1.02,1.21,2.87,1.16,3.88,0.97s37.61-8.34,40.65-9.26","M87,75.5c3.53,3.18,9.12,13.06,10,18"],"sha":"2f158588e49e0f412cb96ab827577b571e06736e","source":"kanji/05f37.svg"},"持":{"paths":["M15.67,37c1.46,0.5,3.09,0.44,5.08,0.25c2.19-0.21,12.99-2.13,19.01-2.92c1.19-0.16,2.19-0.25,2.9-0.25","M30.77,13.83c1.14,1.14,1.76,2.92,1.76,5.02c0,14.56-0.01,62.92-0.01,67.87c0,11.52-6.21,2.5-7.71,1.25","M14.38,65.87c1.37,0.45,2.71,0.29,4.2-0.74c1.55-1.08,12.99-10.2,19.55-15.38","M50.71,29.03c1.41,0.22,3.56,0.2,4.68,0.06c7.48-0.96,18.86-2.34,26.76-3.06c1.86-0.17,2.99,0.15,3.92,0.3","M66.95,11.62c0.78,0.78,1.36,1.99,1.36,3.5c0,8.26,0.02,26.13,0.02,28.6","M44.63,45.35c1.53,0.44,4.32,0.6,5.85,0.44c12.52-1.29,26.9-3.16,39.07-3.99c2.53-0.17,4.06,0.21,5.34,0.43","M44.57,60.99c1.77,0.46,5.01,0.64,6.79,0.46c10.26-1.07,27.3-3.2,37.82-3.89c2.93-0.19,4.72,0.22,6.19,0.44","M77.06,46.08c1.12,1.12,1.72,3.04,1.72,4.56c0,12.03-0.09,34.43-0.09,38.52c0,10.21-5.31,3.08-7.24,0.71","M56.25,70.5c2.58,1.59,6.66,6.53,7.3,9"],"sha":"b9941df4d980ac6b5ea5e372382f0dbc78af4ab2","source":"kanji/06301.svg"},"名":{"paths":["M54.2,12.64c0.3,1.61-0.07,2.99-0.69,4.24c-3.49,7.13-13.28,19.29-25.96,27.54","M53.25,24.16c0.88,0.47,1.95,0.5,3.28,0.37c4.37-0.43,11.99-2.47,17.81-4.1c4.18-1.17,5.46,1.02,4.41,3.51C72.25,39.38,43.88,69.62,16,77.5","M43.62,40.88c3.62,2,8,6,9.68,9.58","M42,67.81c0.91,0.91,1.62,2.19,1.83,3.33c0.5,2.82,2.15,14.38,3.05,20.86c0.3,2.12,0.52,3.7,0.59,4.25","M44.53,69.52c10.82-1.38,32.39-4.4,38.01-4.53c2.76-0.06,4.08,1.63,3.25,4.64c-1.13,4.06-3.52,14.04-4.64,20.36","M47.99,93.99c7.26-0.61,19.65-1.61,29.54-2.37c2.19-0.17,4.24-0.28,6.04-0.31"],"sha":"6e1a869a2b70842eefed000e8a9f67e3ea42be96","source":"kanji/0540d.svg"},"語":{"paths":["M26,15.25c2.82,1.41,7.29,5.8,8,8","M12.37,32.97c1.25,0.28,2.88,0.66,4.36,0.53c7.02-0.59,17.78-1.75,25.95-3c1.52-0.23,3.57-0.38,5.16,0.03","M18.73,45.76c0.38,0.18,2.71,0.2,3.1,0.18c3.97-0.21,9.79-1.19,14.46-2.31c1.67-0.4,2.71-0.38,3.86-0.08","M18.73,58.89c0.89,0.23,1.89,0.36,3.35,0.15c3.89-0.54,10.71-1.51,14.85-2.29c0.7-0.13,1.82-0.26,2.61-0.1","M17.14,71.9c0.63,0.62,1.12,1.65,1.23,2.57c0.63,5.03,1.51,10.28,2.23,15.59c0.14,1.03,0.27,2.02,0.41,2.93","M19.37,73.6c5.67-0.94,15.47-2.73,20.36-3.48c1.49-0.22,2.39,1.05,2.18,2.08c-0.71,3.44-2.27,9.75-3.23,13.89","M21.47,89.02c3.95-0.45,10.71-1.19,16.28-1.61c1.21-0.09,2.36-0.17,3.41-0.22","M51.79,17.49c1.38,0.26,3.91,0.28,5.27,0.15C63.88,17,72.62,15.62,80,15.32c2.3-0.1,3.67,0.04,4.81,0.15","M67.75,20.25c0.37,1.25,0.5,2.38,0.23,3.75c-0.75,3.78-6.03,23.83-7.96,31.58","M52.18,36.96c1.82,0.66,4.17,0.95,5.84,0.66c8.48-1.5,16.13-3.06,22.74-4.1c2.49-0.39,4.05,1.27,3.71,2.93c-0.6,2.93-2.48,11.43-3.74,17.86","M46.33,58.46c1.13,0.24,3.94,0.2,5.07,0.08c12.34-1.29,19.11-2.39,40.88-4.02c1.88-0.14,3.75-0.02,4.69,0.09","M52.5,69.88c0.93,0.93,1.42,2.28,1.54,3.31c0.71,6.06,1.42,12.65,2.06,19.3c0.15,1.5,0.28,2.44,0.4,3.75","M54.99,71.67c9.47-1.45,23.75-3.41,28.85-3.9c2.14-0.21,3.28,0.98,2.86,2.93c-0.84,3.88-3.08,12.57-4.39,17.58","M57.2,91.49c5.94-0.55,14.67-1.24,23.54-1.76c1.3-0.08,2.63-0.13,3.97-0.2"],"sha":"42d45774b77b5aee00bd215576bdde4433ccbcf8","source":"kanji/08a9e.svg"}});
+Object.assign(KANJI_DETAILS,{
+  "帰": {
+    "parts": [
+      [
+        "",
+        "Dos trazos verticales y oblicuos a la izquierda"
+      ],
+      [
+        "帚",
+        "Forma de escoba; contiene 彐, 冖 y 巾"
+      ]
+    ],
+    "primary": "かえ（る）",
+    "on": "き",
+    "kun": "かえ（る）・かえ（す）",
+    "other": [
+      [
+        "かえ（す）",
+        "帰す (かえす), hacer regresar o mandar a alguien de vuelta"
+      ],
+      [
+        "き",
+        "帰国 (きこく), regreso al país propio; 帰宅 (きたく), regreso a casa"
+      ]
+    ],
+    "usage": "帰る significa regresar a casa o al lugar de origen. Aunque termina en える, pertenece al grupo I: 帰ります (かえります), 帰らない (かえらない), 帰って (かえって), 帰った (かえった). No digas かえて para regresar. 家に帰る o 家へ帰る indica el destino; 学校から帰る, el origen del regreso. 帰す significa mandar a alguien de vuelta; 返す (かえす) significa devolver algo, por ejemplo un libro. 戻る (もどる) es volver a un lugar o estado anterior. 帰国 es regresar al país propio.",
+    "meaningMemo": "Imagina que al volver a casa encuentras una escoba junto a la puerta. Los trazos de la izquierda te recuerdan el umbral; la escoba 帚, el interior de casa. Es una asociación visual, no la etimología del carácter.",
+    "readingMemo": "Imagina que al terminar el día dices «¡a casa!» y recuerdas la palabra que has usado en tu diario para volver. Practica かえ・る junto a いく (ir) y くる (venir); la escena de regreso permite distinguirlos. かえる también es el sonido de 蛙 (rana): imagina una rana que vuelve a su estanque.",
+    "hint": "Recuerda el animal que vuelve a su estanque y la palabra homófona de regresar.",
+    "examples": [
+      [
+        "帰る",
+        "かえる",
+        "Regresar; volver a casa"
+      ],
+      [
+        "帰ります",
+        "かえります",
+        "Regresar, forma cortés"
+      ],
+      [
+        "帰らない",
+        "かえらない",
+        "No regresar"
+      ],
+      [
+        "帰って",
+        "かえって",
+        "Regresar, forma て"
+      ],
+      [
+        "家に帰る",
+        "いえにかえる",
+        "Volver a casa"
+      ],
+      [
+        "帰宅",
+        "きたく",
+        "Regreso a casa"
+      ],
+      [
+        "お帰りなさい",
+        "おかえりなさい",
+        "Bienvenido/a a casa"
+      ],
+      [
+        "ただいま",
+        "ただいま",
+        "Ya llegué (al regresar a casa)"
+      ],
+      [
+        "返す",
+        "かえす",
+        "Devolver algo (contraste)"
+      ]
+    ]
+  },
+  "勉": {
+    "parts": [
+      [
+        "免",
+        "Forma gráfica de eximir o librarse; pieza fonética histórica"
+      ],
+      [
+        "力",
+        "Fuerza; esfuerzo"
+      ]
+    ],
+    "primary": "べん",
+    "on": "べん",
+    "kun": "つと（める）（fuera de las lecturas habituales）",
+    "other": [
+      [
+        "つと（める）",
+        "勉める (つとめる), esforzarse; grafía poco habitual. En el uso moderno se encuentra también 努める con ese significado."
+      ]
+    ],
+    "usage": "勉 significa esforzarse o aplicarse y se emplea sobre todo en compuestos. 勉強 (べんきょう) es estudio y 勉強する es estudiar. No se usa normalmente 勉 solo como verbo para estudiar. 日本語を勉強する, estudiar japonés; 図書館で勉強する, estudiar en la biblioteca. 勉強する es del grupo III: 勉強します, 勉強しない, 勉強して, 勉強した. 学ぶ (まなぶ) significa aprender o adquirir conocimientos. 勉強 también puede referirse a aprender de una experiencia; se prioriza aquí su sentido cotidiano de estudio.",
+    "meaningMemo": "Imagina a una persona que se esfuerza para superar un examen. La pieza 力 te recuerda que alcanzar una meta exige esfuerzo. Usa la forma de 免 para completar la figura; no significa que estudiar consista en eximirse de algo.",
+    "readingMemo": "Recupera el comienzo de 勉強 (べんきょう), palabra que ya utilizas para estudiar japonés. Imagina que preparas tus libros en el escritorio y divide el sonido en べん y きょう. Practica también 勉学 para reutilizar la primera lectura.",
+    "hint": "Recuerda la primera parte de la palabra japonesa que usas para estudiar; termina en una nasal.",
+    "examples": [
+      [
+        "勉強する",
+        "べんきょうする",
+        "Estudiar"
+      ],
+      [
+        "勉強します",
+        "べんきょうします",
+        "Estudiar, forma cortés"
+      ],
+      [
+        "勉強して",
+        "べんきょうして",
+        "Estudiar, forma て"
+      ],
+      [
+        "勉強しない",
+        "べんきょうしない",
+        "No estudiar"
+      ],
+      [
+        "勉学",
+        "べんがく",
+        "Estudio académico"
+      ],
+      [
+        "勤勉",
+        "きんべん",
+        "Diligente; aplicado"
+      ],
+      [
+        "学ぶ",
+        "まなぶ",
+        "Aprender (contraste)"
+      ]
+    ]
+  },
+  "弓": {
+    "parts": [
+      [
+        "弓",
+        "Forma estilizada de un arco"
+      ]
+    ],
+    "primary": "ゆみ",
+    "on": "きゅう",
+    "kun": "ゆみ",
+    "other": [
+      [
+        "きゅう",
+        "弓道 (きゅうどう), arquería tradicional japonesa; 洋弓 (ようきゅう), arco occidental"
+      ]
+    ],
+    "usage": "弓 (ゆみ) es un arco para disparar flechas. 矢 (や) es flecha; 弓矢 (ゆみや) se refiere a arcos y flechas. きゅう aparece en 弓道, arte tradicional japonés de la arquería. Este carácter es útil como componente y radical, aunque sus compuestos especializados son vocabulario complementario al nivel inicial.",
+    "meaningMemo": "Imagina un arco visto de lado, con sus extremos curvados. Sigue la forma doblada de los tres trazos y compárala con el componente izquierdo de 強. La forma antigua se inspira en un arco.",
+    "readingMemo": "Imagina a una arquera llamada Yumi. Su nombre suena igual que la lectura nativa del arco; las dos moras se recuperan al visualizar la escena. Para きゅう, recuerda 弓道 como una disciplina tradicional.",
+    "hint": "Recuerda el nombre de la arquera de la escena y sus dos moras.",
+    "examples": [
+      [
+        "弓",
+        "ゆみ",
+        "Arco para flechas"
+      ],
+      [
+        "弓矢",
+        "ゆみや",
+        "Arco y flechas"
+      ],
+      [
+        "矢",
+        "や",
+        "Flecha"
+      ],
+      [
+        "弓を引く",
+        "ゆみをひく",
+        "Tensar un arco"
+      ],
+      [
+        "洋弓",
+        "ようきゅう",
+        "Arco occidental"
+      ],
+      [
+        "弓形",
+        "ゆみなり",
+        "Forma de arco"
+      ]
+    ]
+  },
+  "虫": {
+    "parts": [
+      [
+        "虫",
+        "Figura completa de un pequeño animal"
+      ],
+      [
+        "口",
+        "Forma central rectangular como referencia visual"
+      ]
+    ],
+    "primary": "むし",
+    "on": "ちゅう",
+    "kun": "むし",
+    "other": [
+      [
+        "ちゅう",
+        "昆虫 (こんちゅう), insectos; 害虫 (がいちゅう), insecto u organismo perjudicial"
+      ]
+    ],
+    "usage": "虫 (むし) es bicho, insecto o gusano en lenguaje cotidiano; su alcance depende del contexto. 昆虫 (こんちゅう) es el término más preciso para insectos como grupo zoológico. 害虫 (がいちゅう) se usa para insectos u otros pequeños organismos perjudiciales. 虫歯 (むしば) significa caries, no un insecto dentro del diente. 防虫 (ぼうちゅう) es prevención o protección contra insectos, vocabulario útil para conservación. Como radical aparece también en 蚊, 蛇 y otros caracteres de animales.",
+    "meaningMemo": "Imagina un pequeño bicho que saca una antena por encima de un cuerpo rectangular y deja su cola junto al suelo. Usa el dibujo para distinguir 虫 de 中, que no tiene la base adicional. Históricamente 虫 también representaba pequeños animales de otros grupos.",
+    "readingMemo": "Imagina que un insecto se posa en tu MUslo y haces «SHI» para pedir silencio. MU-SHI aproxima む・し. Relaciona el sonido con el insecto; para ちゅう recupera 昆虫.",
+    "hint": "Recuerda el comienzo de mucha y el sonido breve de silencio de la escena del bicho.",
+    "examples": [
+      [
+        "虫",
+        "むし",
+        "Insecto; bicho"
+      ],
+      [
+        "昆虫",
+        "こんちゅう",
+        "Insectos (grupo zoológico)"
+      ],
+      [
+        "害虫",
+        "がいちゅう",
+        "Organismo perjudicial; insecto plaga"
+      ],
+      [
+        "防虫",
+        "ぼうちゅう",
+        "Prevención contra insectos"
+      ],
+      [
+        "虫よけ",
+        "むしよけ",
+        "Repelente de insectos"
+      ],
+      [
+        "幼虫",
+        "ようちゅう",
+        "Larva"
+      ],
+      [
+        "虫がいる",
+        "むしがいる",
+        "Hay un bicho"
+      ]
+    ]
+  },
+  "強": {
+    "parts": [
+      [
+        "弓",
+        "Arco; radical izquierdo"
+      ],
+      [
+        "厶",
+        "Forma angular superior derecha"
+      ],
+      [
+        "虫",
+        "Insecto; componente inferior derecho"
+      ]
+    ],
+    "primary": "つよ（い）",
+    "on": "きょう・ごう",
+    "kun": "つよ（い）・つよ（まる）・つよ（める）・し（いる）",
+    "other": [
+      [
+        "きょう",
+        "勉強 (べんきょう), estudio; 強風 (きょうふう), viento fuerte; 強化 (きょうか), fortalecimiento"
+      ],
+      [
+        "ごう",
+        "強引 (ごういん), forzado o insistente; vocabulario complementario"
+      ],
+      [
+        "つよ（まる）・つよ（める）",
+        "強まる, intensificarse; 強める, intensificar algo"
+      ],
+      [
+        "し（いる）",
+        "強いる (しいる), obligar o imponer"
+      ]
+    ],
+    "usage": "強い (つよい) significa fuerte, potente o intenso. Se usa para personas, viento, sabores o capacidades: 風が強い, hace viento fuerte; 意志が強い, tener voluntad firme. Se conjuga 強くない (つよくない), 強かった (つよかった), 強くなかった (つよくなかった). Su opuesto es 弱い (よわい), débil. 強まる expresa que algo se intensifica; 強める, que alguien intensifica algo. En 勉強 la lectura es きょう, no つよ. El compuesto se memoriza como palabra completa de estudio, no como traducción literal de sus dos caracteres.",
+    "meaningMemo": "Imagina un insecto diminuto que logra tensar un arco enorme. Para hacerlo necesita ser muy fuerte. El arco, la pequeña pieza angular y el insecto te ayudan a reconstruir 強. Esta historia combina sus formas modernas; no es una explicación de su origen.",
+    "readingMemo": "Imagina que al entrenar alguien grita «TSU-YO!» cada vez que logra levantar algo pesado. Vincula las dos moras つ・よ a una escena de fuerza y añade い. Para きょう, recupera el final de 勉強, que acabas de estudiar.",
+    "hint": "Recuerda la exclamación del entrenamiento y la terminación del adjetivo en い.",
+    "examples": [
+      [
+        "強い",
+        "つよい",
+        "Fuerte; intenso"
+      ],
+      [
+        "風が強い",
+        "かぜがつよい",
+        "Hace viento fuerte"
+      ],
+      [
+        "強くない",
+        "つよくない",
+        "No es fuerte"
+      ],
+      [
+        "強かった",
+        "つよかった",
+        "Era fuerte"
+      ],
+      [
+        "勉強",
+        "べんきょう",
+        "Estudio"
+      ],
+      [
+        "強化",
+        "きょうか",
+        "Fortalecimiento"
+      ],
+      [
+        "強まる",
+        "つよまる",
+        "Intensificarse"
+      ],
+      [
+        "強める",
+        "つよめる",
+        "Intensificar algo"
+      ],
+      [
+        "弱い",
+        "よわい",
+        "Débil (opuesto)"
+      ]
+    ]
+  },
+  "持": {
+    "parts": [
+      [
+        "扌",
+        "Variante izquierda de 手; mano"
+      ],
+      [
+        "寺",
+        "Templo; componente fonético"
+      ]
+    ],
+    "primary": "も（つ）",
+    "on": "じ",
+    "kun": "も（つ）",
+    "other": [
+      [
+        "じ",
+        "持参 (じさん), llevar consigo; 所持 (しょじ), posesión; 維持 (いじ), mantenimiento"
+      ],
+      [
+        "ち",
+        "Lectura china fuera de las habituales, no prioritaria"
+      ]
+    ],
+    "usage": "持つ es tener, poseer o sostener algo. Es del grupo I: 持ちます (もちます), 持たない (もたない), 持って (もって), 持った (もった). 本を持つ, sostener un libro; 車を持っている, tener coche. 持って行く (もっていく) significa llevar algo hacia otro lugar; 持って来る (もってくる), traerlo. 待つ (まつ) es esperar: comparte 寺, pero usa 彳 y no 扌. 持ち物 son los objetos que llevas contigo.",
+    "meaningMemo": "Imagina una mano que sostiene una pequeña maqueta de un templo. Cambia los pasos 彳 de 待 por una mano 扌: antes esperabas junto al templo, ahora lo sostienes. Esta comparación distingue los caracteres por el radical izquierdo.",
+    "readingMemo": "Imagina que sostienes una mochila y dices «MOchila» para recuperar も. Añade つ, como en 待つ y 立つ. Usa una acción real de sostener para fijar el verbo completo.",
+    "hint": "Recuerda el comienzo de mochila y la terminación que comparte con esperar.",
+    "examples": [
+      [
+        "持つ",
+        "もつ",
+        "Tener; sostener"
+      ],
+      [
+        "持ちます",
+        "もちます",
+        "Tener; llevar, forma cortés"
+      ],
+      [
+        "持たない",
+        "もたない",
+        "No tener"
+      ],
+      [
+        "持って",
+        "もって",
+        "Tener; llevar, forma て"
+      ],
+      [
+        "持って行く",
+        "もっていく",
+        "Llevar algo"
+      ],
+      [
+        "持って来る",
+        "もってくる",
+        "Traer algo"
+      ],
+      [
+        "お金持ち",
+        "おかねもち",
+        "Persona rica"
+      ],
+      [
+        "維持",
+        "いじ",
+        "Mantenimiento"
+      ],
+      [
+        "待つ",
+        "まつ",
+        "Esperar (contraste)"
+      ]
+    ]
+  },
+  "名": {
+    "parts": [
+      [
+        "夕",
+        "Atardecer; noche"
+      ],
+      [
+        "口",
+        "Boca"
+      ]
+    ],
+    "primary": "な",
+    "on": "めい・みょう",
+    "kun": "な",
+    "other": [
+      [
+        "めい",
+        "有名 (ゆうめい), famoso; 一名 (いちめい), una persona (contador cortés o formal)"
+      ],
+      [
+        "みょう",
+        "名字 (みょうじ), apellido; 本名 (ほんみょう), nombre real"
+      ]
+    ],
+    "usage": "名 (な) puede significar nombre, especialmente en expresiones; 名前 (なまえ) es la palabra cotidiana. お名前は何ですか, ¿cómo se llama?; 名字 (みょうじ) es apellido. 有名 (ゆうめい) significa famoso y funciona como adjetivo en な: 有名な人, persona famosa. 名 se usa como contador de personas en contextos formales o de atención al público: 二名 (にめい), dos personas. En conversación habitual se usan 二人 (ふたり), 三人 (さんにん), etc. 仮名 (かな) designa los silabarios en palabras como 平仮名 y 片仮名.",
+    "meaningMemo": "Imagina que llega la noche y no puedes distinguir el rostro de alguien, así que le preguntas su nombre. El atardecer 夕 y la boca 口 te recuerdan que debes decir cómo te llamas. Es una asociación visual basada en componentes ya conocidos.",
+    "readingMemo": "Recuerda el comienzo de 名前 (なまえ), nombre. El primer sonido de la palabra coincide con la lectura nativa de 名. Conecta el carácter con la escena de presentarte y después con 有名 para la lectura china.",
+    "hint": "Recuerda cómo te presentas; el carácter aislado tiene una sola mora.",
+    "examples": [
+      [
+        "名",
+        "な",
+        "Nombre"
+      ],
+      [
+        "名字",
+        "みょうじ",
+        "Apellido"
+      ],
+      [
+        "有名",
+        "ゆうめい",
+        "Famoso"
+      ],
+      [
+        "有名な人",
+        "ゆうめいなひと",
+        "Persona famosa"
+      ],
+      [
+        "本名",
+        "ほんみょう",
+        "Nombre real"
+      ],
+      [
+        "二名",
+        "にめい",
+        "Dos personas (contador formal)"
+      ],
+      [
+        "名刺",
+        "めいし",
+        "Tarjeta de presentación"
+      ],
+      [
+        "平仮名",
+        "ひらがな",
+        "Hiragana"
+      ],
+      [
+        "片仮名",
+        "かたかな",
+        "Katakana"
+      ]
+    ]
+  },
+  "語": {
+    "parts": [
+      [
+        "言",
+        "Palabra; radical de comunicación"
+      ],
+      [
+        "吾",
+        "Componente fonético; contiene 五 y 口"
+      ]
+    ],
+    "primary": "ご",
+    "on": "ご",
+    "kun": "かた（る）・かた（らう）",
+    "other": [
+      [
+        "かた（る）",
+        "語る (かたる), narrar o relatar"
+      ],
+      [
+        "かた（らう）",
+        "語らう (かたらう), conversar íntimamente"
+      ],
+      [
+        "ぎょ",
+        "Lectura china poco habitual, fuera de las lecturas de uso común"
+      ]
+    ],
+    "usage": "語 se lee ご al nombrar idiomas: 日本語 (にほんご), japonés; 英語 (えいご), inglés; スペイン語 (スペインご), español. También aparece en 単語 (たんご), palabra; 語彙 (ごい), vocabulario; 言語 (げんご), lenguaje. 日本語を話す significa hablar japonés; 日本語を勉強する, estudiar japonés. 語る (かたる) es narrar o relatar, del grupo I, y no sustituye normalmente a 話す cuando dices qué idioma hablas. Distingue 言う, decir algo; 話す, hablar; 語る, narrar. 日本語 también puede leerse にっぽんご, aunque にほんご es la lectura mucho más habitual.",
+    "meaningMemo": "Imagina cinco bocas contando historias en idiomas distintos. A la izquierda están las palabras 言, y a la derecha 五 sobre 口. Usa esta escena para reconocer la figura; la pieza real a la derecha es 吾, que aporta una pista histórica del sonido.",
+    "readingMemo": "Ya sabes que 五 se lee ご en muchos compuestos. La parte derecha de 語 contiene 五; recupera ese sonido para leer 日本語, 英語 y スペイン語. La coincidencia funciona como apoyo de memoria; el componente fonético completo es 吾.",
+    "hint": "Recuerda la lectura china del número cinco, visible dentro de la pieza derecha.",
+    "examples": [
+      [
+        "英語",
+        "えいご",
+        "Inglés"
+      ],
+      [
+        "スペイン語",
+        "スペインご",
+        "Español"
+      ],
+      [
+        "中国語",
+        "ちゅうごくご",
+        "Chino"
+      ],
+      [
+        "単語",
+        "たんご",
+        "Palabra; unidad de vocabulario"
+      ],
+      [
+        "語彙",
+        "ごい",
+        "Vocabulario"
+      ],
+      [
+        "言語",
+        "げんご",
+        "Lenguaje; lengua"
+      ],
+      [
+        "語る",
+        "かたる",
+        "Narrar; relatar"
+      ],
+      [
+        "物語",
+        "ものがたり",
+        "Relato; historia"
+      ],
+      [
+        "日本語を話す",
+        "にほんごをはなす",
+        "Hablar japonés"
+      ]
+    ]
+  }
+});
+Object.assign(DICTIONARY_RADICALS,{
+  "弓": {
+    "n": 57,
+    "strokes": 3,
+    "name": "ゆみ・ゆみへん",
+    "roman": "yumi / yumihen",
+    "meaning": "Arco · tensión",
+    "description": "Perfil estilizado de un arco. Como radical izquierdo se llama ゆみへん. Algunos caracteres de esta familia se relacionan con tensión, flexión o arcos, pero no todos conservan un sentido literal.",
+    "examples": [
+      [
+        "弓",
+        "arco"
+      ],
+      [
+        "引",
+        "tirar"
+      ],
+      [
+        "強",
+        "fuerte"
+      ],
+      [
+        "弱",
+        "débil"
+      ],
+      [
+        "張",
+        "tensar; extender"
+      ],
+      [
+        "弦",
+        "cuerda de arco"
+      ]
+    ]
+  },
+  "虫": {
+    "n": 142,
+    "strokes": 6,
+    "name": "むし・むしへん",
+    "roman": "mushi / mushihen",
+    "meaning": "Insecto · pequeño animal",
+    "description": "La forma antigua se relacionó con serpientes y otros pequeños animales; en el japonés moderno 虫 se usa para bichos e insectos. Como radical clasifica caracteres de diversos animales, no solo insectos.",
+    "examples": [
+      [
+        "虫",
+        "insecto"
+      ],
+      [
+        "蚊",
+        "mosquito"
+      ],
+      [
+        "蛍",
+        "luciérnaga"
+      ],
+      [
+        "蝶",
+        "mariposa"
+      ],
+      [
+        "蛇",
+        "serpiente"
+      ],
+      [
+        "蜂",
+        "abeja; avispa"
+      ]
+    ]
+  },
+  "手": {
+    "n": 64,
+    "strokes": 4,
+    "name": "て・てへん",
+    "roman": "te / tehen",
+    "meaning": "Mano · acciones manuales",
+    "description": "La forma independiente 手 tiene cuatro trazos. Su variante izquierda 扌 tiene tres y recibe el nombre てへん. Frecuente en caracteres de acciones manuales o físicas. No confundir con 彳, pasos.",
+    "examples": [
+      [
+        "手",
+        "mano"
+      ],
+      [
+        "持",
+        "tener; sostener"
+      ],
+      [
+        "打",
+        "golpear"
+      ],
+      [
+        "押",
+        "empujar"
+      ],
+      [
+        "指",
+        "dedo; señalar"
+      ],
+      [
+        "拾",
+        "recoger"
+      ]
+    ]
+  }
+});
+Object.assign(DICTIONARY_RADICAL_BY_KANJI,{
+  "帰": {
+    "rad": "巾",
+    "loc": "Se clasifica aquí bajo 巾 (n.º 50), presente dentro de 帚. Algunos diccionarios clasifican 帰 bajo 刂; la forma tradicional 歸 tiene el radical 止. La forma moderna de la izquierda no es una espada independiente. Consulta también https://kanjibunka.com/kanji-faq/old-faq/q0184/ para la diferencia de índices.",
+    "source": "https://www.kanjipedia.jp/kanji/0001215100",
+    "components": [
+      [
+        "",
+        "Dos trazos verticales y oblicuos a la izquierda",
+        "Componente visual de 帰."
+      ],
+      [
+        "帚",
+        "Forma de escoba; contiene 彐, 冖 y 巾",
+        "Contiene 巾, radical de clasificación adoptado para 帰."
+      ]
+    ]
+  },
+  "勉": {
+    "rad": "力",
+    "loc": "力 (n.º 19) es el radical derecho y aporta una asociación con el esfuerzo. La pieza de la izquierda se parece a 免, pero no es el radical de diccionario.",
+    "source": "https://www.kanjipedia.jp/kanji/0006289600/",
+    "components": [
+      [
+        "免",
+        "Forma gráfica de eximir o librarse; pieza fonética histórica",
+        "Componente gráfico relacionado con la formación fonética histórica."
+      ],
+      [
+        "力",
+        "Fuerza; esfuerzo",
+        "Radical de diccionario de 勉."
+      ]
+    ]
+  },
+  "弓": {
+    "rad": "弓",
+    "loc": "El carácter completo es el radical n.º 57, de tres trazos. Como radical izquierdo en otros caracteres se llama ゆみへん.",
+    "source": "https://www.kanjipedia.jp/kanji/0001366800",
+    "components": [
+      [
+        "弓",
+        "Forma estilizada de un arco",
+        "Radical de diccionario de 弓."
+      ]
+    ]
+  },
+  "虫": {
+    "rad": "虫",
+    "loc": "Todo el carácter es el radical n.º 142, de seis trazos. Aunque incluya una figura rectangular, no se clasifica bajo 口. En 強 es un componente, no el radical principal.",
+    "source": "https://www.kanjipedia.jp/kanji/0004730900/",
+    "components": [
+      [
+        "虫",
+        "Figura completa de un pequeño animal",
+        "Radical de diccionario de 虫."
+      ],
+      [
+        "口",
+        "Forma central rectangular como referencia visual",
+        "Componente visual de 虫."
+      ]
+    ]
+  },
+  "強": {
+    "rad": "弓",
+    "loc": "弓 (n.º 57) es el radical izquierdo de diccionario; 虫 es el componente inferior derecho. La etimología histórica es más compleja que la historia del arco y el insecto.",
+    "source": "https://www.kanjipedia.jp/kanji/0001515000",
+    "components": [
+      [
+        "弓",
+        "Arco; radical izquierdo",
+        "Radical de diccionario de 強."
+      ],
+      [
+        "厶",
+        "Forma angular superior derecha",
+        "Componente visual de 強."
+      ],
+      [
+        "虫",
+        "Insecto; componente inferior derecho",
+        "Radical n.º 142 en otros caracteres; aquí es un componente."
+      ]
+    ]
+  },
+  "持": {
+    "rad": "手",
+    "loc": "扌 es la variante izquierda de 手 (radical n.º 64, cuatro trazos en su forma independiente y tres en esta variante). 寺 es la pieza derecha, no el radical de clasificación.",
+    "source": "https://www.kanjipedia.jp/kanji/0002874500",
+    "components": [
+      [
+        "扌",
+        "Variante izquierda de 手; mano",
+        "Radical de diccionario de 持 (variante gráfica)."
+      ],
+      [
+        "寺",
+        "Templo; componente fonético",
+        "Componente gráfico relacionado con la formación fonética histórica."
+      ]
+    ]
+  },
+  "名": {
+    "rad": "口",
+    "loc": "口 (n.º 30) es el radical inferior. 夕 es la pieza superior y radical de otros caracteres, como 多.",
+    "source": "https://www.kanjipedia.jp/kanji/0006666900",
+    "components": [
+      [
+        "夕",
+        "Atardecer; noche",
+        "Componente visual de 名."
+      ],
+      [
+        "口",
+        "Boca",
+        "Radical de diccionario de 名."
+      ]
+    ]
+  },
+  "語": {
+    "rad": "言",
+    "loc": "言 (n.º 149) es el radical izquierdo, llamado ごんべん. 吾 es el componente fonético a la derecha; 五 y 口 son sus partes, no los radicales de clasificación de 語.",
+    "source": "https://www.kanjipedia.jp/kanji/0002110200",
+    "components": [
+      [
+        "言",
+        "Palabra; radical de comunicación",
+        "Radical de diccionario de 語."
+      ],
+      [
+        "吾",
+        "Componente fonético; contiene 五 y 口",
+        "Componente gráfico relacionado con la formación fonética histórica."
+      ]
+    ]
+  }
+});
 function detailData(i){return KANJI_DETAILS[i.k]||{parts:[[i.k,i.parts]],primary:i.read.split(" / ")[0],on:"",kun:"",usage:"Aprende la lectura en palabras reales.",meaningMemo:i.memo,readingMemo:READING_CUES[i.id]?.[0]||"",hint:READING_CUES[i.id]?.[1]||"",examples:i.extra?[i.extra]:[]};}
 
 function strokeDiagram(paths, step, animated=false){
