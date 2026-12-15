@@ -1,0 +1,474 @@
+'use strict';
+/* KanjiVG stroke paths: © Ulrich Apel. CC BY-SA 3.0. https://kanjivg.tagaini.net/ — derived stroke diagrams/animations under the same license. */
+const KANJIVG_STROKES={"一":{"paths":["M11,54.25c3.19,0.62,6.25,0.75,9.73,0.5c20.64-1.5,50.39-5.12,68.58-5.24c3.6-0.02,5.77,0.24,7.57,0.49"],"sha":"770539a103488d9220f731cc574224063705fd63","source":"kanji/04e00.svg"},"二":{"paths":["M25.25,32.4c1.77,0.37,4.78,0.56,6.55,0.37c10.82-1.15,28.82-3.4,41.24-3.76c2.95-0.09,4.73,0.18,6.21,0.36","M12,80.75c2.37,0.5,6.73,0.67,9.09,0.5c23.79-1.75,45.04-4.12,67.49-4.74c3.95-0.11,6.32,0.24,8.3,0.49"],"sha":"43e450ed931a43ed0876d511eec969532e464ba0","source":"kanji/04e8c.svg"},"三":{"paths":["M27.5,23.65c3.09,0.73,6.29,0.36,9.4,0.06c10.2-1,27-2.94,38.97-3.57c3.06-0.16,6.09-0.2,9.14,0.23","M28.75,55.14c3.13,0.76,6.46,0.43,9.64,0.2c10.03-0.72,23.97-2.63,34.73-3.12c2.7-0.12,5.45-0.16,8.13,0.3","M13,87.83c3.94,1.01,7.72,0.96,11.75,0.72c18.41-1.07,41.27-3.39,61.12-4.07c3.63-0.13,7.2-0.1,10.75,0.78"],"sha":"36e748ad3e5faa0d58efc8b7f1f025369bb1ee18","source":"kanji/04e09.svg"},"四":{"paths":["M14.5,31.48c1.51,1.51,2.25,3.27,2.53,5.2c1.14,7.9,2.61,25.18,4.39,40.83c0.29,2.55,0.34,3.81,0.64,6.24","M17.85,34.04c21.65-1.92,51.52-3.92,67.82-4.3c4.85-0.11,6.31,2.62,6.04,5.38c-0.9,9.02-4.17,28.29-6.41,39.62c-0.49,2.49-0.94,4.6-1.3,6.13","M40.5,36c0.08,0.64,0.12,1.65-0.16,2.57c-2.22,7.3-5.1,14.55-13.35,22.68","M59.75,34.25c0.8,1.05,1.44,2.29,1.49,3.92c0.11,3.62,0.05,7.05,0.05,9.89c0,6.94,0.71,7.54,9.47,7.54c4.99,0,8.86-0.72,10.25-1.72","M22.73,79.32c13.77-0.57,43.64-1.8,61.18-2.08"],"sha":"f90641b3e2a001af53171a232941f2e1907c343c","source":"kanji/056db.svg"},"五":{"paths":["M31.75,23.15c2.8,0.67,5.54,0.42,8.36,0.12c9.3-0.99,22.18-2.4,34.14-3.21c2.49-0.17,5.04-0.33,7.5,0.2","M55.75,25.25c0.62,1.25,1.02,3.01,0.5,5c-3.12,11.88-14,44.12-19.75,59","M25.5,55.25c2.07,1.24,4.73,1.03,7,0.81c15.49-1.45,29.89-3.03,42.25-4.06c3-0.25,4.25,1.75,3.5,3.75c-2.24,5.96-6,20.75-7.75,31.5","M11.25,90.5c3.04,0.81,6.52,0.63,9.63,0.41c15.71-1.1,43.9-2.8,67.75-3.8c3.41-0.14,6.9-0.4,10.25,0.39"],"sha":"32d3257a46e9d241563cbb8454f9d30240bbb2a2","source":"kanji/04e94.svg"},"六":{"paths":["M51.87,17.5c1.78,1.78,2.71,3.48,2.71,6.5c0,6.46,0.12,9.16,0.12,14.35","M13.5,42.13c3.27,0.74,7.11,0.89,9.93,0.64c21.56-1.9,41.78-5.02,61.41-5.47c4.8-0.11,7.49,0.31,11.06,1.07","M38.11,58.6c0.51,1.37,0.42,3.67-0.49,5.29C33.38,71.38,24,82.38,15.41,88.75","M70.16,59.92c9.96,8.61,18.18,18.54,23.16,28.99"],"sha":"b71c08b283fd6364c2cc7f40248ae7ba9ffe23e7","source":"kanji/0516d.svg"},"七":{"paths":["M15.5,51.75c1.82,0.5,4.38,0.88,6.96,0.5c16.91-2.45,50.92-8.12,64.44-8.74c3.02-0.14,4.84,0.24,6.35,0.49","M43,20c1.38,1.38,2.15,3.25,2.15,5.26C45.15,29.5,45,71.84,45,76c0,10.5,2.25,12.25,20.25,12.25c18.75,0,20-3.75,20-2.75"],"sha":"350660e3763fcf26d8ec4ccf36828f0b0b7159c7","source":"kanji/04e03.svg"},"八":{"paths":["M37.22,45c0.28,1.5,0.2,3.21-0.86,5.48c-4.23,9.02-11.48,20.4-24.1,32.02","M48,27.25c9.38,0.25,21.12,30,37.27,45.72c3.79,3.69,6.73,5.66,9.98,7.03"],"sha":"12bc633c2cd43cd6a974756c284cbbcecbc7f35f","source":"kanji/0516b.svg"},"九":{"paths":["M41.88,14.38c1,1.38,1.5,3.25,1.5,5.12c0,40.13-9.12,57.5-28.5,68.75","M13.5,45.75c2.88,0.85,5.78,0.05,8.58-0.66c8.47-2.14,39.88-9.79,40.92-9.84c2.5-0.12,4.75,0.5,4.25,4.75c-0.5,4.25-5.5,20.75-7,32.5c-2.23,17.46,2,19.37,18.21,19.37c13.79,0,19.01-1.07,19.27-10.12"],"sha":"b674c23469ccc9921edf286ecd5b86be5245fd5a","source":"kanji/04e5d.svg"},"十":{"paths":["M11.88,50.98c3.18,0.89,6.62,0.61,9.87,0.35c19.92-1.58,45.23-4.76,63.38-5.82c3.85-0.23,7.23-0.07,11,0.56","M52.22,11.63c1.4,1.4,2.2,3.96,2.2,6.26c0,1.13-0.03,51.22-0.19,73.41c-0.03,3.96-0.06,6.83-0.08,8.08"],"sha":"317104a3dd2295c306b4e4d4322ea57c87c76b03","source":"kanji/05341.svg"}};
+const KANJI_DETAILS={
+  "一": {
+    "parts": [
+      [
+        "一",
+        "Línea horizontal"
+      ]
+    ],
+    "primary": "いち",
+    "on": "いち",
+    "kun": "ひと（つ）",
+    "usage": "Número aislado y muchos compuestos. ひとつ es una unidad de cosas; 一人 (ひとり) es una persona.",
+    "meaningMemo": "Una sola raya: imagina un único palillo sobre la mesa.",
+    "readingMemo": "Un gato, un solo michi. Quita la m de «michi» para recordar いち.",
+    "hint": "Recuerda el sonido de «michi» sin su primera consonante.",
+    "examples": [
+      [
+        "一月",
+        "いちがつ",
+        "Enero"
+      ],
+      [
+        "一時",
+        "いちじ",
+        "La una"
+      ],
+      [
+        "一人",
+        "ひとり",
+        "Una persona"
+      ],
+      [
+        "一日",
+        "ついたち",
+        "Primer día del mes"
+      ],
+      [
+        "一日",
+        "いちにち",
+        "Un día de duración"
+      ]
+    ]
+  },
+  "二": {
+    "parts": [
+      [
+        "一",
+        "Trazo superior corto"
+      ],
+      [
+        "一",
+        "Trazo inferior largo"
+      ]
+    ],
+    "primary": "に",
+    "on": "に",
+    "kun": "ふた（つ）",
+    "usage": "に para el número y los compuestos regulares; ふたつ y ふたり son formas nativas.",
+    "meaningMemo": "Dos palillos horizontales, uno corto y otro largo. Cuéntalos: dos.",
+    "readingMemo": "«Ni uno ni dos»: la palabra ni aparece dos veces. Relaciónala con に.",
+    "hint": "La conjunción que se repite en «__ uno __ dos».",
+    "examples": [
+      [
+        "二月",
+        "にがつ",
+        "Febrero"
+      ],
+      [
+        "二時",
+        "にじ",
+        "Las dos"
+      ],
+      [
+        "二人",
+        "ふたり",
+        "Dos personas"
+      ],
+      [
+        "二日",
+        "ふつか",
+        "Día dos / dos días"
+      ]
+    ]
+  },
+  "三": {
+    "parts": [
+      [
+        "一",
+        "Trazo superior"
+      ],
+      [
+        "一",
+        "Trazo central corto"
+      ],
+      [
+        "一",
+        "Base más larga"
+      ]
+    ],
+    "primary": "さん",
+    "on": "さん",
+    "kun": "み（っつ）",
+    "usage": "さん al contar y en compuestos. みっつ es el contador tradicional.",
+    "meaningMemo": "Tres pisos de un edificio: el piso intermedio es más corto y el inferior sostiene a los demás.",
+    "readingMemo": "Imagina a un santo con tres velas. El título «San» te recuerda さん.",
+    "hint": "Título de un santo con tres velas.",
+    "examples": [
+      [
+        "三月",
+        "さんがつ",
+        "Marzo"
+      ],
+      [
+        "三時",
+        "さんじ",
+        "Las tres"
+      ],
+      [
+        "三日",
+        "みっか",
+        "Día tres / tres días"
+      ],
+      [
+        "三人",
+        "さんにん",
+        "Tres personas"
+      ]
+    ]
+  },
+  "四": {
+    "parts": [
+      [
+        "囗",
+        "Recinto exterior"
+      ],
+      [
+        "儿",
+        "Forma interior de dos piernas"
+      ]
+    ],
+    "primary": "よん",
+    "other": [
+      [
+        "し",
+        "On’yomi · 四月 (しがつ), abril"
+      ],
+      [
+        "よ",
+        "Kun’yomi · 四時 (よじ), las cuatro"
+      ]
+    ],
+    "on": "し",
+    "kun": "よん・よ・よ（っつ）",
+    "usage": "よん es una opción habitual al contar y decir precios; し también es válida como número aislado. En las horas se usa よ: 四時 (よじ). En abril se usa し.",
+    "meaningMemo": "Imagina una caja cuadrada: tiene cuatro lados. Dentro hay dos pequeñas formas, como unas piernas.",
+    "readingMemo": "Imagina cuatro personas diciendo «yo» a la vez; añade una n al sonido para recordar よん. Para し, imagina que las cuatro piden silencio: «sh».",
+    "hint": "Recuerda el pronombre «yo» con una nasal al final, o el sonido de pedir silencio.",
+    "examples": [
+      [
+        "四十",
+        "よんじゅう",
+        "Cuarenta"
+      ],
+      [
+        "四月",
+        "しがつ",
+        "Abril"
+      ],
+      [
+        "四時",
+        "よじ",
+        "Las cuatro"
+      ],
+      [
+        "四日",
+        "よっか",
+        "Día cuatro / cuatro días"
+      ]
+    ]
+  },
+  "五": {
+    "parts": [
+      [
+        "一",
+        "Línea superior"
+      ],
+      [
+        "五",
+        "Estructura angular y base"
+      ]
+    ],
+    "primary": "ご",
+    "on": "ご",
+    "kun": "いつ（つ）",
+    "usage": "ご para el número y compuestos; いつつ para cinco cosas y いつか para el quinto día.",
+    "meaningMemo": "Sigue el recorrido angular de 五 entre la línea superior y la base. Imagina un 5 cuadrado, como hecho de piezas de madera.",
+    "readingMemo": "Un tablero de Go con cinco piedras: asocia el juego ご con cinco.",
+    "hint": "Piensa en el juego japonés de piedras negras y blancas.",
+    "examples": [
+      [
+        "五月",
+        "ごがつ",
+        "Mayo"
+      ],
+      [
+        "五時",
+        "ごじ",
+        "Las cinco"
+      ],
+      [
+        "五日",
+        "いつか",
+        "Día cinco / cinco días"
+      ],
+      [
+        "五人",
+        "ごにん",
+        "Cinco personas"
+      ]
+    ]
+  },
+  "六": {
+    "parts": [
+      [
+        "亠",
+        "Tapa"
+      ],
+      [
+        "八",
+        "Dos trazos abiertos, como piernas"
+      ]
+    ],
+    "primary": "ろく",
+    "on": "ろく",
+    "kun": "む（っつ）・むい",
+    "usage": "ろく para contar; むっつ y むいか aparecen en el contador tradicional y las fechas.",
+    "meaningMemo": "Imagina una tapa que protege una roca de seis caras, sostenida por dos patas.",
+    "readingMemo": "Una roca con seis caras. Di «ro-ku» al imaginarla; el sonido de roca es solo una aproximación.",
+    "hint": "Recuerda una roca de seis caras y su asociación sonora.",
+    "examples": [
+      [
+        "六月",
+        "ろくがつ",
+        "Junio"
+      ],
+      [
+        "六時",
+        "ろくじ",
+        "Las seis"
+      ],
+      [
+        "六日",
+        "むいか",
+        "Día seis / seis días"
+      ],
+      [
+        "六分",
+        "ろっぷん",
+        "Seis minutos"
+      ]
+    ]
+  },
+  "七": {
+    "parts": [
+      [
+        "一",
+        "Línea que cruza"
+      ],
+      [
+        "乚",
+        "Trazo descendente con giro"
+      ]
+    ],
+    "primary": "なな",
+    "other": [
+      [
+        "しち",
+        "On’yomi · 七月 (しちがつ), julio; 七時 (しちじ), las siete"
+      ]
+    ],
+    "on": "しち",
+    "kun": "なな・なな（つ）",
+    "usage": "なな y しち son válidas al contar; なな es especialmente útil para cantidades, mientras しち se usa habitualmente para horas y julio.",
+    "meaningMemo": "Gira mentalmente un 7 y curva su punta hacia la derecha: la línea que lo atraviesa te recuerda 七.",
+    "readingMemo": "Una nana de siete notas. Para しち, imagina dos sílabas: shi-chi, como el eco de un tren que llega a las siete.",
+    "hint": "Recuerda una canción de cuna de siete notas.",
+    "examples": [
+      [
+        "七十",
+        "ななじゅう",
+        "Setenta"
+      ],
+      [
+        "七月",
+        "しちがつ",
+        "Julio"
+      ],
+      [
+        "七時",
+        "しちじ",
+        "Las siete"
+      ],
+      [
+        "七日",
+        "なのか",
+        "Día siete / siete días"
+      ]
+    ]
+  },
+  "八": {
+    "parts": [
+      [
+        "丿",
+        "Trazo que baja a la izquierda"
+      ],
+      [
+        "㇏",
+        "Trazo que se abre a la derecha"
+      ]
+    ],
+    "primary": "はち",
+    "on": "はち",
+    "kun": "や（っつ）・よう",
+    "usage": "はち al contar; やっつ para ocho cosas y ようか para el octavo día.",
+    "meaningMemo": "Dos caminos que se abren como una montaña. Imagina ocho personas bajando por los caminos.",
+    "readingMemo": "Hachikō, el perro famoso, tiene el sonido はち al comienzo de su nombre. Imagínalo con ocho huellas.",
+    "hint": "El nombre del perro famoso de Shibuya empieza con esta lectura.",
+    "examples": [
+      [
+        "八月",
+        "はちがつ",
+        "Agosto"
+      ],
+      [
+        "八時",
+        "はちじ",
+        "Las ocho"
+      ],
+      [
+        "八日",
+        "ようか",
+        "Día ocho / ocho días"
+      ],
+      [
+        "八分",
+        "はっぷん",
+        "Ocho minutos"
+      ]
+    ]
+  },
+  "九": {
+    "parts": [
+      [
+        "丿",
+        "Trazo descendente a la izquierda"
+      ],
+      [
+        "九",
+        "Trazo curvo que termina a la derecha"
+      ]
+    ],
+    "primary": "きゅう",
+    "other": [
+      [
+        "く",
+        "On’yomi · 九月 (くがつ), septiembre; 九時 (くじ), las nueve"
+      ]
+    ],
+    "on": "きゅう・く",
+    "kun": "ここの（つ）",
+    "usage": "きゅう es la lectura general más útil para cantidades. く también es válida como lectura numérica y se conserva en septiembre y las nueve.",
+    "meaningMemo": "Imagina el 9 desenrollado, con un gancho largo que gira hacia la derecha. No lo confundas con 七.",
+    "readingMemo": "Imagina nueve letras Q en fila. Su nombre en inglés se aproxima a きゅう: mantén la u larga. Para く, usa el sonido corto «cu».",
+    "hint": "Recuerda el nombre inglés de la letra Q, o una sílaba «cu» corta.",
+    "examples": [
+      [
+        "九十",
+        "きゅうじゅう",
+        "Noventa"
+      ],
+      [
+        "九月",
+        "くがつ",
+        "Septiembre"
+      ],
+      [
+        "九時",
+        "くじ",
+        "Las nueve"
+      ],
+      [
+        "九日",
+        "ここのか",
+        "Día nueve / nueve días"
+      ]
+    ]
+  },
+  "十": {
+    "parts": [
+      [
+        "一",
+        "Horizontal"
+      ],
+      [
+        "丨",
+        "Vertical"
+      ]
+    ],
+    "primary": "じゅう",
+    "on": "じゅう",
+    "kun": "とお",
+    "usage": "じゅう para el número y compuestos. とお es el contador tradicional de diez cosas (sin つ).",
+    "meaningMemo": "Dos trazos forman una cruz: marca con ella que ya has completado la primera decena.",
+    "readingMemo": "Imagina diez judocas formando una cruz. La primera sílaba de jūdō (じゅうどう) es exactamente じゅう.",
+    "hint": "Recuerda el inicio del nombre japonés del deporte judo.",
+    "examples": [
+      [
+        "十月",
+        "じゅうがつ",
+        "Octubre"
+      ],
+      [
+        "十時",
+        "じゅうじ",
+        "Las diez"
+      ],
+      [
+        "十日",
+        "とおか",
+        "Día diez / diez días"
+      ],
+      [
+        "十分",
+        "じゅっぷん／じっぷん",
+        "Diez minutos"
+      ]
+    ]
+  }
+};
+let lessonTab='parts';
+function detailData(i){return KANJI_DETAILS[i.k]||{parts:[[i.k,i.parts]],primary:i.read.split(" / ")[0],on:"",kun:"",usage:"Aprende la lectura en palabras reales.",meaningMemo:i.memo,readingMemo:READING_CUES[i.id]?.[0]||"",hint:READING_CUES[i.id]?.[1]||"",examples:i.extra?[i.extra]:[]};}
+
+function strokeDiagram(paths, step, animated=false){
+ const lines='<path d="M54.5 0V109M0 54.5H109" stroke="var(--line)" stroke-width=".7" stroke-dasharray="3 3" fill="none"/>';
+ const base=paths.map(d=>'<path d="'+esc(d)+'" fill="none" stroke="currentColor" stroke-width="3.6" opacity=".16"/>').join("");
+ const ink=paths.map((d,j)=>{if(!animated&&j>step)return ""; const current=!animated&&j===step;return '<path d="'+esc(d)+'" pathLength="1" fill="none" stroke="'+(current?'var(--primary)':'currentColor')+'" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" class="'+(animated?'stroke-ink':'')+'" '+(animated?'style="--stroke-delay:'+j*.72+'s"':'')+'/>';}).join("");
+ let dot="";
+ if(!animated&&step>=0){const m=paths[step].match(/^[Mm]\s*(-?[\d.]+)[,\s]+(-?[\d.]+)/);if(m)dot='<circle cx="'+m[1]+'" cy="'+m[2]+'" r="3" fill="var(--primary)" stroke="var(--paper)" stroke-width=".8"/>';}
+ return '<svg viewBox="0 0 109 109" aria-hidden="true" class="stroke-svg">'+lines+base+ink+dot+'</svg>';
+}
+
+function strokePanel(i){
+ const d=KANJIVG_STROKES[i.k];if(!d)return '<h3>Orden de trazos</h3><p class="muted">La animación de este carácter todavía no está disponible.</p>';
+ const paths=d.paths;
+ return '<div class="stroke-layout"><div class="stroke-player">'+strokeDiagram(paths,-1,true)+'<div class="actions" style="justify-content:center">'+btn('↻ Reproducir','strokeplay','secondary smallbtn')+'</div></div><div><h3>'+paths.length+' '+(paths.length===1?'trazo':'trazos')+'</h3><p class="muted">Mira el movimiento y repite cada trazo en el mismo orden. El punto señala dónde comienza el trazo destacado.</p><div class="stroke-strip">'+paths.map((_,j)=>'<figure class="stroke-step">'+strokeDiagram(paths,j)+'<figcaption>'+ (j+1) +'</figcaption></figure>').join('')+'</div><p class="small stroke-credit">Datos y diagramas adaptados de <a href="https://kanjivg.tagaini.net/" target="_blank" rel="noopener">KanjiVG · Ulrich Apel</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener">CC BY-SA 3.0</a> · <a href="https://github.com/KanjiVG/kanjivg/blob/master/'+esc(d.source)+'" target="_blank" rel="noopener">SVG original</a>. Animación y secuencia coloreada derivadas bajo la misma licencia.</p></div></div>';
+}
+
+function renderKanjiDetail(l,i,s){
+ const d=detailData(i),tabs=[["parts","Componentes"],["meaning","Significado"],["reading","Lecturas"],["examples","Ejemplos"],["strokes","Trazos"]];
+ const idx=tabs.findIndex(t=>t[0]===lessonTab),next=tabs[idx+1];
+ const parts=(d.parts||[]).map(([symbol,label])=>'<div class="component-tile"><span class="jp" lang="ja">'+esc(symbol)+'</span><span>'+esc(label)+'</span></div>').join("");
+ const other=(d.other||[]).map(([reading,use])=>'<div class="readbox"><div class="small">Otra lectura útil</div><div class="jp" lang="ja">'+esc(reading)+'</div><p>'+esc(use)+'</p></div>').join("");
+ const words=[[i.word,i.wordRead,i.wordMeaning,"Se evalúa"],...(d.examples||[]).map(x=>[...x,"Ejemplo de contexto"])];
+ let content="";
+ if(lessonTab==="parts")content='<div class="detail-split"><div><div class="eyebrow">Forma y componentes</div><h2>Reconoce la estructura</h2><p class="muted">'+esc(i.parts)+'</p><div class="component-row">'+parts+'</div><p class="small">Los componentes aquí son ayudas visuales; no siempre equivalen a radicales de diccionario.</p></div><div class="hintbox"><h3>En qué fijarte</h3><p>'+esc(i.hint)+'</p></div></div>';
+ if(lessonTab==="meaning")content='<div class="detail-split"><div><div class="eyebrow">Significado principal</div><h2>'+esc(i.meaning.charAt(0).toUpperCase()+i.meaning.slice(1))+'</h2><p class="muted">Respuestas admitidas: '+esc(i.mean.join(', '))+'</p></div><div class="hintbox"><h3>✧ Mnemotecnia de significado</h3><p>'+esc(d.meaningMemo)+'</p><p class="small" style="margin-top:8px">Visualiza la escena; es una asociación de memoria, no una explicación histórica.</p></div></div>';
+ if(lessonTab==="reading")content='<div class="eyebrow">Lecturas de uso inicial · N5</div><div class="reading-grid"><div class="readbox primary-reading"><div class="small">Prioridad para recordar</div><div class="jp" lang="ja">'+esc(d.primary)+'</div><small>Lectura general del carácter</small></div>'+other+'<div class="readbox"><div class="small">Contador tradicional</div><div class="jp" lang="ja">'+esc(i.wordRead)+'</div><p>'+esc(i.wordMeaning)+'</p></div></div><p class="reading-context">'+esc(d.usage)+'</p><div class="reading-types"><span>On’yomi 音読み: <b lang="ja">'+esc(d.on||'—')+'</b></span><span>Kun’yomi 訓読み: <b lang="ja">'+esc(d.kun||'—')+'</b></span></div><div class="hintbox"><h3>✧ Mnemotecnia de lectura</h3><p>'+esc(d.readingMemo)+'</p></div><p class="small">En la pregunta de lectura aislada se admite cualquier alternativa enseñada que sea válida para ese significado; en una palabra concreta se requiere su lectura contextual.</p>';
+ if(lessonTab==="examples")content='<div class="eyebrow">Vocabulario en contexto</div><h2>Lee el kanji en palabras reales</h2><div class="context-words">'+words.map(([word,reading,meaning,label])=>'<div class="wordrow"><span lang="ja" class="jp">'+esc(word)+' <small class="jp">'+esc(reading)+'</small></span><span><strong>'+esc(meaning)+'</strong><br><small>'+esc(label)+'</small></span></div>').join("")+'</div><div class="notice"><span class="jp" lang="ja">'+esc(i.sentence)+'</span><br>'+esc(i.sentenceEs)+'</div>';
+ if(lessonTab==="strokes")content='<div class="eyebrow">Escritura · 筆順</div><h2>Orden de los trazos</h2>'+strokePanel(i);
+ return '<section class="card kanji-focus"><div class="focus-hero"><div class="focus-meta"><span>'+esc(STAGES[s.stage])+'</span><span>'+ (selected+1) +' / '+l.items.length+'</span></div><div class="focus-character">'+btn(icon('back'),'prev','focus-arrow',selected===0?'disabled aria-label="Kanji anterior"':'aria-label="Kanji anterior"')+'<div><div class="focus-glyph jp" lang="ja">'+esc(i.k)+'</div><div class="focus-meaning">'+esc(i.meaning.charAt(0).toUpperCase()+i.meaning.slice(1))+'</div></div>'+btn(icon('arrow'),'next','focus-arrow',selected===l.items.length-1?'disabled aria-label="Kanji siguiente"':'aria-label="Kanji siguiente"')+'</div><div class="focus-positions" aria-label="Seleccionar posición">'+l.items.map((k,j)=>'<button type="button" class="focus-dot '+(selected===j?'active':'')+'" data-action="select:'+j+'" aria-label="Kanji '+(j+1)+'" '+(selected===j?'aria-current="step"':'')+'></button>').join("")+'</div></div><div class="detail-tabs" role="tablist" aria-label="Categorías de aprendizaje">'+tabs.map(([key,label])=>'<button type="button" id="ktab-'+key+'" role="tab" aria-selected="'+(lessonTab===key)+'" aria-controls="kanji-tab-panel" class="'+(lessonTab===key?'active':'')+'" data-action="tab:'+key+'">'+label+'</button>').join("")+'</div><div class="detail-panel" id="kanji-tab-panel" role="tabpanel" aria-labelledby="ktab-'+lessonTab+'">'+content+'</div><div class="detail-footer"><span class="small">'+(idx+1)+' / '+tabs.length+' · '+esc(tabs[idx][1])+'</span>'+(next?btn('Siguiente: '+next[1]+' '+icon('arrow'),'tab:'+next[0],'secondary smallbtn'):selected<l.items.length-1?btn('Siguiente kanji '+icon('arrow'),'next','primary smallbtn'):btn('Practicar lección '+icon('arrow'),'start:practice','primary smallbtn'))+'</div></section><p class="small detail-sources">Método de asociación visual inspirado en <a href="https://knowledge.wanikani.com/getting-started/unlocking-kanji/" target="_blank" rel="noopener">WaniKani</a> y las <a href="https://lo.jpf.go.jp/japanese-language/for-teachers/teaching-resources/gcse-picture-kanji-cards/" target="_blank" rel="noopener">tarjetas de Japan Foundation</a>. Mnemotecnias originales en español; lecturas prioritarias seleccionadas para principiantes, no una lista oficial del JLPT.</p>';
+}
