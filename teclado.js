@@ -10,7 +10,9 @@ const kanaStrokes = {
   sha:"しゃ",shu:"しゅ",sho:"しょ",cha:"ちゃ",chu:"ちゅ",cho:"ちょ",ja:"じゃ",ju:"じゅ",jo:"じょ",
   she:"しぇ",che:"ちぇ",je:"じぇ",fa:"ふぁ",fi:"ふぃ",fe:"ふぇ",fo:"ふぉ",
   va:"ゔぁ",vi:"ゔぃ",vu:"ゔ",ve:"ゔぇ",vo:"ゔぉ",ye:"いぇ",
-  thi:"てぃ",dhi:"でぃ",dhu:"でゅ",twu:"とぅ",dwu:"どぅ",tsa:"つぁ",tsi:"つぃ",tse:"つぇ",tso:"つぉ"
+  tha:"てゃ",thi:"てぃ",thu:"てゅ",the:"てぇ",tho:"てょ",dha:"でゃ",dhi:"でぃ",dhu:"でゅ",dhe:"でぇ",dho:"でょ",
+  twu:"とぅ",dwu:"どぅ",tsa:"つぁ",tsi:"つぃ",tse:"つぇ",tso:"つぉ",ca:"か",ci:"し",cu:"く",ce:"せ",co:"こ",
+  qa:"くぁ",qi:"くぃ",qu:"く",qe:"くぇ",qo:"くぉ",wha:"うぁ",whi:"うぃ",whu:"う",whe:"うぇ",who:"うぉ",wu:"う",xn:"ん"
 };
 for (const [prefix,base] of Object.entries({
   ky:"き",gy:"ぎ",sy:"し",zy:"じ",jy:"じ",ty:"ち",cy:"ち",dy:"ぢ",ny:"に",hy:"ひ",by:"び",py:"ぴ",my:"み",ry:"り",fy:"ふ"
@@ -18,60 +20,71 @@ for (const [prefix,base] of Object.entries({
   kanaStrokes[prefix + "a"] = base + "ゃ";
   kanaStrokes[prefix + "u"] = base + "ゅ";
   kanaStrokes[prefix + "o"] = base + "ょ";
+  kanaStrokes[prefix + "i"] = base + "ぃ";
+  kanaStrokes[prefix + "e"] = base + "ぇ";
 }
 for (const [stroke,kana] of Object.entries({a:"ぁ",i:"ぃ",u:"ぅ",e:"ぇ",o:"ぉ",ya:"ゃ",yu:"ゅ",yo:"ょ",wa:"ゎ",tu:"っ",tsu:"っ"})) {
   kanaStrokes["x" + stroke] = kanaStrokes["l" + stroke] = kana;
 }
 
-// Return the raw position at each caret position in the displayed hiragana.
-function keyboardReading(source, commit) {
-  const letters = source.toLowerCase();
+// Convert only the unconverted letters. Already committed kana pass through intact.
+function keyboardReading(source, commit = false) {
+  const letters = source.replace(/[A-Z]/g, letter => letter.toLowerCase());
   const offsets = [0];
   let value = "";
-  for (let i=0;i<letters.length;) {
+  let nasalAtEnd = false;
+  for (let i = 0; i < letters.length;) {
     const first = letters[i];
-    const second = letters[i+1] ?? "";
-    const third = letters[i+2] ?? "";
+    const second = letters[i + 1] ?? "";
+    const third = letters[i + 2] ?? "";
     let consumed = 1;
-    let kana = first;
+    let kana = source[i];
     if (first === "-") {
       kana = "ー";
-    } else if (first === "n" && second === "'") {
+    } else if (first === "n" && (second === "'" || second === "’")) {
       kana = "ん";
       consumed = 2;
-    } else if (first === "n" && second === "n" && !/^[aiueo]$/.test(third)) {
-      // Keep a y-syllable separate. Vowels can still start na, ni, nu, ne or no.
+    } else if (first === "n" && second === "n" && !/^[aiueoy]$/.test(third)) {
       kana = "ん";
       consumed = 2;
-    } else if (first === "n" && (second && !/^[aiueoy]$/.test(second) || !second && commit)) {
+      nasalAtEnd = !commit && i + consumed === letters.length;
+    } else if (first === "n" && (second ? !/^[aiueoy]$/.test(second) : commit)) {
       kana = "ん";
-    } else if (first === second && /^[bcdfghjkmprstvz]$/.test(first) || first === "t" && second === "c" && third === "h") {
+    } else if (first === "m" && /^[bp]$/.test(second)) {
+      // In familiar romanizations such as shimbun, m represents the nasal ん.
+      kana = "ん";
+    } else if ((first === second && /^[bcdfghjklmpqrstvwxyz]$/.test(first)) ||
+               (first === "t" && second === "c" && third === "h")) {
       kana = "っ";
     } else {
-      for (let length=Math.min(4,letters.length-i);length>=1;length-=1) {
-        const chunk = letters.slice(i,i+length);
-        if (Object.hasOwn(kanaStrokes,chunk)) {
-          kana = kanaStrokes[chunk];
+      const limit = Math.min(4, letters.length - i);
+      for (let length = limit; length >= 1; length--) {
+        const stroke = letters.slice(i, i + length);
+        if (Object.hasOwn(kanaStrokes, stroke)) {
+          kana = kanaStrokes[stroke];
           consumed = length;
           break;
         }
       }
     }
-    value += kana;
-    for (let index=1;index<=kana.length;index+=1) {
-      offsets.push(i + Math.ceil(index * consumed / kana.length));
+    for (let position = 1; position <= consumed; position++) {
+      offsets.push(value.length + Math.ceil(position * kana.length / consumed));
     }
+    value += kana;
     i += consumed;
   }
-  return {value,offsets};
+  return {value, offsets, nasalAtEnd};
 }
 
 function createStudyKeyboard(input, panel) {
   const letters = ["qwertyuiop","asdfghjkl","zxcvbnm"];
   let spanish;
   let numbers = false;
-  let source = "";
-  let offsets = [0];
+  let composing = false;
+  let nasalTail = null;
+
+  // Keep the on-screen keyboard usable on touch screens without opening two keyboards.
+  if (matchMedia("(hover: none) and (pointer: coarse)").matches) input.inputMode = "none";
 
   function draw() {
     function row(keys) {
@@ -101,36 +114,57 @@ function createStudyKeyboard(input, panel) {
     panel.replaceChildren(...rows.map(row));
   }
 
-  function display(caret, done = false) {
-    const result = spanish ? {value:source, offsets:Array.from({length:source.length+1},(_,i)=>i)}
-      : keyboardReading(source,done);
-    offsets = result.offsets;
+  function convertInput(commit = false) {
+    if (spanish || composing) return;
+    let source = input.value;
+    let start = input.selectionStart ?? source.length;
+    let end = input.selectionEnd ?? start;
+    const direction = input.selectionDirection ?? "none";
+
+    // An immediately appended vowel or y may use the second n of nn as its onset.
+    // This supports common spellings such as konnichiha without reopening other kana.
+    if (!commit && nasalTail && start === source.length && start === end &&
+        source.startsWith(nasalTail) && /^[aiueoy]/i.test(source.slice(nasalTail.length))) {
+      source = nasalTail + "n" + source.slice(nasalTail.length);
+      start++;
+      end++;
+    }
+
+    const result = keyboardReading(source, commit);
+    nasalTail = result.nasalAtEnd ? result.value : null;
+    if (result.value === input.value) return;
     input.value = result.value;
-    const position = offsets.findLastIndex(index => index <= caret);
-    input.setSelectionRange(position,position);
+    input.setSelectionRange(result.offsets[start], result.offsets[end], direction);
   }
 
   function edit(key) {
-    if (input.disabled) return false;
-    const start = input.selectionStart ?? input.value.length;
+    if (input.disabled || composing) return;
+    let start = input.selectionStart ?? input.value.length;
     const end = input.selectionEnd ?? start;
-    let from = offsets[start] ?? source.length;
-    let to = offsets[end] ?? from;
-    let replacement = "";
+    let replacement = key;
     if (key === "Backspace") {
-      if (from === to) from = offsets[Math.max(0,start-1)] ?? from;
-    } else if (key === "Delete") {
-      if (from === to) to = offsets[Math.min(end+1,offsets.length-1)] ?? to;
-    } else {
-      const accepted = spanish ? /^[a-záéíóúñü0-9 -]$/iu : /^[a-z '-]$/i;
-      if (!accepted.test(key)) return false;
-      replacement = key;
+      if (start === end) start = Math.max(0, start - 1);
+      replacement = "";
     }
-    source = source.slice(0,from) + replacement + source.slice(to);
-    display(from + replacement.length);
+    input.setRangeText(replacement, start, end, "end");
+    convertInput();
     input.removeAttribute("aria-invalid");
-    return true;
   }
+
+  input.addEventListener("compositionstart", () => {
+    composing = true;
+    nasalTail = null;
+  });
+  input.addEventListener("compositionend", () => {
+    composing = false;
+    convertInput();
+    input.removeAttribute("aria-invalid");
+  });
+  input.addEventListener("input", event => {
+    if (event.isComposing || composing) return;
+    convertInput();
+    input.removeAttribute("aria-invalid");
+  });
 
   panel.addEventListener("pointerdown", event => {
     if (event.target.closest("button[data-key]")) event.preventDefault();
@@ -149,30 +183,22 @@ function createStudyKeyboard(input, panel) {
     if (event.detail) input.focus({preventScroll:true});
     edit(key);
   });
-  input.addEventListener("keydown", event => {
-    if (event.isComposing || event.ctrlKey || event.metaKey || event.altKey) return;
-    if (event.key === "Enter") {
-      event.preventDefault();
-      input.form.requestSubmit();
-    } else if (edit(event.key)) {
-      event.preventDefault();
-    }
-  });
-
   return {
     reset(asksMeaning) {
-      source = "";
+      input.value = "";
+      composing = false;
+      nasalTail = null;
       if (spanish !== asksMeaning) {
         numbers = false;
         spanish = asksMeaning;
         draw();
       }
       input.lang = spanish ? "es" : "ja";
-      display(0);
+      input.setSelectionRange(0, 0);
       panel.hidden = false;
     },
     commit() {
-      display(source.length,true);
+      convertInput(true);
       return input.value;
     },
     hide() { panel.hidden = true; }
