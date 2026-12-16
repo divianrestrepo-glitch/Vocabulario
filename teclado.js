@@ -48,7 +48,8 @@ function keyboardReading(source, commit = false) {
       kana = "ん";
       consumed = 2;
       nasalAtEnd = !commit && i + consumed === letters.length;
-    } else if (first === "n" && (second ? !/^[aiueoy]$/.test(second) : commit)) {
+    } else if (first === "n" && !/^[aiueoy]$/.test(second) &&
+               (commit || (second && !/[\p{Script=Hiragana}\p{Script=Katakana}\p{Script=Han}]/u.test(second)))) {
       kana = "ん";
     } else if (first === "m" && /^[bp]$/.test(second)) {
       // In familiar romanizations such as shimbun, m represents the nasal ん.
