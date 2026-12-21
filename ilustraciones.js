@@ -210,7 +210,7 @@ const minnaLessonThreeKanjiNotes = {
   "3-12":"Imagina que varias personas se reúnen (会) a deliberar (議) detrás de la puerta de una misma sala (室).",
   "3-13":"Imagina que alguien recibe (受) tu nombre al llegar y te coloca (付) una credencial.",
   "3-15":"Imagina que una parte (部) de la casa queda detrás de una cubierta (屋), reservada para ti.",
-  "3-16":"En la forma cortés, primero imagina tu mano (手) y luego el agua que usas para lavarla (洗).",
+  "3-50":"Para recordar esta forma cortés, primero imagina tu mano (手) y luego el agua que usas para lavarla (洗).",
   "3-17":"Imagina varios niveles (階) unidos por peldaños (段), como en el dibujo.",
   "3-20":"Se mueve (動) por sí sola (自). Imagina que, al pagar, la máquina (機) vende (売) y despacha el producto (販) sin que nadie la atienda.",
   "3-21":"Imagina una corriente eléctrica (電) que lleva una conversación (話) hasta otra persona.",
@@ -534,9 +534,11 @@ const minnaLessonSixKanjiNotes = {
   "6-49":"Imagina que el personaje señala algo que nunca ha visto. Usa 何 para abrir la pregunta y deja el resto de la frase en tono cortés.",
 };
 
+const sharedMinnaScenes = {"3-50":"3-16","6-56":"6-25"};
+
 function describeStudyScene(id, meaning) {
   // The extra platform card follows the numbered entries in the illustrated sheet.
-  const [lesson,index] = id === "via" ? ["5","60"] : id.split("-");
+  const [lesson,index] = id === "via" ? ["5","60"] : (sharedMinnaScenes[id] ?? id).split("-");
   const tile = Number(index) - 1;
   const descriptions = {"2":minnaLessonTwoDescriptions,"3":minnaLessonThreeDescriptions,
     "4":minnaLessonFourDescriptions,"5":minnaLessonFiveDescriptions,

@@ -78,7 +78,7 @@ function continueLearningSession(session,ids) {
   switch (session.status) {
     case "needs-focus": {
       const difficult = [...session.work.unresolved];
-      session.focus = {ids:difficult,round:1};
+      session.focus = {ids:difficult,round:1,mainOrder:session.work.order};
       session.work = startLearningRound(difficult);
       break;
     }
@@ -93,8 +93,11 @@ function continueLearningSession(session,ids) {
       session.work = startLearningRound(session.focus.ids);
       break;
     case "focus-done":
+      const mainOrder = session.focus.mainOrder ?? ids;
+      const added = ids.filter(id => !mainOrder.includes(id));
       session.focus = null;
-      session.work = {...session.work,order:[...ids],retry:false};
+      session.work = {...session.work,order:[...ids],pending:added,retry:false};
+      if (added.length) session.status = "question";
       settleLearningRound(session);
       return;
     case "round-done":
@@ -110,13 +113,21 @@ function continueLearningSession(session,ids) {
   session.status = "question";
 }
 
-function restoreLearningSession(saved,ids,retiredIds = []) {
-  if (isLearningSession(saved,ids)) return saved;
+function restoreLearningSession(saved,ids,retiredIds = [],addedIds = []) {
+  if (saved?.status === "lesson-done") return isLearningSession(saved,ids) ? saved : null;
   const retired = new Set(retiredIds);
   const previousOrder = saved?.work?.order;
   if (!Array.isArray(previousOrder)) return null;
   const remainingRetired = previousOrder.filter(id => retired.has(id));
-  if (!remainingRetired.length || !isLearningSession(saved,[...ids,...remainingRetired])) return null;
+  const missing = addedIds.filter(id => !previousOrder.includes(id));
+  if (isLearningSession(saved,ids)) {
+    if (saved.focus && !saved.focus.mainOrder) {
+      saved.focus.mainOrder = ids.filter(id => !missing.includes(id));
+    }
+    return saved;
+  }
+  const previousIds = [...ids.filter(id => !missing.includes(id)),...remainingRetired];
+  if (!isLearningSession(saved,previousIds)) return null;
 
   const {work,focus} = saved;
   const keep = id => !retired.has(id);
@@ -127,11 +138,16 @@ function restoreLearningSession(saved,ids,retiredIds = []) {
 
   if (focus) {
     focus.ids = focus.ids.filter(keep);
+    focus.mainOrder = (focus.mainOrder ?? previousIds).filter(keep);
     if (!focus.ids.length) {
       saved.status = "focus-done";
       continueLearningSession(saved,ids);
       return saved;
     }
+  } else if (missing.length) {
+    work.order.push(...missing);
+    work.pending.push(...missing);
+    saved.status = "question";
   }
 
   if (saved.status === "question" && !work.pending.length
@@ -154,7 +170,8 @@ function isLearningSession(value,ids) {
   const validList = list => Array.isArray(list) && new Set(list).size === list.length && list.every(id => allowed.has(id));
   if (!value || !roundNumber(value.round) || !states.includes(value.status)) return false;
   const {focus,work} = value;
-  if (focus && (!roundNumber(focus.round) || !validList(focus.ids) || !focus.ids.length)) return false;
+  if (focus && (!roundNumber(focus.round) || !validList(focus.ids) || !focus.ids.length
+      || (focus.mainOrder !== undefined && !validList(focus.mainOrder)))) return false;
   if (value.status.startsWith("focus-") !== Boolean(focus) && value.status !== "question") return false;
   if (value.status === "lesson-done") return value.round === learningRoundCount;
   if (!work || !validList(work.order) || !validList(work.pending) || !validList(work.missed) || !validList(work.unresolved)) return false;

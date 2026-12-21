@@ -4,7 +4,7 @@ const englishLoanwords = {
   "ボールペン":"ball pen", "ラジオ":"radio", "カメラ":"camera", "コンピューター":"computer",
   "チョコレート":"chocolate", "ロビー":"lobby", "エレベーター":"elevator",
   "エスカレーター":"escalator", "ネクタイ":"necktie", "ワイン":"wine",
-  "バス":"bus", "タクシー":"taxi", "ジュース":"juice", "レポート":"report",
+  "バス":"bus", "タクシー":"taxi", "ジュース":"juice", "ミルク":"milk", "レポート":"report",
   "ビデオ":"video", "テニス":"tennis", "サッカー":"soccer", "スプーン":"spoon",
   "ナイフ":"knife", "フォーク":"fork", "パンチ":"punch", "シャツ":"shirt",
   "プレゼント":"present", "クリスマス":"Christmas", "ハンサム":"handsome",
@@ -26,6 +26,7 @@ const englishLoanwords = {
 };
 
 const flashcardOriginNotes = {
+  "トイレ":"Abreviación de トイレット, del inglés «toilet».",
   "アメリカ":"Adaptación de «America». En esta tarjeta se refiere a Estados Unidos.",
   "イギリス":"Del portugués «inglês», ‘inglés’. En japonés se usa como nombre del Reino Unido.",
   "インド":"El nombre «India» comparte su raíz con el río Indo, llamado «Sindhu» en sánscrito.",

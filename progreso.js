@@ -38,7 +38,7 @@ function validateProgressBackup(backup) {
 
   const restoredSessions = Object.fromEntries(Object.entries(sessions).map(([lesson,saved]) => {
     if (!Object.hasOwn(decks,lesson) || !isRecord(saved)) fail();
-    const session = restoreLearningSession(saved,decks[lesson].map(card => card.id),retiredMinnaCards[lesson]);
+    const session = restoreLearningSession(saved,decks[lesson].map(card => card.id),retiredMinnaCards[lesson],addedMinnaCards[lesson]);
     if (!session) fail();
     // A finished lesson can be restored without the old round's queue.
     if (session.status === "lesson-done") return [lesson,newLearningSession([],true)];
