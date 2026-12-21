@@ -606,6 +606,103 @@ const minnaLessonSevenKanjiNotes = {
   "7-42":"Imagina que al abrir la puerta casi pierdes el paso (失), y que una breve inclinación (礼) te ayuda a cuidar el gesto al cruzar.",
 };
 
+const minnaLessonEightDescriptions = [
+  "Un joven con chaqueta lila posa para un retrato.",
+  "Una persona deja un espejo brillante junto a un florero.",
+  "Un gato duerme junto a una ventana en una biblioteca vacía.",
+  "Varias personas recorren un mercado al aire libre.",
+  "Un artista saluda desde el escenario mientras el público aplaude.",
+  "Una mujer ayuda a una persona mayor con la bolsa de las compras.",
+  "Un joven estira los brazos al sol en un jardín.",
+  "Una persona se acomoda a leer junto a la ventana.",
+  "Las llaves, el bolso y el paraguas están a mano junto a la puerta.",
+  "Una mujer admira el vestido de un escaparate.",
+  "Un oso de peluche casi alcanza la estatura de la persona que tiene al lado.",
+  "Un oso de peluche cabe en la palma de la mano.",
+  "Un par de zapatos impecables aparece al abrir una caja.",
+  "Un par de zapatos gastados descansa sobre un estante.",
+  "Una persona admira una silla de madera bien ensamblada.",
+  "Una persona señala la pata rota de una silla.",
+  "Una persona se abanica bajo el sol mientras sale vapor de un vaso.",
+  "Dos personas con bufanda tiritan en una calle helada.",
+  "Unos dedos tocan el cristal de un vaso con hielo.",
+  "Una persona intenta encajar las piezas de un rompecabezas de madera.",
+  "Una persona coloca la última pieza en un tablero de tres figuras.",
+  "Una torre sobresale del paisaje y un reloj aparece junto a varias pilas de monedas.",
+  "Una cesta de frutas junto a una sola moneda en el mostrador.",
+  "Una mesa queda cerca del suelo y junto a un cojín.",
+  "Una lectora se queda absorta en una ilustración del sistema solar.",
+  "Una persona cierra los ojos al saborear un bocado.",
+  "Una persona atiende el teléfono entre sobres y papeles.",
+  "Dos personas ríen mientras juegan juntas.",
+  "Una tela blanca doblada sobre una mesa.",
+  "Una tela negra doblada sobre una mesa.",
+  "Una tela roja doblada sobre una mesa.",
+  "Una tela azul doblada sobre una mesa.",
+  "Flores rosadas de cinco pétalos se abren en una rama de cerezo.",
+  "Tres picos sobresalen sobre el valle.",
+  "Casas bajas y calles forman un cruce visto desde arriba.",
+  "Pan, arroz, fruta y verduras sobre la mesa de la cocina.",
+  "Dos personas miran un mapa con un punto señalado.",
+  "Un edificio con habitaciones similares y viajeros con maletas.",
+  "Un camarero se acerca a las mesas de un local acogedor.",
+  "Una taza, unas pantuflas y una cesta de ropa acompañan la rutina en casa.",
+  "Una persona trabaja entre documentos y un portátil.",
+  "Una persona pregunta a su amiga por una escena de un concierto.",
+  "Una clienta pregunta por tres frascos de té diferentes.",
+  "Una pila enorme de panqueques deja a una persona boquiabierta.",
+  "Unas pocas nubes dispersas cubren solo parte del cielo.",
+  "Un lápiz y un cuaderno quedan unidos por un signo de suma.",
+  "Una persona sonríe al ver las flores mientras se cubre de la lluvia.",
+  "Dos personas conversan y una inclina la cabeza con curiosidad.",
+  "Una persona apoya la mano en la barbilla mientras piensa su respuesta.",
+  "Una anfitriona ofrece llenar de nuevo un vaso vacío.",
+  "Una invitada levanta la palma ante la taza que le ofrecen.",
+  "Una persona se sorprende al mirar el reloj de noche.",
+  "Una visita se inclina en la puerta con el abrigo listo para salir.",
+  "Una persona responde con un gesto modesto después de devolver una bufanda.",
+  "La anfitriona saluda a sus invitados mientras se alejan por el camino.",
+];
+
+const minnaLessonEightKanjiNotes = {
+  "8-3":"Imagina que 青 y 争 están a punto de tirar de un hilo en lados opuestos de 静. Dentro de la biblioteca, ambos aflojan el hilo para que el gato siga dormido.",
+  "8-5":"En 有, imagina que alguien levanta un foco. En 名, la boca 口 se suma al público y anuncia a quien acaba de iluminarse.",
+  "8-6":"Imagina que alguien deja de mirar desde lejos (見 en 親). En 切, la hoja 刀 le permite dividir la carga y llevarse una parte.",
+  "8-7":"Coloca a 元 al comienzo de la mañana. Luego imagina que las líneas de 気 se expanden mientras los brazos se estiran en el jardín.",
+  "8-8":"Fíjate en 日 en 暇. Imagina que una página del día se abre y los trazos de la derecha se acomodan como un sillón junto a la ventana.",
+  "8-9":"Imagina que 亻 en 便 entra por la puerta con las manos ocupadas. El resto de 便 acerca el soporte y 利 coloca las llaves justo donde sus dedos las alcanzan.",
+  "8-11":"Imagina que el trazo horizontal de 大 abre los brazos de un oso. Los trazos de abajo sostienen el peluche casi a la altura de la persona que tiene al lado.",
+  "8-12":"En 小, haz del gancho central el cuerpo del oso y de los dos trazos de los lados sus patitas. Imagina que los tres trazos caben dentro de la palma.",
+  "8-13":"Imagina que la hoja 斤 abre la caja por un costado de 新. Del otro lado, 木 te recuerda la forma rígida que conserva lo que acabas de sacar.",
+  "8-14":"En 古, imagina que 十 se posa como una costura cruzada sobre 口. Recuerda el zapato que sigue en uso después de ese arreglo.",
+  "8-16":"En 悪, imagina que la silla cede arriba y que 心 da un vuelco debajo cuando te acercas a sentarte.",
+  "8-17":"Coloca el sol 日 sobre la calle en 暑. En 熱, deja debajo los cuatro trazos de 灬 e imagina que el vapor del vaso sube desde allí.",
+  "8-18":"Mete a la persona de 寒 bajo el techo 宀 y recoge la bufanda. Los puntitos de abajo son la escarcha que dejó fuera.",
+  "8-19":"En 冷, imagina que 冫 son dos gotitas que se forman junto a la huella que dejó tu dedo en el vaso.",
+  "8-20":"En 難, imagina que 隹 observa desde la derecha mientras intentas acomodar todas las piezas amontonadas del otro lado.",
+  "8-21":"En 易, imagina que la luz de 日 cae directamente sobre los trazos de abajo y te deja ver de inmediato dónde encaja cada pieza.",
+  "8-22":"Recorre 高 de abajo hacia arriba como los pisos de una torre. Si te acuerdas del reloj, imagina que las monedas se apilan hasta alcanzar el último piso.",
+  "8-23":"En 安, imagina que 女 hace la compra bajo el techo 宀 y guarda casi todas sus monedas al salir con la cesta.",
+  "8-24":"En 低, imagina que 亻 tiene que agacharse hasta el puntito cerca del suelo para alcanzar lo que dejó sobre la mesa.",
+  "8-27":"Coloca un corazón inquieto (忄) junto a 亡. Imagínalo dando un salto cada vez que aparece un papel nuevo o vuelve a sonar el teléfono.",
+  "8-28":"En 楽, imagina que los trazos de arriba saltan como las fichas de una partida y que 木 sostiene la mesa mientras todos se ríen.",
+  "8-29":"Usa el contorno de 白 como un doblez de tela por el que entra toda la luz de la ventana.",
+  "8-30":"En 黒, imagina que 灬 deja hollín debajo de un fogón y que la tela se lleva la mancha de una sola pasada.",
+  "8-31":"En 赤, imagina que debajo de la línea hay unas brasas cuyos destellos se reflejan en los pliegues de la tela.",
+  "8-32":"En 青, imagina que los trazos altos dejan un hueco para el cielo despejado y luego tiñen con ese reflejo la tela de abajo.",
+  "8-33":"Haz que las ramas de 木 sostengan los trazos sueltos de arriba en 桜. Imagina que se desprenden como los pétalos que ves en primavera.",
+  "8-34":"Sigue los tres trazos verticales de 山 como si fueran cumbres. El del medio queda más arriba y el de abajo dibuja el valle.",
+  "8-35":"Usa 田 en 町 para separar las manzanas de casas. Usa el gancho de 丁 como una calle que dobla al llegar al cruce.",
+  "8-36":"Piensa en 食 como lo que destapas sobre la mesa y en 物 como todas las cosas de la cocina. Quédate con las que escogerías para llevar al plato.",
+  "8-37":"En 所, abre la puerta 戸 y deja que el trazo largo de 斤 se pose como un señalador justo sobre ese punto del mapa.",
+  "8-38":"En 寮, imagina que el techo 宀 reúne a quienes llegan con sus maletas. Los trazos de abajo se distribuyen como ventanas de habitaciones.",
+  "8-40":"Une 生, al despertar, con las gotas de 氵 dentro de 活, cuando pones a calentar agua. Sigue ese hilo por las pequeñas rutinas de la casa.",
+  "8-41":"En 仕, imagina a 亻 ocupando su puesto. En 事, marca con el trazo central la primera tarea de la pila de documentos.",
+  "8-48":"Junta 元 con los trazos de 気 que se abren. Imagina que alguien se acerca con curiosidad para saber cómo arrancó el día la otra persona.",
+  "8-50":"Imagina que 一 limita la escena a una sola porción y que 木 en 杯 recuerda un recipiente puesto sobre la mesa. La mano de la anfitriona acerca la jarra al vaso que quedó vacío.",
+  "8-53":"Asocia 失 con dejar atrás el lugar donde estabas y 礼 con el gesto cuidado que haces en la puerta. Imagina que ya tienes la mano en el abrigo.",
+};
+
 const sharedMinnaScenes = {"3-50":"3-16","6-56":"6-25"};
 
 function describeStudyScene(id, meaning) {
@@ -614,7 +711,8 @@ function describeStudyScene(id, meaning) {
   const tile = Number(index) - 1;
   const descriptions = {"2":minnaLessonTwoDescriptions,"3":minnaLessonThreeDescriptions,
     "4":minnaLessonFourDescriptions,"5":minnaLessonFiveDescriptions,
-    "6":minnaLessonSixDescriptions,"7":minnaLessonSevenDescriptions}[lesson];
+    "6":minnaLessonSixDescriptions,"7":minnaLessonSevenDescriptions,
+    "8":minnaLessonEightDescriptions}[lesson];
   const alt = descriptions?.[tile];
   if (alt) {
     if (id === "3-37") return {image:"minna-3-sumimasen.webp",alt};
@@ -644,7 +742,7 @@ function describeStudyScene(id, meaning) {
 
 function studyKanjiNote(id,scene) {
   const studyNote = minnaLessonTwoKanjiNotes[id] ?? minnaLessonThreeKanjiNotes[id] ?? minnaLessonFourKanjiNotes[id]
-    ?? minnaLessonFiveKanjiNotes[id] ?? minnaLessonSixKanjiNotes[id] ?? minnaLessonSevenKanjiNotes[id];
+    ?? minnaLessonFiveKanjiNotes[id] ?? minnaLessonSixKanjiNotes[id] ?? minnaLessonSevenKanjiNotes[id] ?? minnaLessonEightKanjiNotes[id];
   if (studyNote) return studyNote;
   if (scene?.date) {
     return "Imagina que el sol de 日 cae sobre el número " + scene.date
@@ -660,7 +758,7 @@ function studyKanjiNote(id,scene) {
 
 function renderKanjiParts(area,card) {
   if (!card.scene || card.scene.sheet || card.scene.flag
-      || minnaLessonSixKanjiNotes[card.id] || minnaLessonSevenKanjiNotes[card.id]) {
+      || minnaLessonSixKanjiNotes[card.id] || minnaLessonSevenKanjiNotes[card.id] || minnaLessonEightKanjiNotes[card.id]) {
     area.replaceChildren();
     area.hidden = true;
     return;
