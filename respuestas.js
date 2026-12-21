@@ -81,7 +81,7 @@ const meaningAliases = {
   "7-15":"tijera",
   "7-16":"ordenador|computadora|computadora personal|computador|computador personal|PC",
   "7-17":"celular|móvil|teléfono celular",
-  "7-18":"email|correo|correo electrónico|mensaje de correo",
+  "7-18":"mail|email|correo|correo electrónico|mensaje de correo|mensaje de correo electrónico",
   "7-20":"perforador|taladradora de papel|perforadora de papel",
   "7-21":"engrapadora|engrapador|grapador|abrochadora|presilladora",
   "7-22":"cinta pegante|cinta transparente|cinta adhesiva transparente",
