@@ -66,7 +66,7 @@ function discoveryAudio(text,notify) {
   speech.speak(message);
 }
 
-function startVocabularyDiscovery(deck,practiceUrl) {
+function startVocabularyDiscovery(deck,practiceUrl,deckKey) {
   const ui = Object.fromEntries(
     "session stage batch-count prompt word audio-status listen listen-example details reading meaning art context example context-text hint hint-text choices form answer reveal feedback next later done done-title done-detail more practice progress storage"
       .split(" ").map(id => [id,document.getElementById("discover-" + id)])
@@ -108,6 +108,8 @@ function startVocabularyDiscovery(deck,practiceUrl) {
     ui["audio-status"].hidden = !message;
   }
 
+  const player = createDiscoveryPlayer(deckKey,showAudioStatus);
+
   function showDetails(card,visible) {
     ui.details.hidden = !visible;
     ui["listen-example"].hidden = true;
@@ -128,6 +130,7 @@ function startVocabularyDiscovery(deck,practiceUrl) {
   }
 
   function render(moveFocus = true) {
+    player.stop();
     const entry = queue[0];
     ui.session.hidden = !entry;
     ui.done.hidden = Boolean(entry);
@@ -209,7 +212,6 @@ function startVocabularyDiscovery(deck,practiceUrl) {
 
   function advance(defer = false) {
     const entry = queue.shift();
-    window.speechSynthesis?.cancel();
     if (phase === 0) record(entry,1);
     if (feedback === false) {
       if (defer) {
@@ -231,9 +233,9 @@ function startVocabularyDiscovery(deck,practiceUrl) {
   ui.more.addEventListener("click",() => begin(deck.every(card => known[card.id] === discoveryLastStage)));
   ui.listen.addEventListener("click",() => {
     const {card} = queue[0];
-    discoveryAudio(card.allowed[0] || card.kana,showAudioStatus);
+    player.play(card,0,card.allowed[0] || card.kana);
   });
-  ui["listen-example"].addEventListener("click",() => discoveryAudio(ui.example.textContent,showAudioStatus));
+  ui["listen-example"].addEventListener("click",() => player.play(queue[0].card,1,ui.example.textContent));
   ui.reveal.addEventListener("click",() => respond(false));
   ui.form.addEventListener("submit",event => {
     event.preventDefault();
@@ -245,7 +247,7 @@ function startVocabularyDiscovery(deck,practiceUrl) {
     }
     respond(answers.get(queue[0].card.id).has(value));
   });
-  window.addEventListener("pagehide",() => window.speechSynthesis?.cancel());
+  window.addEventListener("pagehide",player.stop);
   window.addEventListener("pageshow",event => {
     if (event.persisted) location.reload();
   });

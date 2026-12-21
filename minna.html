@@ -12,7 +12,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&amp;family=DM+Sans:wght@400;500;700&amp;display=swap">
 <script src="tema.js"></script>
 <link rel="stylesheet" href="estilos.css?v=1.14.44">
-<script src="version.js?v=1.14.44" defer></script>
+<script src="version.js?v=1.14.45" defer></script>
 <script src="meguru.js" defer></script>
 <link rel="stylesheet" href="controles.css?v=1.14.37">
 <script src="controles.js?v=1.14.37" defer></script>
@@ -231,6 +231,7 @@
       </div>
     </div>
     <p id="discover-progress" class="note discover-progress"></p>
+    <p class="note">Audio en japonés generado con VOICEVOX:冥鳴ひまり.</p>
     <p id="discover-storage" class="save-note" role="status" hidden>El avance de Aprender estará disponible durante esta visita.</p>
   </section>
   <section id="lesson-practice" aria-label="Práctica de cuatro rondas" hidden>
@@ -309,7 +310,7 @@
     <p>Componentes de <a href="https://www.kanjipedia.jp/kanji/0002744900/">私 en Kanjipedia</a>. Banderas de <a href="https://flagcdn.com/">Flagcdn</a>.</p>
   </details>
 </main>
-<footer class="site-version" aria-label="Versión del sitio"><span data-version>Versión 1.14.44</span></footer>
+<footer class="site-version" aria-label="Versión del sitio"><span data-version>Versión 1.14.45</span></footer>
 <dialog id="notebook-dialog" class="notebook-dialog" aria-labelledby="notebook-title">
   <div class="notebook-layout">
     <header class="notebook-header">
@@ -363,7 +364,8 @@
 <script src="rondas.js?v=1.14.40"></script>
 <script src="respuestas.js?v=1.14.42"></script>
 <script src="ejemplos-aprender.js?v=1.14.44"></script>
-<script src="aprender.js?v=1.14.44"></script>
+<script src="voz-aprender.js?v=1.14.45"></script>
+<script src="aprender.js?v=1.14.45"></script>
 <script src="progreso.js?v=1.14.44"></script>
 <script src="cuaderno.js?v=1.13.19"></script>
 <script>
@@ -942,7 +944,7 @@ if (requestedMode === "progreso" && !lesson) {
     modeLink.hidden = false;
     byId("minna-description").textContent = "Conoce las palabras y practica recordarlas.";
     byId("lesson-discover").hidden = false;
-    startVocabularyDiscovery(decks[lesson],lessonUrl(lesson,"practica"));
+    startVocabularyDiscovery(decks[lesson],lessonUrl(lesson,"practica"),lesson);
   } else if (requestedMode === "practica" || requestedMode === "aprender") {
     modeLink.hidden = false;
     byId("lesson-practice").hidden = false;
