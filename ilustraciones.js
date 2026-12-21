@@ -445,17 +445,72 @@ const minnaLessonFiveKanjiNotes = {
   "via":"Imagina que los rieles son dos hilos (糸 dentro de 線). Cuelga de ellos una etiqueta para distinguir su turno o número (番)."
 };
 
+const minnaLessonSixDescriptions = [
+  "Una joven da un mordisco a una bola de arroz.",
+  "Un joven toma agua de un vaso.",
+  "Un cigarrillo encendido descansa sobre un cenicero al aire libre.",
+  "Una joven mira la televisión desde el sofá.",
+  "Un joven escucha con auriculares.",
+  "Una joven lee un libro abierto.",
+  "Una mano escribe con lápiz en un cuaderno.",
+  "Dos personas intercambian dinero y una bolsa en un mostrador.",
+  "Un joven apunta una cámara hacia las flores.",
+  "Una persona ensambla una pieza de madera.",
+  "Dos amigos se encuentran frente a un café.",
+  "Un cuenco de cerámica está lleno de arroz cocido.",
+  "Tostadas, huevo y fruta acompañan la primera luz de la mañana.",
+  "Una caja de almuerzo está abierta a plena luz del día.",
+  "Varios platos humean en una mesa iluminada de noche.",
+  "Una cesta de panadería con rebanadas y panecillos.",
+  "Huevos enteros y uno cascado en un cuenco.",
+  "Un corte de carne sobre papel de carnicería.",
+  "Un pescado entero, con escamas plateadas, sobre un plato.",
+  "Verduras variadas dentro de una cesta.",
+  "Un frutero con naranjas, manzanas, uvas y peras.",
+  "Una jarra y un vaso llenos de agua transparente.",
+  "Una taza japonesa sin asa con té verde y una tetera pequeña.",
+  "Una taza de porcelana con asa contiene té de color ámbar.",
+  "Una botella de leche al lado de un vaso lleno.",
+  "Un vaso de jugo de naranja junto a fruta recién cortada.",
+  "Una jarra de cerveza con espuma.",
+  "Un frasco de sake junto a dos copitas de cerámica.",
+  "Una cajetilla abierta deja ver varios cigarrillos sin encender.",
+  "Una carta escrita a mano junto a su sobre.",
+  "Un informe impreso con varias páginas y gráficos.",
+  "Una foto impresa de dos amigos en un jardín.",
+  "La pantalla de una videocámara muestra una grabación.",
+  "Una tienda de barrio con escaparate y toldo.",
+  "Un sendero serpentea por un jardín con flores.",
+  "Un estudiante hace ejercicios en un cuaderno.",
+  "Una raqueta y una pelota sobre una cancha con red.",
+  "Un balón en una cancha de fútbol.",
+  "Dos amigos contemplan los cerezos en flor desde una manta.",
+  "Una persona mira con curiosidad un paquete cerrado.",
+  "Dos amigos caminan uno al lado del otro.",
+  "Una cantidad pequeña de jugo en el fondo de un vaso.",
+  "Un calendario con marcas en todos los días.",
+  "Un calendario con marcas en unos pocos días separados.",
+  "Una flecha conecta dos momentos: primero el desayuno y luego la mochila lista junto a la puerta.",
+  "Un joven asiente con una sonrisa leve.",
+  "Dos amigos celebran una buena noticia.",
+  "Una joven asiente y toma nota de las indicaciones.",
+  "Un joven pregunta por un objeto que le muestra su amiga.",
+  "Dos amigos se despiden con la mano.",
+  "La bandera de México ondea sobre una plaza.",
+];
+
 function describeStudyScene(id, meaning) {
   // The extra platform card follows the numbered entries in the illustrated sheet.
   const [lesson,index] = id === "via" ? ["5","60"] : id.split("-");
   const tile = Number(index) - 1;
   const descriptions = {"2":minnaLessonTwoDescriptions,"3":minnaLessonThreeDescriptions,
-    "4":minnaLessonFourDescriptions,"5":minnaLessonFiveDescriptions}[lesson];
+    "4":minnaLessonFourDescriptions,"5":minnaLessonFiveDescriptions,
+    "6":minnaLessonSixDescriptions}[lesson];
   const alt = descriptions?.[tile];
   if (alt) {
     if (id === "3-37") return {image:"minna-3-sumimasen.webp",alt};
     const sheet = "abcd"[Math.floor(tile / 16)];
-    const columns = lesson === "4" && sheet === "d" ? 2 : 4;
+    const columns = (lesson === "4" || lesson === "6") && sheet === "d" ? 2 : 4;
     const scene = {atlas:"minna-" + lesson + "-" + sheet + ".webp",tile:tile % 16,columns,alt};
     if (lesson === "5") {
       scene.date = minnaLessonFiveDates[tile - 34];
