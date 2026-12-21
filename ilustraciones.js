@@ -499,6 +499,41 @@ const minnaLessonSixDescriptions = [
   "La bandera de México ondea sobre una plaza.",
 ];
 
+const minnaLessonSixKanjiNotes = {
+  "6-1":"En 食, imagina que el trazo de arriba es la tapa de una lonchera. Ábrela y recuerda el primer bocado del dibujo.",
+  "6-2":"Une 食 con 欠 en 飲. Después de un bocado, imagina la boca abierta hacia el vaso.",
+  "6-3":"Busca la boca 口 a la izquierda de 吸. Imagina el aire entrando por una pajilla, como si 及 ayudara a atraerlo hacia ti.",
+  "6-4":"Pon dos patitas debajo del ojo 目 en 見. Imagina que ese ojo se acerca al televisor para seguir la escena.",
+  "6-5":"En 聞, abre el portón 門 lo justo para asomar la oreja 耳. ¿Qué pasa al otro lado?",
+  "6-6":"En 読, 言 va a la izquierda. Imagina que las palabras salen en silencio de las páginas cada vez que das vuelta a una hoja.",
+  "6-7":"En 書, imagina que el pincel 聿 baja hasta el cuaderno y deja una fila de trazos.",
+  "6-8":"Busca 貝 debajo de la parte que parece una red en 買. Imagina que llevas conchas como monedas al mostrador y sales con una bolsa.",
+  "6-9":"En 撮, la mano 扌 está a un lado de 最. Imagina que el dedo espera el mejor instante y justo entonces oprime el botón.",
+  "6-11":"Imagina que el tejado de 会 cubre el punto donde confluyen los caminos de dos amigos.",
+  "6-13":"En 朝, imagina que la luna 月 sigue visible mientras el sol 日 empieza a asomarse. La mesa ya está puesta.",
+  "6-14":"Fíjate en el sol 日 dentro de 昼. Imagina que está tan alto que la caja del dibujo casi no proyecta sombra.",
+  "6-15":"En 晩, imagina el sol 日 al borde de la ventana. Cuando se esconde, solo queda la lámpara que ilumina la mesa.",
+  "6-17":"Imagina que 卵 son dos mitades de una cáscara. Los puntitos quedaron dentro cuando se abrió por el centro.",
+  "6-18":"En 肉, imagina dos vetas que se cruzan dentro de un mismo corte, como las que ves en el mostrador.",
+  "6-19":"En 魚, imagina que 田 marca las escamas y que los cuatro puntitos de abajo son el chapoteo de una cola.",
+  "6-20":"En 野, imagina un terreno abierto. En 菜, unas manos recogen lo que creció bajo 艹 y lo dejan en una cesta.",
+  "6-21":"Imagina que recoges lo que creció en el árbol de 果 y lo separas de las demás cosas (物) para llenar el frutero.",
+  "6-22":"En 水, imagina un chorro que cae por el centro y salpica hacia los dos lados al tocar el vaso.",
+  "6-23":"En 茶, busca las hojas de 艹. Imagínalas flotando en la taza y girando cuando viertes el agua.",
+  "6-24":"Junta las hojas de 茶 con el tono rojizo de 紅. Cuando sirves la taza, el color se vuelve ámbar.",
+  "6-25":"En 牛乳, imagina que 牛 aporta lo que llena la botella. Asocia 乳 con la cría que se acerca a su madre.",
+  "6-28":"En 酒, imagina que las gotas 氵 caen dentro de la vasija 酉. De allí pasan a la copita del dibujo.",
+  "6-30":"Imagina que tu mano (手) alisa el papel (紙) antes de doblarlo y meterlo en un sobre para alguien que está lejos.",
+  "6-32":"Imagina que 写 fija una copia de un instante real (真). Años después puedes volver a verlo tal como quedó.",
+  "6-34":"Imagina que el techo de 店 protege un mostrador. Aunque llueva, alguien puede entrar a mirar lo que hay.",
+  "6-35":"En 庭, sigue el camino de 廷 hasta el espacio junto al edificio que sugiere 广. Allí asoman flores a los dos lados.",
+  "6-36":"Lleva la pregunta de 題 bajo el techo 宀 de 宿. Imagínate abriendo el cuaderno en casa para resolver lo que quedó pendiente en clase.",
+  "6-39":"Une las flores (花) con el ojo de 見. Imagina que levantas la vista desde la manta para seguir los pétalos en el aire.",
+  "6-40":"En 何, imagina a la persona de 亻 mirando un paquete cerrado y esperando que le den una pista.",
+  "6-44":"Imagina que 々 vuelve a estampar 時 en algunas casillas del calendario y deja espacios en blanco entre las marcas.",
+  "6-49":"Imagina que el personaje señala algo que nunca ha visto. Usa 何 para abrir la pregunta y deja el resto de la frase en tono cortés.",
+};
+
 function describeStudyScene(id, meaning) {
   // The extra platform card follows the numbered entries in the illustrated sheet.
   const [lesson,index] = id === "via" ? ["5","60"] : id.split("-");
@@ -535,7 +570,7 @@ function describeStudyScene(id, meaning) {
 
 function studyKanjiNote(id,scene) {
   const studyNote = minnaLessonTwoKanjiNotes[id] ?? minnaLessonThreeKanjiNotes[id] ?? minnaLessonFourKanjiNotes[id]
-    ?? minnaLessonFiveKanjiNotes[id];
+    ?? minnaLessonFiveKanjiNotes[id] ?? minnaLessonSixKanjiNotes[id];
   if (studyNote) return studyNote;
   if (scene?.date) {
     return "Imagina que el sol de 日 cae sobre el número " + scene.date
@@ -550,13 +585,13 @@ function studyKanjiNote(id,scene) {
 }
 
 function renderKanjiParts(area,card) {
-  const entries = [...new Set(card.term.match(/\p{Script=Han}/gu) || [])]
-    .map(char => [char,minnaKanji[char]]).filter(([,entry]) => entry);
-  if (!card.scene || card.scene.sheet || card.scene.flag) {
+  if (!card.scene || card.scene.sheet || card.scene.flag || minnaLessonSixKanjiNotes[card.id]) {
     area.replaceChildren();
     area.hidden = true;
     return;
   }
+  const entries = [...new Set(card.term.match(/\p{Script=Han}/gu) || [])]
+    .map(char => [char,minnaKanji[char]]).filter(([,entry]) => entry);
   area.replaceChildren(...entries.map(([char,[radical,meaning]]) => {
     const item = document.createElement("li");
     const glyph = document.createElement("b");
