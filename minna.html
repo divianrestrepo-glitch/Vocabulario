@@ -11,8 +11,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&amp;family=DM+Sans:wght@400;500;700&amp;display=swap">
 <script src="tema.js"></script>
-<link rel="stylesheet" href="estilos.css?v=1.13.19">
-<script src="version.js?v=1.14.43" defer></script>
+<link rel="stylesheet" href="estilos.css?v=1.14.44">
+<script src="version.js?v=1.14.44" defer></script>
 <script src="meguru.js" defer></script>
 <link rel="stylesheet" href="controles.css?v=1.14.37">
 <script src="controles.js?v=1.14.37" defer></script>
@@ -119,7 +119,7 @@
     <p id="cumulative-storage" class="save-note" role="status" hidden>El repaso se guarda durante esta sesión.</p>
     <details class="credits">
       <summary>Cómo funciona el repaso acumulativo</summary>
-      <p>El quiz reúne palabras dominadas en «Aprender» y mezcla las lecciones a medida que avanzas. En rondas de hasta 12, primero salen los errores pendientes y luego los repasos que ya tocan. Los aciertos van separando los repasos a 1, 3, 7, 14 y 30 días.</p>
+      <p>El quiz reúne palabras dominadas en «Práctica de cuatro rondas» y mezcla las lecciones a medida que avanzas. En rondas de hasta 12, primero salen los errores pendientes y luego los repasos que ya tocan. Los aciertos van separando los repasos a 1, 3, 7, 14 y 30 días.</p>
       <p>El método combina <a href="https://pubmed.ncbi.nlm.nih.gov/21707204/">volver a recordar de forma activa</a> con <a href="https://pubmed.ncbi.nlm.nih.gov/19439395/">espaciar los repasos entre días</a>.</p>
     </details>
   </section>
@@ -129,7 +129,7 @@
   </nav>
   <section id="lesson-locked" class="card lesson-locked" aria-labelledby="locked-title" hidden>
     <h2 id="locked-title">Lección bloqueada</h2>
-    <p>Para abrir esta lección, completa las cuatro rondas de la anterior en «Aprender». Las últimas dos son sin ayuda.</p>
+    <p>Para abrir esta lección, completa las cuatro rondas de la anterior en «Práctica de cuatro rondas». Las últimas dos son sin ayuda.</p>
     <div class="actions"><a id="open-unlocked-lesson" class="module-link"></a></div>
   </section>
   <section id="lesson-modes" class="modules lesson-modes" aria-label="Elige cómo practicar" hidden>
@@ -140,8 +140,13 @@
     </article>
     <article class="module">
       <h2>Aprender</h2>
-      <p>Practica toda la lección en cuatro rondas: dos con apoyo visual y dos de memoria.</p>
+      <p>Conoce la escritura, el sonido y el uso de las palabras. Después, intenta reconocerlas y recordarlas.</p>
       <a id="open-learn" class="module-link">Aprender</a>
+    </article>
+    <article class="module">
+      <h2>Práctica de cuatro rondas</h2>
+      <p>Completa dos rondas con apoyo y dos de memoria para desbloquear la siguiente lección.</p>
+      <a id="open-practice" class="module-link">Práctica de cuatro rondas</a>
     </article>
   </section>
   <section id="lesson-flashcards" class="flashcards" aria-label="Repasar con flashcards" hidden>
@@ -174,7 +179,61 @@
       <p>El método combina la <a href="https://pubmed.ncbi.nlm.nih.gov/18276894/">recuperación activa</a> con el <a href="https://pubmed.ncbi.nlm.nih.gov/19439395/">repaso espaciado</a>.</p>
     </details>
   </section>
-  <section id="lesson-practice" aria-label="Práctica de la lección" hidden>
+  <section id="lesson-discover" class="discover" aria-label="Aprender vocabulario" hidden>
+    <div id="discover-session" class="card">
+      <div class="top discover-top">
+        <span id="discover-stage" class="stage"></span>
+        <span id="discover-batch-count"></span>
+      </div>
+      <p id="discover-prompt" class="prompt"></p>
+      <h2 id="discover-word" class="word" lang="ja" tabindex="-1"></h2>
+      <div class="actions discover-audio">
+        <button id="discover-listen" class="light" type="button">Escuchar palabra</button>
+        <button id="discover-listen-example" class="light" type="button" hidden>Escuchar ejemplo</button>
+      </div>
+      <p id="discover-audio-status" class="note discover-audio-status" role="status" hidden></p>
+
+      <div id="discover-details" class="discover-details" hidden>
+        <p id="discover-reading" class="discover-reading" lang="ja"></p>
+        <p id="discover-meaning" class="discover-meaning"></p>
+        <div id="discover-art" class="visual" role="img" hidden></div>
+        <div id="discover-context" class="discover-context" hidden>
+          <p id="discover-example" lang="ja" hidden></p>
+          <p id="discover-context-text"></p>
+        </div>
+        <details id="discover-hint" class="credits" hidden>
+          <summary>Pista para recordarla</summary>
+          <p id="discover-hint-text"></p>
+        </details>
+      </div>
+
+      <div id="discover-choices" class="discover-choices" role="group" aria-label="Significados posibles" hidden></div>
+      <form id="discover-form" novalidate hidden>
+        <label for="discover-answer">Significado en español</label>
+        <input id="discover-answer" type="text" autocomplete="off" autocapitalize="none" spellcheck="false">
+        <div class="actions">
+          <button type="submit">Comprobar</button>
+          <button id="discover-reveal" class="quiet" type="button">Ver respuesta</button>
+        </div>
+      </form>
+      <p id="discover-feedback" class="feedback" role="status" hidden></p>
+      <div class="actions">
+        <button id="discover-next" type="button">Siguiente</button>
+        <button id="discover-later" class="quiet" type="button" hidden>Dejar para después</button>
+      </div>
+    </div>
+    <div id="discover-done" class="card done" hidden>
+      <h2 id="discover-done-title" tabindex="-1"></h2>
+      <p id="discover-done-detail"></p>
+      <div class="actions">
+        <button id="discover-more" type="button">Aprender más palabras</button>
+        <a id="discover-practice" class="module-link">Práctica de cuatro rondas</a>
+      </div>
+    </div>
+    <p id="discover-progress" class="note discover-progress"></p>
+    <p id="discover-storage" class="save-note" role="status" hidden>El avance de Aprender estará disponible durante esta visita.</p>
+  </section>
+  <section id="lesson-practice" aria-label="Práctica de cuatro rondas" hidden>
     <div class="controls">
       <label for="lesson">Lección<select id="lesson"></select></label>
     </div>
@@ -250,14 +309,14 @@
     <p>Componentes de <a href="https://www.kanjipedia.jp/kanji/0002744900/">私 en Kanjipedia</a>. Banderas de <a href="https://flagcdn.com/">Flagcdn</a>.</p>
   </details>
 </main>
-<footer class="site-version" aria-label="Versión del sitio"><span data-version>Versión 1.14.43</span></footer>
+<footer class="site-version" aria-label="Versión del sitio"><span data-version>Versión 1.14.44</span></footer>
 <dialog id="notebook-dialog" class="notebook-dialog" aria-labelledby="notebook-title">
   <div class="notebook-layout">
     <header class="notebook-header">
       <h2 id="notebook-title">Mi cuaderno</h2>
       <form method="dialog"><button class="light" type="submit" autofocus>Cerrar</button></form>
     </header>
-    <p id="notebook-empty" class="notebook-empty" hidden>Las palabras que domines en Aprender se anotarán aquí, por lección.</p>
+    <p id="notebook-empty" class="notebook-empty" hidden>Las palabras que domines en la práctica de cuatro rondas se anotarán aquí, por lección.</p>
     <div id="notebook-body" class="notebook-body" hidden>
       <div class="notebook-picker">
         <label for="notebook-lesson">Ir a la lección</label>
@@ -300,10 +359,12 @@
 <script src="origenes.js?v=1.14.40"></script>
 <script src="repaso.js?v=1.13.14"></script>
 <script src="teclado.js?v=1.14.37"></script>
-<script src="acumulativo.js?v=1.13.15"></script>
+<script src="acumulativo.js?v=1.14.44"></script>
 <script src="rondas.js?v=1.14.40"></script>
 <script src="respuestas.js?v=1.14.42"></script>
-<script src="progreso.js?v=1.14.40"></script>
+<script src="ejemplos-aprender.js?v=1.14.44"></script>
+<script src="aprender.js?v=1.14.44"></script>
+<script src="progreso.js?v=1.14.44"></script>
 <script src="cuaderno.js?v=1.13.19"></script>
 <script>
 const byId = id => document.getElementById(id);
@@ -874,10 +935,15 @@ if (requestedMode === "progreso" && !lesson) {
   if (!canOpenLesson(lesson)) {
     byId("minna-description").textContent = "Continúa con la lección que tienes disponible.";
     const openLesson = byId("open-unlocked-lesson");
-    openLesson.href = lessonUrl(unlockedLesson,"aprender");
-    openLesson.textContent = "Aprender lección " + unlockedLesson;
+    openLesson.href = lessonUrl(unlockedLesson,"practica");
+    openLesson.textContent = "Practicar lección " + unlockedLesson;
     byId("lesson-locked").hidden = false;
-  } else if (requestedMode === "aprender") {
+  } else if (requestedMode === "conocer") {
+    modeLink.hidden = false;
+    byId("minna-description").textContent = "Conoce las palabras y practica recordarlas.";
+    byId("lesson-discover").hidden = false;
+    startVocabularyDiscovery(decks[lesson],lessonUrl(lesson,"practica"));
+  } else if (requestedMode === "practica" || requestedMode === "aprender") {
     modeLink.hidden = false;
     byId("lesson-practice").hidden = false;
     setupOptions();
@@ -890,7 +956,8 @@ if (requestedMode === "progreso" && !lesson) {
   } else {
     byId("minna-description").textContent = "Elige cómo quieres practicar esta lección.";
     byId("open-flashcards").href = lessonUrl(lesson,"flashcards");
-    byId("open-learn").href = lessonUrl(lesson,"aprender");
+    byId("open-learn").href = lessonUrl(lesson,"conocer");
+    byId("open-practice").href = lessonUrl(lesson,"practica");
     byId("lesson-modes").hidden = false;
   }
 } else {

@@ -89,7 +89,7 @@ function startCumulativeReview() {
         : "";
       ui.title.textContent = !entries.length ? "Aún no hay palabras para repasar"
         : total ? "Ronda completada" : "Estás al día";
-      ui.message.textContent = !entries.length ? "Cuando domines palabras en «Aprender», aparecerán aquí."
+      ui.message.textContent = !entries.length ? "Cuando domines palabras en «Práctica de cuatro rondas», aparecerán aquí."
         : more ? "Hay más palabras disponibles para otra ronda."
         : nextDate ? "Próximo repaso: " + nextDate + "." : "No hay repasos pendientes.";
       ui.more.hidden = !more;

@@ -1202,3 +1202,31 @@ button.notebook-tab:hover { background: var(--paper); border-color: var(--track)
     overflow-wrap: anywhere;
   }
 }
+
+@media (min-width: 801px) {
+  .lesson-modes { grid-template-columns: repeat(3,minmax(0,1fr)); }
+}
+
+.discover { max-width: 730px; margin-inline: auto; }
+.discover-top { flex-wrap: wrap; }
+.discover-top > :last-child { font-size: .9rem; color: var(--muted); }
+.discover .word { margin-bottom: .5rem; overflow-wrap: anywhere; }
+.discover-audio { justify-content: center; margin-block: .5rem 1rem; }
+.discover-audio-status { text-align: center; }
+.discover-details { text-align: center; }
+.discover-reading { color: var(--muted); font-size: 1.1rem; }
+.discover-meaning { font-size: 1.15rem; font-weight: 700; margin-block: .35rem .85rem; }
+.discover-details .visual { margin-block: .8rem; }
+.discover-context {
+  border: 1px solid var(--line);
+  border-radius: .75rem;
+  padding: .7rem 1rem;
+  margin-block: .8rem;
+  background: var(--paper);
+}
+.discover-context [lang="ja"] { font-size: 1.15rem; color: var(--wine); }
+.discover-details .credits { text-align: left; margin-top: .5rem; }
+.discover-choices { display: grid; gap: .5rem; margin-block: .75rem; }
+.discover-choices button { text-align: left; width: 100%; height: auto; overflow-wrap: anywhere; }
+.discover-progress { margin-top: .8rem; }
+.discover .module-link { margin-top: 0; }

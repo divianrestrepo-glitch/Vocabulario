@@ -9,6 +9,7 @@ function readProgressStorage(storage) {
     unlocked:Number(storage.getItem(unlockedLessonKey) ?? 1),
     flashcards:read(flashcardStorageKey),
     cumulative:read(cumulativeStorageKey),
+    discovery:readDiscoveryProgress(storage),
     sessions:Object.fromEntries(Object.keys(decks).flatMap(lesson => {
       const saved = storage.getItem(learningSessionKey + lesson);
       return saved === null ? [] : [[lesson,JSON.parse(saved)]];
@@ -21,7 +22,7 @@ function validateProgressBackup(backup) {
   const fail = () => { throw new Error("El archivo no es un respaldo compatible de Vocabulario Minna."); };
   if (backup?.format !== backupFormat || backup.version !== backupVersion || !isRecord(backup.progress)) fail();
 
-  const {mastery,unlocked,flashcards,cumulative,sessions} = backup.progress;
+  const {mastery,unlocked,flashcards,cumulative,sessions,discovery = {}} = backup.progress;
   const knownCards = new Set(Object.values(decks).flatMap(cards => cards.map(card => card.id)));
   const retiredCards = new Set(Object.values(retiredMinnaCards).flat());
   const cardEntries = (records,valid) => {
@@ -56,6 +57,7 @@ function validateProgressBackup(backup) {
     unlocked,
     flashcards:cardEntries(flashcards,scheduleEntry),
     cumulative:cardEntries(cumulative,scheduleEntry),
+    discovery:cardEntries(discovery,level => Number.isInteger(level) && level >= 1 && level <= discoveryLastStage),
     sessions:restoredSessions
   };
 }
@@ -72,6 +74,7 @@ function mergeProgressBackup(storage,incoming) {
     [unlockedLessonKey,String(unlocked)],
     [flashcardStorageKey,JSON.stringify({...local.flashcards,...incoming.flashcards})],
     [cumulativeStorageKey,JSON.stringify({...local.cumulative,...incoming.cumulative})],
+    [discoveryStorageKey,JSON.stringify(mergeDiscoveryProgress(local.discovery,incoming.discovery ?? {}))],
     ...Object.entries(incoming.sessions).map(([lesson,session]) => [learningSessionKey + lesson,JSON.stringify(session)])
   ]);
   const previous = new Map([...updates.keys()].map(key => [key,storage.getItem(key)]));
