@@ -534,6 +534,78 @@ const minnaLessonSixKanjiNotes = {
   "6-49":"Imagina que el personaje señala algo que nunca ha visto. Usa 何 para abrir la pregunta y deja el resto de la frase en tono cortés.",
 };
 
+const minnaLessonSevenDescriptions = [
+  "Unas tijeras dividen una tira de papel rosado.",
+  "Una mujer introduce un sobre en un buzón rojo.",
+  "Una mujer extiende un regalo hacia su amiga.",
+  "Un joven acepta un regalo con las dos manos.",
+  "Una mujer pasa uno de sus libros a una amiga en la biblioteca.",
+  "Un joven toma el libro que le acerca la bibliotecaria.",
+  "Una docente muestra una figura geométrica desde la pizarra.",
+  "Una estudiante copia en su cuaderno la figura que le muestran.",
+  "Un joven habla con el teléfono junto a la oreja.",
+  "Una mano abierta con la palma hacia arriba.",
+  "Dos palillos sobre un soporte pequeño.",
+  "Una cuchara sobre una servilleta doblada.",
+  "Un cuchillo de mesa sobre una servilleta.",
+  "Un tenedor de cuatro puntas sobre una servilleta.",
+  "Unas tijeras cerradas descansan sobre una mesa de manualidades.",
+  "Un computador portátil abierto sobre un escritorio.",
+  "Un teléfono móvil sobre una mesa de madera.",
+  "La pantalla de un portátil muestra un icono de sobre y una flecha.",
+  "Una postal con un sol rojo, una rama de pino y el monte Fuji.",
+  "Una perforadora de papel junto a una hoja perforada.",
+  "Una grapadora rosa al lado de unas hojas unidas por una grapa.",
+  "Un rollo de cinta transparente sobre su dispensador.",
+  "Una goma de borrar al lado de un trazo de lápiz parcialmente borrado.",
+  "Una hoja en blanco sobresale de un montón de papel.",
+  "Una flor rosa en un florero de vidrio.",
+  "Una camisa lila de cuello y botones cuelga de una percha.",
+  "Un paquete rosa con un lazo.",
+  "Una maleta con ruedas y un bolso junto a la entrada de una estación.",
+  "Una billetera abierta con billetes y monedas.",
+  "Un billete de tren con el dibujo de un vagón, junto a los torniquetes.",
+  "Un árbol de Navidad iluminado con paquetes a sus pies.",
+  "Un joven sostiene una foto de cuando era niño junto a su padre.",
+  "Una joven sostiene una foto de cuando era niña junto a su madre.",
+  "Un joven saluda al padre de su amiga frente a la casa.",
+  "Una joven saluda a la madre de su amiga junto a la puerta.",
+  "Una lista con todas las casillas marcadas y un lápiz a un lado.",
+  "Una lista con la mayoría de las casillas vacías y un lápiz encima.",
+  "Una persona con mochila está a punto de salir por la puerta.",
+  "Una mujer mira con admiración la bufanda nueva de su amiga.",
+  "La anfitriona saluda a los invitados que se acercan por el camino.",
+  "La anfitriona señala el escalón de la entrada para invitar a pasar.",
+  "Una persona hace una reverencia leve en la entrada de una oficina.",
+  "La anfitriona ofrece una taza a su invitada.",
+  "Una persona junta las palmas ante los platos servidos.",
+  "Una persona inclina la cabeza ante los platos ya vacíos.",
+  "La bandera de España ondea sobre una plaza con arcos.",
+];
+
+const minnaLessonSevenKanjiNotes = {
+  "7-1":"En 切, imagina que la hoja 刀 sigue la línea marcada por 七 y deja dos tiras de papel sobre la mesa.",
+  "7-2":"En 送, el trazo de 辶 es el camino que seguirá el sobre una vez que lo pierdas de vista en el buzón.",
+  "7-5":"Imagina que 貝 en 貸 es una ficha que dejas con el libro. Cuando el libro vuelva a tus manos, recuperarás la ficha.",
+  "7-6":"En 借, la persona 亻 cruza hoy el mostrador con un libro ajeno. Imagina que vuelve otro día para dejarlo en el mismo lugar.",
+  "7-7":"En 教, imagina que el gesto de 攵 dirige la atención de 子 hacia la figura de la pizarra. Conserva el punto de vista de quien guía la actividad.",
+  "7-8":"En 習, imagina que 羽 son dos alas que repiten el mismo movimiento. Muévelas al ritmo de cada intento que haces en tu cuaderno.",
+  "7-10":"En 手, imagina que los trazos horizontales son dedos extendidos y que el gancho inferior curva la muñeca.",
+  "7-19":"Imagina que das vuelta al calendario (年), guardas la alegría en 賀 y la dejas por escrito en 状. El sol de la postal acaba de salir.",
+  "7-23":"En 消, imagina que las gotas 氵 se llevan una línea de lápiz hasta que solo quedan unas miguitas sobre la hoja.",
+  "7-24":"En 紙, imagina que 糸 son fibras finas que se entrelazan hasta dejar una superficie lisa bajo el lápiz.",
+  "7-25":"En 花, imagina lo que crece bajo 艹 y se transforma en 化: primero un brote cerrado, luego los pétalos que ves en el florero.",
+  "7-28":"En 荷, imagina un bulto sobre los hombros de la persona 亻 que hay dentro. Junta ese bulto con las cosas de 物 antes de salir de viaje.",
+  "7-29":"En 金, imagina que las dos marcas de abajo son destellos de pequeñas piezas escondidas dentro de la billetera.",
+  "7-30":"En 切, imagina que 刀 separa un rectángulo de una tira más larga. En 符, ponle una marca para que lo reconozcan en el torniquete.",
+  "7-32":"Imagina que 父 son dos brazos abiertos en la foto familiar que tú sostienes. Recuerda que cuentas la historia desde tu lado del marco.",
+  "7-33":"Imagina que los dos puntos de 母 son el broche que reconoces en la foto de tu infancia. La historia la cuentas desde tu lado del marco.",
+  "7-34":"Usa la silueta de 父 que recuerdas en tu foto familiar. Esta vez deja el marco a un lado y mira a la persona mayor a quien saludas frente a la casa.",
+  "7-35":"Lleva los dos puntos de 母 desde el retrato familiar a la escena de la puerta. Imagina que ahora saludas a la persona mayor que tienes delante.",
+  "7-41":"Fíjate en el trazo de 上 que se eleva sobre la línea. Imagina que la anfitriona señala ese escalón desde el interior, con los zapatos abajo.",
+  "7-42":"Imagina que al abrir la puerta casi pierdes el paso (失), y que una breve inclinación (礼) te ayuda a cuidar el gesto al cruzar.",
+};
+
 const sharedMinnaScenes = {"3-50":"3-16","6-56":"6-25"};
 
 function describeStudyScene(id, meaning) {
@@ -542,7 +614,7 @@ function describeStudyScene(id, meaning) {
   const tile = Number(index) - 1;
   const descriptions = {"2":minnaLessonTwoDescriptions,"3":minnaLessonThreeDescriptions,
     "4":minnaLessonFourDescriptions,"5":minnaLessonFiveDescriptions,
-    "6":minnaLessonSixDescriptions}[lesson];
+    "6":minnaLessonSixDescriptions,"7":minnaLessonSevenDescriptions}[lesson];
   const alt = descriptions?.[tile];
   if (alt) {
     if (id === "3-37") return {image:"minna-3-sumimasen.webp",alt};
@@ -572,7 +644,7 @@ function describeStudyScene(id, meaning) {
 
 function studyKanjiNote(id,scene) {
   const studyNote = minnaLessonTwoKanjiNotes[id] ?? minnaLessonThreeKanjiNotes[id] ?? minnaLessonFourKanjiNotes[id]
-    ?? minnaLessonFiveKanjiNotes[id] ?? minnaLessonSixKanjiNotes[id];
+    ?? minnaLessonFiveKanjiNotes[id] ?? minnaLessonSixKanjiNotes[id] ?? minnaLessonSevenKanjiNotes[id];
   if (studyNote) return studyNote;
   if (scene?.date) {
     return "Imagina que el sol de 日 cae sobre el número " + scene.date
@@ -587,7 +659,8 @@ function studyKanjiNote(id,scene) {
 }
 
 function renderKanjiParts(area,card) {
-  if (!card.scene || card.scene.sheet || card.scene.flag || minnaLessonSixKanjiNotes[card.id]) {
+  if (!card.scene || card.scene.sheet || card.scene.flag
+      || minnaLessonSixKanjiNotes[card.id] || minnaLessonSevenKanjiNotes[card.id]) {
     area.replaceChildren();
     area.hidden = true;
     return;
