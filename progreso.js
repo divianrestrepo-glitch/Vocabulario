@@ -8,7 +8,7 @@ function readProgressStorage(storage) {
     mastery:read(storageKey),
     unlocked:Number(storage.getItem(unlockedLessonKey) ?? 1),
     flashcards:read(flashcardStorageKey),
-    cumulative:read(cumulativeStorageKey),
+    cumulative:readCumulativeSchedule(storage),
     discovery:readDiscoveryProgress(storage),
     sessions:Object.fromEntries(Object.keys(decks).flatMap(lesson => {
       const saved = storage.getItem(learningSessionKey + lesson);
@@ -56,7 +56,7 @@ function validateProgressBackup(backup) {
     mastery:cardEntries(mastery,level => [0,1,2,3].includes(level)),
     unlocked,
     flashcards:cardEntries(flashcards,scheduleEntry),
-    cumulative:cardEntries(cumulative,scheduleEntry),
+    cumulative:normalizeCumulativeSchedule(cardEntries(cumulative,normalizeCumulativeEntry)),
     discovery:cardEntries(discovery,level => Number.isInteger(level) && level >= 1 && level <= discoveryLastStage),
     sessions:restoredSessions
   };
@@ -73,7 +73,7 @@ function mergeProgressBackup(storage,incoming) {
     [storageKey,JSON.stringify(mastery)],
     [unlockedLessonKey,String(unlocked)],
     [flashcardStorageKey,JSON.stringify({...local.flashcards,...incoming.flashcards})],
-    [cumulativeStorageKey,JSON.stringify({...local.cumulative,...incoming.cumulative})],
+    [cumulativeStorageKey,JSON.stringify(mergeCumulativeSchedules(local.cumulative,incoming.cumulative))],
     [discoveryStorageKey,JSON.stringify(mergeDiscoveryProgress(local.discovery,incoming.discovery ?? {}))],
     ...Object.entries(incoming.sessions).map(([lesson,session]) => [learningSessionKey + lesson,JSON.stringify(session)])
   ]);
