@@ -1240,3 +1240,13 @@ button.notebook-tab:hover { background: var(--paper); border-color: var(--track)
 .cumulative-levels dd { margin: 0; font-weight: 700; }
 .cumulative-review .top { flex-wrap: wrap; }
 .cumulative-level { margin-top: .45rem; }
+
+.discover ruby { ruby-position: over; }
+.discover rt {
+  font-size: max(.78rem, .36em);
+  font-weight: 500;
+  letter-spacing: 0;
+  line-height: 1.15;
+  color: var(--muted);
+}
+.discover-context [lang="ja"] { line-height: 2; }

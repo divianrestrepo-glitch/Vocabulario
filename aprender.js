@@ -110,18 +110,20 @@ function startVocabularyDiscovery(deck,practiceUrl,deckKey) {
 
   const player = createDiscoveryPlayer(deckKey,showAudioStatus);
 
-  function showDetails(card,visible) {
+  function showDetails(card,visible,annotated) {
     ui.details.hidden = !visible;
     ui["listen-example"].hidden = true;
     if (!visible) return;
     const context = discoveryContext(card);
-    ui.reading.textContent = card.kana === card.term ? "" : card.kana;
+    ui.reading.textContent = annotated || card.kana === card.term ? "" : card.kana;
+    ui.reading.hidden = !ui.reading.textContent;
     ui.meaning.textContent = card.meaning;
     ui.art.hidden = !card.scene;
     if (card.scene) putStudyArtwork(ui.art,card.scene);
     ui.context.hidden = !context;
-    ui.example.textContent = context?.[0] ?? "";
-    ui.example.hidden = !ui.example.textContent;
+    const example = context?.[0] ?? "";
+    renderFurigana(ui.example,furiganaExampleParts(example));
+    ui.example.hidden = !example;
     ui["context-text"].textContent = context?.[1] ?? "";
     ui["listen-example"].hidden = ui.example.hidden;
     ui.hint.open = false;
@@ -149,10 +151,13 @@ function startVocabularyDiscovery(deck,practiceUrl,deckKey) {
     ui.stage.textContent = stages[phase];
     ui["batch-count"].textContent = queue.length + " por " + stages[phase].toLowerCase() + " en este grupo";
     ui.prompt.textContent = ["Mira la palabra y escucha cómo suena.", "Elige el significado.", "Escribe el significado sin mirar las opciones."][phase];
-    ui.word.textContent = card.term;
+    const showReading = phase === 0 || feedback !== null;
+    const spelling = showReading ? furiganaCardParts(card) : null;
+    if (spelling) renderFurigana(ui.word,spelling);
+    else ui.word.textContent = card.term;
     ui.word.classList.toggle("compound",card.term.length > 7);
     showAudioStatus("");
-    showDetails(card,phase === 0 || feedback !== null);
+    showDetails(card,showReading,Boolean(spelling));
     ui.form.hidden = phase !== 2 || feedback !== null;
     ui.answer.value = "";
     ui.answer.removeAttribute("aria-invalid");
@@ -235,7 +240,7 @@ function startVocabularyDiscovery(deck,practiceUrl,deckKey) {
     const {card} = queue[0];
     player.play(card,0,card.allowed[0] || card.kana);
   });
-  ui["listen-example"].addEventListener("click",() => player.play(queue[0].card,1,ui.example.textContent));
+  ui["listen-example"].addEventListener("click",() => player.play(queue[0].card,1,discoveryContext(queue[0].card)?.[0] ?? ""));
   ui.reveal.addEventListener("click",() => respond(false));
   ui.form.addEventListener("submit",event => {
     event.preventDefault();
